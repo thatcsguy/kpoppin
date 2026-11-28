@@ -3,6 +3,6 @@
 Static Astro site; one JSON file per K-pop group in `data/groups/`.
 
 - Adding or refreshing a group: follow `docs/ADDING_A_GROUP.md` and `docs/RESEARCH_PLAYBOOK.md` (browser snippets in `scripts/browser/`). Never invent numbers: unknown = `null` plus a caveat.
-- Photos: Wikimedia Commons only (free licences), hotlinked, with credit/license/sourceUrl.
+- Photos: Wikimedia Commons (free licences) plus kpopping fan/press galleries (Patrick approved), all hotlinked with credit/license/sourceUrl.
 - Ranking weights live in `src/lib/ranking.mjs`; changing them affects every group, so mention it in the PR.
 - `npm run build` runs schema validation first; it must pass before a PR.
