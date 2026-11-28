@@ -1,0 +1,1614 @@
+{
+  "slug": "lngshot",
+  "name": "LNGSHOT",
+  "hangul": "롱샷",
+  "agency": "More Vision (Jay Park’s label)",
+  "debut": "2026-01-13",
+  "debutSong": "Moonwalkin'",
+  "fandom": "SHOTTIES (샷티)",
+  "tagline": "Jay Park’s first idol group: four teenagers making hip-hop and R&B that sounds more like a rap crew than a K-pop act.",
+  "intro": "LNGSHOT (pronounced “long shot”) is the first boy group from More Vision, the label run by rapper Jay Park, who picked the members himself and still shows up on their stages. The four members write and compose much of their own music, and their sound leans on hip-hop, trap and smooth R&B rather than big K-pop drops. They debuted in January 2026 with “Moonwalkin’”, which became their breakout song, won Best New Artist at the 2026 Melon Music Awards, and closed the year with the EP S.W.I.S.H., their best-selling release so far.",
+  "startHere": [
+    {
+      "title": "Moonwalkin'",
+      "why": "The debut and their biggest song by far: smooth, confident and very Jay Park."
+    },
+    {
+      "title": "Never Let Go",
+      "why": "Their second-most streamed song: a softer R&B side that fans found on their own."
+    },
+    {
+      "title": "Saucin'",
+      "why": "The cocky pre-debut single, with an MV that pokes fun at the group’s own controversy."
+    },
+    {
+      "title": "Bananas",
+      "why": "The latest title track (Nov 2026) and the one currently climbing fastest."
+    },
+    {
+      "title": "Masterpiece",
+      "why": "Trap-soul pre-release for S.W.I.S.H. that showed a more polished side."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "ohyul",
+      "stageName": "Ohyul",
+      "hangul": "오율",
+      "birthName": "Kwon Oh-yul (권오율)",
+      "birthday": "2006-01-21",
+      "birthplace": "Gimpo, Gyeonggi, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Lead Vocalist",
+        "Lead Dancer",
+        "Sub Rapper"
+      ],
+      "heightCm": "182",
+      "mbti": "ISTP",
+      "symbol": "🐈‍⬛ Black cat",
+      "recognitionTips": [
+        "The leader: he usually opens introductions and speaks for the group.",
+        "The oldest member, and second-tallest after Louis.",
+        "Sings more than he raps; often carries melodic hooks alongside Louis."
+      ],
+      "facts": [
+        "Plays guitar.",
+        "Nicknamed “562” (o-yuk-i, a pun on his name) and “Salmon”.",
+        "Previously a trainee at KOZ Entertainment before joining More Vision.",
+        "Has a writing or composing credit on most of the group’s songs, including “Never Let Go”."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ohyul_LNGSHOT.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohyul_LNGSHOT.png",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "alt": "Ohyul — BAPE press shoot (2026-03-04)",
+          "caption": "BAPE press shoot · 2026-03-04"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/3/251114-LNGHSOT-Ohyul-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251114-LNGHSOT-Ohyul",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Pre-debut photo (2025-11-14)",
+          "caption": "Pre-debut photo · 2025-11-14"
+        },
+        {
+          "url": "https://kpopping.com/documents/8a/1/251124-LNGSHOT-SNS-Update-Ohyul-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251124-LNGSHOT-SNS-Update-Ohyul",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — SNS Update (2025-11-24)",
+          "caption": "SNS Update · 2025-11-24"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/4/251220-LNGSHOT-Ohyul-at-Melon-Music-Awards-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251220-LNGSHOT-Ohyul-at-Melon-Music-Awards",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Melon Music Awards 2025 (2025-12-20)",
+          "caption": "Melon Music Awards 2025 · 2025-12-20"
+        },
+        {
+          "url": "https://kpopping.com/documents/c8/4/251231-LNGSHOT-Ohyul-at-World-K-Pop-Festival-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-LNGSHOT-Ohyul-at-World-K-Pop-Festival",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — World K-Pop Festival (2025-12-31)",
+          "caption": "World K-Pop Festival · 2025-12-31"
+        },
+        {
+          "url": "https://kpopping.com/documents/ea/2/260113-LNGSHOT-Ohyul-at-Debut-Showcase-SHOT-CALLERS-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260113-LNGSHOT-Ohyul-at-Debut-Showcase-SHOT-CALLERS",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Debut Showcase [SHOT CALLERS] (2026-01-13)",
+          "caption": "Debut Showcase [SHOT CALLERS] · 2026-01-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1772035506441-hnjo80-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260219-lngshot-ohyul-at-interasia-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Interasia Fansign Event (2026-02-19)",
+          "caption": "Interasia Fansign Event · 2026-02-19"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775940170683-jmw44u-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260220-lngshot-ohyul-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — ICN Airport (2026-02-20)",
+          "caption": "ICN Airport · 2026-02-20"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775941066527-lajsnc-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260222-lngshot-ohyul-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — ICN Airport (2026-02-22)",
+          "caption": "ICN Airport · 2026-02-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775941276948-oikebl-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260224-lngshot-ohyul-at-million-music-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Million Music Fansign Event (2026-02-24)",
+          "caption": "Million Music Fansign Event · 2026-02-24"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778883474562-31nfvk-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260328-lngshot-ohyul-at-fan-benefit-event-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — FAN BENEFIT EVENT IN TOKYO (2026-03-28)",
+          "caption": "FAN BENEFIT EVENT IN TOKYO · 2026-03-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778887434326-q46tue-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260329-lngshot-ohyul-at-head-in-the-clouds-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Head In The Clouds in Tokyo (2026-03-29)",
+          "caption": "Head In The Clouds in Tokyo · 2026-03-29"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778889466400-xx44r6-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260330-lngshot-ohyul-at-hdnicn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — HND/ICN Airport (2026-03-30)",
+          "caption": "HND/ICN Airport · 2026-03-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786756237778-pdrmg0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260426-lngshot-ohyul-at-blandspace-fansign-event-in-guangzhou",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Blandspace Fansign Event in Guangzhou (2026-04-26)",
+          "caption": "Blandspace Fansign Event in Guangzhou · 2026-04-26"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786756736003-v3i2a7-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260427-lngshot-ohyul-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — ICN Airport (2026-04-27)",
+          "caption": "ICN Airport · 2026-04-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786769691774-m1vw2b-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260428-lngshot-ohyul-at-acqua-di-parma-pop-up-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Acqua di Parma Pop-up Event (2026-04-28)",
+          "caption": "Acqua di Parma Pop-up Event · 2026-04-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788310006729-zjbijl-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260511-bykoo-instagram-update-with-ohyul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — by_koo Instagram Update (2026-05-11)",
+          "caption": "by_koo Instagram Update · 2026-05-11"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788312016463-kvzjez-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260515-lngshot-ohyul-at-kbs-music-bank",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — KBS Music Bank (2026-05-15)",
+          "caption": "KBS Music Bank · 2026-05-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788312931669-vv5sx0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260516-lngshot-ohyul-at-music-core-mini-fanmeeting",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Music Core Mini Fanmeeting (2026-05-16)",
+          "caption": "Music Core Mini Fanmeeting · 2026-05-16"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782060382998-lqqnws-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/2606021-lngshot-instagram-update-ohyul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Instagram Update (2026-06-02)",
+          "caption": "Instagram Update · 2026-06-02"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785016066631-avh1f4-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260718-lngshot-ohyul-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Instagram Update (2026-07-18)",
+          "caption": "Instagram Update · 2026-07-18"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785057966420-8laqo2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-ohyul-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — KMA 2026 (2026-07-25)",
+          "caption": "KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785578195417-141pgk-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260801-ohyul-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Instagram Update (2026-08-01)",
+          "caption": "Instagram Update · 2026-08-01"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786961792882-sp7x8l-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260814-ohyul-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Instagram Update (2026-08-14)",
+          "caption": "Instagram Update · 2026-08-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786961926146-ej76s2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260816-ohyul-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ohyul — Instagram Update (2026-08-16)",
+          "caption": "Instagram Update · 2026-08-16"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Ohyul"
+        },
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:LNGSHOT"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=LNGSHOT%20Ohyul"
+        }
+      ]
+    },
+    {
+      "id": "ryul",
+      "stageName": "Ryul",
+      "hangul": "률",
+      "birthName": "Kim Ryul (김률)",
+      "birthday": "2006-09-18",
+      "birthplace": "Busan, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Rapper",
+        "Sub Vocalist"
+      ],
+      "heightCm": "180",
+      "mbti": "ISTJ",
+      "symbol": "🌰 Chestnut",
+      "recognitionTips": [
+        "The main rapper: takes most of the fast rap verses.",
+        "Came up through the rap-competition show RAP:PUBLIC (2024), so his style is the most “straight hip-hop” of the four."
+      ],
+      "facts": [
+        "From Busan.",
+        "Nicknames include “Yulmu-cha” (a grain tea) and “Gyul” (tangerine).",
+        "Joined More Vision in 2023 and co-wrote “Backseat”, “FaceTime” and “Never Let Go”.",
+        "His solo on Training Day is “For Us”."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ryul_LNGSHOT.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryul_LNGSHOT.png",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "alt": "Ryul — BAPE press shoot (2026-03-04)",
+          "caption": "BAPE press shoot · 2026-03-04"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/4/251124-LNGSHOT-SNS-Update-Ryul-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251124-LNGSHOT-SNS-Update-Ryul",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — SNS Update (2025-11-24)",
+          "caption": "SNS Update · 2025-11-24"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/2/251231-LNGSHOT-Ryul-at-World-K-Pop-Festival-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-LNGSHOT-Ryul-at-World-K-Pop-Festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — World K-Pop Festival (2025-12-31)",
+          "caption": "World K-Pop Festival · 2025-12-31"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/0/260113-LNGSHOT-Ryul-at-Debut-Showcase-SHOT-CALLERS-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260113-LNGSHOT-Ryul-at-Debut-Showcase-SHOT-CALLERS",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Debut Showcase [SHOT CALLERS] (2026-01-13)",
+          "caption": "Debut Showcase [SHOT CALLERS] · 2026-01-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771000554275-qixt6i-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260207-garecroisette-instagram-update-ryul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — garecroisette Instagram Update (2026-02-07)",
+          "caption": "garecroisette Instagram Update · 2026-02-07"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771299981106-e8lxof-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260215-ryul-at-soundwave-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — SOUNDWAVE Fansign Event (2026-02-15)",
+          "caption": "SOUNDWAVE Fansign Event · 2026-02-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1772035379650-8g1qft-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260219-lngshot-ryul-at-interasia-fansign-event",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Interasia Fansign Event (2026-02-19)",
+          "caption": "Interasia Fansign Event · 2026-02-19"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775940004469-1i76mo-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260220-lngshot-ryul-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — ICN Airport (2026-02-20)",
+          "caption": "ICN Airport · 2026-02-20"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778883657300-897v8s-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260328-lngshot-ryul-at-fan-benefit-event-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — FAN BENEFIT EVENT IN TOKYO (2026-03-28)",
+          "caption": "FAN BENEFIT EVENT IN TOKYO · 2026-03-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778888271555-i5achd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260329-lngshot-ryul-at-head-in-the-clouds-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Head In The Clouds in Tokyo (2026-03-29)",
+          "caption": "Head In The Clouds in Tokyo · 2026-03-29"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778908650968-po0tpn-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260330-kbshomenam-instagram-update-with-ryul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — kbshomenam Instagram Update (2026-03-30)",
+          "caption": "kbshomenam Instagram Update · 2026-03-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785024821655-f4cf80-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260425-lngshot-ryul-at-weibo-international-enterinment-awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Weibo International Entertainment Awards (2026-04-25)",
+          "caption": "Weibo International Entertainment Awards · 2026-04-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786756343236-6wgxyi-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260426-lngshot-ryul-at-blandspace-fansign-event-in-guangzhou",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Blandspace Fansign Event in Guangzhou (2026-04-26)",
+          "caption": "Blandspace Fansign Event in Guangzhou · 2026-04-26"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786756822593-iod6so-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260427-lngshot-ryul-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — ICN Airport (2026-04-27)",
+          "caption": "ICN Airport · 2026-04-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786769260078-ira51l-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260428-lngshot-ryul-at-acqua-di-parma-pop-up-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Acqua di Parma Pop-up Event (2026-04-28)",
+          "caption": "Acqua di Parma Pop-up Event · 2026-04-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788310100808-31oje9-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260511-bykoo-instagram-update-with-ryul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — by_koo Instagram Update (2026-05-11)",
+          "caption": "by_koo Instagram Update · 2026-05-11"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788310963735-6whlux-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260513-lngshot-ryul-at-gacheon-water-festival-dive-into-u",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Gacheon Water Festival: Dive into U (2026-05-13)",
+          "caption": "Gacheon Water Festival: Dive into U · 2026-05-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788312084707-def7o0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260515-lngshot-ryul-at-kbs-music-bank",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — KBS Music Bank (2026-05-15)",
+          "caption": "KBS Music Bank · 2026-05-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780134742077-olh8g8-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260530-lngshot-instagram-update-ryul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Instagram Update (2026-05-30)",
+          "caption": "Instagram Update · 2026-05-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1780651837990-3b1rvi-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260605-ryul-at-icn-departure",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — ICN Departure (2026-06-05)",
+          "caption": "ICN Departure · 2026-06-05"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783080511265-ska1uw-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/4shocover-ryul-to-life-photo-behind",
+          "credit": "kpopping (official)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — 'To Life' 4SHOCOVER photo behind (2026-07-03)",
+          "caption": "'To Life' 4SHOCOVER photo behind · 2026-07-03"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785058462376-o1l1ph-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-ryul-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — KMA 2026 (2026-07-25)",
+          "caption": "KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785488170683-vixjx5-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260730-ryul-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Instagram Update (2026-07-30)",
+          "caption": "Instagram Update · 2026-07-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789704018316-f0jd8m-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260918-lngshot-twitterx-update-happy-ryul-day",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — Birthday post (2026-09-18)",
+          "caption": "Birthday post · 2026-09-18"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795407894207-sf5i9g-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261121-lngshot-x-update-ryul",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Ryul — X Update (2026-11-21)",
+          "caption": "X Update · 2026-11-21"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Ryul2"
+        },
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:LNGSHOT"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=LNGSHOT%20Ryul"
+        }
+      ]
+    },
+    {
+      "id": "woojin",
+      "stageName": "Woojin",
+      "hangul": "우진",
+      "birthName": "Jeong Woo-jin (정우진)",
+      "birthday": "2008-03-08",
+      "birthplace": "Yeongdeungpo, Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Dancer",
+        "Lead Rapper",
+        "Sub Vocalist"
+      ],
+      "heightCm": "177–178",
+      "mbti": "ISTP",
+      "symbol": "🐕 Dog",
+      "recognitionTips": [
+        "The main dancer: watch for whoever is doing the sharpest footwork in the centre.",
+        "The shortest of the four (still about 177 cm), and the second-youngest.",
+        "“Moonwalkin’” was originally written for him as a solo debut, so he features heavily in it."
+      ],
+      "facts": [
+        "A former BigHit Music trainee.",
+        "Studies practical dance at Hanlim Multi Art School.",
+        "Nicknamed “JIN-E”.",
+        "His solo on Training Day is “Boo Thang”."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Woojin_LNGSHOT.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woojin_LNGSHOT.png",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "alt": "Woojin — BAPE press shoot (2026-03-04)",
+          "caption": "BAPE press shoot · 2026-03-04"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/5/251114-LNGHSOT-Woojin-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251114-LNGHSOT-Woojin",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Pre-debut photo (2025-11-14)",
+          "caption": "Pre-debut photo · 2025-11-14"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/4/251220-LNGSHOT-Woojin-at-Melon-Music-Awards-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251220-LNGSHOT-Woojin-at-Melon-Music-Awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Melon Music Awards 2025 (2025-12-20)",
+          "caption": "Melon Music Awards 2025 · 2025-12-20"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/4/251231-LNGSHOT-Woojin-at-World-K-Pop-Festival-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-LNGSHOT-Woojin-at-World-K-Pop-Festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — World K-Pop Festival (2025-12-31)",
+          "caption": "World K-Pop Festival · 2025-12-31"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/1/260113-LNGSHOT-Woojin-at-Debut-Showcase-SHOT-CALLERS-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260113-LNGSHOT-Woojin-at-Debut-Showcase-SHOT-CALLERS",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Debut Showcase [SHOT CALLERS] (2026-01-13)",
+          "caption": "Debut Showcase [SHOT CALLERS] · 2026-01-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771299256063-h6thg2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260214-woojin-at-makestar-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Makestar Fansign Event (2026-02-14)",
+          "caption": "Makestar Fansign Event · 2026-02-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771299916021-h5r2hx-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260215-woojin-at-soundwave-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — SOUNDWAVE Fansign Event (2026-02-15)",
+          "caption": "SOUNDWAVE Fansign Event · 2026-02-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1772035428715-uhsr2e-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260219-lngshot-woojin-at-interasia-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Interasia Fansign Event (2026-02-19)",
+          "caption": "Interasia Fansign Event · 2026-02-19"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775940369836-2ajv39-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260220-lngshot-woojin-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — ICN Airport (2026-02-20)",
+          "caption": "ICN Airport · 2026-02-20"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778630484510-3bq80r-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260321-lngshot-woojin-at-complexcon-in-hong-kong",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — ComplexCon in Hong Kong (2026-03-21)",
+          "caption": "ComplexCon in Hong Kong · 2026-03-21"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778648313880-uz2zsd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260322-lngshot-woojin-at-bape-store-in-hong-kong",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — BAPE Store in Hong Kong (2026-03-22)",
+          "caption": "BAPE Store in Hong Kong · 2026-03-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778803350983-upb7aw-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260326-lngshot-woojin-at-everline-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Everline Fansign (2026-03-26)",
+          "caption": "Everline Fansign · 2026-03-26"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778806141022-isnev6-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260327-lngshot-woojin-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — ICN Airport (2026-03-27)",
+          "caption": "ICN Airport · 2026-03-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785010968742-08g1vc-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260422-lngshot-woojin-at-icnkix",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — ICN/KIX (2026-04-22)",
+          "caption": "ICN/KIX · 2026-04-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785020491679-41gx1c-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260424-lngshot-woojin-at-icn",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — ICN (2026-04-24)",
+          "caption": "ICN · 2026-04-24"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785023610264-bnpfw4-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260425-lngshot-woojin-at-weibo-international-enterinment-awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Weibo International Entertainment Awards (2026-04-25)",
+          "caption": "Weibo International Entertainment Awards · 2026-04-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786769397889-eaj1qd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260428-lngshot-woojin-at-acqua-di-parma-pop-up-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Acqua di Parma Pop-up Event (2026-04-28)",
+          "caption": "Acqua di Parma Pop-up Event · 2026-04-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778146308370-mvl9ll-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260507-woojin-solo-4shocover-photo-behind",
+          "credit": "kpopping (official)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — 'Solo' 4SHOCOVER photo behind (2026-05-07)",
+          "caption": "'Solo' 4SHOCOVER photo behind · 2026-05-07"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788311036291-oow7s7-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260513-lngshot-woojin-at-gacheon-water-festival-dive-into-u",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Gacheon Water Festival: Dive into U (2026-05-13)",
+          "caption": "Gacheon Water Festival: Dive into U · 2026-05-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788311632524-850tsp-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260514-lngshot-woojin-at-seokyeong-university-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Seokyeong University Festival (2026-05-14)",
+          "caption": "Seokyeong University Festival · 2026-05-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782887937055-xu7lso-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260701-lngshot-instagram-update-woojin",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Instagram Update (2026-07-01)",
+          "caption": "Instagram Update · 2026-07-01"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785058869009-yuxeg0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-woojin-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — KMA 2026 (2026-07-25)",
+          "caption": "KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786281999335-1hpx6b-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260808-woojin-instagram-update2",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Instagram Update (2026-08-08)",
+          "caption": "Instagram Update · 2026-08-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786281853254-8a1rav-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260808-woojin-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Instagram Update (2026-08-08)",
+          "caption": "Instagram Update · 2026-08-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786962319401-dab50z-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260816-woojin-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woojin — Instagram Update (2026-08-16)",
+          "caption": "Instagram Update · 2026-08-16"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Woojin6"
+        },
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:LNGSHOT"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=LNGSHOT%20Woojin"
+        }
+      ]
+    },
+    {
+      "id": "louis",
+      "stageName": "Louis",
+      "hangul": "루이",
+      "birthName": "Louis Elliot Jiho Jourdain (Korean name Lim Ji-ho, 임지호)",
+      "birthday": "2010-05-01",
+      "birthplace": "South Korea",
+      "nationality": "French-Korean",
+      "positions": [
+        "Main Vocalist",
+        "Maknae"
+      ],
+      "heightCm": "187",
+      "mbti": "INFJ",
+      "symbol": "🐘 Elephant",
+      "recognitionTips": [
+        "The tallest member by a clear margin (around 187 cm) despite being the youngest.",
+        "The main vocalist: the high, smooth R&B lines are usually his.",
+        "Half French: his first languages are French and English, which shows in interviews."
+      ],
+      "facts": [
+        "Born in 2010, the group’s maknae.",
+        "Graduated from the French school in Seoul (LFS) and entered Hanlim Multi Art School in 2026.",
+        "Featured on the “Lullaby” remix with JD McCrary and Jay Park (2025).",
+        "Nicknamed “Big Elephant Giant Baby”.",
+        "His solo on Training Day is “Good Girls”."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Louis_LNGSHOT.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_LNGSHOT.png",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "alt": "Louis — BAPE press shoot (2026-03-04)",
+          "caption": "BAPE press shoot · 2026-03-04"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773222648711-h80ij7-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/251121-louis-lullaby-remix",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Lullaby (Remix) (2025-11-21)",
+          "caption": "Lullaby (Remix) · 2025-11-21"
+        },
+        {
+          "url": "https://kpopping.com/documents/1f/1/251231-LNGSHOT-Louis-at-World-K-Pop-Festival-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-LNGSHOT-Louis-at-World-K-Pop-Festival",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — World K-Pop Festival (2025-12-31)",
+          "caption": "World K-Pop Festival · 2025-12-31"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/2/260113-LNGSHOT-Louis-at-Debut-Showcase-SHOT-CALLERS-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260113-LNGSHOT-Louis-at-Debut-Showcase-SHOT-CALLERS",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Debut Showcase [SHOT CALLERS] (2026-01-13)",
+          "caption": "Debut Showcase [SHOT CALLERS] · 2026-01-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771000480651-btfeas-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260207-garecroisette-instagram-update-louis",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — garecroisette Instagram Update (2026-02-07)",
+          "caption": "garecroisette Instagram Update · 2026-02-07"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771298241623-98f0yx-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260214-mnet-plus-twitter-update-louis",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Mnet Plus Twitter Update (2026-02-14)",
+          "caption": "Mnet Plus Twitter Update · 2026-02-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771298941014-skkmc2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260214-louis-at-makestar-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Makestar Fansign Event (2026-02-14)",
+          "caption": "Makestar Fansign Event · 2026-02-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775940566707-a926jz-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260220-lngshot-louis-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — ICN Airport (2026-02-20)",
+          "caption": "ICN Airport · 2026-02-20"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778806353183-8h27sn-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260327-lngshot-louis-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — ICN Airport (2026-03-27)",
+          "caption": "ICN Airport · 2026-03-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778883718957-4dgw07-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260328-lngshot-louis-at-fan-benefit-event-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — FAN BENEFIT EVENT IN TOKYO (2026-03-28)",
+          "caption": "FAN BENEFIT EVENT IN TOKYO · 2026-03-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779078358651-1gjx2i-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260413-lngshot-louis-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — ICN Airport (2026-04-13)",
+          "caption": "ICN Airport · 2026-04-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779238443577-fy7dmc-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260417-lngshot-louis-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — ICN Airport (2026-04-17)",
+          "caption": "ICN Airport · 2026-04-17"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785025003424-schbuw-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260425-lngshot-louis-at-weibo-international-enterinment-awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Weibo International Entertainment Awards (2026-04-25)",
+          "caption": "Weibo International Entertainment Awards · 2026-04-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786769838633-1satvj-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260428-lngshot-louis-at-acqua-di-parma-pop-up-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Acqua di Parma Pop-up Event (2026-04-28)",
+          "caption": "Acqua di Parma Pop-up Event · 2026-04-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788309931270-qytv40-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260511-bykoo-instagram-update-with-louis",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — by_koo Instagram Update (2026-05-11)",
+          "caption": "by_koo Instagram Update · 2026-05-11"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788310286119-2uynt2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260512-lngshot-instagram-update-louis",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Instagram Update (2026-05-12)",
+          "caption": "Instagram Update · 2026-05-12"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788312133088-f8mxye-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260515-lngshot-louis-at-kbs-music-bank",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — KBS Music Bank (2026-05-15)",
+          "caption": "KBS Music Bank · 2026-05-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788312753074-uoeh0n-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260516-lngshot-louis-at-music-core-mini-fanmeeting",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Music Core Mini Fanmeeting (2026-05-16)",
+          "caption": "Music Core Mini Fanmeeting · 2026-05-16"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783686498145-ajyv2j-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/louis-guilty-conscience-4shocover-photo-behind",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — 'Guilty Conscience' 4SHOCOVER photo behind (2026-07-09)",
+          "caption": "'Guilty Conscience' 4SHOCOVER photo behind · 2026-07-09"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784852431279-prr0lh-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260723-lngshot-louis-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Instagram Update (2026-07-23)",
+          "caption": "Instagram Update · 2026-07-23"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785487577895-xqteb1-1.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-lngshot-louis-at-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — KMA 2026 (2026-07-25)",
+          "caption": "KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785059698930-6uwk6n-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-louis-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — KMA 2026 (2026-07-25)",
+          "caption": "KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785578348507-weqea8-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260801-louis-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Instagram Update (2026-08-01)",
+          "caption": "Instagram Update · 2026-08-01"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786614486651-362ad078ea5e-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260813-louis-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — Instagram Update (2026-08-13)",
+          "caption": "Instagram Update · 2026-08-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787241233858-063jbv-0.webp",
+          "sourceUrl": "https://kpopping.com/kpics/260820-4shoboiz-instagram-update-louis",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Louis — 4shoboiz Instagram Update (2026-08-20)",
+          "caption": "4shoboiz Instagram Update · 2026-08-20"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Louis3"
+        },
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:LNGSHOT"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=LNGSHOT%20Louis"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LNGSHOT_at_BAPE%2C_2026.jpg/960px-LNGSHOT_at_BAPE%2C_2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LNGSHOT_at_BAPE,_2026.jpg",
+      "credit": "Ten Asia",
+      "license": "CC BY 4.0",
+      "alt": "LNGSHOT at a BAPE press shoot, 2026 (L–R: Woojin, Ryul, Ohyul, Louis)",
+      "caption": "BAPE press shoot · 2026-03-04"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/LNGSHOT_performing_%22Moonwalkin%27%22_on_SBS_Radio%2C_2026.jpg/960px-LNGSHOT_performing_%22Moonwalkin%27%22_on_SBS_Radio%2C_2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LNGSHOT_performing_%22Moonwalkin%27%22_on_SBS_Radio,_2026.jpg",
+      "credit": "Seoul Broadcasting System",
+      "license": "CC BY 4.0",
+      "alt": "LNGSHOT performing “Moonwalkin’” on SBS Radio",
+      "caption": "“Moonwalkin’” live on SBS Radio · 2026-01-17"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/LNGSHOT%2C_SBS_interview%2C_2026.jpg/960px-LNGSHOT%2C_SBS_interview%2C_2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LNGSHOT,_SBS_interview,_2026.jpg",
+      "credit": "Seoul Broadcasting System",
+      "license": "CC BY 4.0",
+      "alt": "LNGSHOT during an SBS Radio interview",
+      "caption": "SBS Radio interview · 2026-01-17"
+    }
+  ],
+  "releases": [
+    {
+      "id": "4shoboiz-mixtape",
+      "title": "4shoboiz Mixtape",
+      "type": "other",
+      "date": "2025-11-05",
+      "titleTracks": [],
+      "circlePeak": "NC",
+      "note": "Pre-debut mixtape, mostly solo and duo tracks."
+    },
+    {
+      "id": "shot-callers",
+      "title": "Shot Callers",
+      "type": "EP",
+      "date": "2026-01-13",
+      "titleTracks": [
+        "Moonwalkin'"
+      ],
+      "circlePeak": 3,
+      "salesKor": 166451,
+      "note": "Debut EP. “Saucin’” was pre-released in December 2025; “FaceTime” got a follow-up MV."
+    },
+    {
+      "id": "training-day",
+      "title": "Training Day",
+      "type": "EP",
+      "date": "2026-03-23",
+      "titleTracks": [
+        "Vanilla Days"
+      ],
+      "circlePeak": 10,
+      "salesKor": 30000,
+      "note": "Songs recorded during their trainee days: one solo per member plus the group track “Vanilla Days”."
+    },
+    {
+      "id": "4shoville",
+      "title": "4shoboiz Vol. 2: 4shoville (with Jay Park)",
+      "type": "other",
+      "date": "2026-05-18",
+      "titleTracks": [],
+      "circlePeak": 7,
+      "salesKor": 107930,
+      "note": "Joint mixtape with label head Jay Park; “4sho 4sho”, “Yeah! Yeah!”, “Moya” and “Run It Up” got MVs."
+    },
+    {
+      "id": "s-w-i-s-h",
+      "title": "S.W.I.S.H.",
+      "type": "EP",
+      "date": "2026-11-10",
+      "titleTracks": [
+        "Bananas"
+      ],
+      "circlePeak": 4,
+      "salesKor": 377062,
+      "note": "“Swag With Integrity Shapes History”. “Masterpiece” was pre-released in October; #118 on the Billboard 200 and #3 on World Albums."
+    }
+  ],
+  "songs": [
+    {
+      "title": "Are You Ready",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0kEplasbmZGhmSvotJRqBM",
+      "metrics": {
+        "spotifyStreams": 18238757,
+        "spotifyDaily": 49470,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Trust Myself",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "other",
+      "credited": "Ryul",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Thinking",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "other",
+      "credited": "Ryul & Louis",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "All Good (좋은 마음으로)",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "other",
+      "credited": "Woojin & Ryul",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Ejeh (아닌 걸 알아 이제)",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "other",
+      "credited": "Woojin",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Next 2 U",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "other",
+      "credited": "Ohyul & Louis",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Its Carol Remix is the version that took off on Spotify."
+    },
+    {
+      "title": "My Side",
+      "release": "4shoboiz-mixtape",
+      "year": 2025,
+      "kind": "other",
+      "credited": "Woojin & Louis",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Backseat",
+      "release": "shot-callers",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "8w6M-RVj1z0",
+      "spotifyId": "2xsZMSE32OCHKWe4A8sM0w",
+      "metrics": {
+        "spotifyStreams": 23230934,
+        "spotifyDaily": 58615,
+        "youtubeViews": 7400000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Saucin'",
+      "release": "shot-callers",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "GFRu5ea_klk",
+      "spotifyId": "7j43jbkVpBrfDe5HCZPU73",
+      "metrics": {
+        "spotifyStreams": 51604070,
+        "spotifyDaily": 108109,
+        "youtubeViews": 17200000,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Moonwalkin'",
+      "release": "shot-callers",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "HJgdT15UT4k",
+      "spotifyId": "46V2ciN6F5bxjQWityNhkY",
+      "metrics": {
+        "spotifyStreams": 125918139,
+        "spotifyDaily": 286947,
+        "youtubeViews": 66935200,
+        "circlePeak": 109,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "FaceTime",
+      "release": "shot-callers",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "V5tRwughjgU",
+      "spotifyId": "7Ji60z4V0d0IUbuZMkpjJa",
+      "metrics": {
+        "spotifyStreams": 51972628,
+        "spotifyDaily": 118387,
+        "youtubeViews": 18500000,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Follow-up promotion with its own MV."
+    },
+    {
+      "title": "Never Let Go",
+      "release": "shot-callers",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "UvdsWrRTt-M",
+      "spotifyId": "37xebnhvUyM8VyyDDeo65d",
+      "metrics": {
+        "spotifyStreams": 87646894,
+        "spotifyDaily": 205244,
+        "youtubeViews": 10800000,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Good Girls",
+      "release": "training-day",
+      "year": 2026,
+      "kind": "other",
+      "credited": "Louis",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Boo Thang",
+      "release": "training-day",
+      "year": 2026,
+      "kind": "other",
+      "credited": "Woojin",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Summer Eyes",
+      "release": "training-day",
+      "year": 2026,
+      "kind": "other",
+      "credited": "Ohyul",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "For Us",
+      "release": "training-day",
+      "year": 2026,
+      "kind": "other",
+      "credited": "Ryul",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Vanilla Days",
+      "release": "training-day",
+      "year": 2026,
+      "kind": "title",
+      "spotifyId": "6J0lnKcH7C1Hu0tn5hv7pI",
+      "metrics": {
+        "spotifyStreams": 18381277,
+        "spotifyDaily": 47716,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "4sho 4sho",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "youtubeId": "Q1sE699jthg",
+      "spotifyId": "3GK3htTIyOEq8gz3sPj6L0",
+      "metrics": {
+        "spotifyStreams": 10435110,
+        "spotifyDaily": 40457,
+        "youtubeViews": 10500000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Yeah! Yeah!",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "youtubeId": "XdujOljuyNw",
+      "spotifyId": "7vmq3Ukd8csLDpCvoOM9Do",
+      "metrics": {
+        "spotifyStreams": 12625813,
+        "spotifyDaily": 46391,
+        "youtubeViews": 10700000,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "No Hi, No Hey",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "spotifyId": "2RRxEwOgyeyiGyXuFMunSs",
+      "metrics": {
+        "spotifyStreams": 6910751,
+        "spotifyDaily": 30381,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Run It Up",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "youtubeId": "xRLg5YLCxuI",
+      "spotifyId": "0YzpDSBP2htDtGqv8NBO41",
+      "metrics": {
+        "spotifyStreams": 5582838,
+        "spotifyDaily": 23316,
+        "youtubeViews": 3500000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Gukbbong",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "spotifyId": "0pL85aHxxulv9XtoB0S68m",
+      "metrics": {
+        "spotifyStreams": 7033299,
+        "spotifyDaily": 33972,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Moya",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "youtubeId": "2-B4MdfuWkE",
+      "spotifyId": "1ACzcLe7HPprJQng3lu6qQ",
+      "metrics": {
+        "spotifyStreams": 19827389,
+        "spotifyDaily": 81387,
+        "youtubeViews": 9300000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "The Purge 4shomix",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park",
+      "spotifyId": "4oqHHJgfjye9n4ZIJhf8lo",
+      "metrics": {
+        "spotifyStreams": 3766878,
+        "spotifyDaily": 16186,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Public Enemy 4shomix",
+      "release": "4shoville",
+      "year": 2026,
+      "kind": "collab",
+      "credited": "with Jay Park, feat. DJ Wegun",
+      "spotifyId": "3XDcumdbMgD411MNqqS77F",
+      "metrics": {
+        "spotifyStreams": 3914812,
+        "spotifyDaily": 16354,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Fire with Fire",
+      "year": 2026,
+      "kind": "ost",
+      "spotifyId": "0qG1Uxy5MVmTiSgmVGj3L5",
+      "metrics": {
+        "spotifyStreams": 7650243,
+        "spotifyDaily": 40104,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "From the soundtrack to Anderson .Paak’s film K-Pops!"
+    },
+    {
+      "title": "Masterpiece",
+      "release": "s-w-i-s-h",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "Cu6JU-kNmOU",
+      "spotifyId": "6bHo2Z2WrmB03XFMbr5E9m",
+      "metrics": {
+        "spotifyStreams": 13931360,
+        "spotifyDaily": 255871,
+        "youtubeViews": 16199676,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Bananas",
+      "release": "s-w-i-s-h",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "xWNIrOTJ6VA",
+      "spotifyId": "3pSMRG8QhKamtZjdHYe84G",
+      "metrics": {
+        "spotifyStreams": 7023272,
+        "spotifyDaily": 371977,
+        "youtubeViews": 8700000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Wanna Go",
+      "release": "s-w-i-s-h",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1yjCAHbSpvmQAEQye5zV5r",
+      "metrics": {
+        "spotifyStreams": 3222300,
+        "spotifyDaily": 153782,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Up & Away",
+      "release": "s-w-i-s-h",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0A7LrdxPyx4KksuWPzX2bp",
+      "metrics": {
+        "spotifyStreams": 2987986,
+        "spotifyDaily": 148624,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Beep Beep",
+      "release": "s-w-i-s-h",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "mBT-3elFEB8",
+      "spotifyId": "4Q30zTVIY9wTy9DewHL3Vp",
+      "metrics": {
+        "spotifyStreams": 3829711,
+        "spotifyDaily": 229835,
+        "youtubeViews": 2100000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — LNGSHOT Spotify songs (data dated 2026-11-27)",
+      "url": "https://kworb.net/spotify/artist/2F4oTJOWkcD1JaTeKEa9h6_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "kworb.net — YouTube video stats (Moonwalkin’, Masterpiece)",
+      "url": "https://kworb.net/youtube/video/HJgdT15UT4k.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "kpopping — LNGSHOT MV tracking (rounded to 0.1M)",
+      "url": "https://kpopping.com/profiles/group/LNGSHOT",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeIds": {
+      "name": "IMVDb — LNGSHOT videography",
+      "url": "https://imvdb.com/n/lngshot",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — Lngshot (discography section)",
+      "url": "https://en.wikipedia.org/wiki/Lngshot",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Kpop Wiki (Fandom) — LNGSHOT album pages",
+      "url": "https://kpop.fandom.com/wiki/LNGSHOT",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "kpopping — LNGSHOT members profile",
+      "url": "https://kpopping.com/profiles/group/LNGSHOT",
+      "retrieved": "2026-11-28"
+    },
+    "group": {
+      "name": "Wikipedia — Lngshot",
+      "url": "https://en.wikipedia.org/wiki/Lngshot",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:LNGSHOT",
+      "url": "https://commons.wikimedia.org/wiki/Category:LNGSHOT",
+      "retrieved": "2026-11-28"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/kpics",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "MV views for Moonwalkin’ and Masterpiece are exact kworb totals; the rest come from kpopping’s MV tracker, rounded to 0.1M. kworb’s totals for Bananas (5.5M) and Yeah! Yeah! (1.3M) looked stale next to kpopping (8.7M, 10.7M), so kpopping was used.",
+    "Only Moonwalkin’ (#109) has a Circle Digital Chart peak; Saucin’, Never Let Go, Vanilla Days and Yeah! Yeah! are listed as not charting. Newer S.W.I.S.H. tracks are not in Wikipedia’s tables yet, so their Circle peak is unknown (null).",
+    "Billboard Global 200 peaks are unknown for every song; Moonwalkin’ reached #180 on Global Excl. US, which is a different chart and is not used.",
+    "The 4shoville mixtape is a joint release with Jay Park (kworb lists him as lead artist), so its songs are tagged collab and left out of the ranking.",
+    "Solo and duo tracks from 4shoboiz Mixtape and Training Day are not on kworb’s Spotify list, so they are listed (kind other) but not ranked. Remixes and sped-up versions are skipped.",
+    "Track lists come from Kpop Wiki (Fandom) because there are no Wikipedia album articles yet.",
+    "Woojin’s height is 177 cm on Kpop Wiki and 178 cm on kpopping. No official member colours were found, so none are set."
+  ]
+}
