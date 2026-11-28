@@ -1,0 +1,2883 @@
+{
+  "slug": "aespa",
+  "name": "aespa",
+  "hangul": "에스파",
+  "agency": "SM Entertainment",
+  "debut": "2020-11-17",
+  "debutSong": "Black Mamba",
+  "fandom": "MY (마이)",
+  "tagline": "SM’s metaverse-concept girl group: heavy, bass-driven “KWANGYA” bangers that keep landing as some of K-pop’s biggest hits.",
+  "intro": "aespa debuted in November 2020 with “Black Mamba” and a sci-fi concept in which each member has a digital avatar, “æ”, living in a virtual world called KWANGYA. “Next Level” (2021) made them a breakout act, and their sound settled into aggressive, bass-heavy electronic pop. 2024 was their peak year: “Supernova” hit #1 on Korea’s Circle Digital Chart and “Whiplash” reached #8 on the Billboard Global 200, while 2025’s “Dirty Work” went higher still at #5. Every Korean EP since “Girls” has sold over a million copies. The four members are Karina, Giselle, Winter and Ningning.",
+  "startHere": [
+    {
+      "title": "Supernova",
+      "why": "Their biggest domestic hit (#1 Circle) and a defining song of 2024."
+    },
+    {
+      "title": "Whiplash",
+      "why": "Their most-viewed MV and a sleek, minimal dance track that charted top 10 worldwide."
+    },
+    {
+      "title": "Drama",
+      "why": "Their most-streamed song on Spotify."
+    },
+    {
+      "title": "Next Level",
+      "why": "The 2021 breakout: a beat switch-heavy remake that made the KWANGYA concept famous."
+    },
+    {
+      "title": "LEMONADE",
+      "why": "The 2026 title track, currently their fastest-growing song."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "karina",
+      "stageName": "Karina",
+      "hangul": "카리나",
+      "birthName": "Yu Ji-min (유지민)",
+      "birthday": "2000-04-11",
+      "birthplace": "Suwon, Gyeonggi, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Main Dancer",
+        "Lead Rapper",
+        "Sub-Vocalist",
+        "Center"
+      ],
+      "heightCm": "167.8",
+      "mbti": "ENTP",
+      "symbol": "🐋 Whale",
+      "color": "#3b7ddd",
+      "recognitionTips": [
+        "The leader and the tallest member (about 168 cm); usually in the centre of formations and the one who opens group greetings.",
+        "Main dancer: watch for whoever is front and centre in the hardest choreography breaks.",
+        "Handles a lot of the rap parts alongside Giselle, with a deeper, sharper tone than Giselle’s."
+      ],
+      "facts": [
+        "Grew up in Bundang, Seongnam, and trained at SM for about four years.",
+        "Holds a black belt in taekwondo.",
+        "Appeared in Taemin’s “Want” MV before debut; her 2024 solo “Up” reached #2 on the Circle Digital Chart."
+      ],
+      "photos": [
+        {
+          "url": "https://legacy.kpopping.com/eb/1/201128-aespa-Instagram-update-with-KARINA-documents-1.jpeg",
+          "alt": "Karina — Instagram update (2020-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201128-aespa-Instagram-update-with-KARINA",
+          "caption": "Instagram update · 2020-11-28"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/09/1788546222873-w5yxxb-0.webp",
+          "alt": "Karina — 2020 SBS Gayo Daejeon (2020-12-25)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201225-karina-at-2020-sbs-gayo-daejeon",
+          "caption": "2020 SBS Gayo Daejeon · 2020-12-25"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%EC%B9%B4%EB%A6%AC%EB%82%98%28KARINA%29_SBS_Radio.png",
+          "alt": "Karina — SBS Radio, May 2021 (2021-05-19)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%B9%B4%EB%A6%AC%EB%82%98%28KARINA%29_SBS_Radio.png",
+          "caption": "SBS Radio, May 2021 · 2021-05-19"
+        },
+        {
+          "url": "https://legacy.kpopping.com/22/1/211217-aespa-Karina-documents-1.jpeg",
+          "alt": "Karina — KBS Song Festival (2021-12-17)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211217-aespa-Karina-KBS-Song-Festival",
+          "caption": "KBS Song Festival · 2021-12-17"
+        },
+        {
+          "url": "https://legacy.kpopping.com/e1/1/211225-AESPA-Twitter-Update-Karina-documents-1.jpeg",
+          "alt": "Karina — Twitter post (2021-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211225-AESPA-Twitter-Update-Karina",
+          "caption": "Twitter post · 2021-12-25"
+        },
+        {
+          "url": "https://legacy.kpopping.com/64/2/220423-AESPA-Twitter-Update-Karina-at-Coachella-documents-1.jpeg",
+          "alt": "Karina — Twitter post - Coachella (2022-04-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220423-AESPA-Twitter-Update-Karina-at-Coachella",
+          "caption": "Twitter post - Coachella · 2022-04-23"
+        },
+        {
+          "url": "https://legacy.kpopping.com/a6/1/220502-aespa-Karina-documents-1.jpeg",
+          "alt": "Karina — Kyungbok Festival (2022-05-02)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220502-aespa-Karina-Kyungbok-Festival",
+          "caption": "Kyungbok Festival · 2022-05-02"
+        },
+        {
+          "url": "https://legacy.kpopping.com/2e/1/220708-aespa-Karina-for-GMA-Summer-Concert-At-Central-Park-2022-documents-1.jpeg",
+          "alt": "Karina — GMA Summer Concert (2022-07-08)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220708-aespa-Karina-GMA-Summer-Concert",
+          "caption": "GMA Summer Concert · 2022-07-08"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ce/0/220724-aespa-Illusion-Girls-at-SBS-Inkigayo-documents-1(1).jpeg",
+          "alt": "Karina — 'Illusion' & 'Girls' SBS Inkigayo (2022-07-24)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220724-aespa-Karina-Illusion-Girls-at-SBS-Inkigayo",
+          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Aespa_Karina_at_Acqua_Di_Parma_Event_November_2022.jpg/960px-Aespa_Karina_at_Acqua_Di_Parma_Event_November_2022.jpg",
+          "alt": "Karina — Acqua Di Parma Event, November 2022 (2022-11)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_at_Acqua_Di_Parma_Event_November_2022.jpg",
+          "caption": "Acqua Di Parma Event, November 2022 · 2022-11"
+        },
+        {
+          "url": "https://legacy.kpopping.com/f9/5/230119-aespa-Karina-Seoul-Music-Awards-2023-documents-1.jpeg",
+          "alt": "Karina — Seoul Music Awards 2023 (2023-01-19)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230119-aespa-Karina-Seoul-Music-Awards",
+          "caption": "Seoul Music Awards 2023 · 2023-01-19"
+        },
+        {
+          "url": "https://legacy.kpopping.com/1f/1/230511-aespa-Karina-Salty-Sweet-at-M-Countdown-documents-1.jpeg",
+          "alt": "Karina — 'Salty & Sweet' M Countdown (2023-05-11)",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230511-aespa-Karina-Salty-Sweet-at-M-Countdown",
+          "caption": "'Salty & Sweet' M Countdown · 2023-05-11"
+        },
+        {
+          "url": "https://legacy.kpopping.com/91/0/231009-KARINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Karina — Instagram post (2023-10-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231009-KARINA-Instagram-Update",
+          "caption": "Instagram post · 2023-10-09"
+        },
+        {
+          "url": "https://legacy.kpopping.com/f8/1/231112-aespa-Karina-Drama-at-Inkigayo-documents-1.jpeg",
+          "alt": "Karina — \"Drama\" Inkigayo (2023-11-12)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231112-aespa-Karina-Drama-at-Inkigayo",
+          "caption": "\"Drama\" Inkigayo · 2023-11-12"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/2023_MMA_aespa_Karina_2.jpg",
+          "alt": "Karina — Melon Music Awards, December 2023 (2023-12-02)",
+          "credit": "TenAsia",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_MMA_aespa_Karina_2.jpg",
+          "caption": "Melon Music Awards, December 2023 · 2023-12-02"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/231202_Karina_of_aespa_%40Melon_Music_Awards_05.jpg/960px-231202_Karina_of_aespa_%40Melon_Music_Awards_05.jpg",
+          "alt": "Karina — Melon Music Awards, December 2023 (2023-12-02)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:231202_Karina_of_aespa_%40Melon_Music_Awards_05.jpg",
+          "caption": "Melon Music Awards, December 2023 · 2023-12-02"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/231225_Karina_of_aespa_%40SBS_Gayo_Daejeon_08.jpg/960px-231225_Karina_of_aespa_%40SBS_Gayo_Daejeon_08.jpg",
+          "alt": "Karina — SBS Gayo Daejeon, December 2023 (2023-12-25)",
+          "credit": "plumflower snow",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:231225_Karina_of_aespa_%40SBS_Gayo_Daejeon_08.jpg",
+          "caption": "SBS Gayo Daejeon, December 2023 · 2023-12-25"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ff/4/240430-YSL-Beauty-Instagram-Update-with-KARINA-documents-1.jpeg",
+          "alt": "Karina — YSL Beauty Instagram post (2024-04-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240430-YSL-Beauty-Instagram-Update-with-KARINA",
+          "caption": "YSL Beauty Instagram post · 2024-04-30"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ea/0/240517-KARINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Karina — Instagram post (2024-05-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240517-KARINA-Instagram-Update",
+          "caption": "Instagram post · 2024-05-17"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_07.png/960px-Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_07.png",
+          "alt": "Karina — June 2024 (2024-06-18)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_07.png",
+          "caption": "June 2024 · 2024-06-18"
+        },
+        {
+          "url": "https://legacy.kpopping.com/1c/1/241005-aespa-Karina-K-Link-Festival-documents-1.jpeg",
+          "alt": "Karina — K-Link Festival (2024-10-05)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241005-aespa-Karina-K-Link-Festival",
+          "caption": "K-Link Festival · 2024-10-05"
+        },
+        {
+          "url": "https://legacy.kpopping.com/24/5/241027-aespa-Karina-Whiplash-at-M-Countdown-documents-1.jpeg",
+          "alt": "Karina — Whiplash Inkigayo (2024-10-27)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241027-aespa-Karina-Whiplash-at-Inkigayo",
+          "caption": "Whiplash Inkigayo · 2024-10-27"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/250111_aespa_Karina_03.jpg/960px-250111_aespa_Karina_03.jpg",
+          "alt": "Karina — January 2025 (2025-01-11)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250111_aespa_Karina_03.jpg",
+          "caption": "January 2025 · 2025-01-11"
+        },
+        {
+          "url": "https://legacy.kpopping.com/0b/4/250111-aespa-KARINA-at-SMTown-Live-2025-documents-1.jpeg",
+          "alt": "Karina — SMTown Live 2025 Seoul Day 1 (2025-01-11)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250111-aespa-KARINA-at-SMTown-Live-2025-in-Seoul-Day",
+          "caption": "SMTown Live 2025 Seoul Day 1 · 2025-01-11"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Aespa_KARINA_Airport_Departure_on_20250226_04.png/960px-Aespa_KARINA_Airport_Departure_on_20250226_04.png",
+          "alt": "Karina — Airport, February 2025 (2025-02-26)",
+          "credit": "TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_KARINA_Airport_Departure_on_20250226_04.png",
+          "caption": "Airport, February 2025 · 2025-02-26"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/250315-16_aespa_Karina_05.jpg/960px-250315-16_aespa_Karina_05.jpg",
+          "alt": "Karina — March 2025 (2025-03-15)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Karina_05.jpg",
+          "caption": "March 2025 · 2025-03-15"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/250705_aespa_Karina_06.jpg/960px-250705_aespa_Karina_06.jpg",
+          "alt": "Karina — July 2025 (2025-07-05)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250705_aespa_Karina_06.jpg",
+          "caption": "July 2025 · 2025-07-05"
+        },
+        {
+          "url": "https://legacy.kpopping.com/f8/3/251002-KARINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Karina — Instagram post (2025-10-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251002-KARINA-Instagram-Update",
+          "caption": "Instagram post · 2025-10-02"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/09/1789650544685-7jxgg5-0.jpg",
+          "alt": "Karina — LIVE TOUR - SYNK : aeXIS LINE in Hong Kong Day 1 (2026-02-07)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260207-karina-at-aespa-live-tour-synk-aexis-line-in-hong-kong-day-1",
+          "caption": "LIVE TOUR - SYNK : aeXIS LINE in Hong Kong Day 1 · 2026-02-07"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Karina_at_Mise-en-Scene_event_on_19022026_%283%29.png/960px-Karina_at_Mise-en-Scene_event_on_19022026_%283%29.png",
+          "alt": "Karina — Mise en Scene event, February 2026 (2026-02-19)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karina_at_Mise-en-Scene_event_on_19022026_%283%29.png",
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/31072026_KARINA_AESPA_AIRPORT_DEPARTURE_6.png/960px-31072026_KARINA_AESPA_AIRPORT_DEPARTURE_6.png",
+          "alt": "Karina — Airport, July 2026 (2026-07-31)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:31072026_KARINA_AESPA_AIRPORT_DEPARTURE_6.png",
+          "caption": "Airport, July 2026 · 2026-07-31"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/11/1795621806129-u19ljj-17.jpg",
+          "alt": "Karina — Instagram post (2026-11-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261125-karina-instagram-update",
+          "caption": "Instagram post · 2026-11-25"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Karina_%28South_Korean_singer%29"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Karina2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=aespa%20Karina"
+        }
+      ]
+    },
+    {
+      "id": "giselle",
+      "stageName": "Giselle",
+      "hangul": "지젤",
+      "birthName": "Uchinaga Aeri (内永枝利)",
+      "birthday": "2000-10-30",
+      "birthplace": "Seoul, South Korea (raised in Tokyo)",
+      "nationality": "Japanese (Japanese father, Korean mother)",
+      "positions": [
+        "Main Rapper",
+        "Sub-Vocalist"
+      ],
+      "heightCm": "163–164",
+      "mbti": "INFJ",
+      "symbol": "🦄 Unicorn",
+      "color": "#2b2b2b",
+      "recognitionTips": [
+        "The main rapper: most English-heavy rap verses are hers.",
+        "Fluent in Japanese, Korean and English, so she often fronts English and Japanese interviews and the group’s Japanese promotions."
+      ],
+      "facts": [
+        "Went to international school in Tokyo and sang alto in a school choir for four years.",
+        "Trained for only about 11 months before debut, the shortest in the group.",
+        "Plays guitar; her nickname is Aeri."
+      ],
+      "photos": [
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/09/1788544273193-bdzdno-0.jpg",
+          "alt": "Giselle — KBS Music Bank (2020-11-27)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201127-giselle-at-kbs-music-bank",
+          "caption": "KBS Music Bank · 2020-11-27"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%EC%A7%80%EC%A0%A4%28GISELLE%29_SBS_Radio.png",
+          "alt": "Giselle — SBS Radio, May 2021 (2021-05-19)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%A7%80%EC%A0%A4%28GISELLE%29_SBS_Radio.png",
+          "caption": "SBS Radio, May 2021 · 2021-05-19"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Giselle_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%282%29.jpg",
+          "alt": "Giselle — Eternal Return collab shoot, November 2021 (2021-11-15)",
+          "credit": "이터널 리턴",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%282%29.jpg",
+          "caption": "Eternal Return collab shoot, November 2021 · 2021-11-15"
+        },
+        {
+          "url": "https://legacy.kpopping.com/07/4/211202-aespa-Giselle-Asia-Artist-Awards-documents-1.jpeg",
+          "alt": "Giselle — Asia Artist Awards (2021-12-02)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211202-aespa-Giselle-Asia-Artist-Awards",
+          "caption": "Asia Artist Awards · 2021-12-02"
+        },
+        {
+          "url": "https://legacy.kpopping.com/5c/4/211217-aespa-Giselle-at-KBS-Song-Festival-documents-1.jpeg",
+          "alt": "Giselle — KBS Song Festival (2021-12-17)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211217-aespa-Giselle-at-KBS-Song-Festival",
+          "caption": "KBS Song Festival · 2021-12-17"
+        },
+        {
+          "url": "https://legacy.kpopping.com/2d/3/220420-aespa-Giselle-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Giselle — Incheon International Airport (2022-04-20)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220420-aespa-Giselle-at-Incheon-International-Airport",
+          "caption": "Incheon International Airport · 2022-04-20"
+        },
+        {
+          "url": "https://legacy.kpopping.com/e8/0/220627-aespa-Giselle-documents-1.jpeg",
+          "alt": "Giselle — SYNK in LA (2022-06-27)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220627-aespa-Giselle-SYNK-in-LA",
+          "caption": "SYNK in LA · 2022-06-27"
+        },
+        {
+          "url": "https://legacy.kpopping.com/03/0/220724-aespa-Giselle-Illusion-Girls-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Giselle — 'Illusion' & 'Girls' SBS Inkigayo (2022-07-24)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220724-aespa-Giselle-Illusion-Girls-at-SBS-Inkigayo",
+          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/11/4/230520-aespa-Giselle-Spicy-Encore-Stage-at-Music-Core-documents-1.jpeg",
+          "alt": "Giselle — 'Spicy' & Encore Stage Music Core (2023-05-20)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230520-aespa-Giselle-Spicy-Encore-Stage-at-Music-Core",
+          "caption": "'Spicy' & Encore Stage Music Core · 2023-05-20"
+        },
+        {
+          "url": "https://legacy.kpopping.com/e1/4/230618-aespa-Giselle-Seen-Festival-documents-1.jpeg",
+          "alt": "Giselle — Seen Festival (2023-06-18)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230618-aespa-Giselle-Seen-Festival",
+          "caption": "Seen Festival · 2023-06-18"
+        },
+        {
+          "url": "https://legacy.kpopping.com/3a/4/231010-aespa-Giselle-The-Fact-Music-Awards-documents-1.jpeg",
+          "alt": "Giselle — The Fact Music Awards (2023-10-10)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231010-aespa-Giselle-The-Fact-Music-Awards",
+          "caption": "The Fact Music Awards · 2023-10-10"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ba/0/231112-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2023-11-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231112-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2023-11-12"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_231124_Love_Your_W.png",
+          "alt": "Giselle — Love Your W, November 2023 (2023-11-24)",
+          "credit": "TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_231124_Love_Your_W.png",
+          "caption": "Love Your W, November 2023 · 2023-11-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/4c/1/240206-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2024-02-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240206-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2024-02-06"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ff/5/240517-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2024-05-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240517-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2024-05-17"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Giselle_of_Aespa%2C_July_25%2C_2024.png/960px-Giselle_of_Aespa%2C_July_25%2C_2024.png",
+          "alt": "Giselle — July 2024 (2024-07-25)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_of_Aespa%2C_July_25%2C_2024.png",
+          "caption": "July 2024 · 2024-07-25"
+        },
+        {
+          "url": "https://legacy.kpopping.com/c7/2/241103-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2024-11-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241103-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2024-11-03"
+        },
+        {
+          "url": "https://legacy.kpopping.com/4a/0/241225-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2024-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2024-12-25"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/250111_aespa_Giselle_01.jpg/960px-250111_aespa_Giselle_01.jpg",
+          "alt": "Giselle — January 2025 (2025-01-11)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250111_aespa_Giselle_01.jpg",
+          "caption": "January 2025 · 2025-01-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/GISELLE_-_AESPA_-_2025.01.28.jpg",
+          "alt": "Giselle — January 2025 (2025-01-28)",
+          "credit": "David Lee",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GISELLE_-_AESPA_-_2025.01.28.jpg",
+          "caption": "January 2025 · 2025-01-28"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/250315-16_aespa_Giselle_02.jpg/960px-250315-16_aespa_Giselle_02.jpg",
+          "alt": "Giselle — March 2025 (2025-03-15)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Giselle_02.jpg",
+          "caption": "March 2025 · 2025-03-15"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg/960px-250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg",
+          "alt": "Giselle — SYNK PARALLEL LINE Encore, March 2025 (2025-03-15)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg",
+          "caption": "SYNK PARALLEL LINE Encore, March 2025 · 2025-03-15"
+        },
+        {
+          "url": "https://legacy.kpopping.com/66/3/250615-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2025-06-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250615-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2025-06-15"
+        },
+        {
+          "url": "https://legacy.kpopping.com/2b/2/250619-aespa-GISELLE-at-2025-MY-K-Festa-documents-1.jpeg",
+          "alt": "Giselle — 2025 MY K-Festa (2025-06-19)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250619-aespa-GISELLE-at-2025-MY-K-Festa",
+          "caption": "2025 MY K-Festa · 2025-06-19"
+        },
+        {
+          "url": "https://legacy.kpopping.com/0b/2/251002-GISELLE-Instagram-Update-documents-1.jpeg",
+          "alt": "Giselle — Instagram post (2025-10-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251002-GISELLE-Instagram-Update",
+          "caption": "Instagram post · 2025-10-02"
+        },
+        {
+          "url": "https://legacy.kpopping.com/cb/0/251220-Giselle-at-The-17th-MELON-MUSIC-AWARDS-2025-documents-1.jpeg",
+          "alt": "Giselle — The 17th MELON MUSIC AWARDS 2025 (2025-12-20)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251220-Giselle-at-The-17th-MELON-MUSIC-AWARDS",
+          "caption": "The 17th MELON MUSIC AWARDS 2025 · 2025-12-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Giselle_at_Mise-en-Scene_event_on_19022026_%281%29.png",
+          "alt": "Giselle — Mise en Scene event, February 2026 (2026-02-19)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Mise-en-Scene_event_on_19022026_%281%29.png",
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Giselle_at_Incheon_Airport_on_March_4%2C_2026_04.jpg/960px-Giselle_at_Incheon_Airport_on_March_4%2C_2026_04.jpg",
+          "alt": "Giselle — Incheon Airport, March 2026 (2026-03-04)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4%2C_2026_04.jpg",
+          "caption": "Incheon Airport, March 2026 · 2026-03-04"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/05032026_aespa_GISELLE_Airport_Departure_4.jpg",
+          "alt": "Giselle — Airport, March 2026 (2026-03-05)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:05032026_aespa_GISELLE_Airport_Departure_4.jpg",
+          "caption": "Airport, March 2026 · 2026-03-05"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/10/1792875187143-0cpccj-0.png",
+          "alt": "Giselle — SENKA Photoshoot (2026-04-24)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260424-giselle-senka-photoshoot",
+          "caption": "SENKA Photoshoot · 2026-04-24"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/11/1795684883410-1d6em3-0.jpg",
+          "alt": "Giselle — Instagram post (2026-11-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261126-giselle-instagram-update",
+          "caption": "Instagram post · 2026-11-26"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Giselle_%28singer%29"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/giselle"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=aespa%20Giselle"
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "stageName": "Winter",
+      "hangul": "윈터",
+      "birthName": "Kim Min-jeong (김민정)",
+      "birthday": "2001-01-01",
+      "birthplace": "Busan, South Korea (raised in Yangsan)",
+      "nationality": "Korean",
+      "positions": [
+        "Main Vocalist",
+        "Lead Dancer"
+      ],
+      "heightCm": "163",
+      "mbti": "ENFJ",
+      "symbol": "🐺 Siberian Husky",
+      "color": "#efe6cf",
+      "recognitionTips": [
+        "Main vocalist: the clear, high belting notes and ad-libs in the climaxes are usually hers.",
+        "Born on New Year’s Day; the second-shortest member, between Giselle and Ningning in height."
+      ],
+      "facts": [
+        "Trained at SM for about four years and originally wanted to be an actress.",
+        "Was vice-president of her school’s student council.",
+        "Likes chocolate and sweets, and sometimes cooks for the other members."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Winter_in_SBS_Radio_on_100221.jpg",
+          "alt": "Winter — SBS Radio, February 2021 (2021-02-10)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_in_SBS_Radio_on_100221.jpg",
+          "caption": "SBS Radio, February 2021 · 2021-02-10"
+        },
+        {
+          "url": "https://legacy.kpopping.com/7e/1/210601-aespa-Winter-documents-1.jpeg",
+          "alt": "Winter — 'Seulgi Zip' Commute (2021-06-01)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210601-aespa-Winter-Seulgi-Zip-Commute",
+          "caption": "'Seulgi Zip' Commute · 2021-06-01"
+        },
+        {
+          "url": "https://legacy.kpopping.com/1d/1/211124-aespa-Winter-documents-1.jpeg",
+          "alt": "Winter — New York City (2021-11-24)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211124-aespa-Winter-at-New-York-City",
+          "caption": "New York City · 2021-11-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/9b/0/211217-aespa-Winter-2021-KBS-Gayo-Daechukje-documents-1.jpeg",
+          "alt": "Winter — 2021 KBS Gayo Daechukje (2021-12-17)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211217-aespa-Winter-2021-KBS-Gayo-Daechukje",
+          "caption": "2021 KBS Gayo Daechukje · 2021-12-17"
+        },
+        {
+          "url": "https://legacy.kpopping.com/57/4/211228-aespa-Twitter-Update-Winter-documents-1.jpeg",
+          "alt": "Winter — Twitter post (2021-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211228-aespa-Twitter-Update-Winter",
+          "caption": "Twitter post · 2021-12-28"
+        },
+        {
+          "url": "https://legacy.kpopping.com/71/4/220502-aespa-Winter-at-Gyeongbok-High-School-101st-anniversary-ceremony-documents-1.jpeg",
+          "alt": "Winter — Gyeongbok High School 101st anniversary ceremony (2022-05-02)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220502-aespa-Winter-at-Gyeongbok-High-School-101st-anniversary-ceremony",
+          "caption": "Gyeongbok High School 101st anniversary ceremony · 2022-05-02"
+        },
+        {
+          "url": "https://legacy.kpopping.com/00/5/Winter-for-Korea-University-Festival-documents-4.jpeg",
+          "alt": "Winter — Korea University Festival (2022-05-26)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220526-aespa-Winter-Korea-University-Festival",
+          "caption": "Korea University Festival · 2022-05-26"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ba/1/220724-aespa-Winter-Illusion-Girls-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Winter — 'Illusion' & 'Girls' SBS Inkigayo (2022-07-24)",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220724-aespa-Winter-Illusion-Girls-at-SBS-Inkigayo",
+          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/19/1/221224-aespa-Winter-documents-1.jpeg",
+          "alt": "Winter — SBS Gayo Daejeon (2022-12-24)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221224-aespa-Winter-SBS-Gayo-Daejeon",
+          "caption": "SBS Gayo Daejeon · 2022-12-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/0f/4/230521-aespa-Winter-Spicy-at-Inkigayo-documents-1.jpeg",
+          "alt": "Winter — ‘Spicy’ Inkigayo (2023-05-21)",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230521-aespa-Winter-Spicy-at-Inkigayo",
+          "caption": "‘Spicy’ Inkigayo · 2023-05-21"
+        },
+        {
+          "url": "https://legacy.kpopping.com/89/5/230619-WINTER-Instagram-Update-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2023-06-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230619-WINTER-Instagram-Update",
+          "caption": "Instagram post · 2023-06-19"
+        },
+        {
+          "url": "https://legacy.kpopping.com/0a/1/230824-aespa-Winter-Better-Things-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Winter — 'Better Things' M COUNTDOWN (2023-08-24)",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230824-aespa-Winter-Better-Things-at-M-COUNTDOWN",
+          "caption": "'Better Things' M COUNTDOWN · 2023-08-24"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Winter_for_Synk_Hyper_Line_World_Tour_in_Atlanta_on_230825.jpg",
+          "alt": "Winter — Synk Hyper Line World Tour Atlanta, August 2023 (2023-08-25)",
+          "credit": "4ever__only",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_for_Synk_Hyper_Line_World_Tour_in_Atlanta_on_230825.jpg",
+          "caption": "Synk Hyper Line World Tour Atlanta, August 2023 · 2023-08-25"
+        },
+        {
+          "url": "https://legacy.kpopping.com/70/0/230828-aespa-Winter-ORD-Airport-documents-1.jpeg",
+          "alt": "Winter — ORD Airport (2023-08-28)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230828-aespa-Winter-ORD-Airport",
+          "caption": "ORD Airport · 2023-08-28"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aespa%27s_Winter_8.jpg/960px-Aespa%27s_Winter_8.jpg",
+          "alt": "Winter — November 2023 (2023-11-24)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa%27s_Winter_8.jpg",
+          "caption": "November 2023 · 2023-11-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/8b/5/240402-Winter-Officially-Cool-MV-Behind-Photos-By-Melon-documents-1.jpeg",
+          "alt": "Winter — \"Officially Cool\" MV Behind Photos By Melon (2024-04-02)",
+          "credit": "kpopping (official)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240402-Winter-Officially-Cool-MV-Behind-Photos-By-Melon",
+          "caption": "\"Officially Cool\" MV Behind Photos By Melon · 2024-04-02"
+        },
+        {
+          "url": "https://legacy.kpopping.com/03/4/240530-aespa-Winter-Armageddon-at-M-Countdown-documents-1.jpeg",
+          "alt": "Winter — 'Armageddon' + 'Supernova' Encore Stage M Countdown (2024-05-30)",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240530-aespa-Winter-Armageddon-Supernova-Encore-Stage-at-M-Countdown",
+          "caption": "'Armageddon' + 'Supernova' Encore Stage M Countdown · 2024-05-30"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/241005_Winter_K-Link_Festival.jpg/960px-241005_Winter_K-Link_Festival.jpg",
+          "alt": "Winter — K Link Festival, October 2024 (2024-10-05)",
+          "credit": "plumflower snow",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:241005_Winter_K-Link_Festival.jpg",
+          "caption": "K Link Festival, October 2024 · 2024-10-05"
+        },
+        {
+          "url": "https://legacy.kpopping.com/41/0/241019-WINTER-Instagram-Update-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2024-10-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241019-WINTER-Instagram-Update",
+          "caption": "Instagram post · 2024-10-19"
+        },
+        {
+          "url": "https://legacy.kpopping.com/64/4/241119-WINTER-Instagram-Update-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2024-11-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241119-WINTER-Instagram-Update",
+          "caption": "Instagram post · 2024-11-19"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/250111_aespa_Winter_03.jpg/960px-250111_aespa_Winter_03.jpg",
+          "alt": "Winter — January 2025 (2025-01-11)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250111_aespa_Winter_03.jpg",
+          "caption": "January 2025 · 2025-01-11"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/250315-16_aespa_Winter_02.jpg/960px-250315-16_aespa_Winter_02.jpg",
+          "alt": "Winter — March 2025 (2025-03-15)",
+          "credit": "snow plumflower",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Winter_02.jpg",
+          "caption": "March 2025 · 2025-03-15"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WINTER_%28%EC%9C%88%ED%84%B0%29_%E2%80%93_POLO_RALPH_LAUREN_%E2%80%93_2025.03.26_%E2%80%93_P1.jpg/960px-WINTER_%28%EC%9C%88%ED%84%B0%29_%E2%80%93_POLO_RALPH_LAUREN_%E2%80%93_2025.03.26_%E2%80%93_P1.jpg",
+          "alt": "Winter — POLO RALPH LAUREN, March 2025 (2025-03-26)",
+          "credit": "티비텐 (TV10)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:WINTER_%28%EC%9C%88%ED%84%B0%29_%E2%80%93_POLO_RALPH_LAUREN_%E2%80%93_2025.03.26_%E2%80%93_P1.jpg",
+          "caption": "POLO RALPH LAUREN, March 2025 · 2025-03-26"
+        },
+        {
+          "url": "https://legacy.kpopping.com/4e/1/250516-WINTER-Instagram-Update-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2025-05-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250516-WINTER-Instagram-Update",
+          "caption": "Instagram post · 2025-05-16"
+        },
+        {
+          "url": "https://legacy.kpopping.com/62/4/250521-WINTER-INSTAGRAM-UPDATE-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2025-05-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250521-WINTER-INSTAGRAM-UPDATE",
+          "caption": "Instagram post · 2025-05-21"
+        },
+        {
+          "url": "https://legacy.kpopping.com/14/4/250721-WINTER-Instagram-Update-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2025-07-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250721-WINTER-Instagram-Update",
+          "caption": "Instagram post · 2025-07-21"
+        },
+        {
+          "url": "https://legacy.kpopping.com/3f/4/250729-WINTER-Instagram-Update-documents-1.jpeg",
+          "alt": "Winter — Instagram post (2025-07-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250729-WINTER-Instagram-Update",
+          "caption": "Instagram post · 2025-07-29"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Winter_at_Kilian_Paris_event_on_27012026_%281%29.png/960px-Winter_at_Kilian_Paris_event_on_27012026_%281%29.png",
+          "alt": "Winter — Kilian Paris event, January 2026 (2026-01-27)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_%281%29.png",
+          "caption": "Kilian Paris event, January 2026 · 2026-01-27"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Winter_at_Mise-en-Scene_event_on_19022026_%281%29.png/960px-Winter_at_Mise-en-Scene_event_on_19022026_%281%29.png",
+          "alt": "Winter — Mise en Scene event, February 2026 (2026-02-19)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Mise-en-Scene_event_on_19022026_%281%29.png",
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Winter_at_Incheon_Airport_on_July_10%2C_2026_02.png/960px-Winter_at_Incheon_Airport_on_July_10%2C_2026_02.png",
+          "alt": "Winter — Incheon Airport, July 2026 (2026-07-10)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Incheon_Airport_on_July_10%2C_2026_02.png",
+          "caption": "Incheon Airport, July 2026 · 2026-07-10"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Winter_%28singer%29"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/winter"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=aespa%20Winter"
+        }
+      ]
+    },
+    {
+      "id": "ningning",
+      "stageName": "Ningning",
+      "hangul": "닝닝",
+      "birthName": "Ning Yizhuo (宁艺卓)",
+      "birthday": "2002-10-23",
+      "birthplace": "Harbin, Heilongjiang, China",
+      "nationality": "Chinese",
+      "positions": [
+        "Main Vocalist",
+        "Maknae"
+      ],
+      "heightCm": "161",
+      "mbti": "INFP",
+      "symbol": "🐯 Tiger",
+      "color": "#8b5cf6",
+      "recognitionTips": [
+        "The youngest and shortest member (about 161 cm).",
+        "Second main vocalist with a husky, powerful voice; often takes the big high notes next to Winter.",
+        "The member who speaks Mandarin in Chinese-language content."
+      ],
+      "facts": [
+        "Joined SM Rookies in 2016 after appearing on Chinese singing shows as a child.",
+        "Plays the piano and lists cooking as her hobby.",
+        "Her fandom nickname “NingMeng” combines her name with the Chinese word for lemon."
+      ],
+      "photos": [
+        {
+          "url": "https://legacy.kpopping.com/32/3/201122-aespa-Ningning-at-Inkigayo-documents-1.jpeg",
+          "alt": "Ningning — Inkigayo (2020-11-22)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201122-aespa-Ningning-at-Inkigayo",
+          "caption": "Inkigayo · 2020-11-22"
+        },
+        {
+          "url": "https://legacy.kpopping.com/2f/3/201128-aespa-Instagram-update-with-NINGNING-documents-1.jpeg",
+          "alt": "Ningning — Instagram update (2020-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201128-aespa-Instagram-update-with-NINGNING",
+          "caption": "Instagram update · 2020-11-28"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ningning_in_SBS_Radio_on_061021.jpg",
+          "alt": "Ningning — SBS Radio, October 2021 (2021-10-06)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_in_SBS_Radio_on_061021.jpg",
+          "caption": "SBS Radio, October 2021 · 2021-10-06"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ningning_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%28cropped%29.jpg",
+          "alt": "Ningning — Eternal Return collab shoot, November 2021 (2021-11-15)",
+          "credit": "이터널 리턴",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%28cropped%29.jpg",
+          "caption": "Eternal Return collab shoot, November 2021 · 2021-11-15"
+        },
+        {
+          "url": "https://legacy.kpopping.com/9f/0/211125-aespa-Ningning-Macy-s-Thanksgiving-Parade-documents-1.jpeg",
+          "alt": "Ningning — Macy's Thanksgiving Parade (2021-11-25)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211125-aespa-Ningning-Macy-s-Thanksgiving-Parade",
+          "caption": "Macy's Thanksgiving Parade · 2021-11-25"
+        },
+        {
+          "url": "https://legacy.kpopping.com/8b/4/220421-aespa-Ningning-documents-1.jpeg",
+          "alt": "Ningning — Hollywood Previews (2022-04-21)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220421-aespa-Ningning-Hollywood-Previews",
+          "caption": "Hollywood Previews · 2022-04-21"
+        },
+        {
+          "url": "https://legacy.kpopping.com/9a/4/220423-aespa-Ningning-Coachella-documents-1.jpeg",
+          "alt": "Ningning — Coachella (2022-04-23)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220423-aespa-Ningning-Coachella",
+          "caption": "Coachella · 2022-04-23"
+        },
+        {
+          "url": "https://legacy.kpopping.com/9a/2/220828-aespa-Ningning-documents-1.jpeg",
+          "alt": "Ningning — SMTOWN Tokyo (2022-08-28)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220828-aespa-Ningning-SMTOWN-Tokyo",
+          "caption": "SMTOWN Tokyo · 2022-08-28"
+        },
+        {
+          "url": "https://legacy.kpopping.com/e5/1/220902-aespa-Ningning-documents-1.jpeg",
+          "alt": "Ningning — Gimpo International Airport (2022-09-02)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220902-aespa-Ningning-at-Gimpo-International-Airport",
+          "caption": "Gimpo International Airport · 2022-09-02"
+        },
+        {
+          "url": "https://legacy.kpopping.com/42/1/230523-aespa-Ningning-documents-1.jpeg",
+          "alt": "Ningning — in Nice, France (2023-05-23)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230523-aespa-Ningning-in-Nice-France",
+          "caption": "in Nice, France · 2023-05-23"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aespa%27s_Ningning_4.jpg/960px-Aespa%27s_Ningning_4.jpg",
+          "alt": "Ningning — November 2023 (2023-11-24)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa%27s_Ningning_4.jpg",
+          "caption": "November 2023 · 2023-11-24"
+        },
+        {
+          "url": "https://legacy.kpopping.com/a2/4/231203-NINGNING-Instagram-Update-documents-1.jpeg",
+          "alt": "Ningning — Instagram post (2023-12-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231203-NINGNING-Instagram-Update",
+          "caption": "Instagram post · 2023-12-03"
+        },
+        {
+          "url": "https://legacy.kpopping.com/01/4/231226-NINGNING-Instagram-Update-documents-1.jpeg",
+          "alt": "Ningning — Instagram post (2023-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231226-NINGNING-Instagram-Update",
+          "caption": "Instagram post · 2023-12-26"
+        },
+        {
+          "url": "https://legacy.kpopping.com/ec/2/240522-NINGNING-Instagram-Update-documents-1.jpeg",
+          "alt": "Ningning — Instagram post (2024-05-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240522-NINGNING-Instagram-Update",
+          "caption": "Instagram post · 2024-05-22"
+        },
+        {
+          "url": "https://legacy.kpopping.com/13/1/240531-NINGNING-Instagram-Update-documents-1.jpeg",
+          "alt": "Ningning — Instagram post (2024-05-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240531-NINGNING-Instagram-Update",
+          "caption": "Instagram post · 2024-05-31"
+        },
+        {
+          "url": "https://legacy.kpopping.com/03/3/240921-aespa-NINGNING-at-Kookmin-Bank-s-KB-Joy-Olpak-Festival-documents-1.jpeg",
+          "alt": "Ningning — Kookmin Bank’s KB Joy Olpak Festival (2024-09-21)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240921-aespa-NINGNING-at-Kookmin-Bank-s-KB-Joy-Olpak-Festival",
+          "caption": "Kookmin Bank’s KB Joy Olpak Festival · 2024-09-21"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Aespa_Ningning_2024_MMA.jpg",
+          "alt": "Ningning — Melon Music Awards, November 2024 (2024-11-30)",
+          "credit": "10Asia",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_Ningning_2024_MMA.jpg",
+          "caption": "Melon Music Awards, November 2024 · 2024-11-30"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/NINGNING_-_AESPA_-_2025.01.28.jpg/960px-NINGNING_-_AESPA_-_2025.01.28.jpg",
+          "alt": "Ningning — January 2025 (2025-01-28)",
+          "credit": "David Lee",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NINGNING_-_AESPA_-_2025.01.28.jpg",
+          "caption": "January 2025 · 2025-01-28"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_3.jpg/960px-250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_3.jpg",
+          "alt": "Ningning — SYNK PARALLEL LINE Encore, March 2025 (2025-03-16)",
+          "credit": "plumflower snow",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_3.jpg",
+          "caption": "SYNK PARALLEL LINE Encore, March 2025 · 2025-03-16"
+        },
+        {
+          "url": "https://legacy.kpopping.com/8f/4/250625-NINGNING-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Ningning — Instagram Story Update (2025-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250625-NINGNING-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2025-06-25"
+        },
+        {
+          "url": "https://legacy.kpopping.com/54/1/251116-NINGNING-Instagram-Update-documents-1.jpeg",
+          "alt": "Ningning — Instagram post (2025-11-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251116-NINGNING-Instagram-Update",
+          "caption": "Instagram post · 2025-11-16"
+        },
+        {
+          "url": "https://legacy.kpopping.com/38/2/251220-aespa-Ningning-at-The-17th-MELON-MUSIC-AWARDS-2025-documents-1.jpeg",
+          "alt": "Ningning — The 17th MELON MUSIC AWARDS 2025 (2025-12-20)",
+          "credit": "kpopping (press/event)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251220-aespa-Ningning-at-The-17th-MELON-MUSIC-AWARDS",
+          "caption": "The 17th MELON MUSIC AWARDS 2025 · 2025-12-20"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/09/1789620458182-d1mdo0-0.jpg",
+          "alt": "Ningning — ICN/HKG Airport (2026-02-06)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260206-ningning-at-icnhkg-airport",
+          "caption": "ICN/HKG Airport · 2026-02-06"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ningning_at_Mise-en-Scene_event_on_19022026_%282%29.png/960px-Ningning_at_Mise-en-Scene_event_on_19022026_%282%29.png",
+          "alt": "Ningning — Mise en Scene event, February 2026 (2026-02-19)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Mise-en-Scene_event_on_19022026_%282%29.png",
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ningning_at_Incheon_Airport_on_25022026_%281%29.png/960px-Ningning_at_Incheon_Airport_on_25022026_%281%29.png",
+          "alt": "Ningning — Incheon Airport, February 2026 (2026-02-25)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Incheon_Airport_on_25022026_%281%29.png",
+          "caption": "Incheon Airport, February 2026 · 2026-02-25"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/06/1780470600605-gfjb2b-0.jpg",
+          "alt": "Ningning — Instagram post (2026-06-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260603-ningning-instagram-update",
+          "caption": "Instagram post · 2026-06-03"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/072926_Ningning_at_Gucci_photocall_02.jpg/960px-072926_Ningning_at_Gucci_photocall_02.jpg",
+          "alt": "Ningning — Gucci photocall, July 2026 (2026-07-29)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_02.jpg",
+          "caption": "Gucci photocall, July 2026 · 2026-07-29"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/31072026_NINGNING_AESPA_AIRPORT_DEPARTURE_1.png/960px-31072026_NINGNING_AESPA_AIRPORT_DEPARTURE_1.png",
+          "alt": "Ningning — Airport, July 2026 (2026-07-31)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:31072026_NINGNING_AESPA_AIRPORT_DEPARTURE_1.png",
+          "caption": "Airport, July 2026 · 2026-07-31"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/03112026_Aespa_NingNing_Airport_Departure_4.png/960px-03112026_Aespa_NingNing_Airport_Departure_4.png",
+          "alt": "Ningning — Airport, November 2026 (2026-11-03)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:03112026_Aespa_NingNing_Airport_Departure_4.png",
+          "caption": "Airport, November 2026 · 2026-11-03"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/11/1793698516094-yj88be-0.jpg",
+          "alt": "Ningning — Instagram post (2026-11-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261103-ningning-instagram-update",
+          "caption": "Instagram post · 2026-11-03"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/11/1795451698854-nnfdti-0.jpg",
+          "alt": "Ningning — Instagram post (2026-11-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261124-ningning-instagram-update",
+          "caption": "Instagram post · 2026-11-24"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Ningning"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/ningning"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=aespa%20Ningning"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Aespa_%40_East_End_Studios_11_13_2025_%2854995788267%29.jpg/960px-Aespa_%40_East_End_Studios_11_13_2025_%2854995788267%29.jpg",
+      "alt": "aespa — East End Studios, November 2025 (2025-11-13)",
+      "credit": "Justin Higuchi",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_%40_East_End_Studios_11_13_2025_%2854995788267%29.jpg",
+      "caption": "East End Studios, November 2025 · 2025-11-13"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_CCMA_2023.jpg/960px-Aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_CCMA_2023.jpg",
+      "alt": "aespa — CCMA, February 2023 (2023-02-18)",
+      "credit": "plumflower snow",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_CCMA_2023.jpg",
+      "caption": "CCMA, February 2023 · 2023-02-18"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20241115_aespa_TikTok_Awards_Korea_2024_Red_Carpet.jpg/960px-20241115_aespa_TikTok_Awards_Korea_2024_Red_Carpet.jpg",
+      "alt": "aespa — TikTok Awards Korea Red Carpet, November 2024 (2024-11-15)",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241115_aespa_TikTok_Awards_Korea_2024_Red_Carpet.jpg",
+      "caption": "TikTok Awards Korea Red Carpet, November 2024 · 2024-11-15"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Aespa_%40_East_End_Studios_11_13_2025_%2854996971635%29.jpg/960px-Aespa_%40_East_End_Studios_11_13_2025_%2854996971635%29.jpg",
+      "alt": "aespa — East End Studios, November 2025 (2025-11-13)",
+      "credit": "Justin Higuchi",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_%40_East_End_Studios_11_13_2025_%2854996971635%29.jpg",
+      "caption": "East End Studios, November 2025 · 2025-11-13"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Aespa_at_Mise-en-Scene_event_on_19022026_%288%29.png/960px-Aespa_at_Mise-en-Scene_event_on_19022026_%288%29.png",
+      "alt": "aespa — Mise en Scene event, February 2026 (2026-02-19)",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_%288%29.png",
+      "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+    }
+  ],
+  "releases": [
+    {
+      "id": "black-mamba",
+      "title": "Black Mamba",
+      "type": "digital single",
+      "date": "2020-11-17",
+      "titleTracks": [
+        "Black Mamba"
+      ],
+      "note": "Debut single."
+    },
+    {
+      "id": "forever",
+      "title": "Forever (약속)",
+      "type": "digital single",
+      "date": "2021-02-05",
+      "titleTracks": [
+        "Forever"
+      ]
+    },
+    {
+      "id": "next-level",
+      "title": "Next Level",
+      "type": "digital single",
+      "date": "2021-05-17",
+      "titleTracks": [
+        "Next Level"
+      ]
+    },
+    {
+      "id": "savage",
+      "title": "Savage",
+      "type": "EP",
+      "date": "2021-10-05",
+      "titleTracks": [
+        "Savage"
+      ],
+      "circlePeak": 1,
+      "salesKor": 795332,
+      "certification": "KMCA 3× Platinum",
+      "note": "First EP."
+    },
+    {
+      "id": "dreams-come-true",
+      "title": "Dreams Come True",
+      "type": "digital single",
+      "date": "2021-12",
+      "titleTracks": [
+        "Dreams Come True"
+      ]
+    },
+    {
+      "id": "girls",
+      "title": "Girls",
+      "type": "EP",
+      "date": "2022-07-08",
+      "titleTracks": [
+        "Girls"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1850454,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "my-world",
+      "title": "My World",
+      "type": "EP",
+      "date": "2023-05-08",
+      "titleTracks": [
+        "Spicy"
+      ],
+      "circlePeak": 1,
+      "salesKor": 2174858,
+      "certification": "KMCA 2× Million"
+    },
+    {
+      "id": "better-things",
+      "title": "Better Things",
+      "type": "digital single",
+      "date": "2023-08-18",
+      "titleTracks": [
+        "Better Things"
+      ]
+    },
+    {
+      "id": "drama",
+      "title": "Drama",
+      "type": "EP",
+      "date": "2023-11-10",
+      "titleTracks": [
+        "Drama"
+      ],
+      "circlePeak": 3,
+      "salesKor": 1381885,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "armageddon",
+      "title": "Armageddon",
+      "type": "studio album",
+      "date": "2024-05-27",
+      "titleTracks": [
+        "Supernova",
+        "Armageddon"
+      ],
+      "circlePeak": 2,
+      "salesKor": 1451873,
+      "certification": "KMCA Million",
+      "note": "First studio album; “Supernova” went to #1 on the Circle Digital Chart."
+    },
+    {
+      "id": "hot-mess",
+      "title": "Hot Mess",
+      "type": "other",
+      "date": "2024-07-03",
+      "titleTracks": [
+        "Hot Mess"
+      ],
+      "note": "Japanese debut single; #2 on Oricon, RIAJ Platinum."
+    },
+    {
+      "id": "synk-parallel-line",
+      "title": "Synk: Parallel Line",
+      "type": "other",
+      "date": "2024-10-09",
+      "note": "Four solo songs from the tour, one per member."
+    },
+    {
+      "id": "whiplash",
+      "title": "Whiplash",
+      "type": "EP",
+      "date": "2024-10-21",
+      "titleTracks": [
+        "Whiplash"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1133467,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "dirty-work",
+      "title": "Dirty Work",
+      "type": "single album",
+      "date": "2025-06-27",
+      "titleTracks": [
+        "Dirty Work"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1078642,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "rich-man",
+      "title": "Rich Man",
+      "type": "EP",
+      "date": "2025-09-05",
+      "titleTracks": [
+        "Rich Man"
+      ],
+      "circlePeak": 4,
+      "salesKor": 1171157,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "synk-aexis-line",
+      "title": "Synk: Aexis Line",
+      "type": "other",
+      "date": "2025-11-17",
+      "note": "Second set of member solos."
+    },
+    {
+      "id": "lemonade",
+      "title": "Lemonade",
+      "type": "studio album",
+      "date": "2026-05-29",
+      "titleTracks": [
+        "WDA (Whole Different Animal) (feat. G-DRAGON)",
+        "LEMONADE"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1083766,
+      "certification": "KMCA 3× Platinum",
+      "note": "Second studio album."
+    },
+    {
+      "id": "kiss-n-tell",
+      "title": "Kiss n Tell",
+      "type": "japanese album",
+      "date": "2026-07-24",
+      "titleTracks": [
+        "KISS N TELL"
+      ],
+      "note": "Japanese EP; #2 on Oricon, RIAJ Gold."
+    },
+    {
+      "id": "synk-aexis-line-2026",
+      "title": "Synk: Aexis Line 2026",
+      "type": "other",
+      "date": "2026-08-09",
+      "note": "Two duet units."
+    },
+    {
+      "id": "synk-complaexity",
+      "title": "Synk: Complaexity",
+      "type": "other",
+      "date": "2026-09-14",
+      "note": "Third set of member solos."
+    }
+  ],
+  "songs": [
+    {
+      "title": "Black Mamba",
+      "release": "black-mamba",
+      "year": 2020,
+      "kind": "title",
+      "youtubeId": "ZeerrnuLi5E",
+      "spotifyId": "6Tj9KfzPp7tmgcDdsaPwGE",
+      "metrics": {
+        "spotifyStreams": 326523336,
+        "spotifyDaily": 70149,
+        "youtubeViews": 293988048,
+        "circlePeak": 49,
+        "globalPeak": 138
+      }
+    },
+    {
+      "title": "Forever",
+      "release": "forever",
+      "year": 2021,
+      "kind": "single",
+      "youtubeId": "wog1R1d4zls",
+      "spotifyId": "6kCHPE4E6nVg3KxZdlifnE",
+      "metrics": {
+        "spotifyStreams": 34453881,
+        "spotifyDaily": 5739,
+        "youtubeViews": 53899499,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Remake of Yoo Young-jin’s 2000 ballad “Promise” (약속)."
+    },
+    {
+      "title": "Next Level",
+      "release": "next-level",
+      "year": 2021,
+      "kind": "title",
+      "youtubeId": "4TWR90KJl84",
+      "spotifyId": "2zrhoHlFKxFTRF5aMyxMoQ",
+      "metrics": {
+        "spotifyStreams": 333181020,
+        "spotifyDaily": 56163,
+        "youtubeViews": 328208256,
+        "circlePeak": 2,
+        "globalPeak": 65
+      }
+    },
+    {
+      "title": "Savage",
+      "release": "savage",
+      "year": 2021,
+      "kind": "title",
+      "youtubeId": "WPdWvnAAurg",
+      "spotifyId": "3dbLT62Cvs46Ju7a8gpr36",
+      "metrics": {
+        "spotifyStreams": 309508398,
+        "spotifyDaily": 38178,
+        "youtubeViews": 284669865,
+        "circlePeak": 2,
+        "globalPeak": 39
+      }
+    },
+    {
+      "title": "aenergy",
+      "release": "savage",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "1iNvVaWmlKJns2LNTXN39Q",
+      "metrics": {
+        "spotifyStreams": 73977295,
+        "spotifyDaily": 12265,
+        "youtubeViews": null,
+        "circlePeak": 117,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "I'll Make You Cry",
+      "release": "savage",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "6l1dTAhX7P6EKvA11NLNuW",
+      "metrics": {
+        "spotifyStreams": 26353307,
+        "spotifyDaily": 4664,
+        "youtubeViews": null,
+        "circlePeak": 154,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "YEPPI YEPPI",
+      "release": "savage",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "3UKKwGrpWWamc0XNSKXjmz",
+      "metrics": {
+        "spotifyStreams": 44503995,
+        "spotifyDaily": 7970,
+        "youtubeViews": null,
+        "circlePeak": 115,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "ICONIC",
+      "release": "savage",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "5bMHrigI1EAmZdiyRzKoQi",
+      "metrics": {
+        "spotifyStreams": 41152273,
+        "spotifyDaily": 4985,
+        "youtubeViews": null,
+        "circlePeak": 152,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Lucid Dream",
+      "release": "savage",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "285Bh5EkbxGGE76ge8JDbH",
+      "metrics": {
+        "spotifyStreams": 107231725,
+        "spotifyDaily": 17477,
+        "youtubeViews": null,
+        "circlePeak": 141,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Dreams Come True",
+      "release": "dreams-come-true",
+      "year": 2021,
+      "kind": "single",
+      "youtubeId": "H69tJmsgd9I",
+      "spotifyId": "2GyZkPeiJXXBqYY1ddtsjk",
+      "metrics": {
+        "spotifyStreams": 151082559,
+        "spotifyDaily": 22898,
+        "youtubeViews": 128045925,
+        "circlePeak": 8,
+        "globalPeak": 197
+      },
+      "note": "Remake of S.E.S.’s 1998 hit, for SM Station."
+    },
+    {
+      "title": "Girls",
+      "release": "girls",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "dYRITmpFbJ4",
+      "spotifyId": "2WTHLEVjfefbGoW7F3dXIg",
+      "metrics": {
+        "spotifyStreams": 159491854,
+        "spotifyDaily": 26661,
+        "youtubeViews": 167559879,
+        "circlePeak": 8,
+        "globalPeak": 42
+      }
+    },
+    {
+      "title": "Illusion",
+      "release": "girls",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "396FqjKmViUZ92Wmm4rx3i",
+      "metrics": {
+        "spotifyStreams": 200445378,
+        "spotifyDaily": 35169,
+        "youtubeViews": null,
+        "circlePeak": 14,
+        "globalPeak": "NC"
+      },
+      "note": "Promoted as a second single."
+    },
+    {
+      "title": "Lingo",
+      "release": "girls",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "3tB10LUdisNWISpLw5gPCk",
+      "metrics": {
+        "spotifyStreams": 16786469,
+        "spotifyDaily": 2820,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Life's Too Short",
+      "release": "girls",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "1uIN3VCVKzMXqF2A2Qlw5q",
+      "metrics": {
+        "spotifyStreams": 16188051,
+        "spotifyDaily": 4566,
+        "youtubeViews": null,
+        "circlePeak": 190,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "ICU",
+      "release": "girls",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "11JpW4h96X4TlGt6LFpNCC",
+      "metrics": {
+        "spotifyStreams": 16913879,
+        "spotifyDaily": 3985,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Life's Too Short (English Version)",
+      "release": "girls",
+      "year": 2022,
+      "kind": "single",
+      "youtubeId": "z2ZjutyxmjA",
+      "spotifyId": "2ouguQxJZn4jXisuNREqe5",
+      "metrics": {
+        "spotifyStreams": 72472828,
+        "spotifyDaily": 8676,
+        "youtubeViews": 67638798,
+        "circlePeak": 47,
+        "globalPeak": 184
+      },
+      "note": "English single, first performed at Coachella 2022."
+    },
+    {
+      "title": "Beautiful Christmas",
+      "year": 2022,
+      "kind": "collab",
+      "credited": "Red Velvet & aespa",
+      "youtubeId": "iTgcp1oDk2M",
+      "spotifyId": "3k7FTBQkstaBcYHamx9jqe",
+      "metrics": {
+        "spotifyStreams": 14006211,
+        "spotifyDaily": 7659,
+        "youtubeViews": 17400000,
+        "circlePeak": 113,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Welcome To MY World (feat. nævis)",
+      "release": "my-world",
+      "year": 2023,
+      "kind": "b-side",
+      "youtubeId": "0xdB_vo4r2c",
+      "spotifyId": "3q5qpprtugUIEPExuI7tRD",
+      "metrics": {
+        "spotifyStreams": 57334724,
+        "spotifyDaily": 13357,
+        "youtubeViews": 27304892,
+        "circlePeak": 64,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Spicy",
+      "release": "my-world",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "Os_heh8vPfs",
+      "spotifyId": "3gtlthEgyulDfT8dWdKsnv",
+      "metrics": {
+        "spotifyStreams": 239390156,
+        "spotifyDaily": 58727,
+        "youtubeViews": 193646005,
+        "circlePeak": 2,
+        "globalPeak": 70
+      }
+    },
+    {
+      "title": "Salty & Sweet",
+      "release": "my-world",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "4wQDjZtXjsFtU3BLSiIH4t",
+      "metrics": {
+        "spotifyStreams": 42139897,
+        "spotifyDaily": 8526,
+        "youtubeViews": null,
+        "circlePeak": 59,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Thirsty",
+      "release": "my-world",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "6nICBdDevG4NZysIqDFPEa",
+      "metrics": {
+        "spotifyStreams": 83109124,
+        "spotifyDaily": 22738,
+        "youtubeViews": null,
+        "circlePeak": 30,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "I'm Unhappy",
+      "release": "my-world",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "6fzio74FGqFFsenYkbGPzR",
+      "metrics": {
+        "spotifyStreams": 27584588,
+        "spotifyDaily": 6445,
+        "youtubeViews": null,
+        "circlePeak": 108,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "'Til We Meet Again",
+      "release": "my-world",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "60Uio68M57PwKEgZxSutL6",
+      "metrics": {
+        "spotifyStreams": 15451164,
+        "spotifyDaily": 3994,
+        "youtubeViews": null,
+        "circlePeak": 156,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Hold On Tight",
+      "year": 2023,
+      "kind": "ost",
+      "spotifyId": "1o844wI52S3TjXGBwvGcc7",
+      "metrics": {
+        "spotifyStreams": 205729731,
+        "spotifyDaily": 88885,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "For the film Tetris."
+    },
+    {
+      "title": "We Go",
+      "year": 2023,
+      "kind": "ost",
+      "spotifyId": "7hxvMTEUOXEKDZ3nnUqbdJ",
+      "metrics": {
+        "spotifyStreams": 9302249,
+        "spotifyDaily": 2315,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Pokémon Horizons theme."
+    },
+    {
+      "title": "Better Things",
+      "release": "better-things",
+      "year": 2023,
+      "kind": "single",
+      "youtubeId": "gfk3QLU1x0E",
+      "spotifyId": "330IIz7d75eqAsKq1xhzXR",
+      "metrics": {
+        "spotifyStreams": 114049771,
+        "spotifyDaily": 19501,
+        "youtubeViews": 85306216,
+        "circlePeak": 50,
+        "globalPeak": 175
+      },
+      "note": "English-language single."
+    },
+    {
+      "title": "Drama",
+      "release": "drama",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "D8VEhcPeSlc",
+      "spotifyId": "5XWlyfo0kZ8LF7VSyfS4Ew",
+      "metrics": {
+        "spotifyStreams": 521754720,
+        "spotifyDaily": 243852,
+        "youtubeViews": 319879149,
+        "circlePeak": 2,
+        "globalPeak": 38
+      }
+    },
+    {
+      "title": "Trick or Trick",
+      "release": "drama",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3EI3OLBeM89B0o0UsIGCOx",
+      "metrics": {
+        "spotifyStreams": 20821934,
+        "spotifyDaily": 6036,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Don't Blink",
+      "release": "drama",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "2uJEnyojuGg31VVlLTQFpp",
+      "metrics": {
+        "spotifyStreams": 13078987,
+        "spotifyDaily": 3089,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Hot Air Balloon",
+      "release": "drama",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "1mdtLny0zugh89vokWGG80",
+      "metrics": {
+        "spotifyStreams": 11341735,
+        "spotifyDaily": 2992,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "YOLO",
+      "release": "drama",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3OQWohbPUsvbXaH1AiRazX",
+      "metrics": {
+        "spotifyStreams": 9859074,
+        "spotifyDaily": 2612,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "You",
+      "release": "drama",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "52qof5uEYA0TV0EpR7jNxs",
+      "metrics": {
+        "spotifyStreams": 13214919,
+        "spotifyDaily": 4408,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Jingle Bell Rock",
+      "year": 2023,
+      "kind": "other",
+      "spotifyId": "1s3p7Zb6CzuDS42whlymwj",
+      "metrics": {
+        "spotifyStreams": 13948537,
+        "spotifyDaily": 13113,
+        "youtubeViews": null,
+        "circlePeak": 142,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Regret of the Times",
+      "year": 2024,
+      "kind": "other",
+      "spotifyId": "6WJTEsLxWtSIlXML3NVSzA",
+      "metrics": {
+        "spotifyStreams": 6442340,
+        "spotifyDaily": 1864,
+        "youtubeViews": null,
+        "circlePeak": 120,
+        "globalPeak": "NC"
+      },
+      "note": "Remake of Seo Taiji and Boys."
+    },
+    {
+      "title": "Die Trying",
+      "year": 2024,
+      "kind": "ost",
+      "credited": "with Tokimonsta",
+      "spotifyId": "4ToOfelAD6oEqbeHyTTKMS",
+      "metrics": {
+        "spotifyStreams": 6322429,
+        "spotifyDaily": 1500,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Supernova",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "phuiiNCxRMg",
+      "spotifyId": "5lKnZbdGCBViitE1Ce5TZh",
+      "metrics": {
+        "spotifyStreams": 450446488,
+        "spotifyDaily": 164778,
+        "youtubeViews": 260419884,
+        "circlePeak": 1,
+        "globalPeak": 17
+      }
+    },
+    {
+      "title": "Armageddon",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "nFYwcndNuOY",
+      "spotifyId": "4b2fMv44GAYpsDSK4ihbsI",
+      "metrics": {
+        "spotifyStreams": 351996372,
+        "spotifyDaily": 144921,
+        "youtubeViews": 187131881,
+        "circlePeak": 4,
+        "globalPeak": 28
+      }
+    },
+    {
+      "title": "Set The Tone",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3uQwkc9qiawGYRdVAstEXl",
+      "metrics": {
+        "spotifyStreams": 23618542,
+        "spotifyDaily": 6783,
+        "youtubeViews": null,
+        "circlePeak": 95,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Mine",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3Gq1PIjejGetgZWQ0vkw4P",
+      "metrics": {
+        "spotifyStreams": 19125073,
+        "spotifyDaily": 5127,
+        "youtubeViews": null,
+        "circlePeak": 122,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Licorice",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5c4dovE81ZHTUC0FBSZcxc",
+      "metrics": {
+        "spotifyStreams": 17094760,
+        "spotifyDaily": 4192,
+        "youtubeViews": null,
+        "circlePeak": 116,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "BAHAMA",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5WSO7bxmmQjk1lqrLDIcTs",
+      "metrics": {
+        "spotifyStreams": 28660332,
+        "spotifyDaily": 7538,
+        "youtubeViews": null,
+        "circlePeak": 119,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Long Chat (#♥)",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6PzrJGDWrHMIz18iV7uuIr",
+      "metrics": {
+        "spotifyStreams": 13234993,
+        "spotifyDaily": 3455,
+        "youtubeViews": null,
+        "circlePeak": 120,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Prologue",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6CAb4UZwQ515bATnwULOJ8",
+      "metrics": {
+        "spotifyStreams": 17491906,
+        "spotifyDaily": 6071,
+        "youtubeViews": null,
+        "circlePeak": 126,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Live My Life",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "youtubeId": "YEA1ROHi0Eg",
+      "spotifyId": "04DdQ3wZVyWl9pxCQWzjjz",
+      "metrics": {
+        "spotifyStreams": 62155377,
+        "spotifyDaily": 30639,
+        "youtubeViews": 26400000,
+        "circlePeak": 56,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Melody",
+      "release": "armageddon",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3ENnho5kINuTN4XwjXheMB",
+      "metrics": {
+        "spotifyStreams": 14433258,
+        "spotifyDaily": 5524,
+        "youtubeViews": null,
+        "circlePeak": 136,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Hot Mess",
+      "release": "hot-mess",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "2iK3ccCsI6s",
+      "spotifyId": "1SaLI6o5GhfcaxPVAJoD3r",
+      "metrics": {
+        "spotifyStreams": 30743187,
+        "spotifyDaily": 13945,
+        "youtubeViews": 24991843,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Japanese debut single."
+    },
+    {
+      "title": "Sun and Moon",
+      "release": "hot-mess",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1oKOeJ2lFLmzReB6ONYLua",
+      "metrics": {
+        "spotifyStreams": 12935913,
+        "spotifyDaily": 7117,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "ZOOM ZOOM",
+      "release": "hot-mess",
+      "year": 2024,
+      "kind": "ost",
+      "spotifyId": "1kzpV0ItTJX2SjkYOGpJeI",
+      "metrics": {
+        "spotifyStreams": 15027209,
+        "spotifyDaily": 5282,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Beyblade X theme."
+    },
+    {
+      "title": "UP",
+      "release": "synk-parallel-line",
+      "year": 2024,
+      "kind": "unit",
+      "credited": "Karina solo",
+      "spotifyId": "5sjnkOfTLCLNfkkchI2re2",
+      "metrics": {
+        "spotifyStreams": 205371909,
+        "spotifyDaily": 76586,
+        "youtubeViews": null,
+        "circlePeak": 2,
+        "globalPeak": 27
+      }
+    },
+    {
+      "title": "Dopamine",
+      "release": "synk-parallel-line",
+      "year": 2024,
+      "kind": "unit",
+      "credited": "Giselle solo",
+      "spotifyId": "6pIuPm3u7QgUFAX1V0D9wY",
+      "metrics": {
+        "spotifyStreams": 40116905,
+        "spotifyDaily": 19157,
+        "youtubeViews": null,
+        "circlePeak": 162,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Bored!",
+      "release": "synk-parallel-line",
+      "year": 2024,
+      "kind": "unit",
+      "credited": "Ningning solo",
+      "spotifyId": "44qlcokPO2RjD8791ohJFR",
+      "metrics": {
+        "spotifyStreams": 32678235,
+        "spotifyDaily": 15773,
+        "youtubeViews": null,
+        "circlePeak": 178,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Spark",
+      "release": "synk-parallel-line",
+      "year": 2024,
+      "kind": "unit",
+      "credited": "Winter solo",
+      "spotifyId": "2xoA126GEgFhrYzRaTH7E4",
+      "metrics": {
+        "spotifyStreams": 37284250,
+        "spotifyDaily": 16903,
+        "youtubeViews": null,
+        "circlePeak": 100,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Whiplash",
+      "release": "whiplash",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "jWQx2f-CErU",
+      "spotifyId": "3coRPMnFg2dJcPu5RMloa9",
+      "metrics": {
+        "spotifyStreams": 442154619,
+        "spotifyDaily": 273614,
+        "youtubeViews": 330990729,
+        "circlePeak": 2,
+        "globalPeak": 8
+      }
+    },
+    {
+      "title": "Kill It",
+      "release": "whiplash",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "60u6wNYu9GySSZIXZl3cBY",
+      "metrics": {
+        "spotifyStreams": 23513626,
+        "spotifyDaily": 12049,
+        "youtubeViews": null,
+        "circlePeak": 88,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Flights, Not Feelings",
+      "release": "whiplash",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1bZLdKcMQFGyrhGX65n69b",
+      "metrics": {
+        "spotifyStreams": 16674786,
+        "spotifyDaily": 6760,
+        "youtubeViews": null,
+        "circlePeak": 114,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Pink Hoodie",
+      "release": "whiplash",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0PWrrNqHoOnNHnUvQBiPhn",
+      "metrics": {
+        "spotifyStreams": 15712177,
+        "spotifyDaily": 6929,
+        "youtubeViews": null,
+        "circlePeak": 131,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Flowers",
+      "release": "whiplash",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7polyembHZBHwSveAXE4cX",
+      "metrics": {
+        "spotifyStreams": 29556185,
+        "spotifyDaily": 18873,
+        "youtubeViews": null,
+        "circlePeak": 108,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Just Another Girl",
+      "release": "whiplash",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0DWbt2kGzf4s0xeKZcBLfP",
+      "metrics": {
+        "spotifyStreams": 14436359,
+        "spotifyDaily": 6627,
+        "youtubeViews": null,
+        "circlePeak": 123,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Dirty Work",
+      "release": "dirty-work",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "M2WTUoy4y6E",
+      "spotifyId": "4qtdab2DABnEokwupCl8lG",
+      "metrics": {
+        "spotifyStreams": 122946076,
+        "spotifyDaily": 90842,
+        "youtubeViews": 101449540,
+        "circlePeak": 2,
+        "globalPeak": 5
+      }
+    },
+    {
+      "title": "Rum Pum Pum Pum",
+      "year": 2025,
+      "kind": "other",
+      "spotifyId": "00M2YcEqhsVbSW6RUKqIY3",
+      "metrics": {
+        "spotifyStreams": 5804621,
+        "spotifyDaily": 3399,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "SM Town 2025 album."
+    },
+    {
+      "title": "Rich Man",
+      "release": "rich-man",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "5oQVTnq-UKk",
+      "spotifyId": "2lzb0dgTFAfrHfzlZA9Hxw",
+      "metrics": {
+        "spotifyStreams": 105249339,
+        "spotifyDaily": 106710,
+        "youtubeViews": 68552066,
+        "circlePeak": 3,
+        "globalPeak": 30
+      }
+    },
+    {
+      "title": "Drift",
+      "release": "rich-man",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "70Jzsx8m0ClyLfzaEDxIIL",
+      "metrics": {
+        "spotifyStreams": 10435255,
+        "spotifyDaily": 7046,
+        "youtubeViews": null,
+        "circlePeak": 191,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Bubble",
+      "release": "rich-man",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "5QddRTeZt6iWhEBZfyJOdk",
+      "metrics": {
+        "spotifyStreams": 5752747,
+        "spotifyDaily": 3918,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Count On Me",
+      "release": "rich-man",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1lHO8xV5n8sV3JzBkdExv7",
+      "metrics": {
+        "spotifyStreams": 11642824,
+        "spotifyDaily": 11765,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Angel #48",
+      "release": "rich-man",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "721VUrqzx4JvJb2lSOBjPu",
+      "metrics": {
+        "spotifyStreams": 12572576,
+        "spotifyDaily": 13975,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "To The Girls",
+      "release": "rich-man",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3wmMaBaxNnWvV6tsHrrC9A",
+      "metrics": {
+        "spotifyStreams": 7358700,
+        "spotifyDaily": 6174,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Dark Arts",
+      "year": 2025,
+      "kind": "other",
+      "spotifyId": "2wRXvIGUTRWod4yp1k3bGN",
+      "metrics": {
+        "spotifyStreams": 18149200,
+        "spotifyDaily": 9852,
+        "youtubeViews": null,
+        "circlePeak": 153,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Good Stuff",
+      "release": "synk-aexis-line",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Karina solo",
+      "spotifyId": "19iJj3pCMwGxrA6pltPat3",
+      "metrics": {
+        "spotifyStreams": 24947439,
+        "spotifyDaily": 19934,
+        "youtubeViews": null,
+        "circlePeak": 69,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Tornado",
+      "release": "synk-aexis-line",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Giselle solo",
+      "spotifyId": "09mT11oYwaa8geGu4UHpzL",
+      "metrics": {
+        "spotifyStreams": 9664357,
+        "spotifyDaily": 10470,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Ketchup and Lemonade",
+      "release": "synk-aexis-line",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Ningning solo",
+      "spotifyId": "1D1cBWh7IJ5DqOIYqCtqZa",
+      "metrics": {
+        "spotifyStreams": 13221593,
+        "spotifyDaily": 9769,
+        "youtubeViews": null,
+        "circlePeak": 106,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Blue",
+      "release": "synk-aexis-line",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Winter solo",
+      "spotifyId": "58awxGcVt7bQ9bahX7yWxt",
+      "metrics": {
+        "spotifyStreams": 14423450,
+        "spotifyDaily": 12859,
+        "youtubeViews": null,
+        "circlePeak": 96,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "WDA (Whole Different Animal) (feat. G-DRAGON)",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "iTJSbJtS8MU",
+      "spotifyId": "4CjVeLvm8hSVV2XO6997MS",
+      "metrics": {
+        "spotifyStreams": 57147441,
+        "spotifyDaily": 95086,
+        "youtubeViews": 37900000,
+        "circlePeak": 12,
+        "globalPeak": 185
+      }
+    },
+    {
+      "title": "LEMONADE",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "yMvsKWGPEIU",
+      "spotifyId": "40tqYMTWs6E1FKEDMTWRFB",
+      "metrics": {
+        "spotifyStreams": 137237889,
+        "spotifyDaily": 423025,
+        "youtubeViews": 103500000,
+        "circlePeak": 3,
+        "globalPeak": 20
+      }
+    },
+    {
+      "title": "SHAKIN'",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "4fSQCDQ3krw4ZdUfaGoA46",
+      "metrics": {
+        "spotifyStreams": 11381765,
+        "spotifyDaily": 19435,
+        "youtubeViews": null,
+        "circlePeak": 141,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Can't Help Myself",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3LaNZPnAYz95jDshNrcFU9",
+      "metrics": {
+        "spotifyStreams": 9740084,
+        "spotifyDaily": 18168,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Camouflage",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0cYXdaG5waZdIyBKruv2C4",
+      "metrics": {
+        "spotifyStreams": 13729207,
+        "spotifyDaily": 25832,
+        "youtubeViews": null,
+        "circlePeak": 157,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Bite",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "5IkPIg4wJBCfZA14Pi04ZE",
+      "metrics": {
+        "spotifyStreams": 7088650,
+        "spotifyDaily": 12385,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Switchblade (feat. Ty Dolla $ign)",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "xcFbyuzd9S8",
+      "spotifyId": "62Iz0yxck1wYIo8Nk5kT2W",
+      "metrics": {
+        "spotifyStreams": 19026580,
+        "spotifyDaily": 53143,
+        "youtubeViews": 19900000,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Roll",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0pQMevPMXZQ94u85AhaKwO",
+      "metrics": {
+        "spotifyStreams": 4549894,
+        "spotifyDaily": 7286,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "My Plan",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7dU8642PPJSQ6jTguvF5a3",
+      "metrics": {
+        "spotifyStreams": 4890910,
+        "spotifyDaily": 7868,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "'Til We Die",
+      "release": "lemonade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1H4lxENdA43X7xBq3cDA2m",
+      "metrics": {
+        "spotifyStreams": 8558062,
+        "spotifyDaily": 19669,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Keychain",
+      "year": 2026,
+      "kind": "ost",
+      "credited": "with Anderson .Paak",
+      "spotifyId": "3Q3WZ7sJLoIZQKY7hWFyQu",
+      "metrics": {
+        "spotifyStreams": 3836004,
+        "spotifyDaily": 3258,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "KISS N TELL",
+      "release": "kiss-n-tell",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "inxzQt78lOk",
+      "spotifyId": "3rBuvPQL8wiW5fBXKflqyN",
+      "metrics": {
+        "spotifyStreams": 46860793,
+        "spotifyDaily": 311609,
+        "youtubeViews": 26700000,
+        "circlePeak": 174,
+        "globalPeak": null
+      },
+      "note": "Japanese title track."
+    },
+    {
+      "title": "Orbit Pop",
+      "release": "kiss-n-tell",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1h2iwQKZhag9wx9JyrvQEU",
+      "metrics": {
+        "spotifyStreams": 5238069,
+        "spotifyDaily": 19537,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Fangirl",
+      "release": "kiss-n-tell",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "2363xIXWyc692R4hAAsaHp",
+      "metrics": {
+        "spotifyStreams": 4006227,
+        "spotifyDaily": 12334,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "ATTITUDE",
+      "release": "kiss-n-tell",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "2IBaxu8arbOJUtv7fjhW0w",
+      "metrics": {
+        "spotifyStreams": 14488212,
+        "spotifyDaily": 24414,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Also the theme for the drama Kill Blue."
+    },
+    {
+      "title": "Done with Rules",
+      "release": "kiss-n-tell",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7dxA5gfmM2sPWVFI6mp8Vp",
+      "metrics": {
+        "spotifyStreams": 2508839,
+        "spotifyDaily": 6860,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "In Halo",
+      "release": "kiss-n-tell",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3bqfa1t1gAxn0zVpruK7B2",
+      "metrics": {
+        "spotifyStreams": 2472701,
+        "spotifyDaily": 7854,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Serenade",
+      "release": "synk-aexis-line-2026",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Karina & Winter",
+      "spotifyId": "2h81piRbzIJmjpxR4qnM2o",
+      "metrics": {
+        "spotifyStreams": 10749242,
+        "spotifyDaily": 32481,
+        "youtubeViews": null,
+        "circlePeak": 119,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Lollipop",
+      "release": "synk-aexis-line-2026",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Giselle & Ningning",
+      "spotifyId": "1j2fdmjSCJZkfCLFKZTOpd",
+      "metrics": {
+        "spotifyStreams": 4762201,
+        "spotifyDaily": 13945,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "16 Bit",
+      "release": "synk-complaexity",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Karina solo",
+      "spotifyId": "5XwL05UFnI8UwaxMl2UzlC",
+      "metrics": {
+        "spotifyStreams": 3816545,
+        "spotifyDaily": 19806,
+        "youtubeViews": null,
+        "circlePeak": 81,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Saddle Up",
+      "release": "synk-complaexity",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Winter solo",
+      "spotifyId": "7G8Ycb0hYdQ7cgjVvZ9fAL",
+      "metrics": {
+        "spotifyStreams": 6699737,
+        "spotifyDaily": 24901,
+        "youtubeViews": null,
+        "circlePeak": 15,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "I Love You But I Gotta Let You Go",
+      "release": "synk-complaexity",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Ningning solo",
+      "spotifyId": "4VHu6TXzapvQG6tURPVRXj",
+      "metrics": {
+        "spotifyStreams": 5477405,
+        "spotifyDaily": 20352,
+        "youtubeViews": null,
+        "circlePeak": 86,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "BYEB4HELLO",
+      "release": "synk-complaexity",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Giselle solo",
+      "spotifyId": "1fKmAGbPcYIA9lZXC73lwK",
+      "metrics": {
+        "spotifyStreams": 3030028,
+        "spotifyDaily": 16103,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Santa Baby",
+      "year": 2026,
+      "kind": "other",
+      "spotifyId": "5bwxKxLPeSxGy38JSYBeXk",
+      "metrics": {
+        "spotifyStreams": 261805,
+        "spotifyDaily": 11233,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — aespa Spotify songs (data dated 2026-11-27)",
+      "url": "https://kworb.net/spotify/artist/6YVMFz59CuY7ngCxTxjpxE_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "kworb.net — SM Entertainment YouTube channel stats",
+      "url": "https://kworb.net/youtube/artist/smentertainment.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — aespa videography (MVs kworb didn’t list; rounded)",
+      "url": "https://imvdb.com/n/aespa",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — Aespa discography",
+      "url": "https://en.wikipedia.org/wiki/Aespa_discography",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Wikipedia — aespa album articles",
+      "url": "https://en.wikipedia.org/wiki/Lemonade_(Aespa_album)",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "Kprofiles — aespa members profile",
+      "url": "https://kprofiles.com/aespa-members-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "group": {
+      "name": "Wikipedia — Aespa",
+      "url": "https://en.wikipedia.org/wiki/Aespa",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Aespa (musical group)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Aespa_(musical_group)",
+      "retrieved": "2026-11-28"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/kpics",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "MV views for LEMONADE, WDA, KISS N TELL, Switchblade, Live My Life and Beautiful Christmas come from IMVDb and are rounded to 0.1M; the rest are exact kworb figures (the two agree where both list a video).",
+    "OST songs (Hold On Tight, We Go, ZOOM ZOOM, Die Trying, Keychain) only have Circle download-chart peaks on Wikipedia, so their Circle peak is left unknown; OSTs are unranked anyway.",
+    "Japanese releases (Hot Mess, KISS N TELL) have no Billboard Global column in the Japanese singles table, so globalPeak is unknown; the Kiss n Tell EP b-sides do not appear in any chart table, so their peaks are unknown.",
+    "Solo MVs (e.g. Karina’s “Up”) are not listed on kworb’s SM channel page or IMVDb, so those songs are ranked without MV views.",
+    "Alternate-language versions, remixes, sped-up versions and instrumentals were dropped. “Life’s Too Short (English Version)” is kept because it was released as a standalone English single with its own MV.",
+    "Member heights and MBTIs are self-reported (kprofiles); Winter’s official height is 165 cm, 163 cm reported elsewhere."
+  ]
+}
