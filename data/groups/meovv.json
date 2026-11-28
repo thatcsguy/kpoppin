@@ -1,0 +1,1973 @@
+{
+  "slug": "meovv",
+  "name": "MEOVV",
+  "hangul": "미야오",
+  "agency": "THEBLACKLABEL",
+  "debut": "2024-09-06",
+  "debutSong": "Meow",
+  "fandom": "PAWMPAWM (폼폼)",
+  "tagline": "Teddy’s first girl group at THEBLACKLABEL: sleek, hip-hop-leaning “cat” pop with a cool-girl attitude and fast-rising streaming numbers.",
+  "intro": "MEOVV (pronounced “meow”, short for “My Eyes Open VVide”) is the first girl group from THEBLACKLABEL, the label run by BLACKPINK and BIGBANG producer Teddy. They debuted in September 2024 with “Meow”, signed a US partnership with Capitol Records, and broke through in 2025 when “Hands Up” won their first music-show trophy and reached #12 on Korea’s Circle Digital Chart. Their sound mixes hip-hop, pop-rock and Y2K dance pop, with a cat motif running through the concept. 2026 brought the EP “Bite Now”, whose title track “Ddi Ro Ri” and b-side “Hit ’Em” both caught on, and the single album “Go Hard”. The five members are Sooin, Gawon, Anna, Narin and Ella.",
+  "startHere": [
+    {
+      "title": "Hands Up",
+      "why": "Their breakout and most-streamed song, plus their first music-show win and highest Circle chart peak (#12)."
+    },
+    {
+      "title": "Meow",
+      "why": "The debut: a minimal, confident hip-hop track that set up the whole cat concept."
+    },
+    {
+      "title": "Burning Up",
+      "why": "A Y2K-style dance track from late 2025 and their second-biggest MV."
+    },
+    {
+      "title": "Ddi Ro Ri",
+      "why": "The 2026 title track and one of their fastest-growing songs right now."
+    },
+    {
+      "title": "Hit 'Em",
+      "why": "A b-side that outgrew its EP: currently their most-played song on Spotify day to day."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "sooin",
+      "stageName": "Sooin",
+      "hangul": "수인",
+      "birthName": "Kim Soo-in (김수인)",
+      "birthday": "2005-04-12",
+      "birthplace": "Daejeon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Dancer",
+        "Vocalist"
+      ],
+      "heightCm": "173",
+      "mbti": "ENFP",
+      "symbol": "🐟 Hangyodon",
+      "color": "#3b7ddd",
+      "recognitionTips": [
+        "The main dancer: in the hardest choreography breaks she is usually the one front and centre.",
+        "Tied with Gawon as the tallest (about 173 cm), and the member who most often wears heavy straight-cut bangs; in 2026 she went platinum blonde for “Ddi Ro Ri”.",
+        "Was the third member revealed, and pre-debut leaks nicknamed her “the bang girl” for that fringe."
+      ],
+      "facts": [
+        "Born in Daejeon and raised in Daegu, she moved to Seoul to train in her first year of middle school.",
+        "Trained at another agency from 2019 before joining THEBLACKLABEL in 2022.",
+        "Speaks Korean and English; her Sanrio character in the group is Hangyodon."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/39/1/240908-MEOVV-Sooin-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Sooin — MEOW at Inkigayo (2024-09-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240908-MEOVV-Sooin-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-08",
+          "shoot": "2024-09-08 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/3/240912-MEOVV-SOOIN-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Sooin — MEOW at M Countdown (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-MEOVV-SOOIN-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-09-12",
+          "shoot": "2024-09-12 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/3/240922-MEOVV-Sooin-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Sooin — MEOW at Inkigayo (2024-09-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240922-MEOVV-Sooin-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-22",
+          "shoot": "2024-09-22 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/e0/0/241003-MEOVV-SOOIN-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Sooin — MEOW at M Countdown (2024-10-03)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241003-MEOVV-SOOIN-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-10-03",
+          "shoot": "2024-10-03 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/1e/0/241018-SOOIN-Churrrrr-Update-documents-1.jpeg",
+          "alt": "Sooin — Churrrrr update (2024-10-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241018-SOOIN-Churrrrr-Update",
+          "caption": "Churrrrr update · 2024-10-18",
+          "shoot": "2024-10-18 churrrrr-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/21/4/241126-Idol-Radio-Twitter-Update-MEOVV-Sooin-Ep-77-Stills-documents-1.jpeg",
+          "alt": "Sooin — Idol Radio Twitter update - Ep. 77 Stills (2024-11-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241126-Idol-Radio-Twitter-Update-MEOVV-Sooin-Ep-77-Stills",
+          "caption": "Idol Radio Twitter update - Ep. 77 Stills · 2024-11-26",
+          "shoot": "2024-11-26 idol-radio-twitter-update-ep-77-stills"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/5/250119-Meovv-Instagram-Update-Sooin-documents-1.jpeg",
+          "alt": "Sooin — Instagram update (2025-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250119-Meovv-Instagram-Update-Sooin",
+          "caption": "Instagram update · 2025-01-19",
+          "shoot": "2025-01-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/4/250201-SOOIN-AT-TAEYANG-THE-LIGHT-YEAR-2025-documents-1.jpeg",
+          "alt": "Sooin — Taeyang The Light Year 2025 (2025-02-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250201-SOOIN-AT-TAEYANG-THE-LIGHT-YEAR",
+          "caption": "Taeyang The Light Year 2025 · 2025-02-01",
+          "shoot": "2025-02-01 taeyang-the-light-year-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/f7/2/250326-MEOVV-Sooin-at-Byredo-Pop-Up-Store-Opening-Event-documents-1.jpeg",
+          "alt": "Sooin — Byredo Pop-Up Store Opening Event (2025-03-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250326-MEOVV-Sooin-at-Byredo-Pop-Up-Store-Opening-Event",
+          "caption": "Byredo Pop-Up Store Opening Event · 2025-03-26",
+          "shoot": "2025-03-26 byredo-pop-up-store-opening-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/97/1/250504-MEOVV-Sooin-HANDS-UP-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Sooin — HANDS UP at SBS Inkigayo (2025-05-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250504-MEOVV-Sooin-HANDS-UP-at-SBS-Inkigayo",
+          "caption": "HANDS UP at SBS Inkigayo · 2025-05-04",
+          "shoot": "2025-05-04 hands-up-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/f0/3/250510-Meovv-SOOIN-at-Nike-After-Dark-Tour-2025-Seoul-10K-documents-1.jpeg",
+          "alt": "Sooin — Nike After Dark Tour 2025 Seoul 10K (2025-05-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-Meovv-SOOIN-at-Nike-After-Dark-Tour-2025-Seoul-10K",
+          "caption": "Nike After Dark Tour 2025 Seoul 10K · 2025-05-10",
+          "shoot": "2025-05-10 nike-after-dark-tour-2025-seoul-10k"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/1/250704-SOOIN-AT-ICN-AIRPORT-documents-1.jpeg",
+          "alt": "Sooin — ICN Airport (2025-07-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250704-SOOIN-AT-ICN-AIRPORT",
+          "caption": "ICN Airport · 2025-07-04",
+          "shoot": "2025-07-04 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/73/5/250807-MEOVV-SOOIN-at-MCOUNTDOWN-900th-Episode-in-Boryeong-documents-1(1).jpeg",
+          "alt": "Sooin — M Countdown 900th Episode in Boryeong (2025-08-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250807-MEOVV-SOOIN-at-MCOUNTDOWN-900th-Episode-in-Boryeong",
+          "caption": "M Countdown 900th Episode in Boryeong · 2025-08-07",
+          "shoot": "2025-08-07 m-countdown-900th-episode-in-boryeong"
+        },
+        {
+          "url": "https://kpopping.com/documents/52/1/251023-Sooin-at-MCountdown-documents-1.jpeg",
+          "alt": "Sooin — M Countdown (2025-10-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251023-Sooin-at-MCountdown",
+          "caption": "M Countdown · 2025-10-23",
+          "shoot": "2025-10-23 m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/ae/1/SOOIN-for-DAZED-Korea-2025-E-Edition-Cover-documents-1.jpeg",
+          "alt": "Sooin — DAZED Korea 2025 E-Edition Cover (2025-11-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/SOOIN-for-DAZED-Korea-2025-E-Edition-Cover",
+          "caption": "DAZED Korea 2025 E-Edition Cover · 2025-11-17",
+          "shoot": "2025-11-17 dazed-korea-2025-e-edition-cover"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/4/251225-Meovv-Sooin-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Sooin — 2025 SBS Gayo Daejeon (2025-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-MEOVV-Sooin-at-2025-SBS-Gayo-Daejeon",
+          "caption": "2025 SBS Gayo Daejeon · 2025-12-25",
+          "shoot": "2025-12-25 2025-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/4/SOOIN-x-Bottega-Veneta-for-ARENA-HOMME-Korea-February-2026-Issue-documents-1.jpeg",
+          "alt": "Sooin — Bottega Veneta for ARENA HOMME+ Korea February 2026 Issue (2026-01-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/SOOIN-x-Bottega-Veneta-for-ARENA-HOMME-Korea-February-2026-Issue",
+          "caption": "Bottega Veneta for ARENA HOMME+ Korea February 2026 Issue · 2026-01-23",
+          "shoot": "2026-01-23 bottega-veneta-for-arena-homme-korea-feb"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1780337705046-n08hiy-0.jpg",
+          "alt": "Sooin — 2nd Mini Album Bite Now Comeback Showcase (2026-06-01)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260601-meovv-sooin-at-2nd-mini-album-bite-now-comeback-showcase",
+          "caption": "2nd Mini Album Bite Now Comeback Showcase · 2026-06-01",
+          "shoot": "2026-06-01 2nd-mini-album-bite-now-comeback-showcas"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781960205149-6yythu-0.jpg",
+          "alt": "Sooin — DDI RO RI at Inkigayo (2026-06-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260607-meovv-sooin-ddi-ro-ri-at-inkigayo",
+          "caption": "DDI RO RI at Inkigayo · 2026-06-07",
+          "shoot": "2026-06-07 ddi-ro-ri-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781814319727-8mhc78-0.jpg",
+          "alt": "Sooin — Twitter update (2026-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260618-meovv-twitter-update-sooin",
+          "caption": "Twitter update · 2026-06-18",
+          "shoot": "2026-06-18 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782127115863-jswaav-0.jpg",
+          "alt": "Sooin — KBS Radio Commute (2026-06-22)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260622-sooin-kbs-radio-commute",
+          "caption": "KBS Radio Commute · 2026-06-22",
+          "shoot": "2026-06-22 kbs-radio-commute"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786358465869-ws8iik-0.jpg",
+          "alt": "Sooin — Instagram update (2026-08-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260810-meovv-instagram-update-sooin",
+          "caption": "Instagram update · 2026-08-10",
+          "shoot": "2026-08-10 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786779168217-kpfc7q-0.jpg",
+          "alt": "Sooin — ICN Airport (2026-08-15)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260815-sooin-at-icn-airport",
+          "caption": "ICN Airport · 2026-08-15",
+          "shoot": "2026-08-15 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793513600924-o9u2gm-0.jpg",
+          "alt": "Sooin — Hong Kong Spooky Halloween Festival (2026-10-31)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261031-sooin-at-hong-kong-spooky-halloween-festival",
+          "caption": "Hong Kong Spooky Halloween Festival · 2026-10-31",
+          "shoot": "2026-10-31 hong-kong-spooky-halloween-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793545360268-xjpvhq-0.jpg",
+          "alt": "Sooin — Everline Meet & Call Fansign Event (2026-11-01)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261101-sooin-at-everline-meet-call-fansign-event",
+          "caption": "Everline Meet & Call Fansign Event · 2026-11-01",
+          "shoot": "2026-11-01 everline-meet-call-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795425352408-tjy4b2-0.jpg",
+          "alt": "Sooin — Instagram update (2026-11-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-sooin-instagram-update",
+          "caption": "Instagram update · 2026-11-23",
+          "shoot": "2026-11-23 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795597735277-yso2m9-0.jpg",
+          "alt": "Sooin — Instagram update (2026-11-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261125-sooin-instagram-update",
+          "caption": "Instagram update · 2026-11-25",
+          "shoot": "2026-11-25 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787836991589-2gmdq5-3.jpg",
+          "alt": "Sooin — K-WORLD Dream Awards 2026 (2026-08-27)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-sooin-at-k-world-dream-awards-2026",
+          "caption": "K-WORLD Dream Awards 2026 · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards-2026"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Sooin2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=MEOVV%20Sooin"
+        }
+      ]
+    },
+    {
+      "id": "gawon",
+      "stageName": "Gawon",
+      "hangul": "가원",
+      "birthName": "Lee Ga-won (이가원)",
+      "birthday": "2005-04-27",
+      "birthplace": "Ohio, United States",
+      "nationality": "Korean-American",
+      "positions": [
+        "Main Vocalist",
+        "Rapper"
+      ],
+      "heightCm": "173",
+      "mbti": "INTJ",
+      "symbol": "🦇 Kuromi",
+      "color": "#2b2b2b",
+      "recognitionTips": [
+        "Tall (about 173 cm) with long dark hair usually worn without bangs, often slicked back or in a high ponytail on stage.",
+        "Covers both main vocals and rap, so her voice turns up in sung hooks and rap verses alike.",
+        "Often fronts Prada campaigns and events, so many of her solo photos are fashion-house photocalls."
+      ],
+      "facts": [
+        "Born in Ohio and raised partly in New Jersey before her family moved to Korea; also goes by Chloe Lee.",
+        "A former YG Entertainment trainee and child model (Adidas ads).",
+        "Trained at THEBLACKLABEL alongside KISS OF LIFE’s Julie; her Sanrio character is Kuromi."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/cd/4/240908-MEOVV-Gawon-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Gawon — MEOW at Inkigayo (2024-09-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240908-MEOVV-Gawon-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-08",
+          "shoot": "2024-09-08 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/4/240912-MEOVV-GAWON-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Gawon — MEOW at M Countdown (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-MEOVV-GAWON-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-09-12",
+          "shoot": "2024-09-12 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/4/241001-MEOVV-GAWON-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Gawon — MEOW at M Countdown (2024-09-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240926-MEOVV-GAWON-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-09-26",
+          "shoot": "2024-09-26 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/70/4/240927-MEOVV-Twitter-Update-GAWON-documents-1.jpeg",
+          "alt": "Gawon — Twitter update (2024-09-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240927-MEOVV-Twitter-Update-GAWON",
+          "caption": "Twitter update · 2024-09-27",
+          "shoot": "2024-09-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/1/241003-MEOVV-GAWON-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Gawon — MEOW at M Countdown (2024-10-03)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241003-MEOVV-GAWON-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-10-03",
+          "shoot": "2024-10-03 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/9b/4/241027-MEOVV-Instagram-Update-Gawon-documents-1.jpeg",
+          "alt": "Gawon — Instagram update (2024-10-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241027-MEOVV-Instagram-Update-Gawon",
+          "caption": "Instagram update · 2024-10-27",
+          "shoot": "2024-10-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/5/241128-Meovv-Gawon-at-SBS-Radio-Cultwo-Show-Commute-documents-1.jpeg",
+          "alt": "Gawon — SBS Radio Cultwo Show Commute (2024-11-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241128-Meovv-Gawon-at-SBS-Radio-Cultwo-Show-Commute",
+          "caption": "SBS Radio Cultwo Show Commute · 2024-11-28",
+          "shoot": "2024-11-28 sbs-radio-cultwo-show-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/1/250105-MEOVV-Gawon-New-Year-Special-MCs-at-Inkigayo-documents-1.jpeg",
+          "alt": "Gawon — New Year Special MC at Inkigayo (2025-01-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250105-MEOVV-Gawon-New-Year-Special-MC-at-Inkigayo",
+          "caption": "New Year Special MC at Inkigayo · 2025-01-05",
+          "shoot": "2025-01-05 new-year-special-mc-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/2/250127-MEOVV-Instagram-Update-Gawon-documents-1.jpeg",
+          "alt": "Gawon — Instagram update (2025-01-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250127-MEOVV-Instagram-Update-Gawon",
+          "caption": "Instagram update · 2025-01-27",
+          "shoot": "2025-01-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/91/2/250225-MEOVV-Gawon-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Gawon — Incheon International Airport (2025-02-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250225-MEOVV-Gawon-at-Incheon-International-Airport",
+          "caption": "Incheon International Airport · 2025-02-25",
+          "shoot": "2025-02-25 incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/2/MEOVV-Gawon-for-Prada-documents-1.jpeg",
+          "alt": "Gawon — Prada (2025-04-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/MEOVV-Gawon-for-Prada",
+          "caption": "Prada · 2025-04-18",
+          "shoot": "2025-04-18 prada"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/5/250427-MEOVV-Members-Twitter-Update-with-GAWON-documents-1.jpeg",
+          "alt": "Gawon — Twitter update (2025-04-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250427-MEOVV-Members-Twitter-Update-with-GAWON",
+          "caption": "Twitter update · 2025-04-27",
+          "shoot": "2025-04-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/5/250504-MEOVV-Gawon-HANDS-UP-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Gawon — HANDS UP at SBS Inkigayo (2025-05-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250504-MEOVV-Gawon-HANDS-UP-at-SBS-Inkigayo",
+          "caption": "HANDS UP at SBS Inkigayo · 2025-05-04",
+          "shoot": "2025-05-04 hands-up-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Gawon_at_PRADA_Photo_Call_in_2025_03.jpg/960px-Gawon_at_PRADA_Photo_Call_in_2025_03.jpg",
+          "alt": "Gawon — PRADA photo call (2025-06-05)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gawon_at_PRADA_Photo_Call_in_2025_03.jpg",
+          "caption": "PRADA photo call · 2025-06-05",
+          "shoot": "2025-06-05 prada-photo-call"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Gawon_at_PRADA_Photo_Call_in_2025_02.jpg/960px-Gawon_at_PRADA_Photo_Call_in_2025_02.jpg",
+          "alt": "Gawon — PRADA photo call (2025-06-05)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gawon_at_PRADA_Photo_Call_in_2025_02.jpg",
+          "caption": "PRADA photo call · 2025-06-05",
+          "shoot": "2025-06-05 prada-photo-call"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/5/250726-MEOVV-GAWON-at-2025-SBS-Gayo-Daejeon-Summer-documents-1.jpeg",
+          "alt": "Gawon — 2025 SBS Gayo Daejeon Summer (2025-07-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250726-MEOVV-GAWON-at-2025-SBS-Gayo-Daejeon-Summer",
+          "caption": "2025 SBS Gayo Daejeon Summer · 2025-07-26",
+          "shoot": "2025-07-26 2025-sbs-gayo-daejeon-summer"
+        },
+        {
+          "url": "https://kpopping.com/documents/35/2/Gawon-x-Prada-for-L-OFFICIEL-Singapore-September-2025-Issue-documents-1.jpeg",
+          "alt": "Gawon — Prada for L'OFFICIEL Singapore September 2025 Issue (2025-09-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/Gawon-x-Prada-for-L-OFFICIEL-Singapore-September-2025-Issue",
+          "caption": "Prada for L'OFFICIEL Singapore September 2025 Issue · 2025-09-02",
+          "shoot": "2025-09-02 prada-for-l-officiel-singapore-september"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/4/251016-Gawon-at-MCOUNTDOWN-documents-1.jpeg",
+          "alt": "Gawon — M Countdown (2025-10-16)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251016-Gawon-at-MCOUNTDOWN",
+          "caption": "M Countdown · 2025-10-16",
+          "shoot": "2025-10-16 m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/4/251114-Gawon-at-KGMA-2025-documents-1.jpeg",
+          "alt": "Gawon — KGMA 2025 (2025-11-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251114-Gawon-at-KGMA",
+          "caption": "KGMA 2025 · 2025-11-14",
+          "shoot": "2025-11-14 kgma-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/51/4/251204-Gawon-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Gawon — ICN Airport (2025-12-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251204-Gawon-at-ICN-Airport",
+          "caption": "ICN Airport · 2025-12-04",
+          "shoot": "2025-12-04 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785533808906-fpajx0-0.jpg",
+          "alt": "Gawon — ICN (2026-01-22)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260122-meovv-gawon-at-icn",
+          "caption": "ICN · 2026-01-22",
+          "shoot": "2026-01-22 icn"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779302174527-ovipal-0.jpg",
+          "alt": "Gawon — Nike's Run to Roar Event (2026-05-16)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260516-meovv-gawon-at-nikes-run-to-roar-event",
+          "caption": "Nike's Run to Roar Event · 2026-05-16",
+          "shoot": "2026-05-16 nike-s-run-to-roar-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1780904168485-mg80t0-0.jpg",
+          "alt": "Gawon — Fansign Event (2026-06-05)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260605-gawon-at-fansign-event",
+          "caption": "Fansign Event · 2026-06-05",
+          "shoot": "2026-06-05 fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787523958064-7u0k8o-0.jpg",
+          "alt": "Gawon — VOGUE KOREA x AVEDA (July 2026) (2026-07-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/meovv-gawon-vogue-korea-x-aveda-july-2026",
+          "caption": "VOGUE KOREA x AVEDA (July 2026) · 2026-07-22",
+          "shoot": "2026-07-22 vogue-korea-x-aveda-july-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786312760684-nvm668-0.jpg",
+          "alt": "Gawon — SBS Gayo Daejeon Summer 2026 (2026-08-09)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260809-gawon-at-sbs-gayo-daejeon-summer-2026",
+          "caption": "SBS Gayo Daejeon Summer 2026 · 2026-08-09",
+          "shoot": "2026-08-09 sbs-gayo-daejeon-summer-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791036359296-rq251s-0.jpg",
+          "alt": "Gawon — Instagram update (2026-10-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261003-gawon-instagram-update",
+          "caption": "Instagram update · 2026-10-03",
+          "shoot": "2026-10-03 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792651843741-0q15ya-0.jpg",
+          "alt": "Gawon — ELLE Hong Kong (November 2026 Issue) in Collaboration with Prada (2026-10-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/gawon-for-elle-hong-kong-november-2026-issue-in-collaboration-with-prada",
+          "caption": "ELLE Hong Kong (November 2026 Issue) in Collaboration with Prada · 2026-10-22",
+          "shoot": "2026-10-22 elle-hong-kong-november-2026-issue-in-co"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793513113490-ofxo5y-0.jpg",
+          "alt": "Gawon — Hong Kong Spooky Halloween Festival (2026-10-31)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261031-gawon-at-hong-kong-spooky-halloween-festival",
+          "caption": "Hong Kong Spooky Halloween Festival · 2026-10-31",
+          "shoot": "2026-10-31 hong-kong-spooky-halloween-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791357233280-drn7rn-0.jpg",
+          "alt": "Gawon — Instagram update (2026-10-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261007-gawon-instagram-update",
+          "caption": "Instagram update · 2026-10-07",
+          "shoot": "2026-10-07 instagram-update"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Gawon"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Gawon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=MEOVV%20Gawon"
+        }
+      ]
+    },
+    {
+      "id": "anna",
+      "stageName": "Anna",
+      "hangul": "안나",
+      "birthName": "Tanaka Anna (田中杏奈)",
+      "birthday": "2005-11-17",
+      "birthplace": "Imizu, Toyama, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Vocalist",
+        "Visual"
+      ],
+      "heightCm": "165",
+      "mbti": "ISTP",
+      "symbol": "🐶 Cinnamoroll",
+      "color": "#f2f2f2",
+      "recognitionTips": [
+        "The only Japanese member of the group.",
+        "Long black hair, often in half-up styles or twin ponytails, with a soft, doll-like look; she was a well-known teen model in Japan.",
+        "One of the shorter members (about 165 cm), similar in height to Narin."
+      ],
+      "facts": [
+        "Modelled from 2014 and was an exclusive model for Seventeen Japan from 2019 to 2021.",
+        "Moved from Tokyo to Seoul to train in 2023, about a year before debut.",
+        "Her role model is Audrey Hepburn; her Sanrio character is Cinnamoroll."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/71/4/240908-MEOVV-Anna-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Anna — MEOW at Inkigayo (2024-09-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240908-MEOVV-Anna-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-08",
+          "shoot": "2024-09-08 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ee/4/240922-MEOVV-ANNA-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Anna — MEOW at Inkigayo (2024-09-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240922-MEOVV-ANNA-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-22",
+          "shoot": "2024-09-22 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/81/4/241027-MEOVV-X-Update-Anna-documents-1.jpeg",
+          "alt": "Anna — X update (2024-10-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241027-MEOVV-X-Update-Anna",
+          "caption": "X update · 2024-10-27",
+          "shoot": "2024-10-27 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/59/3/241119-MEOVV-Anna-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Anna — Incheon International Airport (2024-11-19)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241119-MEOVV-Anna-at-Incheon-International-Airport",
+          "caption": "Incheon International Airport · 2024-11-19",
+          "shoot": "2024-11-19 incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/2/241123-MEOVV-Anna-at-2024-MAMA-Awards-Day-3-documents-1.jpeg",
+          "alt": "Anna — 2024 MAMA Awards Day 3 (2024-11-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241123-MEOVV-Anna-at-2024-MAMA-Awards-Day",
+          "caption": "2024 MAMA Awards Day 3 · 2024-11-23",
+          "shoot": "2024-11-23 2024-mama-awards-day-3"
+        },
+        {
+          "url": "https://kpopping.com/documents/8a/4/250118-MEOVV-Members-Twitter-Update-with-ANNA-documents-1.jpeg",
+          "alt": "Anna — Twitter update (2025-01-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250118-MEOVV-Members-Twitter-Update-with-ANNA",
+          "caption": "Twitter update · 2025-01-18",
+          "shoot": "2025-01-18 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/0/MEOVV-Anna-for-Dior-Beauty-documents-1.jpeg",
+          "alt": "Anna — Dior Beauty (2025-01-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/MEOVV-Anna-for-Dior-Beauty",
+          "caption": "Dior Beauty · 2025-01-28",
+          "shoot": "2025-01-28 dior-beauty"
+        },
+        {
+          "url": "https://kpopping.com/documents/cd/0/250326-MEOVV-Anna-at-Byredo-Pop-Up-Store-Opening-Event-documents-1.jpeg",
+          "alt": "Anna — Byredo Pop-Up Store Opening Event (2025-03-26)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250326-MEOVV-Anna-at-Byredo-Pop-Up-Store-Opening-Event",
+          "caption": "Byredo Pop-Up Store Opening Event · 2025-03-26",
+          "shoot": "2025-03-26 byredo-pop-up-store-opening-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/4/250503-Meovv-ANNA-Hands-Up-at-Music-Core-documents-1.jpeg",
+          "alt": "Anna — Hands Up at Music Core (2025-05-03)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250503-Meovv-ANNA-Hands-Up-at-Music-Core",
+          "caption": "Hands Up at Music Core · 2025-05-03",
+          "shoot": "2025-05-03 hands-up-at-music-core"
+        },
+        {
+          "url": "https://kpopping.com/documents/de/4/250512-MEOVV-Anna-MY-EYES-OPEN-WIDE-Media-Showcase-documents-1.jpeg",
+          "alt": "Anna — MY EYES OPEN WIDE Media Showcase (2025-05-12)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250512-MEOVV-Anna-MY-EYES-OPEN-WIDE-Media-Showcase",
+          "caption": "MY EYES OPEN WIDE Media Showcase · 2025-05-12",
+          "shoot": "2025-05-12 my-eyes-open-wide-media-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/44/1/250518-ANNA-AT-SUPERPOP-2025-documents-1.jpeg",
+          "alt": "Anna — Superpop 2025 (2025-05-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250518-ANNA-AT-SUPERPOP",
+          "caption": "Superpop 2025 · 2025-05-18",
+          "shoot": "2025-05-18 superpop-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/4/250522-ANNA-at-Korea-University-Festival-documents-1.jpeg",
+          "alt": "Anna — Korea University Festival (2025-05-22)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250522-ANNA-at-Korea-University-Festival",
+          "caption": "Korea University Festival · 2025-05-22",
+          "shoot": "2025-05-22 korea-university-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/bc/2/250804-MEOVV-ANNA-at-KCON-LA-2025-D3-documents-1.jpeg",
+          "alt": "Anna — KCON LA 2025 D3 (2025-08-04)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250804-MEOVV-ANNA-at-KCON-LA-2025-D3",
+          "caption": "KCON LA 2025 D3 · 2025-08-04",
+          "shoot": "2025-08-04 kcon-la-2025-d3"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/4/250827-Anna-at-LOREAL-Event-documents-1.jpeg",
+          "alt": "Anna — L’Oréal Paris Event (2025-08-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250827-Anna-at-L-Oreal-Paris-Event",
+          "caption": "L’Oréal Paris Event · 2025-08-27",
+          "shoot": "2025-08-27 l-or-al-paris-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/9e/2/251023-Anna-at-MCountdown-documents-1.jpeg",
+          "alt": "Anna — M Countdown (2025-10-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251023-Anna-at-MCountdown",
+          "caption": "M Countdown · 2025-10-23",
+          "shoot": "2025-10-23 m-countdown"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%EB%AF%B8%EC%95%BC%EC%98%A4%2C_%ED%8B%B1%ED%86%A1_%EC%96%B4%EC%9B%8C%EC%A6%88_%EC%BD%94%EB%A6%AC%EC%95%84_MEOVV_%28cropped%29.png",
+          "alt": "Anna — TikTok Awards Korea (2025-10-25)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%AF%B8%EC%95%BC%EC%98%A4,_%ED%8B%B1%ED%86%A1_%EC%96%B4%EC%9B%8C%EC%A6%88_%EC%BD%94%EB%A6%AC%EC%95%84_MEOVV_(cropped).png",
+          "caption": "TikTok Awards Korea · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/1/251125-Anna-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Anna — ICN Airport (2025-11-25)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251125-Anna-at-ICN-Airport",
+          "caption": "ICN Airport · 2025-11-25",
+          "shoot": "2025-11-25 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/a5/2/251209-Anna-for-Marie-Claire-2026-January-Issue-documents-1.jpeg",
+          "alt": "Anna — Buccellati for Marie Claire Korea January 2026 Issue (2025-12-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/MEOVV-Anna-x-Buccellati-for-Marie-Claire-Korea-January-2026-Issue",
+          "caption": "Buccellati for Marie Claire Korea January 2026 Issue · 2025-12-09",
+          "shoot": "2025-12-09 buccellati-for-marie-claire-korea-januar"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772503635538-pcdcei-0.jpeg",
+          "alt": "Anna — ICN Airport (2026-03-03)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260303-anna-at-icn-airport",
+          "caption": "ICN Airport · 2026-03-03",
+          "shoot": "2026-03-03 icn-airport"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/032026_MEOVV_ANNA_Airport_Departure_1.jpg",
+          "alt": "Anna — Airport departure (2026-03-03)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:032026_MEOVV_ANNA_Airport_Departure_1.jpg",
+          "caption": "Airport departure · 2026-03-03",
+          "shoot": "2026-03-03 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772721934630-6c5ccm-0.jpg",
+          "alt": "Anna — Chloe Winter PFW 2026 (2026-03-05)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260305-anna-at-chloe-winter-pfw-2026",
+          "caption": "Chloe Winter PFW 2026 · 2026-03-05",
+          "shoot": "2026-03-05 chloe-winter-pfw-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784093044692-tw5b21-0.jpg",
+          "alt": "Anna — Twitter update (2026-03-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260309-meovv-twitter-update-anna",
+          "caption": "Twitter update · 2026-03-09",
+          "shoot": "2026-03-09 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775747099189-23r31f-0.jpg",
+          "alt": "Anna — Hada Labo (2026-04-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/hadalabo-x-meovv-anna",
+          "caption": "Hada Labo · 2026-04-09",
+          "shoot": "2026-04-09 hada-labo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1780340620110-qxm1xd-1.jpg",
+          "alt": "Anna — Bite Now Comeback Showcase (2026-06-01)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260601-anna-at-meovv-bite-now-comeback-showcase",
+          "caption": "Bite Now Comeback Showcase · 2026-06-01",
+          "shoot": "2026-06-01 bite-now-comeback-showcase"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781960215723-j3rfhp-0.jpg",
+          "alt": "Anna — DDI RO RI at Inkigayo (2026-06-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260607-meovv-anna-ddi-ro-ri-at-inkigayo",
+          "caption": "DDI RO RI at Inkigayo · 2026-06-07",
+          "shoot": "2026-06-07 ddi-ro-ri-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789148558191-gvyh0o-0.jpg",
+          "alt": "Anna — OLENS (2026-09-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260911-meovv-anna-for-olens",
+          "caption": "OLENS · 2026-09-11",
+          "shoot": "2026-09-11 olens"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/092026_MEOVV_ANNA_Airport_Departure_2.jpg",
+          "alt": "Anna — Airport departure (2026-09-28)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:092026_MEOVV_ANNA_Airport_Departure_2.jpg",
+          "caption": "Airport departure · 2026-09-28",
+          "shoot": "2026-09-28 airport-departure"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793506297007-q5iygb-0.jpg",
+          "alt": "Anna — ICN Airport (2026-11-01)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261101-anna-at-icn-airport",
+          "caption": "ICN Airport · 2026-11-01",
+          "shoot": "2026-11-01 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795570684542-opgpch-2.jpg",
+          "alt": "Anna — hellolive Fansign (2026-11-24)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261124-anna-at-hellolive-fansign",
+          "caption": "hellolive Fansign · 2026-11-24",
+          "shoot": "2026-11-24 hellolive-fansign"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MEOVV_ANNA_Airport_Departure.jpg/960px-MEOVV_ANNA_Airport_Departure.jpg",
+          "alt": "Anna — Airport departure (2026-09-28)",
+          "credit": "케이팝잇",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MEOVV_ANNA_Airport_Departure.jpg",
+          "caption": "Airport departure · 2026-09-28",
+          "shoot": "2026-09-28 airport-departure"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Anna_Tanaka"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Anna6"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=MEOVV%20Anna"
+        }
+      ]
+    },
+    {
+      "id": "narin",
+      "stageName": "Narin",
+      "hangul": "나린",
+      "birthName": "Na Rin (나린)",
+      "birthday": "2007-08-15",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Rapper",
+        "Main Vocalist"
+      ],
+      "heightCm": "166",
+      "mbti": "INFP",
+      "symbol": "🎀 Hello Kitty",
+      "color": "#f49ac2",
+      "recognitionTips": [
+        "The main rapper, with the sharpest, most aggressive rap tone in the group.",
+        "Changes hair colour the most: black at debut, then blonde, red and, in late 2026, pink.",
+        "Gets a lot of comparisons to BLACKPINK’s Jennie, her own bias."
+      ],
+      "facts": [
+        "Born and raised in Sinsa-dong, Gangnam, Seoul; she was the last member revealed before debut.",
+        "Has writing credits on most of the group’s songs from 2025 on, including “Ddi Ro Ri” and “Go Hard”.",
+        "Speaks Korean, English and Japanese; her Sanrio character is Hello Kitty."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/4f/4/240908-MEOVV-Narin-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Narin — MEOW at Inkigayo (2024-09-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240908-MEOVV-Narin-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-08",
+          "shoot": "2024-09-08 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/4/240912-MEOVV-NARIN-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Narin — MEOW at M Countdown (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-MEOVV-NARIN-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-09-12",
+          "shoot": "2024-09-12 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/1/240922-MEOVV-Narin-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Narin — MEOW at Inkigayo (2024-09-22)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240922-MEOVV-Narin-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-22",
+          "shoot": "2024-09-22 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/1/241018-MEOVV-Instagram-Update-Narin-documents-1.jpeg",
+          "alt": "Narin — Instagram update (2024-10-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241018-MEOVV-Instagram-Update-Narin",
+          "caption": "Instagram update · 2024-10-18",
+          "shoot": "2024-10-18 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/2/241119-MEOVV-Narin-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Narin — Incheon International Airport (2024-11-19)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241119-MEOVV-Narin-at-Incheon-International-Airport",
+          "caption": "Incheon International Airport · 2024-11-19",
+          "shoot": "2024-11-19 incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/17/1/241128-Meovv-Narin-at-SBS-Radio-Cultwo-Show-Commute-documents-1.jpeg",
+          "alt": "Narin — SBS Radio Cultwo Show Commute (2024-11-28)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241128-Meovv-Narin-at-SBS-Radio-Cultwo-Show-Commute",
+          "caption": "SBS Radio Cultwo Show Commute · 2024-11-28",
+          "shoot": "2024-11-28 sbs-radio-cultwo-show-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/5/250105-MEOVV-Narin-New-Year-Special-MCs-at-Inkigayo-documents-1.jpeg",
+          "alt": "Narin — New Year Special MC at Inkigayo (2025-01-05)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250105-MEOVV-Narin-New-Year-Special-MC-at-Inkigayo",
+          "caption": "New Year Special MC at Inkigayo · 2025-01-05",
+          "shoot": "2025-01-05 new-year-special-mc-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/3/250110-MEOVV-Instagram-Update-Narin-documents-1.jpeg",
+          "alt": "Narin — Instagram update (2025-01-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250110-MEOVV-Instagram-Update-Narin",
+          "caption": "Instagram update · 2025-01-10",
+          "shoot": "2025-01-10 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/6a/1/250326-MEOVV-Narin-at-Byredo-Pop-Up-Store-Opening-Event-documents-1.jpeg",
+          "alt": "Narin — Byredo Pop-Up Store Opening Event (2025-03-26)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250326-MEOVV-Narin-at-Byredo-Pop-Up-Store-Opening-Event",
+          "caption": "Byredo Pop-Up Store Opening Event · 2025-03-26",
+          "shoot": "2025-03-26 byredo-pop-up-store-opening-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/5d/3/250403-MEOVV-Members-Twitter-Update-with-NARIN-documents-1.jpeg",
+          "alt": "Narin — Twitter update (2025-04-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250403-MEOVV-Members-Twitter-Update-with-NARIN",
+          "caption": "Twitter update · 2025-04-03",
+          "shoot": "2025-04-03 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/9d/1/250418-MEOVV-Narin-at-Christian-Dior-Designer-of-Dreams-Exhibition-documents-1.jpeg",
+          "alt": "Narin — Christian Dior: Designer of Dreams Exhibition (2025-04-18)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250418-MEOVV-Narin-at-Christian-Dior-Designer-of-Dreams-Exhibition",
+          "caption": "Christian Dior: Designer of Dreams Exhibition · 2025-04-18",
+          "shoot": "2025-04-18 christian-dior-designer-of-dreams-exhibi"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/0/250504-MEOVV-Narin-HANDS-UP-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Narin — HANDS UP at SBS Inkigayo (2025-05-04)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250504-MEOVV-Narin-HANDS-UP-at-SBS-Inkigayo",
+          "caption": "HANDS UP at SBS Inkigayo · 2025-05-04",
+          "shoot": "2025-05-04 hands-up-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/4c/4/250602-NARIN-AT-GMP-AIRPORT-documents-1.jpeg",
+          "alt": "Narin — GMP Airport (2025-06-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250602-NARIN-AT-GMP-AIRPORT",
+          "caption": "GMP Airport · 2025-06-02",
+          "shoot": "2025-06-02 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/4/250726-MEOVV-NARIN-at-2025-SBS-Gayo-Daejeon-Summer-documents-1.jpeg",
+          "alt": "Narin — 2025 SBS Gayo Daejeon Summer (2025-07-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250726-MEOVV-NARIN-at-2025-SBS-Gayo-Daejeon-Summer",
+          "caption": "2025 SBS Gayo Daejeon Summer · 2025-07-26",
+          "shoot": "2025-07-26 2025-sbs-gayo-daejeon-summer"
+        },
+        {
+          "url": "https://kpopping.com/documents/54/4/Narin-x-Ferragamo-for-DAZED-Korea-October-2025-Issue-documents-1.jpeg",
+          "alt": "Narin — Ferragamo for DAZED Korea October 2025 Issue (2025-10-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/Narin-x-Ferragamo-for-DAZED-Korea-October-2025-Issue",
+          "caption": "Ferragamo for DAZED Korea October 2025 Issue · 2025-10-02",
+          "shoot": "2025-10-02 ferragamo-for-dazed-korea-october-2025-i"
+        },
+        {
+          "url": "https://kpopping.com/documents/80/4/251112-Meovv-Instagram-update-Narin-documents-1.jpeg",
+          "alt": "Narin — Instagram update (2025-11-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251112-Meovv-Instagram-update-Narin",
+          "caption": "Instagram update · 2025-11-12",
+          "shoot": "2025-11-12 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/1/251231-Narin-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Narin — 2025 MBC Gayo Daejeon (2025-12-31)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Narin-at-2025-MBC-Gayo-Daejejeon",
+          "caption": "2025 MBC Gayo Daejeon · 2025-12-31",
+          "shoot": "2025-12-31 2025-mbc-gayo-daejeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785531858187-chhore-0.jpg",
+          "alt": "Narin — Marie Claire Korea Digital Edition in collaboration with Ferragamo (January 2026) (2026-01-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/meovvs-narin-for-marie-claire-korea-digital-edition-in-collaboration-with-ferragamo-january-2026",
+          "caption": "Marie Claire Korea Digital Edition in collaboration with Ferragamo (January 2026) · 2026-01-20",
+          "shoot": "2026-01-20 marie-claire-korea-digital-edition-in-co"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785784776568-nthjsm-0.jpg",
+          "alt": "Narin — ICN Airport (2026-01-30)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260130-meovv-narin-at-icn-airport",
+          "caption": "ICN Airport · 2026-01-30",
+          "shoot": "2026-01-30 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785789065596-znh56n-0.jpg",
+          "alt": "Narin — Instagram update (2026-02-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260216-meovv-instagram-update-narin",
+          "caption": "Instagram update · 2026-02-16",
+          "shoot": "2026-02-16 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777291124537-1t15do-0.jpg",
+          "alt": "Narin — Allure Korea x Golden Goose April 2026 Digital Issue Cover (2026-04-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/narin-for-allure-korea-x-golden-goose-april-2026-digital-issue-cover",
+          "caption": "Allure Korea x Golden Goose April 2026 Digital Issue Cover · 2026-04-27",
+          "shoot": "2026-04-27 allure-korea-x-golden-goose-april-2026-d"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780167951154-toc89l-0.jpg",
+          "alt": "Narin — M Countdown x Mega Concert (2026-05-30)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260530-narin-at-m-countdown-x-mega-concert",
+          "caption": "M Countdown x Mega Concert · 2026-05-30",
+          "shoot": "2026-05-30 m-countdown-x-mega-concert"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781960207411-nbnzl1-0.jpg",
+          "alt": "Narin — DDI RO RI at Inkigayo (2026-06-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260607-meovv-narin-ddi-ro-ri-at-inkigayo",
+          "caption": "DDI RO RI at Inkigayo · 2026-06-07",
+          "shoot": "2026-06-07 ddi-ro-ri-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785797363677-kcmu7h-0.jpg",
+          "alt": "Narin — Japan Fansign (2026-08-02)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260802-narin-at-japan-fansign",
+          "caption": "Japan Fansign · 2026-08-02",
+          "shoot": "2026-08-02 japan-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786336825146-8p83hu-0.jpg",
+          "alt": "Narin — Instagram update (2026-08-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260810-meovv-instagram-update-narin",
+          "caption": "Instagram update · 2026-08-10",
+          "shoot": "2026-08-10 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786779256784-5ikelc-0.jpg",
+          "alt": "Narin — ICN Airport (2026-08-15)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260815-narin-at-icn-airport",
+          "caption": "ICN Airport · 2026-08-15",
+          "shoot": "2026-08-15 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791207794166-x9kelk-0.jpg",
+          "alt": "Narin — Instagram update (2026-10-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261005-narin-instagram-update",
+          "caption": "Instagram update · 2026-10-05",
+          "shoot": "2026-10-05 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791724152745-d6ppig-0.jpg",
+          "alt": "Narin — Instagram update (2026-10-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261011-narin-instagram-update",
+          "caption": "Instagram update · 2026-10-11",
+          "shoot": "2026-10-11 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792404195897-94xajz-0.jpg",
+          "alt": "Narin — NOL Festival (2026-10-18)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261018-narin-at-nol-festival",
+          "caption": "NOL Festival · 2026-10-18",
+          "shoot": "2026-10-18 nol-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792425450109-pc989z-4.jpg",
+          "alt": "Narin — Street Date in Seongsu promotional event in Seoul (2026-10-13)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261013-narin-at-street-date-in-seongsu-promotional-event-in-seoul",
+          "caption": "Street Date in Seongsu promotional event in Seoul · 2026-10-13",
+          "shoot": "2026-10-13 street-date-in-seongsu-promotional-event"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Narin4"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=MEOVV%20Narin"
+        }
+      ]
+    },
+    {
+      "id": "ella",
+      "stageName": "Ella",
+      "hangul": "엘라",
+      "birthName": "Ella McKenzie Gross",
+      "birthday": "2008-12-01",
+      "birthplace": "Los Angeles, California, United States",
+      "nationality": "Korean-American",
+      "positions": [
+        "Vocalist",
+        "Visual",
+        "Maknae"
+      ],
+      "heightCm": "169",
+      "mbti": "INTP",
+      "symbol": "🍮 Pompompurin",
+      "color": "#8b5cf6",
+      "recognitionTips": [
+        "The maknae (youngest) and the first member revealed; half Korean and half German, with lighter brown wavy hair than the others.",
+        "Already famous before debut as a child model (Zara, H&M, GAP), so she shows up in a lot of fashion campaigns.",
+        "Mid-height (about 169 cm), between the two tall members and Anna/Narin."
+      ],
+      "facts": [
+        "Born in Los Angeles; has been signed to THEBLACKLABEL as a model since 2018.",
+        "Has been in the industry since age two; Korean media nicknamed her “Little Jennie” before debut.",
+        "Speaks English and Korean; her Sanrio character is Pompompurin."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/fa/2/240912-MEOVV-ELLA-MEOW-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Ella — MEOW at M Countdown (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-MEOVV-ELLA-MEOW-at-M-COUNTDOWN",
+          "caption": "MEOW at M Countdown · 2024-09-12",
+          "shoot": "2024-09-12 meow-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/9a/3/240922-MEOVV-Ella-MEOW-at-Inkigayo-documents-1.jpeg",
+          "alt": "Ella — MEOW at Inkigayo (2024-09-22)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240922-MEOVV-Ella-MEOW-at-Inkigayo",
+          "caption": "MEOW at Inkigayo · 2024-09-22",
+          "shoot": "2024-09-22 meow-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/6e/1/241123-MEOVV-Ella-at-2024-MAMA-Awards-Day-3-documents-1.jpeg",
+          "alt": "Ella — 2024 MAMA Awards Day 3 (2024-11-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241123-MEOVV-Ella-at-2024-MAMA-Awards-Day",
+          "caption": "2024 MAMA Awards Day 3 · 2024-11-23",
+          "shoot": "2024-11-23 2024-mama-awards-day-3"
+        },
+        {
+          "url": "https://kpopping.com/documents/e8/0/241124-MEOVV-Ella-TOXIC-BODY-at-Inkigayo-documents-1.jpeg",
+          "alt": "Ella — TOXIC & BODY at Inkigayo (2024-11-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241124-MEOVV-Ella-TOXIC-BODY-at-Inkigayo",
+          "caption": "TOXIC & BODY at Inkigayo · 2024-11-24",
+          "shoot": "2024-11-24 toxic-body-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/25/2/241213-Meovv-Ella-at-Tiffany-Co-Pop-up-store-documents-1.jpeg",
+          "alt": "Ella — Tiffany & Co. Pop-Up Store (2024-12-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241213-ELLA-at-Tiffany-Co-Pop-Up-Store",
+          "caption": "Tiffany & Co. Pop-Up Store · 2024-12-13",
+          "shoot": "2024-12-13 tiffany-pop-up"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/MEOVV_Ella_December_2024.jpg/960px-MEOVV_Ella_December_2024.jpg",
+          "alt": "Ella — Tiffany & Co. pop-up store (2024-12-13)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MEOVV_Ella_December_2024.jpg",
+          "caption": "Tiffany & Co. pop-up store · 2024-12-13",
+          "shoot": "2024-12-13 tiffany-pop-up"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/4/250309-Meovv-ELLA-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Ella — Incheon International Airport (2025-03-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250309-Meovv-ELLA-at-Incheon-International-Airport",
+          "caption": "Incheon International Airport · 2025-03-09",
+          "shoot": "2025-03-09 incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/56/3/250312-Miu-Miu-SNS-Update-with-ELLA-documents-1.jpeg",
+          "alt": "Ella — Miu Miu SNS update (2025-03-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250312-Miu-Miu-SNS-Update-with-ELLA",
+          "caption": "Miu Miu SNS update · 2025-03-12",
+          "shoot": "2025-03-12 miu-miu-sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/1/ELLA-for-Miu-Miu-documents-1.jpeg",
+          "alt": "Ella — Miu Miu (2025-04-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/ELLA-for-Miu-Miu",
+          "caption": "Miu Miu · 2025-04-30",
+          "shoot": "2025-04-30 miu-miu"
+        },
+        {
+          "url": "https://kpopping.com/documents/f8/0/250510-Meovv-ELLA-at-Nike-After-Dark-Tour-2025-Seoul-10K-documents-1.jpeg",
+          "alt": "Ella — Nike After Dark Tour 2025 Seoul 10K (2025-05-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-Meovv-ELLA-at-Nike-After-Dark-Tour-2025-Seoul-10K",
+          "caption": "Nike After Dark Tour 2025 Seoul 10K · 2025-05-10",
+          "shoot": "2025-05-10 nike-after-dark-tour-2025-seoul-10k"
+        },
+        {
+          "url": "https://kpopping.com/documents/60/3/250807-MEOVV-ELLA-at-MCOUNTDOWN-900th-Episode-in-Boryeong-documents-1.jpeg",
+          "alt": "Ella — M Countdown 900th Episode in Boryeong (2025-08-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250807-MEOVV-ELLA-at-MCOUNTDOWN-900th-Episode-in-Boryeong",
+          "caption": "M Countdown 900th Episode in Boryeong · 2025-08-07",
+          "shoot": "2025-08-07 m-countdown-900th-episode-in-boryeong"
+        },
+        {
+          "url": "https://kpopping.com/documents/a6/1/ELLA-for-SPUR-Magazine-November-2025-Issue-documents-1.jpeg",
+          "alt": "Ella — SPUR Magazine November 2025 Issue (2025-09-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/ELLA-for-SPUR-Magazine-November-2025-Issue",
+          "caption": "SPUR Magazine November 2025 Issue · 2025-09-10",
+          "shoot": "2025-09-10 spur-magazine-november-2025-issue"
+        },
+        {
+          "url": "https://kpopping.com/documents/9f/0/251025-Meovv-Ella-BURNING-UP-at-Music-Core-documents-1.jpeg",
+          "alt": "Ella — BURNING UP at Music Core (2025-10-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-Meovv-Ella-BURNING-UP-at-Music-Core",
+          "caption": "BURNING UP at Music Core · 2025-10-25",
+          "shoot": "2025-10-25 burning-up-at-music-core"
+        },
+        {
+          "url": "https://kpopping.com/documents/9b/3/251107-Ella-for-Marie-Claire-Miu-Miu-Holiday-Collection-Digital-Cover-documents-1.jpeg",
+          "alt": "Ella — Marie Claire Miu Miu Holiday Collection Digital Cover (2025-11-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251107-Ella-for-Marie-Claire-Miu-Miu-Holiday-Collection-Digital-Cover",
+          "caption": "Marie Claire Miu Miu Holiday Collection Digital Cover · 2025-11-07",
+          "shoot": "2025-11-07 marie-claire-miu-miu-holiday-collection"
+        },
+        {
+          "url": "https://kpopping.com/documents/6a/3/251225-Ella-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Ella — 2025 SBS Gayo Daejeon (2025-12-25)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-Meovv-Ella-at-2025-SBS-Gayo-Daejeon",
+          "caption": "2025 SBS Gayo Daejeon · 2025-12-25",
+          "shoot": "2025-12-25 2025-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785529408766-i0jqy3-0.jpg",
+          "alt": "Ella — Instagram update (2026-01-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260117-meovv-instagram-update-ella",
+          "caption": "Instagram update · 2026-01-17",
+          "shoot": "2026-01-17 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/022626_Ella_Gross_at_a_Graff_brand_event_05.jpg/960px-022626_Ella_Gross_at_a_Graff_brand_event_05.jpg",
+          "alt": "Ella — Graff brand event (2026-02-26)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:022626_Ella_Gross_at_a_Graff_brand_event_05.jpg",
+          "caption": "Graff brand event · 2026-02-26",
+          "shoot": "2026-02-26 graff-brand-event"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/022626_Ella_Gross_at_a_Graff_brand_event_06.jpg/960px-022626_Ella_Gross_at_a_Graff_brand_event_06.jpg",
+          "alt": "Ella — Graff brand event (2026-02-26)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:022626_Ella_Gross_at_a_Graff_brand_event_06.jpg",
+          "caption": "Graff brand event · 2026-02-26",
+          "shoot": "2026-02-26 graff-brand-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773173275161-r6cmgn-0.jpg",
+          "alt": "Ella — Paris F/W 2026 Fashion Week (2026-03-10)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260310-ella-at-paris-fw-2026-fashion-weekim",
+          "caption": "Paris F/W 2026 Fashion Week · 2026-03-10",
+          "shoot": "2026-03-10 paris-f-w-2026-fashion-week"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773816340036-cpas8t-0.jpg",
+          "alt": "Ella — Olens Glowy Tears Mini (2026-03-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/ella-x-olens-glowy-tears-mini",
+          "caption": "Olens Glowy Tears Mini · 2026-03-18",
+          "shoot": "2026-03-18 olens-glowy-tears-mini"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778363211193-x5o8ns-0.jpg",
+          "alt": "Ella — Instagram update (2026-05-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260506-meovv-instagram-update-ella",
+          "caption": "Instagram update · 2026-05-06",
+          "shoot": "2026-05-06 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779537684645-f8c3h9-0.jpg",
+          "alt": "Ella — Korea University Festival (2026-05-22)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260522-ella-at-korea-university-festival",
+          "caption": "Korea University Festival · 2026-05-22",
+          "shoot": "2026-05-22 korea-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781964716961-gw1akc-0.jpg",
+          "alt": "Ella — DDI RO RI at Music Core (2026-06-06)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260606-meovv-ella-ddi-ro-ri-at-music-core",
+          "caption": "DDI RO RI at Music Core · 2026-06-06",
+          "shoot": "2026-06-06 ddi-ro-ri-at-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784669951967-n1yhy7-0.jpg",
+          "alt": "Ella — MAC Cosmetics Instagram update (2026-07-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260721-mac-cosmetics-instagram-update-with-ella",
+          "caption": "MAC Cosmetics Instagram update · 2026-07-21",
+          "shoot": "2026-07-21 mac-cosmetics-instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786291630835-314eer-1.jpg",
+          "alt": "Ella — SBS Gayo Daejeon Summer 2026 (2026-08-09)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260809-ella-at-sbs-gayo-daejeon-summer-2026",
+          "caption": "SBS Gayo Daejeon Summer 2026 · 2026-08-09",
+          "shoot": "2026-08-09 sbs-gayo-daejeon-summer-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788829055167-v9gag7-0.jpg",
+          "alt": "Ella — ICN Airport (2026-09-06)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260906-ella-at-icn-airport",
+          "caption": "ICN Airport · 2026-09-06",
+          "shoot": "2026-09-06 icn-airport"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/02102026_MEOVV_ELLA_MIU_MIU_5.jpg",
+          "alt": "Ella — Miu Miu photocall (2026-10-02)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:02102026_MEOVV_ELLA_MIU_MIU_5.jpg",
+          "caption": "Miu Miu photocall · 2026-10-02",
+          "shoot": "2026-10-02 miu-miu-photocall"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791207403423-e1en3e-0.jpg",
+          "alt": "Ella — Instagram update (2026-10-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261005-ella-instagram-update",
+          "caption": "Instagram update · 2026-10-05",
+          "shoot": "2026-10-05 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792735463196-lax9bv-0.jpg",
+          "alt": "Ella — [GO HARD] Face-to-Face Fansign Event (2026-10-22)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261022-ella-at-go-hard-face-to-face-fansign-event",
+          "caption": "[GO HARD] Face-to-Face Fansign Event · 2026-10-22",
+          "shoot": "2026-10-22 go-hard-face-to-face-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794076947809-pjhvii-0.jpg",
+          "alt": "Ella — 2026 Korea Grand Music Awards (KGMA) (2026-11-07)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261107-ella-at-2026-korea-grand-music-awards-kgma",
+          "caption": "2026 Korea Grand Music Awards (KGMA) · 2026-11-07",
+          "shoot": "2026-11-07 2026-korea-grand-music-awards-kgma"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/02102026_MEOVV_ELLA_MIU_MIU_1.jpg",
+          "alt": "Ella — Miu Miu photocall (2026-10-02)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:02102026_MEOVV_ELLA_MIU_MIU_1.jpg",
+          "caption": "Miu Miu photocall · 2026-10-02",
+          "shoot": "2026-10-02 miu-miu-photocall"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Ella_Gross"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Ella5"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=MEOVV%20Ella"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/251025_MEOVV.jpg/960px-251025_MEOVV.jpg",
+      "alt": "MEOVV at the TikTok Awards Korea, October 2025 (L–R: Gawon, Anna, Ella, Narin, Sooin)",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:251025_MEOVV.jpg",
+      "caption": "TikTok Awards Korea · 2025-10-25",
+      "shoot": "2025-10-25 tiktok-awards-korea"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Meovv_250512.jpg/960px-Meovv_250512.jpg",
+      "alt": "MEOVV at the My Eyes Open VVide showcase (2025-05-12)",
+      "credit": "TV Ten",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meovv_250512.jpg",
+      "caption": "My Eyes Open VVide showcase · 2025-05-12",
+      "shoot": "2025-05-12 my-eyes-open-vvide-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/241128_MEOVV_at_SBS_Radio.jpg/960px-241128_MEOVV_at_SBS_Radio.jpg",
+      "alt": "MEOVV arriving at SBS Radio (2024-11-28)",
+      "credit": "SBS Radio 에라오",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:241128_MEOVV_at_SBS_Radio.jpg",
+      "caption": "SBS Radio · 2024-11-28",
+      "shoot": "2024-11-28 sbs-radio"
+    }
+  ],
+  "releases": [
+    {
+      "id": "meow",
+      "title": "Meow",
+      "type": "digital single",
+      "date": "2024-09-06",
+      "titleTracks": [
+        "Meow"
+      ],
+      "note": "Debut single."
+    },
+    {
+      "id": "toxic",
+      "title": "Toxic",
+      "type": "digital single",
+      "date": "2024-11-18",
+      "titleTracks": [
+        "Toxic",
+        "Body"
+      ],
+      "note": "Second single, a double title release."
+    },
+    {
+      "id": "my-eyes-open-vvide",
+      "title": "My Eyes Open VVide",
+      "type": "EP",
+      "date": "2025-05-12",
+      "titleTracks": [
+        "Drop Top",
+        "Hands Up"
+      ],
+      "circlePeak": 4,
+      "salesKor": 282580,
+      "certification": "KMCA Platinum",
+      "note": "First EP; “Hands Up” was pre-released on April 28 and won their first music-show trophy. Also collects “Meow”, “Body” and “Toxic”."
+    },
+    {
+      "id": "me-me-me",
+      "title": "Me Me Me",
+      "type": "other",
+      "date": "2025-07-29",
+      "titleTracks": [
+        "Me Me Me"
+      ],
+      "note": "Japanese debut digital single, sung in Japanese."
+    },
+    {
+      "id": "burning-up",
+      "title": "Burning Up",
+      "type": "digital single",
+      "date": "2025-10-14",
+      "titleTracks": [
+        "Burning Up"
+      ]
+    },
+    {
+      "id": "bite-now",
+      "title": "Bite Now",
+      "type": "EP",
+      "date": "2026-06-01",
+      "titleTracks": [
+        "Ddi Ro Ri"
+      ],
+      "circlePeak": 4,
+      "salesKor": 199541,
+      "note": "Second EP; “In My Hands” got a follow-up MV in July."
+    },
+    {
+      "id": "go-hard",
+      "title": "Go Hard",
+      "type": "single album",
+      "date": "2026-10-12",
+      "titleTracks": [
+        "Go Hard"
+      ],
+      "circlePeak": 12,
+      "salesKor": 51294,
+      "note": "First single album."
+    }
+  ],
+  "songs": [
+    {
+      "title": "Meow",
+      "release": "meow",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "jpLHg-AsQV0",
+      "spotifyId": "72gPDy1zVt95zVNali0IhK",
+      "metrics": {
+        "spotifyStreams": 127361015,
+        "spotifyDaily": 63260,
+        "youtubeViews": 59032549,
+        "circlePeak": 30,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Toxic",
+      "release": "toxic",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "8F61FXiYpP0",
+      "spotifyId": "77JQFFFtNe91scoVB4sysj",
+      "metrics": {
+        "spotifyStreams": 42098348,
+        "spotifyDaily": 26782,
+        "youtubeViews": 29100753,
+        "circlePeak": 190,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Body",
+      "release": "toxic",
+      "year": 2024,
+      "kind": "title",
+      "spotifyId": "4DIUXrUv6l40z6cW2NYMVE",
+      "metrics": {
+        "spotifyStreams": 53036993,
+        "spotifyDaily": 30046,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Double title track with “Toxic”; promoted with a performance video rather than an MV."
+    },
+    {
+      "title": "Hands Up",
+      "release": "my-eyes-open-vvide",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "sL0pCS6K9bc",
+      "spotifyId": "4bWVpxm6uet9LeOLIxLJZq",
+      "metrics": {
+        "spotifyStreams": 130061590,
+        "spotifyDaily": 110369,
+        "youtubeViews": 91100118,
+        "circlePeak": 12,
+        "globalPeak": null
+      },
+      "note": "Their first music-show win (M Countdown, May 2025)."
+    },
+    {
+      "title": "Drop Top",
+      "release": "my-eyes-open-vvide",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "l4On7TQoM-M",
+      "spotifyId": "63gioPx2WipyXiigLMf1nB",
+      "metrics": {
+        "spotifyStreams": 32143665,
+        "spotifyDaily": 27580,
+        "youtubeViews": 33456729,
+        "circlePeak": 95,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Lit Right Now",
+      "release": "my-eyes-open-vvide",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4VX9wdGq9ZCvTr5qcLA2T3",
+      "metrics": {
+        "spotifyStreams": 9307427,
+        "spotifyDaily": 10446,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Me Me Me",
+      "release": "me-me-me",
+      "year": 2025,
+      "kind": "single",
+      "spotifyId": "1Y1FyGpSV8yGXFsbPHUpXV",
+      "metrics": {
+        "spotifyStreams": 7383624,
+        "spotifyDaily": 9878,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese single and theme song for Kao’s MEMEME hair care line."
+    },
+    {
+      "title": "Burning Up",
+      "release": "burning-up",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "hlULtigNNao",
+      "spotifyId": "3uqgFeHo4Jr1D3gVIHQlD7",
+      "metrics": {
+        "spotifyStreams": 54791896,
+        "spotifyDaily": 65121,
+        "youtubeViews": 57674366,
+        "circlePeak": 57,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hit 'Em",
+      "release": "bite-now",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "4hsNNlV2DFit4LSs1wL5ux",
+      "metrics": {
+        "spotifyStreams": 41011978,
+        "spotifyDaily": 146012,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Produced by Dr. Luke; promoted with a performance video."
+    },
+    {
+      "title": "Ddi Ro Ri",
+      "release": "bite-now",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "aHM2RKeMaeM",
+      "spotifyId": "1d6kunWR5HXPjhzuMuRog5",
+      "metrics": {
+        "spotifyStreams": 38022433,
+        "spotifyDaily": 126335,
+        "youtubeViews": 34962029,
+        "circlePeak": 60,
+        "globalPeak": null
+      },
+      "note": "Korean title “띠로리”."
+    },
+    {
+      "title": "In My Hands",
+      "release": "bite-now",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "9ARSmN2Fj7s",
+      "spotifyId": "0anNGLdmvmFAlcESiSKxsh",
+      "metrics": {
+        "spotifyStreams": 10741499,
+        "spotifyDaily": 30403,
+        "youtubeViews": 5341478,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Got a follow-up MV in July 2026."
+    },
+    {
+      "title": "Favorite Song",
+      "release": "bite-now",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0YcMqITeicCaCfr1UogyTH",
+      "metrics": {
+        "spotifyStreams": 4661518,
+        "spotifyDaily": 11145,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Revenge",
+      "release": "bite-now",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3h9jy7cOpyIyAxllvaXZbg",
+      "metrics": {
+        "spotifyStreams": 3851887,
+        "spotifyDaily": 8563,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Go Hard",
+      "release": "go-hard",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "8aKR2Ho--5k",
+      "spotifyId": "4CjNGe0SrasxoAhzuqrXoB",
+      "metrics": {
+        "spotifyStreams": 7331564,
+        "spotifyDaily": 93192,
+        "youtubeViews": 31373459,
+        "circlePeak": 107,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Indestructible",
+      "release": "go-hard",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "13pJIAyPBaFQg7cQ518iOA",
+      "metrics": {
+        "spotifyStreams": 4208896,
+        "spotifyDaily": 44082,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — MEOVV Spotify songs (data dated 2026-11-24)",
+      "url": "https://kworb.net/spotify/artist/08hHTBHlv0WRXWlyrsb6Kv_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "YouTube watch pages for each official MV (view counts read 2026-11-28)",
+      "url": "https://www.youtube.com/watch?v=sL0pCS6K9bc",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "kworb.net YouTube video pages (cross-check; some totals stale)",
+      "url": "https://kworb.net/youtube/video/sL0pCS6K9bc.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeIds": {
+      "name": "Soompi MV articles (Drop Top, Burning Up embeds) and Wikipedia MV references",
+      "url": "https://www.soompi.com/article/1788213wpp/watch-meovv-drops-1st-teaser-for-october-comeback",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — Meovv (discography section: singles, EPs, other charted songs)",
+      "url": "https://en.wikipedia.org/wiki/Meovv",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Wikipedia — My Eyes Open VVide, Bite Now, Go Hard (single album) articles",
+      "url": "https://en.wikipedia.org/wiki/Bite_Now",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "kprofiles — MEOVV Members Profile",
+      "url": "https://kprofiles.com/meovv-members-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "group": {
+      "name": "Wikipedia — Meovv",
+      "url": "https://en.wikipedia.org/wiki/Meovv",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Meovv",
+      "url": "https://commons.wikimedia.org/wiki/Category:Meovv",
+      "retrieved": "2026-11-28"
+    },
+    "fanPhotos": {
+      "name": "kpopping — MEOVV member galleries",
+      "url": "https://kpopping.com/profiles/group/MEOVV",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "MV views are live YouTube counts read on 2026-11-28; kworb video pages were stale for Toxic (frozen March 2025), Drop Top (August 2025) and In My Hands (no data), so YouTube itself was used for every MV.",
+    "“Body” and “Hit ’Em” only have performance videos, not MVs, so youtubeViews is null for them. “Me Me Me” has no official MV on THEBLACKLABEL/MEOVV channels (only a third-party upload), so null too.",
+    "Billboard Global 200 peaks: none listed for any song (Wikipedia only lists Global Excl. US: Meow #120, Hands Up #119), so globalPeak is null throughout.",
+    "Circle Digital Chart peaks for b-sides are unknown: Wikipedia’s “other charted songs” table only gives Circle Download chart peaks (Lit Right Now #87, Hit ’Em #56, In My Hands #58, Favorite Song #62, Revenge #85, Indestructible #57), which are not the digital chart. “Body” is listed with “—” on the digital chart (it reached #41 on the download chart), so it is “NC”.",
+    "Spotify figures come from kworb data dated 2026-11-24; the Burning Up Rush Remix is excluded.",
+    "MEOVV has no official leader; kprofiles lists none. Anna’s Korean name on kprofiles looked inconsistent and was left out.",
+    "Commons is thin (only Gawon, Anna and Ella have member categories); most member photos are kpopping fan/press posts. Sooin and Narin galleries are kpopping only."
+  ]
+}
