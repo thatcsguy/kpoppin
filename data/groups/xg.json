@@ -1,0 +1,2924 @@
+{
+  "slug": "xg",
+  "name": "XG",
+  "agency": "XGALX (Avex)",
+  "debut": "2022-03-18",
+  "debutSong": "Tippy Toes",
+  "fandom": "ALPHAZ",
+  "tagline": "Seven Japanese members trained in Korea, singing in English: hard-hitting hip-hop and R&B with one of K-pop’s strongest rap lines.",
+  "intro": "XG is a seven-member group from XGALX, a label under Japan’s Avex. All seven members are Japanese, trained for about five years in Japan and Korea, and debuted in March 2022 with “Tippy Toes”, sung in English. They call their sound “X-Pop”: hip-hop and R&B-leaning tracks with a four-member rap line (Jurin, Harvey, Maya, Cocona) and two main vocalists (Chisa, Juria). “Left Right” and “Shooting Star” (2023) made their name online, “Woke Up” (2024) became their most-viewed video, and their first album “The Core” (2026) topped Billboard Japan’s album chart. They played Coachella in 2025 and are on their second world tour.",
+  "startHere": [
+    {
+      "title": "Shooting Star",
+      "why": "Their most-streamed song on Spotify and the 2023 single that put them on the map."
+    },
+    {
+      "title": "Left Right",
+      "why": "The bouncy, playful 2023 hit that went viral; their second most-viewed MV."
+    },
+    {
+      "title": "Woke Up",
+      "why": "Their most-viewed MV (100M+) and a rap-heavy showcase for the whole group; #5 on Oricon."
+    },
+    {
+      "title": "Is This Love",
+      "why": "A smoother R&B side of XG, and still one of their most-played songs every day."
+    },
+    {
+      "title": "Depends",
+      "why": "The November 2026 single, by far their biggest song on Spotify right now."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "jurin",
+      "stageName": "Jurin",
+      "hangul": "주린",
+      "birthName": "Jurin Asaya (朝谷樹林)",
+      "birthday": "2002-06-19",
+      "birthplace": "Chigasaki, Kanagawa, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Leader",
+        "Main Dancer",
+        "Lead Rapper",
+        "Vocalist"
+      ],
+      "heightCm": "158",
+      "symbol": "🦋 Butterfly",
+      "color": "#e8e6e1",
+      "recognitionTips": [
+        "The leader: she does most of the talking in interviews and group greetings.",
+        "One of the two main dancers (with Hinata) and part of the rap line with Harvey, Maya and Cocona.",
+        "The only member with a solo release so far: “PS118” (2025), whose MV is on XG’s channel."
+      ],
+      "facts": [
+        "First member revealed, in January 2022.",
+        "Snowboarded from the age of three and trained at the Avex Artist Academy.",
+        "Modelled from age 15; her solo work includes covers for Numéro Tokyo and SPUR."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1772269577026-2d2cq3-0.jpg",
+          "alt": "Jurin — Numéro TOKYO 2026 April Issue No.195 Special Cover ()",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/jurin-for-numero-tokyo-2026-april-issue-no195-special-cover",
+          "caption": "Numéro TOKYO 2026 April Issue No.195 Special Cover · ",
+          "shoot": " num-ro-tokyo-2026-april-issue-no-195-spe"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774420279657-3b5d5c-0.png",
+          "alt": "Jurin — X CHANEL Coco Crush for Vogue Japan 2026 April Pictorial ()",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/jurin-x-chanel-coco-crush-for-vogue-japan-2026-april-pictorial",
+          "caption": "X CHANEL Coco Crush for Vogue Japan 2026 April Pictorial · ",
+          "shoot": " x-chanel-coco-crush-for-vogue-japan-2026"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/2/220427-XG-Jurin-Twitter-Update-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2022-04-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220427-XG-Twitter-Update-Jurin",
+          "caption": "X (Twitter) post · 2022-04-27",
+          "shoot": "2022-04-27 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ea/1/220715-XG-Jurin-Twitter-Update-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2022-07-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220715-XG-Jurin-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-15",
+          "shoot": "2022-07-15 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/0/220722-XG-Jurin-Twitter-Update-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2022-07-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220722-XG-Jurin-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-22",
+          "shoot": "2022-07-22 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/4/220730-XG-Jurin-Twitter-Update-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2022-07-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220730-XG-Jurin-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-30",
+          "shoot": "2022-07-30 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/0/220807-XG-Jurin-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2022-08-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220807-XG-Jurin-Instagram-Update",
+          "caption": "Instagram post · 2022-08-07",
+          "shoot": "2022-08-07 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1c/1/221117-XG-Twitter-Update-Jurin-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2022-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221117-XG-Twitter-Update-Jurin",
+          "caption": "X (Twitter) post · 2022-11-17",
+          "shoot": "2022-11-17 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/0/230113-XG-Jurin-Twitter-Update-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2023-01-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230113-XG-Jurin-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-01-13",
+          "shoot": "2023-01-13 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/12/3/230129-XG-Twitter-Update-Jurin-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2023-01-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230129-XG-Twitter-Update-Jurin",
+          "caption": "X (Twitter) post · 2023-01-29",
+          "shoot": "2023-01-29 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/2c/1/230215-XG-Jurin-Twitter-Update-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2023-02-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230215-XG-Jurin-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-15",
+          "shoot": "2023-02-15 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/95/0/230813-XG-Instagram-Update-Jurin-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2023-08-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230813-XG-Instagram-Update-Jurin",
+          "caption": "Instagram post · 2023-08-13",
+          "shoot": "2023-08-13 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/0/231130-XG-Instagram-Update-with-Jurin-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2023-11-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231130-XG-Instagram-Update-with-Jurin",
+          "caption": "Instagram post · 2023-11-30",
+          "shoot": "2023-11-30 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1e/1/231227-MBC-Naver-Post-XG-Jurin-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Jurin — MBC Naver Post at Weekly Idol (2023-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231227-MBC-Naver-Post-XG-Jurin-at-Weekly-Idol",
+          "caption": "MBC Naver Post at Weekly Idol · 2023-12-27",
+          "shoot": "2023-12-27 mbc-naver-post-at-weekly-idol"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/1/240315-XG-Instagram-Update-Jurin-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-03-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240315-XG-Instagram-Update-Jurin",
+          "caption": "Instagram post · 2024-03-15",
+          "shoot": "2024-03-15 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/1/240404-Jurin-Instagram-Ipdate-MDSK-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-04-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240404-Jurin-Instagram-Ipdate-MDSK",
+          "caption": "Instagram post · 2024-04-04",
+          "shoot": "2024-04-04 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/5/240502-XG-Twitter-Update-with-Jurin-documents-1.jpeg",
+          "alt": "Jurin — X (Twitter) post (2024-05-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240502-XG-Twitter-Update-with-Jurin",
+          "caption": "X (Twitter) post · 2024-05-02",
+          "shoot": "2024-05-02 x-twitter-post"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/240531_Jurin%28XG%29_Musicbank.jpg/960px-240531_Jurin%28XG%29_Musicbank.jpg",
+          "alt": "Jurin — Music Bank (2024-05-31)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240531_Jurin(XG)_Musicbank.jpg",
+          "caption": "Music Bank · 2024-05-31",
+          "shoot": "2024-05-31 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/c0/0/240608-XG-Jurin-FLNK-Fansign-Event-documents-1.jpeg",
+          "alt": "Jurin — FLNK Fansign Event (2024-06-08)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240608-XG-Jurin-FLNK-Fansign-Event",
+          "caption": "FLNK Fansign Event · 2024-06-08",
+          "shoot": "2024-06-08 flnk-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/10/3/240708-Jurin-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240708-Jurin-Instagram-Update",
+          "caption": "Instagram post · 2024-07-08",
+          "shoot": "2024-07-08 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/42/2/240723-Jurin-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240723-XG-Instagram-Update-with-JURIN",
+          "caption": "Instagram post · 2024-07-23",
+          "shoot": "2024-07-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/3/240724-Jurin-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-07-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240724-XG-Instagram-Update-with-Jurin",
+          "caption": "Instagram post · 2024-07-24",
+          "shoot": "2024-07-24 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/1/240923-Jurin-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-09-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240923-Jurin-Instagram-Update",
+          "caption": "Instagram post · 2024-09-23",
+          "shoot": "2024-09-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/1/241026-XG-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-10-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241026-XG-Instagram-Update-with-JURIN",
+          "caption": "Instagram post · 2024-10-26",
+          "shoot": "2024-10-26 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/20/3/241122-Jurin-Instagram-Update-documents-1.jpeg",
+          "alt": "Jurin — Instagram post (2024-11-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241122-Jurin-Instagram-Update",
+          "caption": "Instagram post · 2024-11-22",
+          "shoot": "2024-11-22 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/5/250213-McDonald-s-Japan-Twitter-Update-with-JURIN-documents-1.jpeg",
+          "alt": "Jurin — McDonald's Japan Twitter Update (2025-02-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250213-McDonald-s-Japan-Twitter-Update-with-JURIN",
+          "caption": "McDonald's Japan Twitter Update · 2025-02-13",
+          "shoot": "2025-02-13 mcdonald-s-japan-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7e/0/251012-Jurin-at-Coca-Cola-X-Fes-in-Saitama-D2-documents-1.jpeg",
+          "alt": "Jurin — Coca Cola X Fes in Saitama D2 (2025-10-12)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251012-Jurin-at-Coca-Cola-X-Fes-in-Saitama-D2",
+          "caption": "Coca Cola X Fes in Saitama D2 · 2025-10-12",
+          "shoot": "2025-10-12 coca-cola-x-fes-in-saitama-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/29/4/251015-Jurin-at-Fansign-Event-in-Tokyo-documents-1(1).jpeg",
+          "alt": "Jurin — Fansign Event in Tokyo (2025-10-15)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251015-Jurin-at-Fansign-Event-in-Tokyo",
+          "caption": "Fansign Event in Tokyo · 2025-10-15",
+          "shoot": "2025-10-15 fansign-event-in-tokyo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787236120446-8ebh0s-0.jpg",
+          "alt": "Jurin — Coco Mademoiselle x CrushAbsolu 2026 (2026-08-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/xg-jurin-for-coco-mademoiselle-x-crushabsolu-2026",
+          "caption": "Coco Mademoiselle x CrushAbsolu 2026 · 2026-08-20",
+          "shoot": "2026-08-20 coco-mademoiselle-x-crushabsolu-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794459061564-uzdb12-0.jpg",
+          "alt": "Jurin — Instagram post (2026-11-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261109-jurin-instagram-update-with-xg",
+          "caption": "Instagram post · 2026-11-09",
+          "shoot": "2026-11-09 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794365852074-dcdvd0-0.webp",
+          "alt": "Jurin — Instagram post (2026-11-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261110-jurin-instagram-update",
+          "caption": "Instagram post · 2026-11-10",
+          "shoot": "2026-11-10 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793955299521-m215z7-0.jpg",
+          "alt": "Jurin — Instagram post (2026-11-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261106-jurin-instagram-update",
+          "caption": "Instagram post · 2026-11-06",
+          "shoot": "2026-11-06 instagram-post"
+        }
+      ]
+    },
+    {
+      "id": "chisa",
+      "stageName": "Chisa",
+      "hangul": "치사",
+      "birthName": "Chisa Kondo",
+      "birthday": "2002-01-17",
+      "birthplace": "Osaka, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Sub-Leader",
+        "Main Vocalist"
+      ],
+      "heightCm": "157",
+      "mbti": "ENFP",
+      "symbol": "☀️ Sun",
+      "color": "#f2c230",
+      "recognitionTips": [
+        "The oldest member and sub-leader.",
+        "Main vocalist: she takes many of the big sustained notes and ad-libs alongside Juria.",
+        "Known as the group’s bright mood-maker, usually laughing or hyping the others up on camera."
+      ],
+      "facts": [
+        "Second member revealed, in January 2022.",
+        "Acted before joining XG.",
+        "Cites Namie Amuro as her role model; likes selfies and makeup."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/56/5/220204-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-02-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220204-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-04",
+          "shoot": "2022-02-04 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/0/220206-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-02-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220206-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-06",
+          "shoot": "2022-02-06 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/d8/2/220207-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-02-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220207-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-07",
+          "shoot": "2022-02-07 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/20/1/220208-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-02-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220208-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-08",
+          "shoot": "2022-02-08 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/0/220408-XG-Twitter-Update-Chisa-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-04-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220408-XG-Twitter-Update-Chisa",
+          "caption": "X (Twitter) post · 2022-04-08",
+          "shoot": "2022-04-08 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/5/220411-XG-Twitter-Update-Chisa-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-04-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220411-XG-Twitter-Update-Chisa",
+          "caption": "X (Twitter) post · 2022-04-11",
+          "shoot": "2022-04-11 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/9e/1/220723-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220723-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-23",
+          "shoot": "2022-07-23 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/1/221017-XG-Instagram-Update-Chisa-documents-1.jpeg",
+          "alt": "Chisa — Instagram post (2022-10-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221017-XG-Instagram-Update-Chisa",
+          "caption": "Instagram post · 2022-10-17",
+          "shoot": "2022-10-17 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/3/221018-XG-Twitter-Update-Chisa-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2022-10-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221018-XG-Twitter-Update-Chisa",
+          "caption": "X (Twitter) post · 2022-10-18",
+          "shoot": "2022-10-18 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/1/230128-XG-Twitter-Update-Chisa-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2023-01-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230128-XG-Twitter-Update-Chisa",
+          "caption": "X (Twitter) post · 2023-01-28",
+          "shoot": "2023-01-28 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/2/230211-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2023-02-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230211-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-11",
+          "shoot": "2023-02-11 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/96/5/230214-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2023-02-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230214-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-14",
+          "shoot": "2023-02-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/4/230215-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2023-02-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230215-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-15",
+          "shoot": "2023-02-15 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/dd/1/230514-XG-Chisa-Twitter-Update-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2023-05-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230514-XG-Chisa-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-05-14",
+          "shoot": "2023-05-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/1/230625-CHISA-instagram-update-documents-1.jpeg",
+          "alt": "Chisa — Instagram post (2023-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230625-CHISA-instagram-update",
+          "caption": "Instagram post · 2023-06-25",
+          "shoot": "2023-06-25 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/2/230813-XG-Instagram-Update-Chisa-documents-1.jpeg",
+          "alt": "Chisa — Instagram post (2023-08-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230813-XG-Instagram-Update-Chisa",
+          "caption": "Instagram post · 2023-08-13",
+          "shoot": "2023-08-13 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/0f/1/231227-MBC-Naver-Post-XG-Chisa-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Chisa — MBC Naver Post at Weekly Idol (2023-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231227-MBC-Naver-Post-XG-Chisa-at-Weekly-Idol",
+          "caption": "MBC Naver Post at Weekly Idol · 2023-12-27",
+          "shoot": "2023-12-27 mbc-naver-post-at-weekly-idol"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/1/240404-Chisa-Instagram-Update-MDSK-documents-1.jpeg",
+          "alt": "Chisa — Instagram post (2024-04-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240404-Chisa-Instagram-Update-MDSK",
+          "caption": "Instagram post · 2024-04-04",
+          "shoot": "2024-04-04 instagram-post"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/240607_Chisa%28XG%29_Musicbank.jpg",
+          "alt": "Chisa — Music Bank (2024-06-07)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240607_Chisa(XG)_Musicbank.jpg",
+          "caption": "Music Bank · 2024-06-07",
+          "shoot": "2024-06-07 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/4/249618-XG-Twitter-Update-with-CHISA-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2024-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240618-XG-Twitter-Update-with-CHISA",
+          "caption": "X (Twitter) post · 2024-06-18",
+          "shoot": "2024-06-18 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/fd/1/240723-Chisa-Instagram-Update-documents-1.jpeg",
+          "alt": "Chisa — Instagram post (2024-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240723-Chisa-Instagram-Update",
+          "caption": "Instagram post · 2024-07-23",
+          "shoot": "2024-07-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/3/241019-XG-CHISA-TWITTER-UPDATE-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2024-10-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241019-XG-CHISA-TWITTER-UPDATE",
+          "caption": "X (Twitter) post · 2024-10-19",
+          "shoot": "2024-10-19 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/6c/0/241209-Chisa-Instagram-Update-documents-1(1).jpeg",
+          "alt": "Chisa — Instagram post (2024-12-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241209-Chisa-Instagram-Update2",
+          "caption": "Instagram post · 2024-12-09",
+          "shoot": "2024-12-09 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/46/2/250117-XG-Twitter-Update-HAPPY-BIRTHDAY-CHISA-documents-1.jpeg",
+          "alt": "Chisa — Birthday post (2025-01-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250117-XG-Twitter-Update-HAPPY-BIRTHDAY-CHISA",
+          "caption": "Birthday post · 2025-01-17",
+          "shoot": "2025-01-17 birthday-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/2/250522-XG-Twitter-Update-with-CHISA-documents-1.jpeg",
+          "alt": "Chisa — X (Twitter) post (2025-05-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250522-XG-Twitter-Update-with-CHISA",
+          "caption": "X (Twitter) post · 2025-05-22",
+          "shoot": "2025-05-22 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/5/251015-Jurin-at-Fansign-Event-in-Tokyo-documents-1.jpeg",
+          "alt": "Chisa — Fansign Event in Tokyo (2025-10-15)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251015-Chisa-at-Fansign-Event-in-Tokyo",
+          "caption": "Fansign Event in Tokyo · 2025-10-15",
+          "shoot": "2025-10-15 fansign-event-in-tokyo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778827279620-8lm6bk-0.jpg",
+          "alt": "Chisa — Instagram post (2026-05-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260501-xg-instagram-update-chisa",
+          "caption": "Instagram post · 2026-05-01",
+          "shoot": "2026-05-01 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790560309234-vw598r-0.webp",
+          "alt": "Chisa — Instagram post (2026-09-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260927-chisa-instagram-update",
+          "caption": "Instagram post · 2026-09-27",
+          "shoot": "2026-09-27 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794365710240-ub22et-0.webp",
+          "alt": "Chisa — Instagram post (2026-11-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261110-chisa-instagram-update",
+          "caption": "Instagram post · 2026-11-10",
+          "shoot": "2026-11-10 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794844490017-y0lako-0.jpg",
+          "alt": "Chisa — Instagram post (2026-11-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261111-chisa-instagram-update",
+          "caption": "Instagram post · 2026-11-11",
+          "shoot": "2026-11-11 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794845099046-g2xxun-0.jpg",
+          "alt": "Chisa — Instagram post (2026-11-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261115-chisa-instagram-update",
+          "caption": "Instagram post · 2026-11-15",
+          "shoot": "2026-11-15 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793955224646-ka9dm4-0.jpg",
+          "alt": "Chisa — Instagram post (2026-11-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261106-chisa-instagram-update",
+          "caption": "Instagram post · 2026-11-06",
+          "shoot": "2026-11-06 instagram-post"
+        }
+      ]
+    },
+    {
+      "id": "hinata",
+      "stageName": "Hinata",
+      "hangul": "히나타",
+      "birthName": "Hinata Sohara",
+      "birthday": "2002-06-11",
+      "birthplace": "Nagoya, Aichi, Japan",
+      "nationality": "Japanese-Korean",
+      "positions": [
+        "Main Dancer",
+        "Sub-Vocalist"
+      ],
+      "heightCm": "157",
+      "mbti": "ISFP",
+      "symbol": "💎 Diamond",
+      "color": "#3f7fd9",
+      "recognitionTips": [
+        "Main dancer: often front and centre in the hardest choreography breaks.",
+        "Changes hair colour more than anyone (lilac, mint, platinum, blue), so check her face rather than her hair.",
+        "The only member who is half Korean."
+      ],
+      "facts": [
+        "Fourth member revealed, in February 2022.",
+        "Half Japanese, half Korean.",
+        "Draws well and is a fan of Haikyu!!."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/37/1/220204-XG-Hinata-Twitter-Update-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2022-02-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220204-XG-Hinata-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-04",
+          "shoot": "2022-02-04 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/2/220505-XG-Hinata-Twitter-Update-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2022-05-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220505-XG-Hinata-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-05-05",
+          "shoot": "2022-05-05 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/1/220721-XG-Hinata-Twitter-Update-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2022-07-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220721-XG-Hinata-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-21",
+          "shoot": "2022-07-21 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/1/221014-XG-Twitter-Update-Hinata-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2022-10-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221014-XG-Twitter-Update-Hinata",
+          "caption": "X (Twitter) post · 2022-10-14",
+          "shoot": "2022-10-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/2/221019-XG-Instagram-Update-Hinata-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2022-10-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221019-XG-Instagram-Update-Hinata",
+          "caption": "Instagram post · 2022-10-19",
+          "shoot": "2022-10-19 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/5/230222-Hinata-Twitter-Update-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2023-02-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230222-Hinata-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-22",
+          "shoot": "2023-02-22 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/29/1/230514-XG-Hinata-Twitter-Update-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2023-05-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230514-XG-Hinata-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-05-14",
+          "shoot": "2023-05-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/5/230625-HINATA-instagram-update-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2023-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230625-HINATA-instagram-update",
+          "caption": "Instagram post · 2023-06-25",
+          "shoot": "2023-06-25 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/5/230725-XG-Twitter-Update-Hinata-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2023-07-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230725-XG-Twitter-Update-Hinata",
+          "caption": "X (Twitter) post · 2023-07-25",
+          "shoot": "2023-07-25 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4a/4/230806-XG-Twitter-Update-Hinata-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2023-08-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230806-XG-Twitter-Update-Hinata",
+          "caption": "X (Twitter) post · 2023-08-06",
+          "shoot": "2023-08-06 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e7/2/230813-XG-Twitter-Update-Hinata-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2023-08-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230813-XG-Twitter-Update-Hinata",
+          "caption": "X (Twitter) post · 2023-08-13",
+          "shoot": "2023-08-13 x-twitter-post"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/231013_Hinata%28XG%29_Musicbank.jpg/960px-231013_Hinata%28XG%29_Musicbank.jpg",
+          "alt": "Hinata — Music Bank (2023-10-13)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:231013_Hinata(XG)_Musicbank.jpg",
+          "caption": "Music Bank · 2023-10-13",
+          "shoot": "2023-10-13 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/2e/2/231204-Hinata-Instagram-Update-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2023-12-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231204-Hinata-Instagram-Update",
+          "caption": "Instagram post · 2023-12-04",
+          "shoot": "2023-12-04 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4f/0/231227-MBC-Naver-Post-XG-Hinata-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Hinata — MBC Naver Post at Weekly Idol (2023-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231227-MBC-Naver-Post-XG-Hinata-at-Weekly-Idol",
+          "caption": "MBC Naver Post at Weekly Idol · 2023-12-27",
+          "shoot": "2023-12-27 mbc-naver-post-at-weekly-idol"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/1/240129-XG-Hinata-Instagram-update-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2024-01-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240129-XG-Hinata-Instagram-update",
+          "caption": "Instagram post · 2024-01-29",
+          "shoot": "2024-01-29 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/69/1/240404-Hinata-Instagram-Update-MDSK-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2024-04-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240404-Hinata-Instagram-Update-MDSK",
+          "caption": "Instagram post · 2024-04-04",
+          "shoot": "2024-04-04 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/c3/1/240611-HAPPY-HINATA-DAY-documents-1.jpeg",
+          "alt": "Hinata — Birthday post (2024-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240611-xg-sns-update-happy-hinata-day",
+          "caption": "Birthday post · 2024-06-11",
+          "shoot": "2024-06-11 birthday-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/71/5/240616-XG-Twitter-Update-with-HINATA-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2024-06-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240616-XG-Twitter-Update-with-HINATA",
+          "caption": "X (Twitter) post · 2024-06-16",
+          "shoot": "2024-06-16 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/5/240708-Hinata-Instagram-Update-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2024-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240708-Hinata-Instagram-Update",
+          "caption": "Instagram post · 2024-07-08",
+          "shoot": "2024-07-08 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/0/240723-Hinata-Instagram-Update-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2024-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240723-Hinata-Instagram-Update",
+          "caption": "Instagram post · 2024-07-23",
+          "shoot": "2024-07-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/1/240809-XG-Instagram-Update-with-HINATA-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2024-08-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240809-XG-Instagram-Update-with-HINATA",
+          "caption": "Instagram post · 2024-08-09",
+          "shoot": "2024-08-09 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/aa/4/240930-Hinata-Instagram-Update-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2024-09-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240930-Hinata-Instagram-Update",
+          "caption": "Instagram post · 2024-09-30",
+          "shoot": "2024-09-30 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/3/241011-XG-Twitter-Update-with-HINATA-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2024-10-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241011-XG-Twitter-Update-with-HINATA",
+          "caption": "X (Twitter) post · 2024-10-11",
+          "shoot": "2024-10-11 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/95/2/241225-XG-Twitter-Update-with-HINATA-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2024-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-XG-Twitter-Update-with-HINATA",
+          "caption": "X (Twitter) post · 2024-12-25",
+          "shoot": "2024-12-25 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/2/250213-McDonald-s-Japan-Twitter-Update-with-HINATA-documents-1.jpeg",
+          "alt": "Hinata — McDonald's Japan Twitter Update (2025-02-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250213-McDonald-s-Japan-Twitter-Update-with-HINATA",
+          "caption": "McDonald's Japan Twitter Update · 2025-02-13",
+          "shoot": "2025-02-13 mcdonald-s-japan-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/da/4/250405-XG-Twitter-Update-with-HINATA-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2025-04-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250405-XG-Twitter-Update-with-HINATA",
+          "caption": "X (Twitter) post · 2025-04-05",
+          "shoot": "2025-04-05 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/a5/1/251012-Hinata-at-Coca-Cola-X-Fes-in-Saitama-D2-documents-1.jpeg",
+          "alt": "Hinata — Coca Cola X Fes in Saitama D2 (2025-10-12)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251012-Hinata-at-Coca-Cola-X-Fes-in-Saitama-D2",
+          "caption": "Coca Cola X Fes in Saitama D2 · 2025-10-12",
+          "shoot": "2025-10-12 coca-cola-x-fes-in-saitama-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/4/251015-Hinata-at-Fansign-Event-in-Tokyo-documents-1.jpeg",
+          "alt": "Hinata — Fansign Event in Tokyo (2025-10-15)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251015-Hinata-at-Fansign-Event-in-Tokyo",
+          "caption": "Fansign Event in Tokyo · 2025-10-15",
+          "shoot": "2025-10-15 fansign-event-in-tokyo"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/0/251219-XG-Instagram-Uptade-Hinata-documents-1.jpeg",
+          "alt": "Hinata — Instagram post (2025-12-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251219-xg-instagram-update-hinata",
+          "caption": "Instagram post · 2025-12-19",
+          "shoot": "2025-12-19 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/2b/4/251225-XG-Twitter-Uptade-Hinata-documents-1.jpeg",
+          "alt": "Hinata — X (Twitter) post (2025-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-XG-Twitter-Update-Hinata",
+          "caption": "X (Twitter) post · 2025-12-25",
+          "shoot": "2025-12-25 x-twitter-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787003051263-vyo4e7-0.jpg",
+          "alt": "Hinata — Instagram post (2026-08-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260817-xg-instagram-update-hinata",
+          "caption": "Instagram post · 2026-08-17",
+          "shoot": "2026-08-17 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791405834872-0o0vsc-0.webp",
+          "alt": "Hinata — Instagram post (2026-10-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261007-xg-instagram-update-hinata",
+          "caption": "Instagram post · 2026-10-07",
+          "shoot": "2026-10-07 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794458898535-bym3ep-0.jpg",
+          "alt": "Hinata — Instagram post (2026-11-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261111-hinata-instagram-update",
+          "caption": "Instagram post · 2026-11-11",
+          "shoot": "2026-11-11 instagram-post"
+        }
+      ]
+    },
+    {
+      "id": "harvey",
+      "stageName": "Harvey",
+      "hangul": "하비",
+      "birthName": "Amy Janet Harvey",
+      "birthday": "2002-12-18",
+      "birthplace": "Tokyo, Japan",
+      "nationality": "Japanese-Australian",
+      "positions": [
+        "Main Rapper",
+        "Sub-Vocalist"
+      ],
+      "heightCm": "160",
+      "mbti": "INFP",
+      "symbol": "🦄 Unicorn",
+      "color": "#8e5bd6",
+      "recognitionTips": [
+        "Main rapper with a fast, playful flow; part of the rap line with Jurin, Maya and Cocona.",
+        "The tallest member (about 160 cm).",
+        "Has an Australian father and a Japanese mother."
+      ],
+      "facts": [
+        "Seventh and last member revealed, in February 2022.",
+        "Danced in an Avex dance team before training for XG.",
+        "Favourite hairstyle is two pigtails; says she believes in UFOs."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/3a/3/220202-XG-Harvey-Twitter-Update-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-02-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220202-XG-Harvey-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-02",
+          "shoot": "2022-02-02 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e0/4/220208-XG-Harvey-Twitter-Update-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-02-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220208-XG-Harvey-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-08",
+          "shoot": "2022-02-08 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e6/2/220630-XG-Twitter-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220630-XG-Twitter-Update-Harvey",
+          "caption": "X (Twitter) post · 2022-06-30",
+          "shoot": "2022-06-30 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/0/220715-XG-Harvey-Twitter-Update-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-07-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220715-XG-Harvey-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-15",
+          "shoot": "2022-07-15 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/1/220727-XG-Harvey-Twitter-Update-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-07-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220727-XG-Harvey-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-27",
+          "shoot": "2022-07-27 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/88/4/220830-XG-Twitter-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-08-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220830-XG-Twitter-Update-Harvey",
+          "caption": "X (Twitter) post · 2022-08-30",
+          "shoot": "2022-08-30 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/fa/0/221117-XG-Twitter-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2022-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221117-XG-Twitter-Update-Harvey",
+          "caption": "X (Twitter) post · 2022-11-17",
+          "shoot": "2022-11-17 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/3/230122-XG-Twitter-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2023-01-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230122-XG-Twitter-Update-Harvey",
+          "caption": "X (Twitter) post · 2023-01-22",
+          "shoot": "2023-01-22 x-twitter-post"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/XG_Harvey_May_2023.png",
+          "alt": "Harvey — May 2023 (2023-05-11)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:XG_Harvey_May_2023.png",
+          "caption": "May 2023 · 2023-05-11",
+          "shoot": "2023-05-11 may-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/9c/3/230725-XG-Threads-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — Threads post (2023-07-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230725-XG-Threads-Update-Harvey",
+          "caption": "Threads post · 2023-07-25",
+          "shoot": "2023-07-25 threads-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/43/5/230728-XG-Instagram-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2023-07-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230728-XG-Instagram-Update-Harvey",
+          "caption": "Instagram post · 2023-07-28",
+          "shoot": "2023-07-28 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/95/5/230801-XG-Instagram-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2023-08-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230801-XG-Instagram-Update-Harvey",
+          "caption": "Instagram post · 2023-08-01",
+          "shoot": "2023-08-01 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/1/230809-XG-Instagram-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2023-08-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230809-XG-Instagram-Update-Harvey",
+          "caption": "Instagram post · 2023-08-09",
+          "shoot": "2023-08-09 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/3b/3/230809-XG-Threads-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — Threads post (2023-08-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230809-XG-Threads-Update-Harvey",
+          "caption": "Threads post · 2023-08-09",
+          "shoot": "2023-08-09 threads-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/2/230909-XG-Instagram-Update-Harvey-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2023-09-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230909-XG-Instagram-Update-Harvey",
+          "caption": "Instagram post · 2023-09-09",
+          "shoot": "2023-09-09 instagram-post"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/231013_Harvey%28XG%29_Musicbank.jpg/960px-231013_Harvey%28XG%29_Musicbank.jpg",
+          "alt": "Harvey — Music Bank (2023-10-13)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:231013_Harvey(XG)_Musicbank.jpg",
+          "caption": "Music Bank · 2023-10-13",
+          "shoot": "2023-10-13 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/34/5/231205-Harvey-Instagram-Update-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2023-12-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231205-Harvey-Instagram-Update",
+          "caption": "Instagram post · 2023-12-05",
+          "shoot": "2023-12-05 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/1/231227-MBC-Naver-Post-XG-Harvey-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Harvey — MBC Naver Post at Weekly Idol (2023-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231227-MBC-Naver-Post-XG-Harvey-at-Weekly-Idol",
+          "caption": "MBC Naver Post at Weekly Idol · 2023-12-27",
+          "shoot": "2023-12-27 mbc-naver-post-at-weekly-idol"
+        },
+        {
+          "url": "https://kpopping.com/documents/90/2/240403-Harvey-Instagram-Update-MDSK-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2024-04-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240403-Harvey-Instagram-Update-MDSK",
+          "caption": "Instagram post · 2024-04-03",
+          "shoot": "2024-04-03 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4c/3/240502-XG-Twitter-Update-with-Harvey-documents-1.jpeg",
+          "alt": "Harvey — X (Twitter) post (2024-05-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240502-XG-Twitter-Update-with-Harvey",
+          "caption": "X (Twitter) post · 2024-05-02",
+          "shoot": "2024-05-02 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/1/240708-Harvey-Instagram-Update-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2024-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240708-XG-Instagram-Update-with-HARVEY",
+          "caption": "Instagram post · 2024-07-08",
+          "shoot": "2024-07-08 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/5/240723-Harvey-Instagram-Update-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2024-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240723-XG-Instagram-Update-with-HARVEY",
+          "caption": "Instagram post · 2024-07-23",
+          "shoot": "2024-07-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e2/0/240925-Harvey-Instagram-Update-documents-1.jpeg",
+          "alt": "Harvey — Instagram post (2024-09-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240925-Harvey-Instagram-Update",
+          "caption": "Instagram post · 2024-09-25",
+          "shoot": "2024-09-25 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/24/3/250213-McDonald-s-Japan-Twitter-Update-with-HARVEY-documents-1.jpeg",
+          "alt": "Harvey — McDonald's Japan Twitter Update (2025-02-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250213-McDonald-s-Japan-Twitter-Update-with-HARVEY",
+          "caption": "McDonald's Japan Twitter Update · 2025-02-13",
+          "shoot": "2025-02-13 mcdonald-s-japan-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b3/3/251012-Harvey-at-Coca-Cola-X-Fes-in-Saitama-D2-documents-1.jpeg",
+          "alt": "Harvey — Coca Cola X Fes in Saitama D2 (2025-10-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251012-Harvey-at-Coca-Cola-X-Fes-in-Saitama-D2",
+          "caption": "Coca Cola X Fes in Saitama D2 · 2025-10-12",
+          "shoot": "2025-10-12 coca-cola-x-fes-in-saitama-d2"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778826929165-3t99n5-0.jpg",
+          "alt": "Harvey — Instagram Update at the Miu Miu Ginza flagship Tokyo Reopening (2026-05-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260514-xg-instagram-update-harvey-at-the-miu-miu-ginza-flagship-tokyo-reopening",
+          "caption": "Instagram Update at the Miu Miu Ginza flagship Tokyo Reopening · 2026-05-14",
+          "shoot": "2026-05-14 instagram-update-at-the-miu-miu-ginza-fl"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791227228239-r39l0h-0.webp",
+          "alt": "Harvey — Instagram post (2026-10-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261005-harvey-instagram-update",
+          "caption": "Instagram post · 2026-10-05",
+          "shoot": "2026-10-05 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791657944796-9b3n44-0.webp",
+          "alt": "Harvey — Instagram post (2026-10-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261009-xg-instagram-update-harvey",
+          "caption": "Instagram post · 2026-10-09",
+          "shoot": "2026-10-09 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794366212430-fboaiz-0.webp",
+          "alt": "Harvey — Instagram post (2026-11-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261110-harvey-instagram-update",
+          "caption": "Instagram post · 2026-11-10",
+          "shoot": "2026-11-10 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791132380890-r2mogs-0.jpg",
+          "alt": "Harvey — Miu Miu Spring/Summer 2027 show at Paris Fashion Week (2026-10-04)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261004-harvey-at-miu-miu-springsummer-2027-show-at-paris-fashion-week",
+          "caption": "Miu Miu Spring/Summer 2027 show at Paris Fashion Week · 2026-10-04",
+          "shoot": "2026-10-04 miu-miu-spring-summer-2027-show-at-paris"
+        }
+      ]
+    },
+    {
+      "id": "juria",
+      "stageName": "Juria",
+      "hangul": "쥬리아",
+      "birthName": "Juria Ueda",
+      "birthday": "2004-11-28",
+      "birthplace": "Osaka, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "mbti": "ESFJ",
+      "symbol": "🧸 Teddy bear",
+      "color": "#f08a3c",
+      "recognitionTips": [
+        "Main vocalist alongside Chisa: carries most choruses and high notes.",
+        "One of the three younger members (with Maya and Cocona), born in 2004.",
+        "Often wears her hair long in warm brown, ginger or orange tones."
+      ],
+      "facts": [
+        "Sixth member revealed, in February 2022.",
+        "Was a child idol in Osaka groups before XG and appeared in commercials as a kid.",
+        "Birthday is 28 November."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/b2/0/220207-XG-Juria-Twitter-Update-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2022-02-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220207-XG-Juria-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-07",
+          "shoot": "2022-02-07 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e7/0/220208-XG-Juria-Twitter-Update-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2022-02-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220208-XG-Juria-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-08",
+          "shoot": "2022-02-08 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/4/220714-XG-Juria-Instagram-Update-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2022-07-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220714-XG-Juria-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-14",
+          "shoot": "2022-07-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/3/220926-XG-Juria-Twitter-Update-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2022-09-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220926-XG-Juria-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-09-26",
+          "shoot": "2022-09-26 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/3/221006-XG-Twitter-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2022-10-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221006-XG-Twitter-Update-Juria",
+          "caption": "X (Twitter) post · 2022-10-06",
+          "shoot": "2022-10-06 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/b8/4/221023-XG-Twitter-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2022-10-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221023-XG-Twitter-Update-Juria",
+          "caption": "X (Twitter) post · 2022-10-23",
+          "shoot": "2022-10-23 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/7f/1/230125-XG-Twitter-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2023-01-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230125-XG-Twitter-Update-Juria",
+          "caption": "X (Twitter) post · 2023-01-25",
+          "shoot": "2023-01-25 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/b3/5/230216-XG-Juria-Twitter-Update-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2023-02-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230216-XG-Juria-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-16",
+          "shoot": "2023-02-16 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/d3/3/230218-Juria-Instagram-Update-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2023-02-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230218-Juria-Instagram-Update",
+          "caption": "Instagram post · 2023-02-18",
+          "shoot": "2023-02-18 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/0/230715-XG-Twitter-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2023-07-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230715-XG-Twitter-Update-Juria",
+          "caption": "X (Twitter) post · 2023-07-15",
+          "shoot": "2023-07-15 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/37/4/230810-XG-Instagram-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2023-08-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230810-XG-Instagram-Update-Juria",
+          "caption": "Instagram post · 2023-08-10",
+          "shoot": "2023-08-10 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/92/3/230813-XG-Instagram-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2023-08-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230813-XG-Instagram-Update-Juria",
+          "caption": "Instagram post · 2023-08-13",
+          "shoot": "2023-08-13 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/45/0/230910-XG-Instagram-Update-Juria-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2023-09-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230910-XG-Instagram-Update-Juria",
+          "caption": "Instagram post · 2023-09-10",
+          "shoot": "2023-09-10 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/1/240403-Juria-Instagram-Update-MDSK-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2024-04-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240403-Juria-Instagram-Update-MDSK",
+          "caption": "Instagram post · 2024-04-03",
+          "shoot": "2024-04-03 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/ea/4/240601-XG-twitter-Update-with-Juria-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2024-06-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240601-XG-twitter-Update-with-Juria",
+          "caption": "X (Twitter) post · 2024-06-01",
+          "shoot": "2024-06-01 x-twitter-post"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/240607_Juria%28XG%29_Musicbank.jpg/960px-240607_Juria%28XG%29_Musicbank.jpg",
+          "alt": "Juria — Music Bank (2024-06-07)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240607_Juria(XG)_Musicbank.jpg",
+          "caption": "Music Bank · 2024-06-07",
+          "shoot": "2024-06-07 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/4/240708-Juria-Instagram-Update-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2024-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240708-Juria-Instagram-Update",
+          "caption": "Instagram post · 2024-07-08",
+          "shoot": "2024-07-08 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/3/240723-Juria-Instagram-Update-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2024-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240723-Juria-Instagram-Update",
+          "caption": "Instagram post · 2024-07-23",
+          "shoot": "2024-07-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/5d/1/240813-XG-Instagram-Update-with-JURIA-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2024-08-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240813-XG-Instagram-Update-with-JURIA",
+          "caption": "Instagram post · 2024-08-13",
+          "shoot": "2024-08-13 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/2/240822-XG-Twitter-Update-with-JURIA-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2024-08-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240822-XG-Twitter-Update-with-JURIA",
+          "caption": "X (Twitter) post · 2024-08-22",
+          "shoot": "2024-08-22 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/0f/1/241015-XG-Twitter-Update-with-JURIA-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2024-10-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241015-XG-Twitter-Update-with-JURIA",
+          "caption": "X (Twitter) post · 2024-10-15",
+          "shoot": "2024-10-15 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/1/241110-XG-Twitter-Update-with-JURIA-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2024-11-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241110-XG-Twitter-Update-with-JURIA",
+          "caption": "X (Twitter) post · 2024-11-10",
+          "shoot": "2024-11-10 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/5/241122-Juria-Instagram-Update-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2024-11-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241122-Juria-Instagram-Update",
+          "caption": "Instagram post · 2024-11-22",
+          "shoot": "2024-11-22 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/1/241226-XG-Twitter-Update-with-JURIA-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2024-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-XG-Twitter-Update-with-JURIA",
+          "caption": "X (Twitter) post · 2024-12-26",
+          "shoot": "2024-12-26 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/53/0/250405-XG-Twitter-Update-with-JURIA-documents-1.jpeg",
+          "alt": "Juria — X (Twitter) post (2025-04-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250405-XG-Twitter-Update-with-JURIA",
+          "caption": "X (Twitter) post · 2025-04-05",
+          "shoot": "2025-04-05 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/5/251012-Juria-at-Coca-Cola-X-Fes-in-Saitama-D2-documents-1.jpeg",
+          "alt": "Juria — Coca Cola X Fes in Saitama D2 (2025-10-12)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251012-Juria-at-Coca-Cola-X-Fes-in-Saitama-D2",
+          "caption": "Coca Cola X Fes in Saitama D2 · 2025-10-12",
+          "shoot": "2025-10-12 coca-cola-x-fes-in-saitama-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/a5/4/251015-Juria-at-Fansign-Event-in-Tokyo-documents-1.jpeg",
+          "alt": "Juria — Fansign Event in Tokyo (2025-10-15)",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251015-Juria-at-Fansign-Event-in-Tokyo",
+          "caption": "Fansign Event in Tokyo · 2025-10-15",
+          "shoot": "2025-10-15 fansign-event-in-tokyo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795746713739-11cgn5-0.jpg",
+          "alt": "Juria — Instagram post (2025-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251117-juria-instagram-update",
+          "caption": "Instagram post · 2025-11-17",
+          "shoot": "2025-11-17 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/84/2/251217-XG-Instagram-Uptade-Juria-documents-1.jpeg",
+          "alt": "Juria — Instagram post (2025-12-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251217-xg-instagram-update-juria",
+          "caption": "Instagram post · 2025-12-17",
+          "shoot": "2025-12-17 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785086611932-oos93l-0.jpg",
+          "alt": "Juria — Instagram post (2026-07-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260726-xg-instagram-update-juria",
+          "caption": "Instagram post · 2026-07-26",
+          "shoot": "2026-07-26 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787424477633-z2xuzr-0.jpg",
+          "alt": "Juria — Instagram post (2026-08-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260822-juria-instagram-update",
+          "caption": "Instagram post · 2026-08-22",
+          "shoot": "2026-08-22 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1790893976062-gw5ztg-0.webp",
+          "alt": "Juria — Instagram post (2026-10-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261001-juria-instagram-update",
+          "caption": "Instagram post · 2026-10-01",
+          "shoot": "2026-10-01 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793955560475-u9eyky-0.jpg",
+          "alt": "Juria — Instagram post (2026-11-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261106-juria-instagram-update",
+          "caption": "Instagram post · 2026-11-06",
+          "shoot": "2026-11-06 instagram-post"
+        }
+      ]
+    },
+    {
+      "id": "maya",
+      "stageName": "Maya",
+      "hangul": "마야",
+      "birthName": "Maya Kawachi",
+      "birthday": "2005-08-10",
+      "birthplace": "Kantō region, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Lead Vocalist",
+        "Rapper"
+      ],
+      "heightCm": "156",
+      "mbti": "ENFP",
+      "symbol": "🐶 Puppy",
+      "color": "#d93a3a",
+      "recognitionTips": [
+        "Switches between singing and rapping, so she shows up in both the vocal and rap parts.",
+        "The shortest member (about 156 cm).",
+        "Speaks fluent English and Korean."
+      ],
+      "facts": [
+        "Fifth member revealed, in February 2022.",
+        "Big fan of Silk Sonic.",
+        "Afraid of birds."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/9d/3/220204-XG-Maya-Twitter-Update-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2022-02-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220204-XG-Maya-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-04",
+          "shoot": "2022-02-04 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/42/1/220929-XG-Maya-Twitter-Update-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2022-09-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220929-XG-Maya-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-09-29",
+          "shoot": "2022-09-29 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/5/221024-XG-Twitter-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2022-10-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221024-XG-Twitter-Update-Maya",
+          "caption": "X (Twitter) post · 2022-10-24",
+          "shoot": "2022-10-24 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4d/3/230122-XG-Twitter-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2023-01-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230122-XG-Twitter-Update-Maya",
+          "caption": "X (Twitter) post · 2023-01-22",
+          "shoot": "2023-01-22 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/4/230130-XG-Twitter-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2023-01-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230130-XG-Twitter-Update-Maya",
+          "caption": "X (Twitter) post · 2023-01-30",
+          "shoot": "2023-01-30 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/e6/5/230214-XG-Maya-Twitter-Update-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2023-02-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230214-XG-Maya-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-14",
+          "shoot": "2023-02-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1f/1/230730-XG-Instagram-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — Instagram post (2023-07-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230730-XG-Instagram-Update-Maya",
+          "caption": "Instagram post · 2023-07-30",
+          "shoot": "2023-07-30 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1b/2/230801-XG-Twitter-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2023-08-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230801-XG-Twitter-Update-Maya",
+          "caption": "X (Twitter) post · 2023-08-01",
+          "shoot": "2023-08-01 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/1/231227-MBC-Naver-Post-XG-Maya-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Maya — MBC Naver Post at Weekly Idol (2023-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231227-MBC-Naver-Post-XG-Maya-at-Weekly-Idol",
+          "caption": "MBC Naver Post at Weekly Idol · 2023-12-27",
+          "shoot": "2023-12-27 mbc-naver-post-at-weekly-idol"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/240531_Maya%28XG%29_Musicbank.jpg/960px-240531_Maya%28XG%29_Musicbank.jpg",
+          "alt": "Maya — Music Bank (2024-05-31)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240531_Maya(XG)_Musicbank.jpg",
+          "caption": "Music Bank · 2024-05-31",
+          "shoot": "2024-05-31 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/19/5/240602-XG-Twitter-Update-with-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2024-06-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240602-XG-Twitter-Update-with-Maya",
+          "caption": "X (Twitter) post · 2024-06-02",
+          "shoot": "2024-06-02 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/1/240624-XG-Twitter-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2024-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240624-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2024-06-24",
+          "shoot": "2024-06-24 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/36/1/240708-Maya-Instagram-Update-documents-1.jpeg",
+          "alt": "Maya — Instagram post (2024-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240708-Maya-Instagram-Update",
+          "caption": "Instagram post · 2024-07-08",
+          "shoot": "2024-07-08 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/1/240810-XG-Twitter-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2024-08-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240810-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2024-08-10",
+          "shoot": "2024-08-10 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/38/4/240820-Maya-Twitter-Update-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2024-08-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240820-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2024-08-20",
+          "shoot": "2024-08-20 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/2/240824-XG-Instagram-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — Instagram post (2024-08-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240824-XG-Instagram-Update-with-MAYA",
+          "caption": "Instagram post · 2024-08-24",
+          "shoot": "2024-08-24 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/4/240901-XG-Twitter-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2024-09-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240901-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2024-09-01",
+          "shoot": "2024-09-01 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1b/1/240924-XG-Instagram-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — Instagram post (2024-09-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240924-XG-Instagram-Update-with-MAYA",
+          "caption": "Instagram post · 2024-09-24",
+          "shoot": "2024-09-24 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/36/5/241119-Maya-Instagram-Uodate-documents-1.jpeg",
+          "alt": "Maya — Instagram post (2024-11-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241119-Maya-Instagram-Uodate",
+          "caption": "Instagram post · 2024-11-19",
+          "shoot": "2024-11-19 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/d7/1/241222-XG-Maya-Instagram-Update-documents-1.jpeg",
+          "alt": "Maya — Instagram post (2024-12-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241222-XG-Maya-Instagram-Update",
+          "caption": "Instagram post · 2024-12-22",
+          "shoot": "2024-12-22 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/c8/1/241224-XG-Twitter-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2024-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241224-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2024-12-24",
+          "shoot": "2024-12-24 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/96/3/250322-XG-Twitter-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2025-03-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250322-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2025-03-22",
+          "shoot": "2025-03-22 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/4/250520-XG-Twitter-Update-with-MAYA-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2025-05-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250520-XG-Twitter-Update-with-MAYA",
+          "caption": "X (Twitter) post · 2025-05-20",
+          "shoot": "2025-05-20 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/3/251104-XG-Twitter-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2025-11-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251104-XG-Twitter-Update-Maya",
+          "caption": "X (Twitter) post · 2025-11-04",
+          "shoot": "2025-11-04 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/0/251115-XG-Twitter-Update-Maya-documents-1.jpeg",
+          "alt": "Maya — X (Twitter) post (2025-11-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251115-XG-Twitter-Update-Maya",
+          "caption": "X (Twitter) post · 2025-11-15",
+          "shoot": "2025-11-15 x-twitter-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781782218775-mtxhzy-0.jpg",
+          "alt": "Maya — Instagram post (2026-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260618-xg-instagram-update-maya",
+          "caption": "Instagram post · 2026-06-18",
+          "shoot": "2026-06-18 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786463271906-c5679004a225-0.jpg",
+          "alt": "Maya — Instagram post (2026-08-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260811-maya-instagram-update",
+          "caption": "Instagram post · 2026-08-11",
+          "shoot": "2026-08-11 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791405933771-d8wywe-0.webp",
+          "alt": "Maya — Instagram post (2026-10-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261007-xg-instagram-update-maya",
+          "caption": "Instagram post · 2026-10-07",
+          "shoot": "2026-10-07 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793955145438-rzp9yo-0.jpg",
+          "alt": "Maya — Instagram post (2026-11-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261106-maya-instagram-update-with-christina-aguilera",
+          "caption": "Instagram post · 2026-11-06",
+          "shoot": "2026-11-06 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795735262267-rfvl92-0.jpg",
+          "alt": "Maya — Instagram post (2026-11-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261125-maya-instagram-update",
+          "caption": "Instagram post · 2026-11-25",
+          "shoot": "2026-11-25 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794365529484-18414y-0.webp",
+          "alt": "Maya — Instagram post (2026-11-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261110-maya-instagram-update",
+          "caption": "Instagram post · 2026-11-10",
+          "shoot": "2026-11-10 instagram-post"
+        }
+      ]
+    },
+    {
+      "id": "cocona",
+      "stageName": "Cocona",
+      "hangul": "코코나",
+      "birthName": "Kokona Akiyama",
+      "birthday": "2005-12-06",
+      "birthplace": "Kantō region, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Main Rapper",
+        "Maknae"
+      ],
+      "mbti": "INFJ",
+      "symbol": "🍄 Mushroom",
+      "color": "#3fae5a",
+      "recognitionTips": [
+        "The youngest member (maknae).",
+        "Main rapper with a deep voice; often opens or anchors the rap verses.",
+        "Has worn very short or shaved hair in many photos since late 2024."
+      ],
+      "facts": [
+        "Third member revealed, in January 2022.",
+        "Won the singing category of a 2018 Avex audition and speaks Korean fluently.",
+        "Came out as transmasculine and non-binary on their 20th birthday in December 2025; named a Gucci global ambassador in 2026."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/6c/5/220204-XG-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-02-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220204-XG-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-04",
+          "shoot": "2022-02-04 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/4/220205-XG-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-02-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220205-XG-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-02-05",
+          "shoot": "2022-02-05 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/1/220702-XG-Twitter-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-07-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220702-XG-Twitter-Update-Cocona",
+          "caption": "X (Twitter) post · 2022-07-02",
+          "shoot": "2022-07-02 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/5e/5/220714-XG-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-07-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220714-XG-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-07-14",
+          "shoot": "2022-07-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/1f/1/220801-XG-Twitter-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-08-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220801-XG-Twitter-Update-Cocona",
+          "caption": "X (Twitter) post · 2022-08-01",
+          "shoot": "2022-08-01 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/2/220814-XG-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-08-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220814-XG-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2022-08-14",
+          "shoot": "2022-08-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/0/221005-XG-Twitter-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-10-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221005-XG-Twitter-Update-Cocona",
+          "caption": "X (Twitter) post · 2022-10-05",
+          "shoot": "2022-10-05 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/aa/0/221112-XG-Twitter-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2022-11-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221112-XG-Twitter-Update-Cocona",
+          "caption": "X (Twitter) post · 2022-11-12",
+          "shoot": "2022-11-12 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/10/5/230128-XG-Twitter-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2023-01-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230128-XG-Twitter-Update-Cocona",
+          "caption": "X (Twitter) post · 2023-01-28",
+          "shoot": "2023-01-28 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/2e/1/230211-XG-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2023-02-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230211-XG-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-11",
+          "shoot": "2023-02-11 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/0/230214-XG-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2023-02-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230214-XG-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-02-14",
+          "shoot": "2023-02-14 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/4/230310-Cocona-Twitter-Update-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2023-03-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230310-Cocona-Twitter-Update",
+          "caption": "X (Twitter) post · 2023-03-10",
+          "shoot": "2023-03-10 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/1/230727-XG-Instagram-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — Instagram post (2023-07-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230727-XG-Instagram-Update-Cocona",
+          "caption": "Instagram post · 2023-07-27",
+          "shoot": "2023-07-27 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/4/230731-XG-Twitter-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2023-07-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230731-XG-Twitter-Update-Cocona",
+          "caption": "X (Twitter) post · 2023-07-31",
+          "shoot": "2023-07-31 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/80/2/230811-XG-Instagram-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — Instagram post (2023-08-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230811-XG-Instagram-Update-Cocona",
+          "caption": "Instagram post · 2023-08-11",
+          "shoot": "2023-08-11 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/4/230812-XG-Instagram-Update-Cocona-documents-1(1).jpeg",
+          "alt": "Cocona — Instagram post (2023-08-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230812-XG-Instagram-Update-Cocona2",
+          "caption": "Instagram post · 2023-08-12",
+          "shoot": "2023-08-12 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/0/230902-XG-Instagram-Update-Cocona-documents-1.jpeg",
+          "alt": "Cocona — Instagram post (2023-09-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230902-XG-Instagram-Update-Cocona",
+          "caption": "Instagram post · 2023-09-02",
+          "shoot": "2023-09-02 instagram-post"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/231013_Cocona%28XG%29_Musicbank_%28cropped%29.jpg",
+          "alt": "Cocona — Music Bank (2023-10-13)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:231013_Cocona(XG)_Musicbank_(cropped).jpg",
+          "caption": "Music Bank · 2023-10-13",
+          "shoot": "2023-10-13 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/46/0/231227-MBC-Naver-Post-XG-Cocona-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Cocona — MBC Naver Post at Weekly Idol (2023-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231227-MBC-Naver-Post-XG-Cocona-at-Weekly-Idol",
+          "caption": "MBC Naver Post at Weekly Idol · 2023-12-27",
+          "shoot": "2023-12-27 mbc-naver-post-at-weekly-idol"
+        },
+        {
+          "url": "https://kpopping.com/documents/1b/3/240708-Cocona-Instagram-Update-documents-1.jpeg",
+          "alt": "Cocona — Instagram post (2024-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240708-XG-Instagram-Update-with-COCONA",
+          "caption": "Instagram post · 2024-07-08",
+          "shoot": "2024-07-08 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/4/240723-Cocona-Instagram-Update-documents-1.jpeg",
+          "alt": "Cocona — Instagram post (2024-07-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240723-XG-Instagram-Update-with-COCONA",
+          "caption": "Instagram post · 2024-07-23",
+          "shoot": "2024-07-23 instagram-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/9a/5/241207-XG-Twitter-Update-with-COCONA-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2024-12-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241207-XG-Twitter-Update-with-COCONA",
+          "caption": "X (Twitter) post · 2024-12-07",
+          "shoot": "2024-12-07 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/01/2/250217-XG-Twitter-Update-with-COCONA-documents-1.jpeg",
+          "alt": "Cocona — X (Twitter) post (2025-02-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250217-XG-Twitter-Update-with-COCONA",
+          "caption": "X (Twitter) post · 2025-02-17",
+          "shoot": "2025-02-17 x-twitter-post"
+        },
+        {
+          "url": "https://kpopping.com/documents/aa/4/251015-Cocona-at-Fansign-Event-in-Tokyo-documents-1.jpeg",
+          "alt": "Cocona — Fansign Event in Tokyo (2025-10-15)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251015-Cocona-at-Fansign-Event-in-Tokyo",
+          "caption": "Fansign Event in Tokyo · 2025-10-15",
+          "shoot": "2025-10-15 fansign-event-in-tokyo"
+        },
+        {
+          "url": "https://kpopping.com/documents/a9/3/251206-Cocona-Instagram-Uptade-documents-1.jpeg",
+          "alt": "Cocona — Instagram post (2025-12-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-XG-Instagram-Update-Cocona",
+          "caption": "Instagram post · 2025-12-06",
+          "shoot": "2025-12-06 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1772262221161-76bpek-0.jpg",
+          "alt": "Cocona — Instagram Update at Gucci Fall 2026 at Milan Fashion Week (2026-02-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260228-xg-instagram-update-cocona-at-gucci-fall-2026-at-milan-fashion-week",
+          "caption": "Instagram Update at Gucci Fall 2026 at Milan Fashion Week · 2026-02-28",
+          "shoot": "2026-02-28 instagram-update-at-gucci-fall-2026-at-m"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790198843755-x5rzvx-1.webp",
+          "alt": "Cocona — Instagram post (2026-09-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260923-cocona-instagram-update",
+          "caption": "Instagram post · 2026-09-23",
+          "shoot": "2026-09-23 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790455587517-jw1f3p-0.jpg",
+          "alt": "Cocona — Instagram post (2026-09-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260925-conona-instagram-update",
+          "caption": "Instagram post · 2026-09-25",
+          "shoot": "2026-09-25 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794458526320-yy50iz-0.jpg",
+          "alt": "Cocona — Instagram post (2026-11-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261107-cocona-instagram-update",
+          "caption": "Instagram post · 2026-11-07",
+          "shoot": "2026-11-07 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794458457008-oo3q5t-0.jpg",
+          "alt": "Cocona — Instagram post (2026-11-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261109-cocona-instagram-update",
+          "caption": "Instagram post · 2026-11-09",
+          "shoot": "2026-11-09 instagram-post"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793955066223-a3ggd2-0.jpg",
+          "alt": "Cocona — Instagram post (2026-11-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261106-cocona-instagram-update",
+          "caption": "Instagram post · 2026-11-06",
+          "shoot": "2026-11-06 instagram-post"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/230127_XG_Music_Bank_02.png/960px-230127_XG_Music_Bank_02.png",
+      "alt": "XG — Music Bank (2023-01-27)",
+      "credit": "K-POPIT 케이팝잇 TV10",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:230127_XG_Music_Bank_02.png",
+      "caption": "Music Bank · 2023-01-27",
+      "shoot": "2023-01-27 music-bank"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/XG_going_to_MusicBank_240531.jpg/960px-XG_going_to_MusicBank_240531.jpg",
+      "alt": "XG — On the way to Music Bank (2024-05-31)",
+      "credit": "티비텐",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:XG_going_to_MusicBank_240531.jpg",
+      "caption": "On the way to Music Bank · 2024-05-31",
+      "shoot": "2024-05-31 on-the-way-to-music-bank"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/220701_XG_Music_Bank_%281%29.jpg/960px-220701_XG_Music_Bank_%281%29.jpg",
+      "alt": "XG — Music Bank (2022-07-01)",
+      "credit": "mang2goon",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:220701_XG_Music_Bank_(1).jpg",
+      "caption": "Music Bank · 2022-07-01",
+      "shoot": "2022-07-01 music-bank"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2025-01-30_XG_at_Gimpo_Airport_06.jpg/960px-2025-01-30_XG_at_Gimpo_Airport_06.jpg",
+      "alt": "XG — Gimpo Airport (2025-01-30)",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-01-30_XG_at_Gimpo_Airport_06.jpg",
+      "caption": "Gimpo Airport · 2025-01-30",
+      "shoot": "2025-01-30 gimpo-airport"
+    }
+  ],
+  "releases": [
+    {
+      "id": "tippy-toes",
+      "title": "Tippy Toes",
+      "type": "digital single",
+      "date": "2022-03-18",
+      "titleTracks": [
+        "Tippy Toes"
+      ],
+      "note": "Debut single."
+    },
+    {
+      "id": "mascara",
+      "title": "Mascara",
+      "type": "digital single",
+      "date": "2022-06-29",
+      "titleTracks": [
+        "Mascara"
+      ]
+    },
+    {
+      "id": "shooting-star",
+      "title": "Shooting Star",
+      "type": "digital single",
+      "date": "2023-01-25",
+      "titleTracks": [
+        "Shooting Star",
+        "Left Right"
+      ]
+    },
+    {
+      "id": "new-dna",
+      "title": "New DNA",
+      "type": "EP",
+      "date": "2023-09-27",
+      "titleTracks": [
+        "Puppet Show"
+      ],
+      "circlePeak": 8,
+      "salesKor": 34272,
+      "certification": "RIAJ Gold (physical)",
+      "note": "First EP; #2 on Oricon."
+    },
+    {
+      "id": "winter-without-you",
+      "title": "Winter Without You",
+      "type": "digital single",
+      "date": "2023-12-08",
+      "titleTracks": [
+        "Winter Without You"
+      ]
+    },
+    {
+      "id": "woke-up",
+      "title": "Woke Up",
+      "type": "digital single",
+      "date": "2024-05-21",
+      "titleTracks": [
+        "Woke Up"
+      ],
+      "circlePeak": 12,
+      "salesKor": 27694,
+      "note": "Also a CD single in Japan (#5 Oricon)."
+    },
+    {
+      "id": "awe",
+      "title": "Awe",
+      "type": "EP",
+      "date": "2024-11-08",
+      "titleTracks": [
+        "Howling"
+      ],
+      "circlePeak": 15,
+      "salesKor": 33284,
+      "certification": "RIAJ Gold (physical)",
+      "note": "Second EP; #175 on the Billboard 200."
+    },
+    {
+      "id": "xdm-unidentified-waves",
+      "title": "XDM Unidentified Waves",
+      "type": "other",
+      "date": "2025-01-31",
+      "note": "Remix album."
+    },
+    {
+      "id": "million-places",
+      "title": "Million Places",
+      "type": "digital single",
+      "date": "2025-05-14",
+      "titleTracks": [
+        "Million Places"
+      ],
+      "circlePeak": 23,
+      "salesKor": 8972,
+      "note": "Also a CD single in Japan (#2 Oricon)."
+    },
+    {
+      "id": "the-core",
+      "title": "The Core - 核",
+      "type": "studio album",
+      "date": "2026-01-23",
+      "titleTracks": [
+        "Hypnotize"
+      ],
+      "circlePeak": 13,
+      "salesKor": 16833,
+      "certification": "RIAJ Gold (physical)",
+      "note": "First full-length album; #1 on Billboard Japan Hot Albums and #93 on the Billboard 200."
+    },
+    {
+      "id": "depends",
+      "title": "Depends",
+      "type": "digital single",
+      "date": "2026-11-06",
+      "titleTracks": [
+        "Depends"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Tippy Toes",
+      "release": "tippy-toes",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "7bONJFH9A9A",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 36159392,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Mascara",
+      "release": "mascara",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "aVatpxBTfZs",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 66854605,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Shooting Star",
+      "release": "shooting-star",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "L7spCJxloLY",
+      "spotifyId": "3IelG5zYpWWCZIH4cqWlPV",
+      "metrics": {
+        "spotifyStreams": 217203295,
+        "spotifyDaily": 65525,
+        "youtubeViews": 87051222,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Left Right",
+      "release": "shooting-star",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "T6YVgEpRU6Q",
+      "spotifyId": "3v5o91PrUtf0nmO6j8J7dZ",
+      "metrics": {
+        "spotifyStreams": 210365498,
+        "spotifyDaily": 82136,
+        "youtubeViews": 90095622,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hesonoo",
+      "release": "new-dna",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "6bVSqmKuymhl7BiRsHKKtH",
+      "metrics": {
+        "spotifyStreams": 7719570,
+        "spotifyDaily": 3038,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "X-Gene",
+      "release": "new-dna",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "4JDJdj7QuqHEqDuOeQzboZ",
+      "metrics": {
+        "spotifyStreams": 23577214,
+        "spotifyDaily": 7462,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Grl Gvng",
+      "release": "new-dna",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "Xiai4BRzZpU",
+      "spotifyId": "2YLwxR4HLqsBdQG2Uw3J5C",
+      "metrics": {
+        "spotifyStreams": 83990376,
+        "spotifyDaily": 27492,
+        "youtubeViews": 30594308,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "TGIF",
+      "release": "new-dna",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "IPxDgf-g9Kw",
+      "spotifyId": "1yA3dhcyPsVY5rDJ9V8cOD",
+      "metrics": {
+        "spotifyStreams": 50150743,
+        "spotifyDaily": 16432,
+        "youtubeViews": 29232676,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "New Dance",
+      "release": "new-dna",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "cQTo9O85Zro",
+      "spotifyId": "4P2ejFquT39cypsCqmTz68",
+      "metrics": {
+        "spotifyStreams": 95392487,
+        "spotifyDaily": 47086,
+        "youtubeViews": 39880623,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Puppet Show",
+      "release": "new-dna",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "VFeRPM7Sm6c",
+      "spotifyId": "7sDkXyDikXhpRz715MdiEp",
+      "metrics": {
+        "spotifyStreams": 73947863,
+        "spotifyDaily": 29877,
+        "youtubeViews": 28497297,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Winter Without You",
+      "release": "winter-without-you",
+      "year": 2023,
+      "kind": "single",
+      "youtubeId": "EIilZl_iuIo",
+      "spotifyId": "5KxTHd0r8eM6T2K65zxt2L",
+      "metrics": {
+        "spotifyStreams": 31538057,
+        "spotifyDaily": 20118,
+        "youtubeViews": 15693332,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Undefeated",
+      "year": 2024,
+      "kind": "collab",
+      "credited": "XG & Valorant",
+      "spotifyId": "5S0xg1acd0gX6wO4xaoCtP",
+      "metrics": {
+        "spotifyStreams": 48091486,
+        "spotifyDaily": 22975,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Valorant (Riot Games) collaboration."
+    },
+    {
+      "title": "Woke Up",
+      "release": "woke-up",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "5sT20edl02I",
+      "spotifyId": "4keuUM29CtIWgsPRzRhXoW",
+      "metrics": {
+        "spotifyStreams": 169490196,
+        "spotifyDaily": 84830,
+        "youtubeViews": 105517239,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Something Ain’t Right",
+      "release": "awe",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "kd5LJ4r-vEY",
+      "spotifyId": "3RxL9p66oXKuSdXYeFcJeT",
+      "metrics": {
+        "spotifyStreams": 102451565,
+        "spotifyDaily": 67899,
+        "youtubeViews": 41125513,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "IYKYK",
+      "release": "awe",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "QiYOkmrI1jg",
+      "spotifyId": "0Gl9pXfGTU8eAnEbcka6AV",
+      "metrics": {
+        "spotifyStreams": 70529352,
+        "spotifyDaily": 47055,
+        "youtubeViews": 27966459,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Howl",
+      "release": "awe",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1biJRbo8YdDcHaDjGr3fvr",
+      "metrics": {
+        "spotifyStreams": 2932023,
+        "spotifyDaily": 2864,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Howling",
+      "release": "awe",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "rGqEuk8Om-4",
+      "spotifyId": "2uaZaTMbYE5KAk8gbdzBgW",
+      "metrics": {
+        "spotifyStreams": 52666855,
+        "spotifyDaily": 35651,
+        "youtubeViews": 26420207,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Is This Love",
+      "release": "awe",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "aHTI0SXGVS0",
+      "spotifyId": "0dzbNEBsrs17os3jJOFLar",
+      "metrics": {
+        "spotifyStreams": 119792357,
+        "spotifyDaily": 107278,
+        "youtubeViews": 38671275,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Released as a single in March 2025."
+    },
+    {
+      "title": "In the Rain",
+      "release": "awe",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "BydbhAzmAzg",
+      "spotifyId": "4MJ7Oao7yDlUgoOR2kCg95",
+      "metrics": {
+        "spotifyStreams": 38186087,
+        "spotifyDaily": 43211,
+        "youtubeViews": 15938306,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Released as a single in April 2025."
+    },
+    {
+      "title": "Million Places",
+      "release": "million-places",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "c5Fc6r4A9d8",
+      "spotifyId": "4HJNGbmQomaeZoh6aOYDIT",
+      "metrics": {
+        "spotifyStreams": 32258351,
+        "spotifyDaily": 33690,
+        "youtubeViews": 9880181,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Gala",
+      "release": "the-core",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "8cEdndsuzSE",
+      "spotifyId": "748Uvc654IhPLrmiBGlPhd",
+      "metrics": {
+        "spotifyStreams": 52571841,
+        "spotifyDaily": 60539,
+        "youtubeViews": 30897658,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "PS118",
+      "release": "the-core",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Jurin (feat. Rapsody)",
+      "youtubeId": "IRXAUlcBgIk",
+      "spotifyId": "5TwuIW1qLoLi7uutxsf4eR",
+      "metrics": {
+        "spotifyStreams": 4369412,
+        "spotifyDaily": 5738,
+        "youtubeViews": 9031282,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Jurin’s solo debut single, later included on The Core."
+    },
+    {
+      "title": "4 Seasons",
+      "release": "the-core",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "-XrrMwG8jRI",
+      "spotifyId": "71LP1o5OzVVxBWIcIF6NAD",
+      "metrics": {
+        "spotifyStreams": 8042064,
+        "spotifyDaily": 11277,
+        "youtubeViews": 4487174,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Xignal (The Intro)",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6lPC3F06n7VEp5MO28Gdh4",
+      "metrics": {
+        "spotifyStreams": 2709020,
+        "spotifyDaily": 1860,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Rock the Boat",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "8xb_P7ureNU",
+      "spotifyId": "3TjR6ccJO902cKi8Al4VCy",
+      "metrics": {
+        "spotifyStreams": 19158335,
+        "spotifyDaily": 36388,
+        "youtubeViews": 9619689,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Take My Breath",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6f9cRA5Ar7RggRyShSCmIl",
+      "metrics": {
+        "spotifyStreams": 11857989,
+        "spotifyDaily": 24888,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "No Good",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "5nyuvBnk8lPqewXhjtOydJ",
+      "metrics": {
+        "spotifyStreams": 11604089,
+        "spotifyDaily": 43552,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hypnotize",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "cUfDOS2SINM",
+      "spotifyId": "3fEX9NgOeklq816Fw00uoo",
+      "metrics": {
+        "spotifyStreams": 80506550,
+        "spotifyDaily": 143745,
+        "youtubeViews": 32237458,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Up Now",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7e3teTODMSmRgPTg1UsovQ",
+      "metrics": {
+        "spotifyStreams": 9118009,
+        "spotifyDaily": 17443,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "O.R.B (Obviously Reads Bro)",
+      "release": "the-core",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "9iK95Ez-Xto",
+      "spotifyId": "4q5NYbemaxM9UaIksTraNW",
+      "metrics": {
+        "spotifyStreams": 5226287,
+        "spotifyDaily": 8504,
+        "youtubeViews": 2936579,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Depends",
+      "release": "depends",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "ftDNJhhJ22k",
+      "spotifyId": "23rcMbTChRPIwtCycyb3E4",
+      "metrics": {
+        "spotifyStreams": 14217437,
+        "spotifyDaily": 621908,
+        "youtubeViews": 15567869,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "S.A.D",
+      "release": "depends",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3qZ5wWoBRjaal5YT0rCkF8",
+      "metrics": {
+        "spotifyStreams": 2519986,
+        "spotifyDaily": 89907,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — XG Spotify songs (data dated 2026-11-25)",
+      "url": "https://kworb.net/spotify/artist/0LOK81e9H5lr61HlGGHqwA_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "YouTube — exact view counts read from each official MV page on XG’s channel",
+      "url": "https://www.youtube.com/@XG_official/videos",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — XG videography (cross-check)",
+      "url": "https://imvdb.com/n/xg",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — XG (group), discography section",
+      "url": "https://en.wikipedia.org/wiki/XG_discography",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Wikipedia — New DNA, Awe (EP), The Core (XG album)",
+      "url": "https://en.wikipedia.org/wiki/The_Core_(XG_album)",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "Kprofiles — XG members profile",
+      "url": "https://kprofiles.com/xg-members-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "group": {
+      "name": "Wikipedia — XG (group)",
+      "url": "https://en.wikipedia.org/wiki/XG_(group)",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:XG / Members of XG",
+      "url": "https://commons.wikimedia.org/wiki/Category:Members_of_XG",
+      "retrieved": "2026-11-28"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/XG",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "No Circle Digital Chart or Billboard Global 200 peaks: Wikipedia’s XG singles table has no KOR digital or WW column (only JPN, JPN Hot, KOR Album, US D/E, WW Excl. US etc.), and XG songs are not known to chart there. circlePeak and globalPeak are null for every song, so the ranking runs on Spotify totals, Spotify daily and MV views only. Release circlePeak values are Circle Album Chart peaks from the same tables.",
+    "Tippy Toes and Mascara are not on kworb’s XG Spotify list (likely under a separate artist/track entry); Spotify metrics left null.",
+    "MV views are exact viewCount values read from each YouTube watch page on 2026-11-28; Undefeated and No Good only have performance videos, so youtubeViews is null.",
+    "Is This Love and In the Rain are listed on Wikipedia’s Awe track list but were released as singles in 2025; attached to the Awe release with year 2025. Million Places release date taken from its MV upload (2025-05-14), consistent with Circle album week 20, 2025.",
+    "Skipped: instrumentals, live versions, XDM remixes, Woke Up Remixx, Space Meeting Skit and the Y2K/orchestra versions.",
+    "Member data is from kprofiles (heights are pre-debut figures; Juria and Cocona have no listed height; Jurin’s MBTI is unknown). Leader (Jurin) and fandom name (ALPHAZ) are from kprofiles only.",
+    "Member galleries are mostly kpopping SNS posts (XG has few fan-taken/press photos there and only one or two solo Commons photos per member); shoots were judged by contact sheet, one or two per post date."
+  ]
+}
