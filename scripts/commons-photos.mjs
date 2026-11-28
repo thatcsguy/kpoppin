@@ -47,8 +47,16 @@ async function info(titles) {
   return out;
 }
 
-const spread = (arr, n) => {
+// One shoot = same date + same title once trailing numbers are dropped
+// ("…Airport Departure 1", "…Airport Departure 4" are one shoot).
+const shootOf = (p) => `${p.date || 'undated'} ${p.title.replace(/[\s_(]*\d+\)?$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 6).join('-')}`;
+
+// Spread picks over time, at most MAX_PER_SHOOT per shoot (see src/lib/schema.mjs).
+// Still look at the picks: the same outfit can span several dates and titles.
+const spread = (arr, n, maxPerShoot = 2) => {
   arr.sort((a, b) => (a.date || a.title).localeCompare(b.date || b.title));
+  const per = new Map();
+  arr = arr.map((p) => ({ ...p, shoot: shootOf(p) })).filter((p) => { const c = (per.get(p.shoot) ?? 0) + 1; per.set(p.shoot, c); return c <= maxPerShoot; });
   if (arr.length <= n) return arr;
   return Array.from({ length: n }, (_, i) => arr[Math.floor((i * arr.length) / n)]);
 };

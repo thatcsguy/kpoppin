@@ -76,8 +76,9 @@ Turn facts into `recognitionTips` only when they help tell members apart in a vi
    capitalisation matters (`Category:NMIXX` was a redirect to `Category:Nmixx`).
 2. In the browser on any commons.wikimedia.org page, run
    `scripts/browser/commons-photos.js` with the two category names. It walks
-   sub-categories, drops signatures/logos, and picks up to 12 photos per member spread
-   over time (different eras help recognition).
+   sub-categories, drops signatures/logos, tags each photo with a `shoot` key and picks up
+   to 12 photos per member spread over time, at most 2 per shoot (different eras help
+   recognition).
 3. Paste the JSON into the group file. Make the first `groupPhotos` entry a landscape
    group shot (it's the hero image).
 4. Sanity-check the picks: duo photos land in both members' categories, and a few
@@ -100,7 +101,42 @@ photoshoot galleries with far more variety.
 2. Same-origin `fetch('/api/photos?idolId=<id>&limit=50&offset=0&sort=new')` returns posts
    with `src`, `slug`, `title`, `photoDate`, `category`. Page with `offset`.
 3. Keep solo posts (title names the member and no other member), bucket by half-year,
-   round-robin across categories, and take ~24 spread over time.
+   round-robin across categories, and take ~30 candidates spread over time (more than you
+   need: step 5c will cut some).
 4. Photo fields: `url` = the image src, `sourceUrl` = `https://kpopping.com/kpics/<slug>`,
    `credit` = "kpopping (<category>)". Images need `referrerpolicy="no-referrer"`
    (the components already set it); a hotlink that dies is hidden automatically.
+   `shoot` = `"<YYYY-MM-DD> <short-event-slug>"` from the title's YYMMDD prefix
+   (kpopping's `photoDate` is sometimes wrong).
+
+## 5c. Curate each gallery for variety (≈5 min, required)
+
+The point of the galleries is learning faces, so a member needs many *different looks*,
+not many photos. Commons uploaders post 4 to 7 frames of one airport walk or press event,
+and a music-show day often shows up again as an SNS post in the same outfit. Raw count
+is not the goal: 20 distinct looks beat 40 photos of 8 looks.
+
+1. **Group candidates by shoot.** Every photo has a `shoot` key
+   (`"YYYY-MM-DD short-slug"`). Same date + same event = same key. Use the metadata
+   first: kpopping titles/YYMMDD prefixes, Commons file names (numbered series like
+   `… Airport Departure 1/3/4`), captions and uploader.
+2. **Then look at them.** Open the group page (dev server, preview or the live site) in
+   the browser and run `scripts/browser/contact-sheet.js`: it shows every member's photos
+   as numbered thumbnails (indexes = `photos` array order). Screenshot it and look for
+   the same outfit, hair and styling. When one look spans several dates or events
+   (a tour outfit, two airport days in the same jacket, a photoshoot drip-fed over a
+   week), give those photos one shared `shoot` key (e.g. `"2026-03 world-tour-stage-outfit"`).
+3. **Keep at most 2 per shoot**, and only 2 when they really differ (a face close-up
+   plus a full-body shot). Prefer, in order: different eras and hair colours, then
+   angle and expression, then a mix of close-up face shots, full-body shots, stage
+   shots and candid/SNS selfies. Drop collages, tiny or far-away shots, and shots where
+   the face is hidden (masks, hoods, blur) when there is anything better.
+4. **Refill thin galleries.** If a member ends up under ~18 distinct shoots
+   (`npm run validate` warns), pull more candidates from kpopping (5b) or Commons for
+   dates and events not already covered, look at them the same way, and add the best.
+5. The last photo in a member's list is also their portrait at the top of their card:
+   make it a clear, recent face shot.
+
+`npm run validate` enforces the cap (more than 2 photos sharing a `shoot` key fails the
+build, as does the same URL twice) and warns about thin galleries. It can't see outfits,
+so step 2 is still on you.

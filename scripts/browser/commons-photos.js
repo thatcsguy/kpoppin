@@ -28,7 +28,9 @@
     }
     return out;
   }
-  const spread = (arr, n) => { arr.sort((a, b) => (a.date || a.title).localeCompare(b.date || b.title)); return arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor((i * arr.length) / n)]); };
+  // One shoot = same date + title minus trailing numbers; at most 2 per shoot, then spread over time.
+  const shootOf = (p) => `${p.date || 'undated'} ${p.title.replace(/^File:|\.\w+$/g, '').replace(/[\s_(]*\d+\)?$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 6).join('-')}`;
+  const spread = (arr, n) => { arr.sort((a, b) => (a.date || a.title).localeCompare(b.date || b.title)); const per = new Map(); arr = arr.map((p) => ({ ...p, shoot: shootOf(p) })).filter((p) => { const c = (per.get(p.shoot) ?? 0) + 1; per.set(p.shoot, c); return c <= 2; }); return arr.length <= n ? arr : Array.from({ length: n }, (_, i) => arr[Math.floor((i * arr.length) / n)]); };
   const result = {};
   const subs = (await api('action=query&list=categorymembers&cmlimit=500&cmtitle=' + encodeURIComponent(MEMBERS_CAT))).query.categorymembers.filter((m) => m.title.startsWith('Category:'));
   for (const s of subs) result[s.title.replace('Category:', '')] = spread(await info(await filesIn(s.title)), 12);

@@ -42,7 +42,17 @@ export const Photo = z.object({
   license: z.string(), // e.g. "CC BY 3.0", "Official promo (linked, not copied)"
   sourceUrl: z.string().url(), // page the photo came from
   caption: z.string().optional(), // era / event, useful for recognising hair colours etc.
+  // Which photoshoot / event / day this photo is from, as "YYYY-MM-DD short-slug"
+  // (e.g. "2026-09-11 airport-departure"). Photos showing the same outfit and styling
+  // share a key even across dates. Validation caps each member at MAX_PER_SHOOT per key
+  // so galleries show varied looks instead of one shoot repeated.
+  shoot: z.string().min(1),
 });
+
+/** Most photos of one member from a single shoot (same outfit/styling). */
+export const MAX_PER_SHOOT = 2;
+/** Fewer distinct shoots than this per member triggers a "refill the gallery" warning. */
+export const MIN_SHOOTS = 18;
 
 export const Member = z.object({
   id: z.string(),
