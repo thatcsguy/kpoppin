@@ -1,0 +1,2249 @@
+{
+  "slug": "kiiikiii",
+  "name": "KiiiKiii",
+  "hangul": "키키",
+  "agency": "Starship Entertainment",
+  "debut": "2025-03-24",
+  "debutSong": "I DO ME",
+  "fandom": "TiiiKiii (티키)",
+  "tagline": "Starship’s Y2K-and-Tumblr-era girl group (IVE’s label-mates): five teens, EDM-heavy songs, and a Grammy-nominated #1 in their second year.",
+  "intro": "KiiiKiii (pronounced “kiki”, the sound of a giggle) is Starship’s first girl group since IVE. The five members, Jiyu (the leader), Leesol, Sui, Haum and the very young maknae Kya, were revealed in February 2025 with the MV for “I DO ME”, and the debut EP UNCUT GEM went to #1 on the Korean album chart. Their look borrows from early-2000s and mid-2010s internet culture, and the music hops between EDM, UK garage, house and hyperpop from song to song. “404 (New Era)” in January 2026 was their breakout: a #1 in Korea and a Grammy nomination.",
+  "startHere": [
+    {
+      "title": "404 (New Era)",
+      "why": "The breakout: #1 in Korea, their most-streamed song by a distance, and Grammy-nominated."
+    },
+    {
+      "title": "I DO ME",
+      "why": "The debut single that introduced them, and the MV that won Best Music Video at the Melon Music Awards."
+    },
+    {
+      "title": "Pop Off Pop Off",
+      "why": "The latest title track (August 2026) and the one gaining fastest right now."
+    },
+    {
+      "title": "Delulu",
+      "why": "The Delulu Pack opener; streams like a single even though it never had an MV."
+    },
+    {
+      "title": "DANCING ALONE",
+      "why": "The summer 2025 single and a softer, friendship-themed contrast to the louder title tracks."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "jiyu",
+      "stageName": "Jiyu",
+      "hangul": "지유",
+      "birthName": "Seo Ji-yu (서지유)",
+      "birthday": "2006-05-14",
+      "birthplace": "Busan, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Vocalist",
+        "Rapper"
+      ],
+      "heightCm": "158–160",
+      "mbti": "ISTJ/ESTJ",
+      "symbol": "🐌",
+      "color": "#c2185b",
+      "recognitionTips": [
+        "The leader and the shortest member (about 158–160 cm).",
+        "Usually the one who opens the group greeting and speaks first in interviews.",
+        "Splits her parts between singing and rapping."
+      ],
+      "facts": [
+        "From Busan, where she went to a foreign-language high school; she speaks Korean, English and Japanese.",
+        "Was scouted by Starship at 15 and shared a trainee dorm with IVE’s Rei.",
+        "Good at tumbling and side rolls, and lists yoga and the board game go among her specialties."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/16/3/250314-KiiiKiii-Twitter-Update-Jiyu-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250314-KiiiKiii-Twitter-Update-Jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2025-03-14)",
+          "caption": "SNS post · 2025-03-14",
+          "shoot": "2025-03-14 twitter-jiyu"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/250407_Jiyu.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250407_Jiyu.png",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Jiyu — K-POPIT interview (2025-04-07)",
+          "caption": "K-POPIT interview · 2025-04-07",
+          "shoot": "2025-04-07 k-popit-interview"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/2/250421-KIIIKIII-INSTAGRAM-UPDATE-JIYU-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250421-KIIIKIII-INSTAGRAM-UPDATE-JIYU",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2025-04-21)",
+          "caption": "SNS post · 2025-04-21",
+          "shoot": "2025-04-21 instagram-jiyu"
+        },
+        {
+          "url": "https://kpopping.com/documents/59/4/250503-JIYU-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250503-JIYU-AT-FANSIGN-EVENT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Fansign Event (2025-05-03)",
+          "caption": "Fansign Event · 2025-05-03",
+          "shoot": "2025-05-03 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ca/4/250513-Marie-Claire-Korea-X-Chanel-beauty-Photo-shoot-Behind-JIYU-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250513-Marie-Claire-Korea-X-Chanel-beauty-Photo-shoot-Behind-JIYU",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Marie Claire Korea X Chanel beauty Photo shoot Behind (2025-05-13)",
+          "caption": "Marie Claire Korea X Chanel beauty Photo shoot Behind · 2025-05-13",
+          "shoot": "2025-05-13 marie-claire-korea-x"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/5/250528-KiiiKiii-JIYU-at-Asia-Star-Entertainer-Awards-2025-Day-1-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250528-KiiiKiii-JIYU-at-Asia-Star-Entertainer-Awards-2025-Day",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Asia Star Entertainer Awards 2025 Day 1 (2025-05-28)",
+          "caption": "Asia Star Entertainer Awards 2025 Day 1 · 2025-05-28",
+          "shoot": "2025-05-28 asia-star-entertainer-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/51/5/250612-KiiiKiii-Twitter-Update-with-JIYU-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250612-KiiiKiii-Twitter-Update-with-JIYU",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2025-06-12)",
+          "caption": "SNS post · 2025-06-12",
+          "shoot": "2025-06-12 twitter-jiyu"
+        },
+        {
+          "url": "https://kpopping.com/documents/2f/1/250703-GMP-Airport-Jiyu-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250703-KiiiKiii-JIYU-at-GMP-Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — GMP Airport (2025-07-03)",
+          "caption": "GMP Airport · 2025-07-03",
+          "shoot": "2025-07-03 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/2/250802-Jiyu-at-Slushy-Truck-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250802-Jiyu-at-Slushy-Truck",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Slushy Truck (2025-08-02)",
+          "caption": "Slushy Truck · 2025-08-02",
+          "shoot": "2025-08-02 slushy-truck"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/4/250810-KIIIKIII-JIYU-Dancing-Alone-at-INKIGAYO-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250810-KIIIKIII-JIYU-Dancing-Alone-at-INKIGAYO",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Dancing Alone at INKIGAYO (2025-08-10)",
+          "caption": "Dancing Alone at INKIGAYO · 2025-08-10",
+          "shoot": "2025-08-10 dancing-alone-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/4/250818-Jiyu-at-Park-Sohyun-s-Love-Game-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250818-Jiyu-at-MBC-Radio-Park-Sohyun-s-Love-Game",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — MBC Radio - Park Sohyun's ‘Love Game’ (2025-08-18)",
+          "caption": "MBC Radio - Park Sohyun's ‘Love Game’ · 2025-08-18",
+          "shoot": "2025-08-18 mbc-radio-park-sohyun"
+        },
+        {
+          "url": "https://kpopping.com/documents/c4/3/250824-Jiyu-at-WithMuu-Fansign-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250824-Jiyu-at-WithMuu-Fansign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — WithMuu Fansign (2025-08-24)",
+          "caption": "WithMuu Fansign · 2025-08-24",
+          "shoot": "2025-08-24 withmuu-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/4/250831-Jiyu-at-MakeStar-Fansign-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250831-Jiyu-at-MakeStar-Fansign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — MakeStar Fansign (2025-08-31)",
+          "caption": "MakeStar Fansign · 2025-08-31",
+          "shoot": "2025-08-31 makestar-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/78/3/250913-JIYU-AT-SOUNDWAVE-FANSIGN-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250913-JIYU-AT-SOUNDWAVE-FANSIGN",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Soundwave Fansign (2025-09-13)",
+          "caption": "Soundwave Fansign · 2025-09-13",
+          "shoot": "2025-09-13 soundwave-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/3/250925-Jiyu-at-Maison-Kitsune-Brand-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250925-Jiyu-at-Maison-Kitsune-Brand-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Maison Kitsuné Brand Event (2025-09-25)",
+          "caption": "Maison Kitsuné Brand Event · 2025-09-25",
+          "shoot": "2025-09-25 maison-kitsun-brand-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/0/250909-aespa-Winter-at-Icn-Airport-documents-1(1).jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251009-KiiiKiii-Jiyu-at-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Fansign Event (2025-10-09)",
+          "caption": "Fansign Event · 2025-10-09",
+          "shoot": "2025-10-09 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/36/4/251018-Jiyu-at-MAKESTAR-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251018-Jiyu-at-MAKESTAR-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — MAKESTAR Fansign Event (2025-10-18)",
+          "caption": "MAKESTAR Fansign Event · 2025-10-18",
+          "shoot": "2025-10-18 makestar-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/0/251025-KiiiKiii-Jiyu-at-Tiktok-Awards-Red-Carpet-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251025-KiiiKiii-Jiyu-at-Tiktok-Awards-Red-Carpet",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Tiktok Awards Red Carpet (2025-10-25)",
+          "caption": "Tiktok Awards Red Carpet · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-red-carpet"
+        },
+        {
+          "url": "https://kpopping.com/documents/a8/4/251117-KiiiKiii-Instagram-Update-with-JIYU-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251117-KiiiKiii-Instagram-Update-with-JIYU",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2025-11-17)",
+          "caption": "SNS post · 2025-11-17",
+          "shoot": "2025-11-17 instagram-jiyu"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/1/251206-JIYU-at-Asia-Artist-Awards-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251206-JIYU-at-Asia-Artist-Awards",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Asia Artist Awards 2025 (2025-12-06)",
+          "caption": "Asia Artist Awards 2025 · 2025-12-06",
+          "shoot": "2025-12-06 asia-artist-awards-2025"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783719361136-dfl7km-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/251224-kiiikiii-twitter-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2025-12-24)",
+          "caption": "SNS post · 2025-12-24",
+          "shoot": "2025-12-24 twitter-jiyu"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783707519530-mhs2sa-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260111-kiiikiii-twitter-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-01-11)",
+          "caption": "SNS post · 2026-01-11",
+          "shoot": "2026-01-11 twitter-jiyu"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785939843407-bho42h-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260128-jiyu-at-wego",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Wego (2026-01-28)",
+          "caption": "Wego · 2026-01-28",
+          "shoot": "2026-01-28 wego"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787962162283-nwmi5s-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260206-jiyu-at-music-bank",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Music Bank (2026-02-06)",
+          "caption": "Music Bank · 2026-02-06",
+          "shoot": "2026-02-06 music-bank"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782881024749-0ga520-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260219-jiyu-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-02-19)",
+          "caption": "SNS post · 2026-02-19",
+          "shoot": "2026-02-19 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773636282536-ncq62p-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260314-jiyu-at-musicart-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — MUSICART Fansign Event (2026-03-14)",
+          "caption": "MUSICART Fansign Event · 2026-03-14",
+          "shoot": "2026-03-14 musicart-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775484996533-3qu6oh-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260406-kiiikiii-twitter-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-04-06)",
+          "caption": "SNS post · 2026-04-06",
+          "shoot": "2026-04-06 twitter-jiyu"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779824695354-4cvln2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260526-kiiikiii-twitter-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-05-26)",
+          "caption": "SNS post · 2026-05-26",
+          "shoot": "2026-05-26 twitter-jiyu"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782859727195-ws4qji-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260623-kiiikiii-instagram-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-06-23)",
+          "caption": "SNS post · 2026-06-23",
+          "shoot": "2026-06-23 instagram-jiyu"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786997020807-5n1mlr-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260815-jiyu-at-apple-music-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — Apple Music Fansign (2026-08-15)",
+          "caption": "Apple Music Fansign · 2026-08-15",
+          "shoot": "2026-08-15 apple-music-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787638659377-j6zjgg-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260824-jiyu-at-street-date-in-hongdae",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — STREET DATE in HONGDAE (2026-08-24)",
+          "caption": "STREET DATE in HONGDAE · 2026-08-24",
+          "shoot": "2026-08-24 street-date-in-hongdae"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789258031023-iznnt3-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260912-kiiikiii-instagram-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-09-12)",
+          "caption": "SNS post · 2026-09-12",
+          "shoot": "2026-09-12 instagram-jiyu"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791851991001-oq5iyx-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261010-jiyu-at-nba-house-in-macao",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — NBA House in Macao (2026-10-10)",
+          "caption": "NBA House in Macao · 2026-10-10",
+          "shoot": "2026-10-10 nba-house-in-macao"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778631328212-b3d76h-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260513-kiiikiii-twitter-update-jiyu",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Jiyu — SNS post (2026-05-13)",
+          "caption": "SNS post · 2026-05-13",
+          "shoot": "2026-05-13 twitter-jiyu"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jiyu"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Jiyu3"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KiiiKiii%20Jiyu"
+        }
+      ]
+    },
+    {
+      "id": "leesol",
+      "stageName": "Leesol",
+      "hangul": "이솔",
+      "birthName": "Lee Su-min (이수민)",
+      "birthday": "2005-09-18",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main rapper"
+      ],
+      "heightCm": "166.5",
+      "mbti": "ESTP/ENTP",
+      "symbol": "🦋",
+      "color": "#2f6fd6",
+      "recognitionTips": [
+        "The oldest member, born in 2005.",
+        "The main rapper: the husky, low voice in most rap verses is hers.",
+        "Mid-height in the group (about 166 cm), between Jiyu and Haum on one side and Sui and Kya on the other."
+      ],
+      "facts": [
+        "Grew up in Mok-dong, Seoul, and is an only child.",
+        "Trained for about three years and auditioned with BLACKPINK’s “STAY”.",
+        "Wanted to be a doctor as a kid, until watching idol performances at school changed her mind."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/01/1/250218-KiiiKiii-Twitter-Update-Leesol-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250218-KiiiKiii-Twitter-Update-Leesol",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2025-02-18)",
+          "caption": "SNS post · 2025-02-18",
+          "shoot": "2025-02-18 twitter-leesol"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/4/250312-LEESOL-for-MelOn-Hi-Rising-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250312-LEESOL-for-MelOn-Hi-Rising",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — MelOn Hi-Rising (2025-03-12)",
+          "caption": "MelOn Hi-Rising · 2025-03-12",
+          "shoot": "2025-03-12 for-melon-hi-rising"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/5/250329-LEESOL-AT-MS-FANSIGN-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250329-LEESOL-AT-MS-FANSIGN",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Ms Fansign (2025-03-29)",
+          "caption": "Ms Fansign · 2025-03-29",
+          "shoot": "2025-03-29 ms-fansign"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/250407_Leesol.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250407_Leesol.png",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Leesol — K-POPIT interview (2025-04-07)",
+          "caption": "K-POPIT interview · 2025-04-07",
+          "shoot": "2025-04-07 k-popit-interview"
+        },
+        {
+          "url": "https://kpopping.com/documents/94/4/250419-LEESOL-AT-MINI-FANSIGN-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250419-LEESOL-AT-MINI-FANSIGN",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Mini Fansign (2025-04-19)",
+          "caption": "Mini Fansign · 2025-04-19",
+          "shoot": "2025-04-19 mini-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/f8/0/250427-LEESOL-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250427-LEESOL-AT-FANSIGN-EVENT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Fansign Event (2025-04-27)",
+          "caption": "Fansign Event · 2025-04-27",
+          "shoot": "2025-04-27 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/5/250509-KIIIKIII-X-UPDATE-LEESOL-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250509-KIIIKIII-X-UPDATE-LEESOL",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2025-05-09)",
+          "caption": "SNS post · 2025-05-09",
+          "shoot": "2025-05-09 x-leesol"
+        },
+        {
+          "url": "https://kpopping.com/documents/ba/2/250518-LEESOL-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250518-LEESOL-AT-FANSIGN-EVENT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Fansign Event (2025-05-18)",
+          "caption": "Fansign Event · 2025-05-18",
+          "shoot": "2025-05-18 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/d8/1/250528-KiiiKiii-LEESOL-at-Asia-Star-Entertainer-Awards-2025-Day-1-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250528-KiiiKiii-LEESOL-at-Asia-Star-Entertainer-Awards-2025-Day",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Asia Star Entertainer Awards 2025 Day 1 (2025-05-28)",
+          "caption": "Asia Star Entertainer Awards 2025 Day 1 · 2025-05-28",
+          "shoot": "2025-05-28 asia-star-entertainer-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/ba/4/250607-LEESOL-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250607-LEESOL-AT-FANSIGN-EVENT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Fansign Event (2025-06-07)",
+          "caption": "Fansign Event · 2025-06-07",
+          "shoot": "2025-06-07 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/95/3/250622-LEESOL-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250622-LEESOL-AT-FANSIGN-EVENT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Fansign Event (2025-06-22)",
+          "caption": "Fansign Event · 2025-06-22",
+          "shoot": "2025-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/5/250712-KIIIKIII-X-UPDATE-LEESOL-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250712-KIIIKIII-X-UPDATE-LEESOL",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2025-07-12)",
+          "caption": "SNS post · 2025-07-12",
+          "shoot": "2025-07-12 x-leesol"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/1/250809-Leesol-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250809-Leesol-at-WithMuu-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — WithMuu Fansign Event (2025-08-09)",
+          "caption": "WithMuu Fansign Event · 2025-08-09",
+          "shoot": "2025-08-09 withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/2/250818-Leesol-at-Park-Sohyun-s-Love-Game-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250818-Leesol-at-MBC-Radio-Park-Sohyun-s-Love-Game",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — MBC Radio Park Sohyun's ‘Love Game’ (2025-08-18)",
+          "caption": "MBC Radio Park Sohyun's ‘Love Game’ · 2025-08-18",
+          "shoot": "2025-08-18 mbc-radio-park-sohyun"
+        },
+        {
+          "url": "https://kpopping.com/documents/5b/4/250826-Leesol-at-MMT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250826-Leesol-at-MMT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — MMT (2025-08-26)",
+          "caption": "MMT · 2025-08-26",
+          "shoot": "2025-08-26 mmt"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/0/250906-LEESOL-at-Trendy-Taipei-KOREA-GIRL-S-POWER-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250906-LEESOL-at-Trendy-Taipei-KOREA-GIRL-S-POWER",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Trendy Taipei KOREA GIRL’S POWER (2025-09-06)",
+          "caption": "Trendy Taipei KOREA GIRL’S POWER · 2025-09-06",
+          "shoot": "2025-09-06 trendy-taipei-korea-girl"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/0/250929-Leesol-at-Rockfish-Protocol-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250929-Leesol-at-Rockfish-Weatherwear",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Rockfish Weatherwear (2025-09-29)",
+          "caption": "Rockfish Weatherwear · 2025-09-29",
+          "shoot": "2025-09-29 rockfish-weatherwear"
+        },
+        {
+          "url": "https://kpopping.com/documents/b2/1/251012-Leesol-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251012-Leesol-at-WithMuu-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — WithMuu Fansign Event (2025-10-12)",
+          "caption": "WithMuu Fansign Event · 2025-10-12",
+          "shoot": "2025-10-12 withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/4/251114-Leesol-at-KGMA-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251114-Leesol-at-KGMA",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — KGMA 2025 (2025-11-14)",
+          "caption": "KGMA 2025 · 2025-11-14",
+          "shoot": "2025-11-14 kgma-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/0/251207-Leesol-at-ACON-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251207-Leesol-at-ACON",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — ACON (2025-12-07)",
+          "caption": "ACON · 2025-12-07",
+          "shoot": "2025-12-07 acon"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/3/251225-KiiiKiii-Leesol-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251225-KiiiKiii-Leesol-at-2025-SBS-Gayo-Daejeon",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — 2025 ‘SBS Gayo Daejeon' (2025-12-25)",
+          "caption": "2025 ‘SBS Gayo Daejeon' · 2025-12-25",
+          "shoot": "2025-12-25 2025-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785936788227-wpqel2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260118-leesol-at-pro-basketball-all-star-game",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Pro Basketball All-Star Game (2026-01-18)",
+          "caption": "Pro Basketball All-Star Game · 2026-01-18",
+          "shoot": "2026-01-18 pro-basketball-all-star"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771102507663-t36yk1-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260203-kiiikiii-leesol-at-kbs-radio-commute",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — KBS Radio Commute (2026-02-03)",
+          "caption": "KBS Radio Commute · 2026-02-03",
+          "shoot": "2026-02-03 kbs-radio-commute"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783704712527-evuqd5-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260217-kiiikiii-twitter-update-leesol",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2026-02-17)",
+          "caption": "SNS post · 2026-02-17",
+          "shoot": "2026-02-17 twitter-leesol"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783703291734-qg0x55-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260310-kiiikiii-twitter-update-leesol",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2026-03-10)",
+          "caption": "SNS post · 2026-03-10",
+          "shoot": "2026-03-10 twitter-leesol"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777932307334-odnizd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260502-leesol-at-k-spark-in-macau",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — K-SPARK in Macau (2026-05-02)",
+          "caption": "K-SPARK in Macau · 2026-05-02",
+          "shoot": "2026-05-02 k-spark-in-macau"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780144627881-uqk321-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260529-leesol-at-incheon-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Incheon Airport (2026-05-29)",
+          "caption": "Incheon Airport · 2026-05-29",
+          "shoot": "2026-05-29 incheon-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781953667806-xqog4g-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260620-leesol-at-2026-seoul-music-awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — 2026 Seoul Music Awards (2026-06-20)",
+          "caption": "2026 Seoul Music Awards · 2026-06-20",
+          "shoot": "2026-06-20 2026-seoul-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785017925264-o4pgbz-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-kiiikiii-twitter-update-leesol",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2026-07-25)",
+          "caption": "SNS post · 2026-07-25",
+          "shoot": "2026-07-25 twitter-leesol"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787417659723-8ikcup-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260821-leesol-at-soundwave-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Soundwave Fansign (2026-08-21)",
+          "caption": "Soundwave Fansign · 2026-08-21",
+          "shoot": "2026-08-21 soundwave-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788584494016-mxtk1l-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260905-kiiikiii-twitter-update-leesol",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — SNS post (2026-09-05)",
+          "caption": "SNS post · 2026-09-05",
+          "shoot": "2026-09-05 twitter-leesol"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789363250507-xqkhfn-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260913-leesol-at-lck-finals-opening",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — LCK Finals Opening (2026-09-13)",
+          "caption": "LCK Finals Opening · 2026-09-13",
+          "shoot": "2026-09-13 lck-finals-opening"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793242054328-aknggn-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261029-leesol-at-rockfish-weatherwear-26-winter-presentation",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Leesol — Rockfish Weatherwear 26 Winter Presentation (2026-10-29)",
+          "caption": "Rockfish Weatherwear 26 Winter Presentation · 2026-10-29",
+          "shoot": "2026-10-29 rockfish-weatherwear-26-winter"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Leesol"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Leesol"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KiiiKiii%20Leesol"
+        }
+      ]
+    },
+    {
+      "id": "sui",
+      "stageName": "Sui",
+      "hangul": "수이",
+      "birthName": "Lee Su-bin (이수빈)",
+      "birthday": "2006-04-10",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main vocalist"
+      ],
+      "heightCm": "169–170",
+      "mbti": "INFP",
+      "symbol": "🦩",
+      "color": "#8a8f98",
+      "recognitionTips": [
+        "The main vocalist: the big, sustained high notes are usually hers.",
+        "Second-tallest (about 170 cm), just under the maknae Kya.",
+        "Describes herself as formerly timid; tends to be quieter in group variety content."
+      ],
+      "facts": [
+        "A former SM Entertainment trainee (2022) before joining Starship.",
+        "Went to a theatre-focused high school in Geochang.",
+        "Auditioned with Younha’s “Event Horizon” and Taeyeon’s “All About You”; wanted to be a flight attendant as a child."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/8d/1/250218-KiiiKiii-Twitter-Update-Sui-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250218-KiiiKiii-Twitter-Update-Sui",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-02-18)",
+          "caption": "SNS post · 2025-02-18",
+          "shoot": "2025-02-18 twitter-sui"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/250407_Sui.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250407_Sui.png",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Sui — K-POPIT interview (2025-04-07)",
+          "caption": "K-POPIT interview · 2025-04-07",
+          "shoot": "2025-04-07 k-popit-interview"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778880242321-c62hgb-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/250408-sui-i-do-me-at-mbc-music-core-on-site-photos",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — “I DO ME” at MBC Music Core On-Site Photos (2025-04-08)",
+          "caption": "“I DO ME” at MBC Music Core On-Site Photos · 2025-04-08",
+          "shoot": "2025-04-08 i-do-me-mbc"
+        },
+        {
+          "url": "https://kpopping.com/documents/23/1/250419-SUI-AT-MINI-FANSIGN-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250419-Sui-at-Withmuu-Fansign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Withmuu Fansign (2025-04-19)",
+          "caption": "Withmuu Fansign · 2025-04-19",
+          "shoot": "2025-04-19 withmuu-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/8e/4/250502-KIIIKIII-X-UPDATE-LEESOL-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250502-KIIIKIII-X-UPDATE-SUI",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-05-02)",
+          "caption": "SNS post · 2025-05-02",
+          "shoot": "2025-05-02 x-sui"
+        },
+        {
+          "url": "https://kpopping.com/documents/1c/0/250511-SUI-at-KCON-Japan-2025-Day-3-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250511-SUI-at-KCON-Japan-2025-Day",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — KCON Japan 2025 Day 3 (2025-05-11)",
+          "caption": "KCON Japan 2025 Day 3 · 2025-05-11",
+          "shoot": "2025-05-11 kcon-japan-2025-day"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/2/250524-SUI-AT-KOREA-UNIVERSITY-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250524-SUI-AT-KOREA-UNIVERSITY",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Korea University (2025-05-24)",
+          "caption": "Korea University · 2025-05-24",
+          "shoot": "2025-05-24 korea-university"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/4/250602-KiiiKiii-Twitter-Update-with-SUI-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250602-KiiiKiii-Twitter-Update-with-SUI",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-06-02)",
+          "caption": "SNS post · 2025-06-02",
+          "shoot": "2025-06-02 twitter-sui"
+        },
+        {
+          "url": "https://kpopping.com/documents/9a/1/KiiiKiii-SUI-x-Dasique-Twinkle-Mermaid-Collection-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/KiiiKiii-SUI-x-Dasique-Twinkle-Mermaid-Collection",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — x Dasique - 'Twinkle Mermaid Collection' (2025-06-11)",
+          "caption": "x Dasique - 'Twinkle Mermaid Collection' · 2025-06-11",
+          "shoot": "2025-06-11 x-dasique-twinkle-mermaid"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/0/250703-SUI-at-Gimpo-Airport-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250703-SUI-at-Gimpo-HND-Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Gimpo/HND Airport (2025-07-03)",
+          "caption": "Gimpo/HND Airport · 2025-07-03",
+          "shoot": "2025-07-03 gimpo-hnd-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/1/250719-KIIIKIII-OFFICIAL-X-UPDATE-SUI-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250719-KIIIKIII-OFFICIAL-X-UPDATE-SUI",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-07-19)",
+          "caption": "SNS post · 2025-07-19",
+          "shoot": "2025-07-19 official-x-sui"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/3/250806-Sui-at-GMP-Airport-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250806-Sui-at-GMP-Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — GMP Airport (2025-08-06)",
+          "caption": "GMP Airport · 2025-08-06",
+          "shoot": "2025-08-06 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/0/250815-Sui-at-Caribbean-Bay-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250815-Sui-at-Caribbean-Bay",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Caribbean Bay (2025-08-15)",
+          "caption": "Caribbean Bay · 2025-08-15",
+          "shoot": "2025-08-15 caribbean-bay"
+        },
+        {
+          "url": "https://kpopping.com/documents/3b/1/250822-Sui-at-Music-Bank-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250822-Sui-at-Music-Bank",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Music Bank (2025-08-22)",
+          "caption": "Music Bank · 2025-08-22",
+          "shoot": "2025-08-22 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/4/250903-KiiiKiii-Twitter-Update-with-SUI-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250903-KiiiKiii-Twitter-Update-with-SUI",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-09-03)",
+          "caption": "SNS post · 2025-09-03",
+          "shoot": "2025-09-03 twitter-sui"
+        },
+        {
+          "url": "https://kpopping.com/documents/bd/5/250917-KiiiKiii-Twitter-Update-with-SUI-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250917-KiiiKiii-Twitter-Update-with-SUI",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-09-17)",
+          "caption": "SNS post · 2025-09-17",
+          "shoot": "2025-09-17 twitter-sui"
+        },
+        {
+          "url": "https://kpopping.com/documents/c8/4/250927-Sui-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250927-Sui-at-WithMuu-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — WithMuu Fansign Event (2025-09-27)",
+          "caption": "WithMuu Fansign Event · 2025-09-27",
+          "shoot": "2025-09-27 withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/1/251012-KiiiKiii-Sui-at-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251012-KiiiKiii-Sui-at-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Fansign Event (2025-10-12)",
+          "caption": "Fansign Event · 2025-10-12",
+          "shoot": "2025-10-12 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/2/251023-Sui-at-Masan-University-Festival-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251023-Sui-at-Masan-University-Festival",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Masan University Festival (2025-10-23)",
+          "caption": "Masan University Festival · 2025-10-23",
+          "shoot": "2025-10-23 masan-university-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/4/251113-KiiiKiii-Twitter-Update-with-SUI-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251113-KiiiKiii-Twitter-Update-with-SUI",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2025-11-13)",
+          "caption": "SNS post · 2025-11-13",
+          "shoot": "2025-11-13 twitter-sui"
+        },
+        {
+          "url": "https://kpopping.com/documents/e0/4/251207-SUI-at-ACON-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251207-SUI-at-ACON",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — ACON 2025 (2025-12-07)",
+          "caption": "ACON 2025 · 2025-12-07",
+          "shoot": "2025-12-07 acon-2025"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785936821452-50dbyf-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260118-sui-at-pro-basketball-all-star-game",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Pro Basketball All-Star Game (2026-01-18)",
+          "caption": "Pro Basketball All-Star Game · 2026-01-18",
+          "shoot": "2026-01-18 pro-basketball-all-star"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787960076757-wqdqri-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260131-sui-at-hellolive-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Hellolive Fansign (2026-01-31)",
+          "caption": "Hellolive Fansign · 2026-01-31",
+          "shoot": "2026-01-31 hellolive-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787965130823-amixlb-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260208-sui-at-soundwave-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Soundwave Fansign (2026-02-08)",
+          "caption": "Soundwave Fansign · 2026-02-08",
+          "shoot": "2026-02-08 soundwave-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771993566865-zfabfa-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260221-sui-at-apple-music-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Apple Music Fansign Event (2026-02-21)",
+          "caption": "Apple Music Fansign Event · 2026-02-21",
+          "shoot": "2026-02-21 apple-music-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773117342329-5y8hpt-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260307-sui-at-beatroad-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — Beatroad Fansign Event (2026-03-07)",
+          "caption": "Beatroad Fansign Event · 2026-03-07",
+          "shoot": "2026-03-07 beatroad-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779587742657-zh29y0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260523-kiiikiii-instagram-update-sui",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2026-05-23)",
+          "caption": "SNS post · 2026-05-23",
+          "shoot": "2026-05-23 instagram-sui"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785074941328-5qolg7-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260726-kiiikiii-twitter-update-sui",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2026-07-26)",
+          "caption": "SNS post · 2026-07-26",
+          "shoot": "2026-07-26 twitter-sui"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787517891413-b7z0tl-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-sui-at-tmelive-international-music-awards-tima-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — TMElive International Music Awards [TIMA] 2026 (2026-08-22)",
+          "caption": "TMElive International Music Awards [TIMA] 2026 · 2026-08-22",
+          "shoot": "2026-08-22 tmelive-international-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788864638970-i8os5z-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260908-kiiikiii-twitter-update-sui",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — SNS post (2026-09-08)",
+          "caption": "SNS post · 2026-09-08",
+          "shoot": "2026-09-08 twitter-sui"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791852031162-92frcy-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261010-sui-at-nba-house-in-macao",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — NBA House in Macao (2026-10-10)",
+          "caption": "NBA House in Macao · 2026-10-10",
+          "shoot": "2026-10-10 nba-house-in-macao"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786099962292-lhq2vb-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260807-sui-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Sui — ICN Airport (2026-08-07)",
+          "caption": "ICN Airport · 2026-08-07",
+          "shoot": "2026-08-07 icn-airport"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Sui"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Sui6"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KiiiKiii%20Sui"
+        }
+      ]
+    },
+    {
+      "id": "haum",
+      "stageName": "Haum",
+      "hangul": "하음",
+      "birthName": "Kwak Ha-eum (곽하음)",
+      "birthday": "2006-11-14",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Rapper",
+        "Dancer"
+      ],
+      "heightCm": "163",
+      "mbti": "ESTJ/ISTJ",
+      "symbol": "🐮",
+      "color": "#3fa34d",
+      "recognitionTips": [
+        "About 163 cm: second-shortest, just above Jiyu.",
+        "Known for exaggerated facial expressions on stage, which she lists as her specialty.",
+        "Laughs when embarrassed, which shows up a lot in variety clips."
+      ],
+      "facts": [
+        "Studied acting at an arts high school.",
+        "Did ballet as a child (she once wanted to be a ballerina) and can play the violin.",
+        "Has an older sister born in 2003."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/83/3/250218-KiiiKiii-Twitter-Update-Hau-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250218-KiiiKiii-Twitter-Update-Haum",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-02-18)",
+          "caption": "SNS post · 2025-02-18",
+          "shoot": "2025-02-18 twitter-haum"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/1/250406-Special-MC-Haum-at-Inkigayo-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250406-Special-MC-Haum-at-Inkigayo",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Special MC at Inkigayo (2025-04-06)",
+          "caption": "Special MC at Inkigayo · 2025-04-06",
+          "shoot": "2025-04-06 special-mc-haum-inkigayo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/250407_Haum.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250407_Haum.png",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Haum — K-POPIT interview (2025-04-07)",
+          "caption": "K-POPIT interview · 2025-04-07",
+          "shoot": "2025-04-07 k-popit-interview"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/1/250422-KIIIKIII-X-UPDATE-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250422-KIIIKIII-INSTAGRAM-UPDATE-HAUM",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-04-22)",
+          "caption": "SNS post · 2025-04-22",
+          "shoot": "2025-04-22 instagram-haum"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/1/250503-HAUM-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250503-HAUM-AT-FANSIGN-EVENT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Fansign Event (2025-05-03)",
+          "caption": "Fansign Event · 2025-05-03",
+          "shoot": "2025-05-03 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/bd/1/250512-HAUM-AT-GMP-AIRPORT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250512-HAUM-AT-GMP-AIRPORT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — GMP Airport (2025-05-12)",
+          "caption": "GMP Airport · 2025-05-12",
+          "shoot": "2025-05-12 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/1e/0/250518-ELLE-Photo-shoot-Behind-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250518-ELLE-Photo-shoot-Behind-HAUM",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — ELLE Photo shoot Behind (2025-05-18)",
+          "caption": "ELLE Photo shoot Behind · 2025-05-18",
+          "shoot": "2025-05-18 elle-photo-shoot-behind"
+        },
+        {
+          "url": "https://kpopping.com/documents/60/2/250531-HAUM-AT-KT-POP-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250531-HAUM-AT-KT-POP",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Kt-pop 2025 (2025-05-31)",
+          "caption": "Kt-pop 2025 · 2025-05-31",
+          "shoot": "2025-05-31 kt-pop-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/cd/1/250617-KiiiKiii-HAUM-Berriz-Update-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250617-KiiiKiii-HAUM-Berriz-Update",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-06-17)",
+          "caption": "SNS post · 2025-06-17",
+          "shoot": "2025-06-17 berriz"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/2/250712-KIIIKIII-X-UPDATE-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250712-KIIIKIII-X-UPDATE-HAUM",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-07-12)",
+          "caption": "SNS post · 2025-07-12",
+          "shoot": "2025-07-12 x-haum"
+        },
+        {
+          "url": "https://kpopping.com/documents/81/0/250806-HAUM-AT-KANSAI-COLLECTION-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250806-HAUM-AT-KANSAI-COLLECTION",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Kansai Collection 2025 (2025-08-06)",
+          "caption": "Kansai Collection 2025 · 2025-08-06",
+          "shoot": "2025-08-06 kansai-collection-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/0/250818-Haum-at-Park-Sohyun-s-Love-Game-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250818-Haum-at-MBC-Radio-Park-Sohyun-s-Love-Game",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — MBC Radio - Park Sohyun's ‘Love Game’ (2025-08-18)",
+          "caption": "MBC Radio - Park Sohyun's ‘Love Game’ · 2025-08-18",
+          "shoot": "2025-08-18 mbc-radio-park-sohyun"
+        },
+        {
+          "url": "https://kpopping.com/documents/59/4/250825-Haum-at-ISAC-Ayukdae-Championship-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250825-Haum-at-ISAC-Ayukdae-Championship",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — ISAC Ayukdae Championship (2025-08-25)",
+          "caption": "ISAC Ayukdae Championship · 2025-08-25",
+          "shoot": "2025-08-25 isac-ayukdae-championship"
+        },
+        {
+          "url": "https://kpopping.com/documents/9a/4/250907-HAUM-at-Taiwan-Airport-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250907-HAUM-at-Taiwan-Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Taiwan Airport (2025-09-07)",
+          "caption": "Taiwan Airport · 2025-09-07",
+          "shoot": "2025-09-07 taiwan-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/38/1/250918-KiiiKiii-Instagram-Update-with-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250918-KiiiKiii-Instagram-Update-with-HAUM",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-09-18)",
+          "caption": "SNS post · 2025-09-18",
+          "shoot": "2025-09-18 instagram-haum"
+        },
+        {
+          "url": "https://kpopping.com/documents/d2/0/250930-KIIIKIII-TWITTER-UPDATE-WITH-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250930-KIIIKIII-TWITTER-UPDATE-WITH-HAUM",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-09-30)",
+          "caption": "SNS post · 2025-09-30",
+          "shoot": "2025-09-30 twitter-haum"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/4/251015-HAUM-at-Love-Your-W-Korea-2025-20th-Breast-Cancer-Awareness-Campaign-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251015-HAUM-at-Love-Your-W-Korea-2025-20th-Breast-Cancer-Awareness-Campaign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Love Your W Korea 2025 20th Breast Cancer Awareness Campaign (2025-10-15)",
+          "caption": "Love Your W Korea 2025 20th Breast Cancer Awareness Campaign · 2025-10-15",
+          "shoot": "2025-10-15 love-your-w-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/4/251025-KiiiKiii-Haum-at-Tiktok-Awards-Red-Carpet-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251025-KiiiKiii-Haum-at-Tiktok-Awards-Red-Carpet",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Tiktok Awards Red Carpet (2025-10-25)",
+          "caption": "Tiktok Awards Red Carpet · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-red-carpet"
+        },
+        {
+          "url": "https://kpopping.com/documents/35/1/251113-KiiiKiii-Instagram-Update-with-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251113-KiiiKiii-SNS-Updates-with-HAUM",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-11-13)",
+          "caption": "SNS post · 2025-11-13",
+          "shoot": "2025-11-13 sns-updates-haum"
+        },
+        {
+          "url": "https://kpopping.com/documents/b0/1/251207-HAUM-at-ACON-2025-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251207-HAUM-at-ACON",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — ACON 2025 (2025-12-07)",
+          "caption": "ACON 2025 · 2025-12-07",
+          "shoot": "2025-12-07 acon-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/5/251224-KiiiKiii-Twitter-Update-with-HAUM-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251224-KiiiKiii-Twitter-Update-with-HAUM",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2025-12-24)",
+          "caption": "SNS post · 2025-12-24",
+          "shoot": "2025-12-24 twitter-haum"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783366445513-5sbebz-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260110-haum-at-the-40th-golden-disc-awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — The 40th Golden Disc Awards (2026-01-10)",
+          "caption": "The 40th Golden Disc Awards · 2026-01-10",
+          "shoot": "2026-01-10 40th-golden-disc-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785939737035-hqv5wo-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260128-haum-at-gmphnd-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — GMP/HND Airport (2026-01-28)",
+          "caption": "GMP/HND Airport · 2026-01-28",
+          "shoot": "2026-01-28 gmp-hnd-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787962078843-0y33ic-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260206-haum-at-music-bank",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — Music Bank (2026-02-06)",
+          "caption": "Music Bank · 2026-02-06",
+          "shoot": "2026-02-06 music-bank"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771993894534-x2ne7t-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260220-haum-at-k-town4u-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — K-Town4U Fansign Event (2026-02-20)",
+          "caption": "K-Town4U Fansign Event · 2026-02-20",
+          "shoot": "2026-02-20 k-town4u-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773368411362-y1z8qp-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260308-haum-delulu-at-sbs-inkigayo-on-site-photos",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — “Delulu” at SBS Inkigayo On-Site Photos (2026-03-08)",
+          "caption": "“Delulu” at SBS Inkigayo On-Site Photos · 2026-03-08",
+          "shoot": "2026-03-08 delulu-sbs-inkigayo-on"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774805345993-2nilov-0.webp",
+          "sourceUrl": "https://kpopping.com/kpics/260328-kiiikiii-haum-at-head-in-the-clouds-festival-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — HEAD IN THE CLOUDS Festival in Tokyo (2026-03-28)",
+          "caption": "HEAD IN THE CLOUDS Festival in Tokyo · 2026-03-28",
+          "shoot": "2026-03-28 head-in-clouds-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783700239041-88nkmd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260422-kiiikiii-twitter-update-haum",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2026-04-22)",
+          "caption": "SNS post · 2026-04-22",
+          "shoot": "2026-04-22 twitter-haum"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779379430914-dvored-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260521-kiiikiii-twitter-update-haum",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2026-05-21)",
+          "caption": "SNS post · 2026-05-21",
+          "shoot": "2026-05-21 twitter-haum"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785017841079-3tx0xt-1.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-kiiikiii-twitter-update-haum",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2026-07-25)",
+          "caption": "SNS post · 2026-07-25",
+          "shoot": "2026-07-25 twitter-haum"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787538997961-46myu8-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260823-haum-at-wm-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — WM Fansign (2026-08-23)",
+          "caption": "WM Fansign · 2026-08-23",
+          "shoot": "2026-08-23 wm-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789844104399-w3648q-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260919-haum-at-the-fact-music-awards-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — The Fact Music Awards 2026 (2026-09-19)",
+          "caption": "The Fact Music Awards 2026 · 2026-09-19",
+          "shoot": "2026-09-19 fact-music-awards-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792942334464-8jy1me-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261025-haum-at-kiiikiii-festiiival-japan-edition",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — FesTiiival JAPAN Edition (2026-10-25)",
+          "caption": "FesTiiival JAPAN Edition · 2026-10-25",
+          "shoot": "2026-10-25 festiiival-japan-edition"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781025225242-o0jm5n-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260609-kiiikiii-twitter-update-haum",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Haum — SNS post (2026-06-09)",
+          "caption": "SNS post · 2026-06-09",
+          "shoot": "2026-06-09 twitter-haum"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Haum"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Haum"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KiiiKiii%20Haum"
+        }
+      ]
+    },
+    {
+      "id": "kya",
+      "stageName": "Kya",
+      "hangul": "키야",
+      "birthName": "Park Ji-woo (박지우)",
+      "birthday": "2010-12-18",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Maknae"
+      ],
+      "heightCm": "171",
+      "mbti": "INTJ",
+      "symbol": "💥",
+      "color": "#d6333a",
+      "recognitionTips": [
+        "The maknae (born 2010, 14 at debut) but also the tallest member at about 171 cm.",
+        "Trained in Korean traditional dance, which shows in her posture and lines."
+      ],
+      "facts": [
+        "Starship’s first idol born in 2010.",
+        "A former child model who also trained at Source Music and briefly at P NATION before Starship.",
+        "Majored in Korean dance at Yewon Middle School and later passed the middle-school equivalency exam; she ran a beauty YouTube channel as a kid."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/b4/1/250218-KiiiKiii-Twitter-Update-Kya-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250218-KiiiKiii-Twitter-Update-Kya",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-02-18)",
+          "caption": "SNS post · 2025-02-18",
+          "shoot": "2025-02-18 twitter-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/1/250324-KiiiKiii-KYA-1st-EP-UNCUT-GEM-Debut-Showcase-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250324-KiiiKiii-KYA-1st-EP-UNCUT-GEM-Debut-Showcase",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — 1st EP 'UNCUT GEM' - Debut Showcase (2025-03-24)",
+          "caption": "1st EP 'UNCUT GEM' - Debut Showcase · 2025-03-24",
+          "shoot": "2025-03-24 1st-ep-uncut-gem"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/1/250403-KiiiKiii-Twitter-Update-Kya-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250403-KiiiKiii-Twitter-Update-Kya",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-04-03)",
+          "caption": "SNS post · 2025-04-03",
+          "shoot": "2025-04-03 twitter-kya"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/250407_Kya.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250407_Kya.png",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Kya — K-POPIT interview (2025-04-07)",
+          "caption": "K-POPIT interview · 2025-04-07",
+          "shoot": "2025-04-07 k-popit-interview"
+        },
+        {
+          "url": "https://kpopping.com/documents/69/2/250416-KIIIKIII-X-UPDATE-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250416-KIIIKIII-X-UPDATE-KYA",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-04-16)",
+          "caption": "SNS post · 2025-04-16",
+          "shoot": "2025-04-16 x-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/69/4/250426-KYA-AT-K4-FANSIGN-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250426-KYA-AT-K4-FANSIGN",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — K4 Fansign (2025-04-26)",
+          "caption": "K4 Fansign · 2025-04-26",
+          "shoot": "2025-04-26 k4-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/0/250505-KIIIKIII-X-UPDATE-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250505-KIIIKIII-X-UPDATE-KYA",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-05-05)",
+          "caption": "SNS post · 2025-05-05",
+          "shoot": "2025-05-05 x-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/0/250515-KIIIKIII-INSTAGRAM-UPDATE-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250515-KIIIKIII-INSTAGRAM-UPDATE-KYA",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-05-15)",
+          "caption": "SNS post · 2025-05-15",
+          "shoot": "2025-05-15 instagram-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/b2/5/250528-KiiiKiii-KYA-at-Asia-Star-Entertainer-Awards-2025-Day-1-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250528-KiiiKiii-KYA-at-Asia-Star-Entertainer-Awards-2025-Day",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Asia Star Entertainer Awards 2025 Day 1 (2025-05-28)",
+          "caption": "Asia Star Entertainer Awards 2025 Day 1 · 2025-05-28",
+          "shoot": "2025-05-28 asia-star-entertainer-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/03/2/250609-KiiiKiii-KYA-Berriz-Update-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250609-KiiiKiii-KYA-Berriz-Update",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-06-09)",
+          "caption": "SNS post · 2025-06-09",
+          "shoot": "2025-06-09 berriz"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/0/250706-KYA-AT-HND-GMP-AIRPORT-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250706-KYA-AT-HND-GMP-AIRPORT",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Hnd/gmp Airport (2025-07-06)",
+          "caption": "Hnd/gmp Airport · 2025-07-06",
+          "shoot": "2025-07-06 hnd-gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/3/250802-KYA-AT-SLUSH-TRUCK-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250802-KYA-AT-SLUSH-TRUCK",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Slush Truck (2025-08-02)",
+          "caption": "Slush Truck · 2025-08-02",
+          "shoot": "2025-08-02 slush-truck"
+        },
+        {
+          "url": "https://kpopping.com/documents/6e/1/250816-Kya-at-Soundwave-Fansign-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250816-Kya-at-Soundwave-Fansign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Soundwave Fansign (2025-08-16)",
+          "caption": "Soundwave Fansign · 2025-08-16",
+          "shoot": "2025-08-16 soundwave-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/2/250822-Kya-at-Music-Bank-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250822-Kya-at-Music-Bank",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Music Bank (2025-08-22)",
+          "caption": "Music Bank · 2025-08-22",
+          "shoot": "2025-08-22 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/bb/3/250831-Kya-at-MakeStar-Fansign-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250831-Kya-at-MakeStar-Fansign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — MakeStar Fansign (2025-08-31)",
+          "caption": "MakeStar Fansign · 2025-08-31",
+          "shoot": "2025-08-31 makestar-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/2/250913-KYA-at-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250913-KYA-at-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Fansign Event (2025-09-13)",
+          "caption": "Fansign Event · 2025-09-13",
+          "shoot": "2025-09-13 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/46/4/250922-KiiiKiii-Twitter-Update-with-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250922-KiiiKiii-Twitter-Update-with-KYA",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-09-22)",
+          "caption": "SNS post · 2025-09-22",
+          "shoot": "2025-09-22 twitter-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/a9/4/251012-Kya-at-Soundwave-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251012-Kya-at-WithMuu-Fansign-Event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — WithMuu Fansign Event (2025-10-12)",
+          "caption": "WithMuu Fansign Event · 2025-10-12",
+          "shoot": "2025-10-12 withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/56/5/251023-Kya-at-Masan-University-Festival-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251023-Kya-at-Masan-University-Festival",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Masan University Festival (2025-10-23)",
+          "caption": "Masan University Festival · 2025-10-23",
+          "shoot": "2025-10-23 masan-university-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/86/1/251110-KiiiKiii-Twitter-Update-with-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251110-KiiiKiii-Twitter-Update-with-KYA",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-11-10)",
+          "caption": "SNS post · 2025-11-10",
+          "shoot": "2025-11-10 twitter-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/89/1/251122-KiiiKiii-Twitter-Update-with-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251122-KiiiKiii-Twitter-Update-with-KYA",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-11-22)",
+          "caption": "SNS post · 2025-11-22",
+          "shoot": "2025-11-22 twitter-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/54/5/251211-KiiiKiii-Twitter-Update-with-KYA-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251211-KiiiKiii-Twitter-Update-with-KYA",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2025-12-11)",
+          "caption": "SNS post · 2025-12-11",
+          "shoot": "2025-12-11 twitter-kya"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/4/251225-Kya-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251225-Kya-at-2025-SBS-Gayo-Daejeon",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — 2025 SBS Gayo Daejeon (2025-12-25)",
+          "caption": "2025 SBS Gayo Daejeon · 2025-12-25",
+          "shoot": "2025-12-25 2025-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783706975375-wa1z3z-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260114-kiiikiii-twitter-update-kya",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — SNS post (2026-01-14)",
+          "caption": "SNS post · 2026-01-14",
+          "shoot": "2026-01-14 twitter-kya"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785957666405-qylgsm-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260201-kya-at-music-korea-mini-fanmeeting",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Music Korea Mini Fanmeeting (2026-02-01)",
+          "caption": "Music Korea Mini Fanmeeting · 2026-02-01",
+          "shoot": "2026-02-01 music-korea-mini-fanmeeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787963075396-00ab1k-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260207-kya-at-withmuu-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — WithMuu Fansign (2026-02-07)",
+          "caption": "WithMuu Fansign · 2026-02-07",
+          "shoot": "2026-02-07 withmuu-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773368439219-k2t4r1-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260308-kya-delulu-at-sbs-inkigayo-on-site-photos",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — “Delulu” at SBS Inkigayo On-Site Photos (2026-03-08)",
+          "caption": "“Delulu” at SBS Inkigayo On-Site Photos · 2026-03-08",
+          "shoot": "2026-03-08 delulu-sbs-inkigayo-on"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774805390952-k701tn-0.webp",
+          "sourceUrl": "https://kpopping.com/kpics/260328-kiiikiii-kya-at-head-in-the-clouds-festival-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — HEAD IN THE CLOUDS Festival in Tokyo (2026-03-28)",
+          "caption": "HEAD IN THE CLOUDS Festival in Tokyo · 2026-03-28",
+          "shoot": "2026-03-28 head-in-clouds-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777932268987-kxf8xi-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260502-kya-at-k-spark-in-macau",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — K-SPARK in Macau (2026-05-02)",
+          "caption": "K-SPARK in Macau · 2026-05-02",
+          "shoot": "2026-05-02 k-spark-in-macau"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781990845941-xmnjo7-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260620-kya-at-2026-seoul-music-awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — 2026 Seoul Music Awards (2026-06-20)",
+          "caption": "2026 Seoul Music Awards · 2026-06-20",
+          "shoot": "2026-06-20 2026-seoul-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785988913661-kb8w6o-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260806-kya-at-whykiiikiii-pop-up-store",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — WhyKiiiKiii Pop Up Store (2026-08-06)",
+          "caption": "WhyKiiiKiii Pop Up Store · 2026-08-06",
+          "shoot": "2026-08-06 why-pop-up-store"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786995528042-rye0m6-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260817-kya-at-joeun-music-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Joeun Music fansign (2026-08-17)",
+          "caption": "Joeun Music fansign · 2026-08-17",
+          "shoot": "2026-08-17 joeun-music-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787876170196-qnxm4f-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260827-kya-at-k-world-dream-awards-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — K-WORLD Dream Awards 2026 (2026-08-27)",
+          "caption": "K-WORLD Dream Awards 2026 · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789844270237-gfvqhr-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260919-kya-at-the-fact-music-awards-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — The Fact Music Awards 2026 (2026-09-19)",
+          "caption": "The Fact Music Awards 2026 · 2026-09-19",
+          "shoot": "2026-09-19 fact-music-awards-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793242063654-2qyc0h-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261029-kya-at-rockfish-weatherwear-26-winter-presentation",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Kya — Rockfish Weatherwear 26 Winter Presentation (2026-10-29)",
+          "caption": "Rockfish Weatherwear 26 Winter Presentation · 2026-10-29",
+          "shoot": "2026-10-29 rockfish-weatherwear-26-winter"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Kya_(vocalist)"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Kya"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KiiiKiii%20Kya"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/KiiiKiii_in_August_2026.png/1280px-KiiiKiii_in_August_2026.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KiiiKiii_in_August_2026.png",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "alt": "KiiiKiii — WhyKiiiKiii promotions, L–R Kya, Leesol, Jiyu, Haum, Sui (2026-08-07)",
+      "caption": "WhyKiiiKiii promotions, L–R Kya, Leesol, Jiyu, Haum, Sui · 2026-08-07",
+      "shoot": "2026-08-07 whykiiikiii-promotions-l-r-kya-leesol-jiyu-haum-sui"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2025-11-11_KiiiKiii%28%ED%82%A4%ED%82%A4%29_at_SBS_Radio_01.jpg/1280px-2025-11-11_KiiiKiii%28%ED%82%A4%ED%82%A4%29_at_SBS_Radio_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-11-11_KiiiKiii(%ED%82%A4%ED%82%A4)_at_SBS_Radio_01.jpg",
+      "credit": "SBS Radio 에라오",
+      "license": "CC BY 4.0",
+      "alt": "KiiiKiii — SBS Radio (2025-11-11)",
+      "caption": "SBS Radio · 2025-11-11",
+      "shoot": "2025-11-11 sbs-radio"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/KiiiKiii_251025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KiiiKiii_251025.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "alt": "KiiiKiii — TV Ten interview (2025-10-25)",
+      "caption": "TV Ten interview · 2025-10-25",
+      "shoot": "2025-10-25 tv-ten"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kiiikiii_250604.png/1280px-Kiiikiii_250604.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiiikiii_250604.png",
+      "credit": "TV Ten",
+      "license": "CC BY 3.0",
+      "alt": "KiiiKiii — TV Ten interview (2025-06-04)",
+      "caption": "TV Ten interview · 2025-06-04",
+      "shoot": "2025-06-04 tv-ten"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/250407_Kiiikiii_%28%ED%82%A4%ED%82%A4%29.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:250407_Kiiikiii_(%ED%82%A4%ED%82%A4).png",
+      "credit": "K-POPIT 케이팝잇 TV10",
+      "license": "CC BY 3.0",
+      "alt": "KiiiKiii — K-POPIT interview (2025-04-07)",
+      "caption": "K-POPIT interview · 2025-04-07",
+      "shoot": "2025-04-07 k-popit-interview"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kiiikiii_250326.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiiikiii_250326.jpg",
+      "credit": "SBS Radio 에라오",
+      "license": "CC BY 3.0",
+      "alt": "KiiiKiii — SBS Radio, debut week (2025-03-26)",
+      "caption": "SBS Radio, debut week · 2025-03-26",
+      "shoot": "2025-03-26 sbs-radio-debut-week"
+    }
+  ],
+  "releases": [
+    {
+      "id": "uncut-gem",
+      "title": "UNCUT GEM",
+      "type": "EP",
+      "date": "2025-03-24",
+      "titleTracks": [
+        "I DO ME",
+        "BTG"
+      ],
+      "circlePeak": 1,
+      "salesKor": 210484,
+      "note": "Debut EP, #1 on the Circle album chart and #33 on Oricon. “I DO ME” came out a month early, and “DEBUT SONG” got its own MV the week after."
+    },
+    {
+      "id": "dancing-alone",
+      "title": "DANCING ALONE",
+      "type": "digital single",
+      "date": "2025-08-06",
+      "titleTracks": [
+        "DANCING ALONE"
+      ],
+      "note": "First digital single, with the B-side “Strawberry Cheesegame” and four decade-themed remixes of the title song."
+    },
+    {
+      "id": "to-me-from-me",
+      "title": "To Me From Me",
+      "type": "other",
+      "date": "2025-11-04",
+      "titleTracks": [
+        "To Me From Me"
+      ],
+      "note": "Produced by Tablo for the Kakao web novel Dear.X, in which the members are the main characters. Later added to Delulu Pack."
+    },
+    {
+      "id": "delulu-pack",
+      "title": "Delulu Pack",
+      "type": "EP",
+      "date": "2026-01-26",
+      "titleTracks": [
+        "404 (New Era)"
+      ],
+      "circlePeak": 4,
+      "salesKor": 119259,
+      "note": "Second EP. “404 (New Era)” became their first #1 single and earned a Grammy nomination for Best Asian Pop Music Performance."
+    },
+    {
+      "id": "go-on",
+      "title": "Go On",
+      "type": "other",
+      "date": "2026-04-11",
+      "titleTracks": [
+        "Go On"
+      ],
+      "note": "Their first drama OST, for Perfect Crown (Part 2)."
+    },
+    {
+      "id": "whykiiikiii",
+      "title": "WhyKiiiKiii",
+      "type": "EP",
+      "date": "2026-08-10",
+      "titleTracks": [
+        "Pop Off Pop Off"
+      ],
+      "circlePeak": 4,
+      "salesKor": 139713,
+      "note": "Third EP, #13 on Oricon. “Candy Pink Magic Hole Flip Phone” was pre-released with a stop-motion video on 2026-07-30."
+    }
+  ],
+  "songs": [
+    {
+      "title": "I DO ME",
+      "release": "uncut-gem",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "hAEfi_SKTEU",
+      "spotifyId": "5PclMa9Pxs1OFWSAS6Nid9",
+      "metrics": {
+        "spotifyStreams": 44955185,
+        "spotifyDaily": 47085,
+        "youtubeViews": 22296085,
+        "circlePeak": 13,
+        "globalPeak": "NC"
+      },
+      "note": "The debut single, out a month before the EP. Won Best Music Video at the 2025 Melon Music Awards and gave them a music-show win 12 days after the EP."
+    },
+    {
+      "title": "DEBUT SONG",
+      "release": "uncut-gem",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "UAdxlj4Cgjw",
+      "spotifyId": "2ET4Zm31wwGrLV5iQNZTk4",
+      "metrics": {
+        "spotifyStreams": 1976124,
+        "spotifyDaily": 1781,
+        "youtubeViews": 2168009,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "A genre-hopping, chiptune-and-flute pre-debut celebration song with its own MV."
+    },
+    {
+      "title": "GROUNDWORK",
+      "release": "uncut-gem",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "8NpCghW0Hkw",
+      "spotifyId": "0aLNzUmrKvkjaKyh7C2NRZ",
+      "metrics": {
+        "spotifyStreams": 2309150,
+        "spotifyDaily": 2240,
+        "youtubeViews": 1849763,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Got a follow-up MV a month after debut."
+    },
+    {
+      "title": "BTG",
+      "release": "uncut-gem",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "hnCd1RyTaOA",
+      "spotifyId": "0YJVQS3v3ocOMPzVy9yuXE",
+      "metrics": {
+        "spotifyStreams": 14794216,
+        "spotifyDaily": 14824,
+        "youtubeViews": 4748989,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "The MV released on debut day, and the song they performed on music shows that week."
+    },
+    {
+      "title": "THERE THEY GO",
+      "release": "uncut-gem",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1hIkmSdcecVNlWSXTHMJjD",
+      "metrics": {
+        "spotifyStreams": 1778157,
+        "spotifyDaily": 1893,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "ONE OFF (한 개뿐인)",
+      "release": "uncut-gem",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "168EFqRIP1A55LFeGiRPJW",
+      "metrics": {
+        "spotifyStreams": 2201510,
+        "spotifyDaily": 2467,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "DANCING ALONE",
+      "release": "dancing-alone",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "u5wMLWs6LSs",
+      "spotifyId": "3vC63Nh3rSREo7qDHgnx8I",
+      "metrics": {
+        "spotifyStreams": 21127344,
+        "spotifyDaily": 34676,
+        "youtubeViews": 15308001,
+        "circlePeak": 95,
+        "globalPeak": "NC"
+      },
+      "note": "A song about friendship; summer 2025 single."
+    },
+    {
+      "title": "Strawberry Cheesegame (딸기게임)",
+      "release": "dancing-alone",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3bwIZ1JeL6Atyk9seFX0RY",
+      "metrics": {
+        "spotifyStreams": 4320580,
+        "spotifyDaily": 7498,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Promoted with a lyric video, not an MV."
+    },
+    {
+      "title": "To Me From Me",
+      "release": "to-me-from-me",
+      "year": 2025,
+      "kind": "ost",
+      "spotifyId": "7A7QX1v28tOT9Zzolqrbwz",
+      "metrics": {
+        "spotifyStreams": 4715512,
+        "spotifyDaily": 5425,
+        "youtubeViews": null,
+        "circlePeak": 163,
+        "globalPeak": null
+      },
+      "note": "Produced by Tablo."
+    },
+    {
+      "title": "Delulu",
+      "release": "delulu-pack",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7tW0oKXTVpfaKECX08PRwH",
+      "metrics": {
+        "spotifyStreams": 29398197,
+        "spotifyDaily": 64373,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "The EP opener, released with a track film rather than an MV; their most-streamed B-side by far."
+    },
+    {
+      "title": "404 (New Era)",
+      "release": "delulu-pack",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "zhHB4dZTChw",
+      "spotifyId": "7Dgh6z47wLzI5wikmGsYC3",
+      "metrics": {
+        "spotifyStreams": 97519743,
+        "spotifyDaily": 218145,
+        "youtubeViews": 29173697,
+        "circlePeak": 1,
+        "globalPeak": 149
+      },
+      "note": "Their first #1 in Korea and first Billboard Global 200 entry; Grammy-nominated for Best Asian Pop Music Performance."
+    },
+    {
+      "title": "UNDERDOGS",
+      "release": "delulu-pack",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "5yxPkuS0bzgjtyHZkDm2zF",
+      "metrics": {
+        "spotifyStreams": 7343982,
+        "spotifyDaily": 13837,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "MUNGNYANG (멍냥)",
+      "release": "delulu-pack",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1FmxgouSAJVOUiI4UzQjcc",
+      "metrics": {
+        "spotifyStreams": 3367624,
+        "spotifyDaily": 4854,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Dizzy",
+      "release": "delulu-pack",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "56f8q8bWmA1w1DyoBHvHvp",
+      "metrics": {
+        "spotifyStreams": 4281437,
+        "spotifyDaily": 6461,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Go On",
+      "release": "go-on",
+      "year": 2026,
+      "kind": "ost",
+      "spotifyId": "5gnrFTxEwfZqEm5nQH9tGG",
+      "metrics": {
+        "spotifyStreams": 1693558,
+        "spotifyDaily": 2087,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Perfect Crown OST."
+    },
+    {
+      "title": "Ever2Late!",
+      "release": "whykiiikiii",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3ylp1dzetwndaWcpHBQUXv",
+      "metrics": {
+        "spotifyStreams": 4554614,
+        "spotifyDaily": 18155,
+        "youtubeViews": null,
+        "circlePeak": 155,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hey Hi",
+      "release": "whykiiikiii",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0hC0ZRWbYnRxDJhRAPfzsy",
+      "metrics": {
+        "spotifyStreams": 3051558,
+        "spotifyDaily": 11067,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Pop Off Pop Off",
+      "release": "whykiiikiii",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "UsbRoaH6y-Q",
+      "spotifyId": "0USn5f2VZGbHjHkbjcijzU",
+      "metrics": {
+        "spotifyStreams": 25855099,
+        "spotifyDaily": 155085,
+        "youtubeViews": 16214861,
+        "circlePeak": 10,
+        "globalPeak": "NC"
+      },
+      "note": "Summer 2026 title track; top 10 in Korea and their second-biggest song day to day."
+    },
+    {
+      "title": "SWEET SOUR",
+      "release": "whykiiikiii",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3TPPESvMtVS5zt7FAX2M9n",
+      "metrics": {
+        "spotifyStreams": 5348965,
+        "spotifyDaily": 26686,
+        "youtubeViews": null,
+        "circlePeak": 184,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Candy Pink Magic Hole Flip Phone (나 어떡해)",
+      "release": "whykiiikiii",
+      "year": 2026,
+      "kind": "pre-release",
+      "spotifyId": "1my8zFESgULmuj3D2tzK1R",
+      "metrics": {
+        "spotifyStreams": 6806202,
+        "spotifyDaily": 31841,
+        "youtubeViews": null,
+        "circlePeak": 89,
+        "globalPeak": null
+      },
+      "note": "A hyperpop pre-release promoted with a stop-motion video instead of an MV."
+    },
+    {
+      "title": "Blue Hour",
+      "release": "whykiiikiii",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3NNzHpTFi06KnqMv3tVlrR",
+      "metrics": {
+        "spotifyStreams": 2473930,
+        "spotifyDaily": 9060,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — KiiiKiii Spotify songs (data dated 2026-11-26)",
+      "url": "https://kworb.net/spotify/artist/63sat2XSMKdwKfqspmYQKP_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (STARSHIP channel), exact view counts read in the browser",
+      "url": "https://www.youtube.com/watch?v=zhHB4dZTChw",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — KiiiKiii (discography section: Circle, Billboard Global 200, album sales)",
+      "url": "https://en.wikipedia.org/wiki/KiiiKiii",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Wikipedia — Uncut Gem, Delulu Pack and WhyKiiiKiii articles",
+      "url": "https://en.wikipedia.org/wiki/Delulu_Pack",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "Kprofiles — KiiiKiii members profile",
+      "url": "https://kprofiles.com/kiiikiii-members-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:KiiiKiii",
+      "url": "https://commons.wikimedia.org/wiki/Category:KiiiKiii",
+      "retrieved": "2026-11-28"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/KiiiKiii",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "IMVDb has no KiiiKiii page and kworb has no YouTube page for them, so MV views were read directly from each YouTube watch page on 2026-11-28 (exact, but a single snapshot).",
+    "Delulu (track film), Strawberry Cheesegame (lyric video) and Candy Pink Magic Hole Flip Phone (stop-motion video) have no MV, so they are ranked without YouTube data.",
+    "Billboard Global 200: only “404 (New Era)” charted (#149). The other singles are “—” in Wikipedia’s singles table (NC); B-sides and OSTs are not in any WW column, so their global peak is unknown (null).",
+    "Wikipedia gives the debut as 2025-03-24 (the EP); the group celebrates 2025-02-24, when “I DO ME” came out, as its anniversary.",
+    "Members say they have no fixed positions apart from leader (Jiyu); the positions listed are the early ones reported at debut. Heights for Jiyu and Sui are given as ranges.",
+    "BTG is listed as a title track because it got the debut-day MV and music-show promotion; Wikipedia’s singles table lists only “I DO ME” from UNCUT GEM.",
+    "The four decade-themed DANCING ALONE versions, the Go On instrumental and the “Message from KiiiKiii” track are left out of the song list."
+  ]
+}
