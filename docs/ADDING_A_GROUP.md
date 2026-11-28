@@ -5,6 +5,13 @@ nothing is fetched when someone views a page. Claude does the research and
 writes the file; `npm run build` validates it against `src/lib/schema.mjs`
 and refuses to build if anything is malformed.
 
+**Keep the site clean.** Don't add disclaimers, methodology notes, source
+lists, "estimated" labels, footnotes or photo-credit captions to pages or
+components. `sources` and `caveats` in the JSON are an internal research
+record for the next refresh and are never rendered. Photo `credit`,
+`license` and `sourceUrl` stay in the data (they show on hover and in the
+lightbox only).
+
 `data/groups/nmixx.json` is the reference example. Copy its shape.
 
 **How to actually find each piece of data (tools, snippets, dead ends): see
@@ -40,6 +47,7 @@ and add any new releases, songs and photos.
 
 - [ ] `npm run build` passes (it runs `npm run validate` first)
 - [ ] Every member has photos; group has at least one `groupPhotos` entry (the first is the hero image)
-- [ ] `sources` has an entry for every source used, with `retrieved` dates
-- [ ] `caveats` lists anything missing, estimated or inferred
+- [ ] `sources` has an entry for every source used, with `retrieved` dates (internal record, not shown)
+- [ ] `caveats` lists anything missing, estimated or inferred (internal record, not shown)
+- [ ] No disclaimer or methodology text added to the site
 - [ ] Top 10 of the ranking looks sane to a fan (if not, say why in the PR rather than hand-tuning numbers)

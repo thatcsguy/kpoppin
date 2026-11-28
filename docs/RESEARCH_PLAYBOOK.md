@@ -88,7 +88,7 @@ Turn facts into `recognitionTips` only when they help tell members apart in a vi
 - `npm run build` (validates).
 - Print the top 15 ranking and eyeball it: does it match what a fan would say? If a
   song looks wrong, check its data, not the weights.
-- List every gap in `caveats`.
+- List every gap in `caveats` (internal record for the next refresh; it is not shown on the site).
 
 ## 5b. Fan photos from kpopping (≈5 min, Patrick approved hotlinking these)
 

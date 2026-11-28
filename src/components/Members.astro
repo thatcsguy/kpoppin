@@ -42,7 +42,6 @@ const asOf = group.lastUpdated;
             <button type="button" class="zoom" data-src={p.url} data-credit={`${p.caption ?? ''} · ${p.credit} · ${p.license}`} data-source={p.sourceUrl}>
               <img referrerpolicy="no-referrer" src={p.url} alt={p.alt} loading="lazy" />
             </button>
-            <figcaption><a href={p.sourceUrl} title={`${p.credit} · ${p.license}`}>{p.caption?.split(' · ').pop()} · {p.credit}</a></figcaption>
           </figure>
         ))}
       </div>
@@ -54,6 +53,9 @@ const asOf = group.lastUpdated;
       )}
     </article>
   ))}
+  {group.formerMembers.length > 0 && (
+    <p class="small muted">Former members: {group.formerMembers.map((f) => `${f.name} (left ${date(f.left)}${f.note ? `; ${f.note}` : ''})`).join(', ')}</p>
+  )}
   <dialog id="lightbox">
     <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
     <img referrerpolicy="no-referrer" alt="" />
@@ -98,8 +100,6 @@ const asOf = group.lastUpdated;
   .gallery figure { margin: 0; }
   .zoom { padding: 0; border: 0; background: none; cursor: zoom-in; width: 100%; display: block; }
   .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 8px; background: var(--surface-2); }
-  .gallery figcaption { font-size: 0.7rem; margin-top: 0.2rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .gallery figcaption a { color: var(--muted); }
   .more-photos { margin: 0.75rem 0 0; }
   .sr-only { position: absolute; opacity: 0; pointer-events: none; }
   .more-toggle:not(:checked) + .gallery figure.extra { display: none; }

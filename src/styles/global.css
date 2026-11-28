@@ -48,7 +48,6 @@ p { margin: 0 0 1em; }
 .site-header .brand { font-weight: 800; font-size: 1.1rem; color: var(--text); }
 .site-header nav { display: flex; gap: 1rem; font-size: 0.95rem; }
 main { padding: 2rem 0 4rem; }
-.site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; padding: 1.5rem 0 3rem; }
 
 .muted { color: var(--muted); }
 .small { font-size: 0.85rem; }
