@@ -89,3 +89,18 @@ Turn facts into `recognitionTips` only when they help tell members apart in a vi
 - Print the top 15 ranking and eyeball it: does it match what a fan would say? If a
   song looks wrong, check its data, not the weights.
 - List every gap in `caveats`.
+
+## 5b. Fan photos from kpopping (≈5 min, Patrick approved hotlinking these)
+
+Commons is thin for newer groups. kpopping has fan-taken, SNS, music-show and
+photoshoot galleries with far more variety.
+
+1. In the browser on any kpopping.com page, find each member's idol slug (e.g.
+   `kpopping.com/profiles/idol/Lily3`); the profile page exposes the numeric idolId.
+2. Same-origin `fetch('/api/photos?idolId=<id>&limit=50&offset=0&sort=new')` returns posts
+   with `src`, `slug`, `title`, `photoDate`, `category`. Page with `offset`.
+3. Keep solo posts (title names the member and no other member), bucket by half-year,
+   round-robin across categories, and take ~24 spread over time.
+4. Photo fields: `url` = the image src, `sourceUrl` = `https://kpopping.com/kpics/<slug>`,
+   `credit` = "kpopping (<category>)". Images need `referrerpolicy="no-referrer"`
+   (the components already set it); a hotlink that dies is hidden automatically.
