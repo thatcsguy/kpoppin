@@ -13,42 +13,48 @@ const { group } = Astro.props;
 const hero = group.groupPhotos[0]; // first group photo is the hero image
 const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
 ---
-<Base title={`${group.name} — kpoppin`} description={group.tagline}>
-  <section class="hero">
-    <div class="intro">
-      <h1>{group.name} {group.hangul && <span class="muted ko">{group.hangul}</span>}</h1>
-      <p class="tagline">{group.tagline}</p>
-      <div class="meta small">
-        <span class="pill">{group.agency}</span>
-        <span class="pill">Debut {date(group.debut)}{group.debutSong && ` · “${group.debutSong}”`}</span>
-        <span class="pill">{group.members.length} members</span>
-        {group.fandom && <span class="pill">Fandom: {group.fandom}</span>}
+<Base title={`${group.name} — kpoppin`} description={group.tagline} current={group.slug}>
+  <header class="hero">
+    <h1 class="display">{group.name} {group.hangul && <span class="ko">{group.hangul}</span>}</h1>
+    <p class="tagline">{group.tagline}</p>
+    <div class="cols">
+      <div class="intro">
+        <p>{group.intro}</p>
+        <dl class="facts">
+          <div><dt class="label">Agency</dt><dd>{group.agency}</dd></div>
+          <div><dt class="label">Debut</dt><dd>{date(group.debut)}{group.debutSong && <span class="muted"> · “{group.debutSong}”</span>}</dd></div>
+          <div><dt class="label">Members</dt><dd>{group.members.length}</dd></div>
+          {group.fandom && <div><dt class="label">Fandom</dt><dd>{group.fandom}</dd></div>}
+        </dl>
+        <nav class="toc label" aria-label="On this page">
+          {group.startHere.length > 0 && <a href="#start">Start here</a>}
+          <a href="#songs">Songs</a>
+          <a href="#members">Members</a>
+          <a href="#discography">Discography</a>
+        </nav>
       </div>
-      <p>{group.intro}</p>
-      <nav class="small toc">
-        <a href="#start">Start here</a> · <a href="#songs">Top songs</a> · <a href="#members">Members</a> · <a href="#discography">Discography</a>
-      </nav>
+      {hero && (
+        <figure class="hero-img">
+          <a href={hero.sourceUrl} title={`${hero.caption ? hero.caption + ' · ' : ''}${hero.credit} · ${hero.license}`}>
+            <img referrerpolicy="no-referrer" src={hero.url} alt={hero.alt} />
+          </a>
+        </figure>
+      )}
     </div>
-    {hero && (
-      <figure class="hero-img">
-        <a href={hero.sourceUrl} title={`${hero.caption ? hero.caption + ' · ' : ''}${hero.credit} · ${hero.license}`}>
-          <img referrerpolicy="no-referrer" src={hero.url} alt={hero.alt} />
-        </a>
-      </figure>
-    )}
-  </section>
+  </header>
 
   {group.startHere.length > 0 && (
-    <section id="start">
-      <h2>Start here</h2>
+    <section id="start" class="section">
+      <div class="section-head"><h2 class="display">Start here</h2></div>
       <ol class="start">
-        {group.startHere.map((s) => {
+        {group.startHere.map((s, i) => {
           const song = songByTitle[s.title];
           return (
-            <li class="card">
-              <strong>{s.title}</strong>
-              {song?.youtubeId && <a class="small" href={`https://www.youtube.com/watch?v=${song.youtubeId}`}> ▶ MV</a>}
-              <div class="small muted">{s.why}</div>
+            <li>
+              <span class="n display">{i + 1}</span>
+              <h3>{s.title}</h3>
+              <p class="small muted">{s.why}</p>
+              {song?.youtubeId && <a class="mv" href={`https://www.youtube.com/watch?v=${song.youtubeId}`}>Watch MV</a>}
             </li>
           );
         })}
@@ -59,19 +65,36 @@ const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
   <SongRanking group={group} />
   <Members group={group} />
   <Discography group={group} />
-
 </Base>
 <style>
-  .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: start; }
-  @media (max-width: 800px) { .hero { grid-template-columns: 1fr; } .hero-img { order: -1; } }
-  h1 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: 0.25rem; }
-  .ko { font-weight: 400; font-size: 0.55em; }
-  .tagline { font-size: 1.1rem; }
-  .meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 1rem; }
+  h1 { font-size: clamp(3.5rem, 14vw, 9rem); line-height: 0.88; overflow-wrap: anywhere; }
+  h1 .ko { font-size: clamp(1rem, 2.2vw, 1.5rem); margin-left: 0.25em; white-space: nowrap; }
+  .tagline { font-size: clamp(1.15rem, 2.2vw, 1.45rem); line-height: 1.35; max-width: 34em; margin: 1.25rem 0 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem; align-items: start; margin-top: 2.5rem; }
+  .intro > p { color: var(--muted); }
+  .facts { margin: 1.5rem 0 0; border-top: 1px solid var(--line-strong); }
+  .facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; align-items: baseline; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+  .facts dd { margin: 0; }
+  .toc { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1.5rem; }
+  .toc a { color: var(--text); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
   .hero-img { margin: 0; }
-  .hero-img img { border-radius: var(--radius); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-  .toc { margin-top: 0.5rem; }
-  .start { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.6rem; counter-reset: s; }
-  .start li { padding: 0.75rem 0.9rem; counter-increment: s; }
-  .start li::before { content: counter(s); font-weight: 800; color: var(--accent); margin-right: 0.4rem; }
+  .hero-img img { border-radius: 2px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  @media (max-width: 800px) {
+    .cols { grid-template-columns: 1fr; gap: 1.75rem; margin-top: 1.75rem; }
+    .hero-img { order: -1; }
+  }
+
+  .start { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 2rem 1.5rem; }
+  .start li { border-top: 1px solid var(--line); padding-top: 0.75rem; }
+  .start .n { display: block; font-size: 2.5rem; line-height: 1; color: var(--accent); margin-bottom: 0.6rem; }
+  .start h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.35rem; }
+  .start p { margin: 0 0 0.6rem; }
+  @media (max-width: 560px) {
+    .start { grid-template-columns: 1fr; gap: 0; }
+    .start li { display: grid; grid-template-columns: 2.25rem 1fr; column-gap: 0.75rem; padding: 0.9rem 0; }
+    .start .n { grid-row: span 3; font-size: 2rem; margin: 0; }
+    .start p { margin-bottom: 0.4rem; }
+    .start .mv { justify-self: start; }
+  }
 </style>
