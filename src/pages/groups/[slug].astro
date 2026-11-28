@@ -1,0 +1,88 @@
+---
+import Base from '../../layouts/Base.astro';
+import SongRanking from '../../components/SongRanking.astro';
+import Members from '../../components/Members.astro';
+import Discography from '../../components/Discography.astro';
+import { groups } from '../../lib/groups.mjs';
+import { date } from '../../lib/format.mjs';
+
+export function getStaticPaths() {
+  return groups.map((group) => ({ params: { slug: group.slug }, props: { group } }));
+}
+const { group } = Astro.props;
+const hero = group.groupPhotos[0]; // first group photo is the hero image
+const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
+---
+<Base title={`${group.name} — kpoppin`} description={group.tagline}>
+  <section class="hero">
+    <div class="intro">
+      <h1>{group.name} {group.hangul && <span class="muted ko">{group.hangul}</span>}</h1>
+      <p class="tagline">{group.tagline}</p>
+      <div class="meta small">
+        <span class="pill">{group.agency}</span>
+        <span class="pill">Debut {date(group.debut)}{group.debutSong && ` · “${group.debutSong}”`}</span>
+        <span class="pill">{group.members.length} members</span>
+        {group.fandom && <span class="pill">Fandom: {group.fandom}</span>}
+      </div>
+      <p>{group.intro}</p>
+      <nav class="small toc">
+        <a href="#start">Start here</a> · <a href="#songs">Top songs</a> · <a href="#members">Members</a> · <a href="#discography">Discography</a> · <a href="#sources">Sources</a>
+      </nav>
+    </div>
+    {hero && (
+      <figure class="hero-img">
+        <img src={hero.url} alt={hero.alt} />
+        <figcaption class="small muted"><a href={hero.sourceUrl}>{hero.caption}</a> · {hero.credit} · {hero.license}</figcaption>
+      </figure>
+    )}
+  </section>
+
+  {group.startHere.length > 0 && (
+    <section id="start">
+      <h2>Start here</h2>
+      <ol class="start">
+        {group.startHere.map((s) => {
+          const song = songByTitle[s.title];
+          return (
+            <li class="card">
+              <strong>{s.title}</strong>
+              {song?.youtubeId && <a class="small" href={`https://www.youtube.com/watch?v=${song.youtubeId}`}> ▶ MV</a>}
+              <div class="small muted">{s.why}</div>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  )}
+
+  <SongRanking group={group} />
+  <Members group={group} />
+  <Discography group={group} />
+
+  <section id="sources">
+    <h2>Sources &amp; caveats</h2>
+    <p class="small muted">Gathered {date(group.lastUpdated)}. Numbers are snapshots and will drift until the next refresh.</p>
+    <ul class="small">
+      {Object.values(group.sources).map((s) => <li><a href={s.url}>{s.name}</a> <span class="muted">(read {date(s.retrieved)})</span></li>)}
+    </ul>
+    {group.caveats.length > 0 && <ul class="small muted">{group.caveats.map((c) => <li>{c}</li>)}</ul>}
+    {group.formerMembers.length > 0 && (
+      <p class="small muted">Former members: {group.formerMembers.map((f) => `${f.name} (left ${date(f.left)}${f.note ? `; ${f.note}` : ''})`).join(', ')}</p>
+    )}
+  </section>
+</Base>
+<style>
+  .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: start; }
+  @media (max-width: 800px) { .hero { grid-template-columns: 1fr; } .hero-img { order: -1; } }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: 0.25rem; }
+  .ko { font-weight: 400; font-size: 0.55em; }
+  .tagline { font-size: 1.1rem; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 1rem; }
+  .hero-img { margin: 0; }
+  .hero-img img { border-radius: var(--radius); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .hero-img figcaption { margin-top: 0.35rem; }
+  .toc { margin-top: 0.5rem; }
+  .start { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.6rem; counter-reset: s; }
+  .start li { padding: 0.75rem 0.9rem; counter-increment: s; }
+  .start li::before { content: counter(s); font-weight: 800; color: var(--accent); margin-right: 0.4rem; }
+</style>

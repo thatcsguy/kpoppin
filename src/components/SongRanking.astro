@@ -1,0 +1,76 @@
+---
+import { rankSongs, METRICS } from '../lib/ranking.mjs';
+import { compact, peak } from '../lib/format.mjs';
+const { group, top = 15 } = Astro.props;
+const ranked = rankSongs(group.songs);
+const releaseTitle = Object.fromEntries(group.releases.map((r) => [r.id, r.title]));
+const base = import.meta.env.BASE_URL;
+const fmt = (key, v) => (METRICS[key].kind === 'peak' ? peak(v) : compact(v));
+const tip = (r) =>
+  Object.entries(METRICS)
+    .map(([k, m]) => `${m.short}: ${r.parts[k] === null ? 'skipped (no data)' : (r.parts[k] * 100).toFixed(0) + '/100 × ' + m.weight}`)
+    .join('\n');
+---
+<section id="songs">
+  <h2>Most popular songs</h2>
+  <p class="muted small">
+    Score = weighted blend of {Object.values(METRICS).map((m, i) => `${m.short} ${Math.round(m.weight * 100)}%`).join(', ')}.
+    Missing data is skipped, not counted as zero. <a href={`${base}methodology/`}>How it works</a>
+  </p>
+  <input type="checkbox" id="showall" class="sr-only" />
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Song</th>
+          <th>Score</th>
+          {Object.values(METRICS).map((m) => <th class="num">{m.short}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        {ranked.map((r) => (
+          <tr class={r.rank > top ? 'extra' : ''}>
+            <td class="num rank">{r.rank}</td>
+            <td class="song">
+              <strong>{r.song.title}</strong>
+              {r.song.youtubeId && <a class="mv" href={`https://www.youtube.com/watch?v=${r.song.youtubeId}`} title="Watch the MV">▶ MV</a>}
+              <div class="small muted">
+                {r.song.release ? releaseTitle[r.song.release] : 'Single'} · {r.song.year}
+                {r.song.kind !== 'b-side' && <span class="pill accent">{r.song.kind}</span>}
+                {r.song.credited && <span class="pill">{r.song.credited}</span>}
+              </div>
+            </td>
+            <td class="score" title={tip(r)}>
+              <div class="bar"><span style={`width:${r.score.toFixed(1)}%`}></span></div>
+              <span class="small">{r.score.toFixed(0)}</span>
+              {r.coverage < 0.75 && <span class="small muted" title="Some metrics had no data">*</span>}
+            </td>
+            {Object.keys(METRICS).map((k) => (
+              <td class={`num ${r.parts[k] === null ? 'muted' : ''}`}>{fmt(k, r.song.metrics[k])}</td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  {ranked.length > top && (
+    <label for="showall" class="toggle">
+      <span class="more">Show all {ranked.length} songs</span><span class="less">Show top {top} only</span>
+    </label>
+  )}
+  <p class="small muted">* scored on fewer than three quarters of the weight because some data is missing (usually: no MV). Hover a score to see its breakdown. NC = did not chart.</p>
+</section>
+<style>
+  .sr-only { position: absolute; opacity: 0; pointer-events: none; }
+  #showall:not(:checked) ~ .table-scroll tr.extra { display: none; }
+  .toggle { display: inline-block; cursor: pointer; color: var(--accent); margin: 0.75rem 0; font-weight: 600; }
+  #showall:checked ~ .toggle .more, #showall:not(:checked) ~ .toggle .less { display: none; }
+  .rank { font-weight: 700; color: var(--muted); width: 2.5rem; }
+  .song { min-width: 220px; }
+  .song .pill { margin-left: 0.4rem; }
+  .mv { margin-left: 0.5rem; font-size: 0.8rem; white-space: nowrap; }
+  .score { min-width: 130px; white-space: nowrap; }
+  .bar { display: inline-block; width: 90px; height: 8px; border-radius: 4px; background: var(--surface-2); vertical-align: middle; margin-right: 0.4rem; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--bar); border-radius: 4px; }
+</style>

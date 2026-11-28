@@ -1,0 +1,97 @@
+// Schema for one group's data file (data/groups/<slug>.json).
+// Plain JS (not TS) so both the Astro build and scripts/validate.mjs can import it.
+import { z } from 'zod';
+
+const isoDate = z.string().regex(/^\d{4}-\d{2}(-\d{2})?$/, 'YYYY-MM-DD or YYYY-MM');
+
+/** Where a fact or number came from. Every metric and photo must cite one. */
+export const Source = z.object({
+  name: z.string(), // e.g. "kworb (Spotify)", "Wikipedia: Nmixx discography"
+  url: z.string().url(),
+  retrieved: isoDate, // when Claude read it
+});
+
+/**
+ * A chart peak: a position number, "NC" (source confirms it did not chart),
+ * or null (unknown — the metric is skipped for this song and weights renormalise).
+ */
+const ChartPeak = z.union([z.number().int().positive(), z.literal('NC'), z.null()]);
+
+export const Song = z.object({
+  title: z.string(),
+  release: z.string().optional(), // id of a release in `releases`
+  year: z.number().int(),
+  kind: z.enum(['title', 'pre-release', 'b-side', 'single', 'unit', 'collab', 'ost', 'other']),
+  credited: z.string().optional(), // e.g. "Jiwoo & Kyujin" for unit tracks
+  youtubeId: z.string().optional(), // official MV
+  spotifyId: z.string().optional(),
+  metrics: z.object({
+    spotifyStreams: z.number().nonnegative().nullable().default(null),
+    spotifyDaily: z.number().nonnegative().nullable().default(null),
+    youtubeViews: z.number().nonnegative().nullable().default(null),
+    circlePeak: ChartPeak.default(null),
+    globalPeak: ChartPeak.default(null),
+  }),
+  note: z.string().optional(),
+});
+
+export const Photo = z.object({
+  url: z.string().url(), // hotlinked, never re-hosted unless the license allows it
+  alt: z.string(),
+  credit: z.string(), // photographer / uploader as the source states it
+  license: z.string(), // e.g. "CC BY 3.0", "Official promo (linked, not copied)"
+  sourceUrl: z.string().url(), // page the photo came from
+  caption: z.string().optional(), // era / event, useful for recognising hair colours etc.
+});
+
+export const Member = z.object({
+  id: z.string(),
+  stageName: z.string(),
+  hangul: z.string().optional(),
+  birthName: z.string().optional(),
+  birthday: isoDate.optional(),
+  birthplace: z.string().optional(),
+  nationality: z.string().optional(),
+  positions: z.array(z.string()).default([]),
+  heightCm: z.string().optional(),
+  mbti: z.string().optional(),
+  symbol: z.string().optional(), // representative animal/emoji
+  color: z.string().optional(), // representative colour as a CSS colour
+  recognitionTips: z.array(z.string()).default([]), // "how to tell her apart"
+  facts: z.array(z.string()).default([]),
+  photos: z.array(Photo).default([]),
+  photoSearch: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+});
+
+export const Release = z.object({
+  id: z.string(),
+  title: z.string(),
+  type: z.enum(['studio album', 'EP', 'single album', 'digital single', 'japanese album', 'other']),
+  date: isoDate,
+  titleTracks: z.array(z.string()).default([]),
+  circlePeak: ChartPeak.optional(),
+  salesKor: z.number().optional(),
+  certification: z.string().optional(),
+  note: z.string().optional(),
+});
+
+export const Group = z.object({
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string(),
+  hangul: z.string().optional(),
+  agency: z.string(),
+  debut: isoDate,
+  debutSong: z.string().optional(),
+  fandom: z.string().optional(),
+  tagline: z.string(), // one-sentence "why you should care"
+  intro: z.string(), // short paragraph for newcomers
+  startHere: z.array(z.object({ title: z.string(), why: z.string() })).default([]),
+  formerMembers: z.array(z.object({ name: z.string(), left: z.string(), note: z.string().optional() })).default([]),
+  members: z.array(Member),
+  groupPhotos: z.array(Photo).default([]),
+  releases: z.array(Release),
+  songs: z.array(Song),
+  sources: z.record(z.string(), Source), // keyed by metric name or topic
+  lastUpdated: isoDate,
+  caveats: z.array(z.string()).default([]),
+});
