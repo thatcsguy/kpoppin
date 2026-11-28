@@ -943,7 +943,8 @@
         "youtubeViews": 8400000,
         "circlePeak": "NC",
         "globalPeak": "NC"
-      }
+      },
+      "youtubeId": "kBwikDvbRbI"
     },
     {
       "title": "Young, Dumb, Stupid",
@@ -1358,7 +1359,8 @@
         "youtubeViews": 59400000,
         "circlePeak": 1,
         "globalPeak": 59
-      }
+      },
+      "youtubeId": "EmeW6li6bbo"
     },
     {
       "title": "SPINNIN' ON IT",
@@ -1373,7 +1375,8 @@
         "youtubeViews": 10400000,
         "circlePeak": 102,
         "globalPeak": null
-      }
+      },
+      "youtubeId": "RblIsNFR1j4"
     },
     {
       "title": "Phoenix",
@@ -1528,7 +1531,8 @@
         "youtubeViews": 7200000,
         "circlePeak": "NC",
         "globalPeak": "NC"
-      }
+      },
+      "youtubeId": "1tkjwhhYIFU"
     },
     {
       "title": "Crescendo",
@@ -1543,7 +1547,8 @@
         "youtubeViews": 8000000,
         "circlePeak": 154,
         "globalPeak": null
-      }
+      },
+      "youtubeId": "-SEKt_0pdHM"
     },
     {
       "title": "Heavy Serenade",
@@ -1623,14 +1628,15 @@
       "year": 2026,
       "kind": "title",
       "spotifyId": "6cnhP7JmTV1CHJJEonNC4b",
-      "note": "Released Oct 2026; MV view count not yet collected.",
+      "note": "Released Oct 2026. MV views are kworb's 2026 estimate (~28M).",
       "metrics": {
         "spotifyStreams": 7580884,
         "spotifyDaily": 105770,
-        "youtubeViews": null,
+        "youtubeViews": 28000000,
         "circlePeak": 24,
         "globalPeak": "NC"
-      }
+      },
+      "youtubeId": "roHWN9fL2SM"
     },
     {
       "title": "Kerosene",
@@ -1770,7 +1776,7 @@
       "retrieved": "2026-11-28"
     },
     "youtubeAlt": {
-      "name": "IMVDb — NMIXX videography (for MVs kworb didn’t list; rounded)",
+      "name": "IMVDb — NMIXX videography (MV views + YouTube IDs for MVs kworb didn't list; rounded)",
       "url": "https://imvdb.com/n/nmixx",
       "retrieved": "2026-11-28"
     },
@@ -1799,7 +1805,7 @@
   "caveats": [
     "MV view counts for Blue Valentine, Heavy Serenade, Crescendo, SPINNIN’ ON IT, TIC TIC and Funky Glitter Christmas come from IMVDb and are rounded to 0.1M; the rest are exact kworb figures. Where both sources list a video they agree.",
     "“Party O’Clock” and “Roller Coaster” do not appear on kworb’s NMIXX Spotify list, so they are ranked without Spotify data.",
-    "Birthday Wish (Oct 2026) has no MV view count yet, and its all-time totals are still small because it is new; the momentum metric is what lifts it.",
+    "Birthday Wish (Oct 2026) is new, so its all-time totals are small and its MV views are an estimate; the momentum metric is what lifts it.",
     "Global chart peaks are only known for singles; for b-sides that metric is skipped rather than counted as zero.",
     "Track-to-album placement for Strange Muse is based on release year and unit credits; verify on the next refresh."
   ]
