@@ -1,0 +1,3816 @@
+{
+  "slug": "ive",
+  "name": "IVE",
+  "hangul": "아이브",
+  "agency": "Starship Entertainment",
+  "debut": "2021-12-01",
+  "debutSong": "ELEVEN",
+  "fandom": "DIVE (다이브)",
+  "tagline": "Starship’s confident, elegant “self-love” girl group and one of K-pop’s most consistent hit-makers, with a string of #1 singles since their debut.",
+  "intro": "IVE debuted in December 2021 with “ELEVEN”, which went to #2 on Korea’s Circle Digital Chart and made them the fastest girl group to win a music show after debut. Two of the six members, An Yujin and Jang Wonyoung, were already famous from IZ*ONE. “LOVE DIVE” and “After LIKE” (2022) both hit #1, and “I AM” (2023) became their biggest song. Their sound mixes polished, dramatic pop with confident “I love myself” lyrics. Most of their Korean releases have sold over a million copies, and 2026’s “BANG BANG” won Song of the Year at the Melon Music Awards. The members are An Yujin, Gaeul, Rei, Jang Wonyoung, Liz and Leeseo.",
+  "startHere": [
+    {
+      "title": "I AM",
+      "why": "Their signature song: #1 on the Circle chart, their most-viewed MV."
+    },
+    {
+      "title": "LOVE DIVE",
+      "why": "Their most-streamed song on Spotify and the hit that made them the girl group of 2022."
+    },
+    {
+      "title": "After LIKE",
+      "why": "A disco-pop #1 built on “I Will Survive”; one of their most-replayed songs."
+    },
+    {
+      "title": "BANG BANG",
+      "why": "The 2026 smash: Song of the Year at the Melon Music Awards and currently one of their fastest-growing songs."
+    },
+    {
+      "title": "ELEVEN",
+      "why": "The debut single that introduced their elegant style and made them instant stars."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "yujin",
+      "stageName": "An Yujin",
+      "hangul": "안유진",
+      "birthName": "An Yu-jin (안유진)",
+      "birthday": "2003-09-01",
+      "birthplace": "Daejeon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Main Vocalist",
+        "Main Dancer"
+      ],
+      "heightCm": "173",
+      "mbti": "ISTP",
+      "symbol": "🐶 Puppy",
+      "color": "#8e5bd6",
+      "recognitionTips": [
+        "The leader: she does the talking in group greetings and acceptance speeches.",
+        "One of the two tallest members (173 cm, like Wonyoung); one of the two main vocalists with Liz.",
+        "Very energetic and athletic on variety shows; often the one cracking jokes and reacting loudest."
+      ],
+      "facts": [
+        "Former IZ*ONE member: ranked 5th on Produce 48 in 2018 alongside Wonyoung.",
+        "Was an MC on SBS’s Inkigayo from 2021 to 2022 and is a regular on the variety show Earth Arcade.",
+        "Her Revive+ solo “Force” reached #61 on the Circle Digital Chart."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791218568061-4vzbhv-0.jpg",
+          "alt": "An Yujin — At Everline Fansign (2021-12-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211211-an-yujin-at-everline-fansign",
+          "caption": "At Everline Fansign · 2021-12-11",
+          "shoot": "2021-12-11 at-everline-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/03/4/211212-IVE-Yujin-ELEVEN-at-Inkigayo-documents-1.jpeg",
+          "alt": "An Yujin — “ELEVEN” at Inkigayo (2021-12-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211212-IVE-Yujin-ELEVEN-at-Inkigayo",
+          "caption": "“ELEVEN” at Inkigayo · 2021-12-12",
+          "shoot": "2021-12-12 eleven-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/80/4/220209-IVE-Yujin-Twitter-Update-documents-1.jpeg",
+          "alt": "An Yujin — Twitter Update (2022-02-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220209-IVE-Yujin-Twitter-Update",
+          "caption": "Twitter Update · 2022-02-09",
+          "shoot": "2022-02-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/3/220303-IVE-Yujin-MC-at-Inkigayo-documents-1.jpeg",
+          "alt": "An Yujin — MC at Inkigayo (2022-03-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220303-IVE-Yujin-MC-at-Inkigayo",
+          "caption": "MC at Inkigayo · 2022-03-03",
+          "shoot": "2022-03-03 mc-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/97/1/220421-IVE-s-Yujin-Love-Dive-at-M-Countdown-documents-1.jpeg",
+          "alt": "An Yujin — 's - “Love Dive” at M Countdown (2022-04-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220421-IVE-s-Yujin-Love-Dive-at-M-Countdown",
+          "caption": "'s - “Love Dive” at M Countdown · 2022-04-21",
+          "shoot": "2022-04-21 ives-love-dive-at"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/An_Yu-jin_for_Marie_Claire_Korea_on_26052022_%282%29.png/960px-An_Yu-jin_for_Marie_Claire_Korea_on_26052022_%282%29.png",
+          "alt": "An Yujin — An Yu-jin for Marie Claire Korea on (2022-05-26)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Yu-jin_for_Marie_Claire_Korea_on_26052022_(2).png",
+          "caption": "An Yu-jin for Marie Claire Korea on · 2022-05-26",
+          "shoot": "2022-05-26 an-yu-jin-for-marie-claire"
+        },
+        {
+          "url": "https://kpopping.com/documents/84/1/220629-IVE-Yujin-Instagram-Update-documents-1.jpeg",
+          "alt": "An Yujin — Instagram Update (2022-06-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220629-IVE-Yujin-Instagram-Update",
+          "caption": "Instagram Update · 2022-06-29",
+          "shoot": "2022-06-29 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2e/4/220908-IVE-Yujin-After-LIKE-at-M-Countdown-documents-1.jpeg",
+          "alt": "An Yujin — 'After LIKE' at M Countdown (2022-09-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220908-IVE-Yujin-After-LIKE-at-M-Countdown",
+          "caption": "'After LIKE' at M Countdown · 2022-09-08",
+          "shoot": "2022-09-08 after-like-at-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/7f/2/221008-IVE-Yujin-The-Fact-Music-Awards-documents-1.jpeg",
+          "alt": "An Yujin — The Fact Music Awards (2022-10-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221008-IVE-Yujin-The-Fact-Music-Awards",
+          "caption": "The Fact Music Awards · 2022-10-08",
+          "shoot": "2022-10-08 the-fact-music-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/0/221230-IVE-Yujin-documents-1.jpeg",
+          "alt": "An Yujin — At Gimpo International Airport (2022-12-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221230-IVE-Yujin-at-Gimpo-International-Airport",
+          "caption": "At Gimpo International Airport · 2022-12-30",
+          "shoot": "2022-12-30 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/4/230219-IVE-Yujin-1st-Fan-Concert-The-Prom-Queens-in-Yokohama-Day-2-documents-1.jpeg",
+          "alt": "An Yujin — 1st Fan Concert 'The Prom Queens' in Yokohama Day 2 (2023-02-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230219-IVE-Yujin-1st-Fan-Concert-The-Prom-Queens-in-Yokohama-Day",
+          "caption": "1st Fan Concert 'The Prom Queens' in Yokohama Day 2 · 2023-02-19",
+          "shoot": "2023-02-19 1st-fan-concert-the"
+        },
+        {
+          "url": "https://kpopping.com/documents/2f/5/230427-IVE-Yujin-I-AM-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "An Yujin — 'I AM' at M COUNTDOWN (2023-04-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230427-IVE-Yujin-I-AM-at-M-COUNTDOWN",
+          "caption": "'I AM' at M COUNTDOWN · 2023-04-27",
+          "shoot": "2023-04-27 i-am-at-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/5/050823-IVE-Twitter-Update-Yujin-documents-1.jpeg",
+          "alt": "An Yujin — Twitter Update (2023-05-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230508-IVE-Twitter-Update-Yujin",
+          "caption": "Twitter Update · 2023-05-08",
+          "shoot": "2023-05-08 twitter-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/An_Yu-jin_at_Rimowa_event_on_13052023_%285%29.png",
+          "alt": "An Yujin — An Yu-jin at Rimowa event on (2023-05-13)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Yu-jin_at_Rimowa_event_on_13052023_(5).png",
+          "caption": "An Yu-jin at Rimowa event on · 2023-05-13",
+          "shoot": "2023-05-13 an-yu-jin-at-rimowa-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/4/230922-Yujin-Instagram-Update-documents-1.jpeg",
+          "alt": "An Yujin — Instagram Update (2023-09-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230922-Yujin-Instagram-Update",
+          "caption": "Instagram Update · 2023-09-22",
+          "shoot": "2023-09-22 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/de/1/230927-IVE-Yujin-Instagram-Update-documents-1.jpeg",
+          "alt": "An Yujin — Instagram Update (2023-09-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230927-IVE-Yujin-Instagram-Update",
+          "caption": "Instagram Update · 2023-09-27",
+          "shoot": "2023-09-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/1/231013-IVE-Yujin-Off-the-Record-at-Music-Bank-documents-1.jpeg",
+          "alt": "An Yujin — 'Off the Record' at Music Bank (2023-10-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231013-IVE-Yujin-Off-the-Record-at-Music-Bank",
+          "caption": "'Off the Record' at Music Bank · 2023-10-13",
+          "shoot": "2023-10-13 off-the-record-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/e9/1/231028-IVE-Yujin-Baddie-at-Music-Core-documents-1.jpeg",
+          "alt": "An Yujin — 'Baddie' at Music Core (2023-10-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231028-IVE-Yujin-Baddie-at-Music-Core",
+          "caption": "'Baddie' at Music Core · 2023-10-28",
+          "shoot": "2023-10-28 baddie-at-music-core"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/3MMA_2023_IVE_Yujin_2.jpg",
+          "alt": "An Yujin — 3MMA 2023 IVE Yujin (2023-12-02)",
+          "credit": "TenAsia",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:3MMA_2023_IVE_Yujin_2.jpg",
+          "caption": "3MMA 2023 IVE Yujin · 2023-12-02",
+          "shoot": "2023-12-02 3mma-2023-ive-yujin"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/4/240324-IVE-Yujin-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Atlanta-documents-1.jpeg",
+          "alt": "An Yujin — 1st World Tour ‘SHOW WHAT I HAVE’ in Atlanta (2024-03-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240324-IVE-Yujin-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Atlanta",
+          "caption": "1st World Tour ‘SHOW WHAT I HAVE’ in Atlanta · 2024-03-24",
+          "shoot": "2024-03-24 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/3/240327-Yujin-Instagram-Update-documents-1.jpeg",
+          "alt": "An Yujin — Instagram Update (2024-03-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240327-Yujin-Instagram-Update",
+          "caption": "Instagram Update · 2024-03-27",
+          "shoot": "2024-03-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/3/240516-IVE-Yujin-Accendio-at-M-Countdown-documents-1.jpeg",
+          "alt": "An Yujin — 'Accendio' at M Countdown (2024-05-16)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240516-IVE-Yujin-Accendio-at-M-Countdown",
+          "caption": "'Accendio' at M Countdown · 2024-05-16",
+          "shoot": "2024-05-16 accendio-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/ae/1/240816-IVE-Fanmeeting-Event-in-Japan-YUJIN-documents-1.jpeg",
+          "alt": "An Yujin — Fanmeeting Event in Japan (2024-08-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240816-IVE-Fanmeeting-Event-in-Japan-YUJIN",
+          "caption": "Fanmeeting Event in Japan · 2024-08-16",
+          "shoot": "2024-08-16 fanmeeting-event-in-japan"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/3/241102-IVE-YUJIN-The-First-World-Tour-in-Cinema-Stage-Greetings-documents-1.jpeg",
+          "alt": "An Yujin — The First World Tour in Cinema Stage Greetings (2024-11-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241102-IVE-YUJIN-The-First-World-Tour-in-Cinema-Stage-Greetings",
+          "caption": "The First World Tour in Cinema Stage Greetings · 2024-11-02",
+          "shoot": "2024-11-02 the-first-world-tour"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/An_Yu-jin_at_the_2024_Melon_Music_Awards.png",
+          "alt": "An Yujin — An Yu-jin at the 2024 Melon Music Awards (2024-11-30)",
+          "credit": "TenAsia",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Yu-jin_at_the_2024_Melon_Music_Awards.png",
+          "caption": "An Yu-jin at the 2024 Melon Music Awards · 2024-11-30",
+          "shoot": "2024-11-30 an-yu-jin-at-the-2024"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/4/250325-IVE-TWITTER-UPDATE-YUJIN-documents-1.jpeg",
+          "alt": "An Yujin — Twitter Update | (2025-03-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250325-IVE-TWITTER-UPDATE-YUJIN",
+          "caption": "Twitter Update | · 2025-03-25",
+          "shoot": "2025-03-25 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/5/250330-IVE-An-Yujin-at-SoundWave-Fansign-Event-documents-1.jpeg",
+          "alt": "An Yujin — At SoundWave Fansign Event (2025-03-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250330-IVE-An-Yujin-at-SoundWave-Fansign-Event",
+          "caption": "At SoundWave Fansign Event · 2025-03-30",
+          "shoot": "2025-03-30 at-soundwave-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/2/250620-IVE-OFFICIAL-TWITTER-UPDATE-YUJIN-documents-1.jpeg",
+          "alt": "An Yujin — Official Twitter Update | (2025-06-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-IVE-OFFICIAL-TWITTER-UPDATE-YUJIN",
+          "caption": "Official Twitter Update | · 2025-06-20",
+          "shoot": "2025-06-20 official-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/18/3/250627-IVE-Twitter-Update-with-AN-YUJIN-documents-1.jpeg",
+          "alt": "An Yujin — Twitter Update with (2025-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250627-IVE-Twitter-Update-with-AN-YUJIN",
+          "caption": "Twitter Update with · 2025-06-27",
+          "shoot": "2025-06-27 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/db/0/250930-IVE-Twitter-Update-with-AN-YUJIN-documents-1.jpeg",
+          "alt": "An Yujin — Twitter Update with (2025-09-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250930-IVE-Twitter-Update-with-AN-YUJIN",
+          "caption": "Twitter Update with · 2025-09-30",
+          "shoot": "2025-09-30 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/9b/5/251228-Yujin-at-HelloLive-Fansign-Event-documents-1.jpeg",
+          "alt": "An Yujin — At HelloLive Fansign Event (2025-12-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251228-Yujin-at-HelloLive-Fansign-Event",
+          "caption": "At HelloLive Fansign Event · 2025-12-28",
+          "shoot": "2025-12-28 at-hellolive-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/2/251231-Yujin-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "An Yujin — At 2025 MBC Gayo Daejejeon (2025-12-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Yujin-at-2025-MBC-Gayo-Daejejeon",
+          "caption": "At 2025 MBC Gayo Daejejeon · 2025-12-31",
+          "shoot": "2025-12-31 at-2025-mbc-gayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779448358915-b413xm-0.jpg",
+          "alt": "An Yujin — Instagram Update (2026-02-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260214-yujin-instagram-update",
+          "caption": "Instagram Update · 2026-02-14",
+          "shoot": "2026-02-14 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782597532220-ce9mhe-0.jpg",
+          "alt": "An Yujin — At Ktown4U Fansign Event (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-yujin-at-ktown4u-fansign-event",
+          "caption": "At Ktown4U Fansign Event · 2026-06-27",
+          "shoot": "2026-06-27 at-ktown4u-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1790937625248-yrpa2m-0.jpg",
+          "alt": "An Yujin — At GMP Airport (2026-09-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260922-an-yujin-at-gmp-airport",
+          "caption": "At GMP Airport · 2026-09-22",
+          "shoot": "2026-09-22 at-gmp-airport"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/03102026_IVE_YUJIN_Airport_Departure_3.jpg",
+          "alt": "An Yujin — IVE YUJIN Airport Departure (2026-10-03)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:03102026_IVE_YUJIN_Airport_Departure_3.jpg",
+          "caption": "IVE YUJIN Airport Departure · 2026-10-03",
+          "shoot": "2026-10-03 03102026-ive-yujin-airport-departure"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795685992784-wvrhd2-0.jpg",
+          "alt": "An Yujin — Instagram Update (2026-11-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261126-an-yujin-instagram-update",
+          "caption": "Instagram Update · 2026-11-26",
+          "shoot": "2026-11-26 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/84/0/260103-YUJIN-at-Fansign-Event-documents-1.jpeg",
+          "alt": "An Yujin — At Fansign Event (2026-01-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260103-YUJIN-at-Fansign-Event",
+          "caption": "At Fansign Event · 2026-01-03",
+          "shoot": "2026-01-03 at-fansign-event"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:An_Yu-jin"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Yujin3"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=IVE%20An%20Yujin"
+        }
+      ]
+    },
+    {
+      "id": "gaeul",
+      "stageName": "Gaeul",
+      "hangul": "가을",
+      "birthName": "Kim Ga-eul (김가을)",
+      "birthday": "2002-09-24",
+      "birthplace": "Incheon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Dancer",
+        "Lead Rapper",
+        "Sub-Vocalist"
+      ],
+      "heightCm": "164",
+      "mbti": "ISTJ",
+      "symbol": "🐿️ Squirrel",
+      "color": "#3fa66b",
+      "recognitionTips": [
+        "The oldest member and the shortest (164 cm); in line-ups she is usually the one noticeably smaller than the others.",
+        "Lead rapper alongside Rei: listen for the cooler, lower-pitched rap verses.",
+        "Her stage name means “autumn”; she has the sharpest, most powerful dance style in the group."
+      ],
+      "facts": [
+        "The only member who was not on a survival show or in IZ*ONE before debut; she trained for about four years.",
+        "Likes mystery novels and horror films; members call her a calm “sloth”.",
+        "Her Revive+ solo “Odd” reached #109 on the Circle Digital Chart."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/0b/2/211211-IVE-Gaeul-documents-1.jpeg",
+          "alt": "Gaeul — Fansign Event (2021-12-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211211-IVE-Gaeul-Fansign-Event",
+          "caption": "Fansign Event · 2021-12-11",
+          "shoot": "2021-12-11 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ea/5/211223-IVE-Twitter-Update-Gaeul-documents-1.jpeg",
+          "alt": "Gaeul — Twitter Update (2021-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211223-IVE-Twitter-Update-Gaeul",
+          "caption": "Twitter Update · 2021-12-23",
+          "shoot": "2021-12-23 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/4/220109-IVE-Gaeul-ELEVEN-at-Inkigayo-documents-1.jpeg",
+          "alt": "Gaeul — 'ELEVEN' at Inkigayo (2022-01-09)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220109-IVE-Gaeul-ELEVEN-at-Inkigayo",
+          "caption": "'ELEVEN' at Inkigayo · 2022-01-09",
+          "shoot": "2022-01-09 eleven-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/4/220501-IVE-Gaeul-LOVE-DIVE-at-Inkigayo-documents-1.jpeg",
+          "alt": "Gaeul — 'LOVE DIVE' at Inkigayo (2022-05-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220501-IVE-Gaeul-LOVE-DIVE-at-Inkigayo",
+          "caption": "'LOVE DIVE' at Inkigayo · 2022-05-01",
+          "shoot": "2022-05-01 love-dive-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/1/220912-IVE-Gaeul-documents-1.jpeg",
+          "alt": "Gaeul — Mokket Fansign Event (2022-09-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220912-IVE-Gaeul-Mokket-Fansign-Event",
+          "caption": "Mokket Fansign Event · 2022-09-12",
+          "shoot": "2022-09-12 mokket-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/4/220918-IVE-Gaeul-documents-1.jpeg",
+          "alt": "Gaeul — SOUNDWAVE Fansign Event (2022-09-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220918-IVE-Gaeul-SOUNDWAVE-Fansign-Event",
+          "caption": "SOUNDWAVE Fansign Event · 2022-09-18",
+          "shoot": "2022-09-18 soundwave-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/1/221008-IVE-Gaeul-The-Fact-Music-Awards-documents-1.jpeg",
+          "alt": "Gaeul — The Fact Music Awards (2022-10-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221008-IVE-Gaeul-The-Fact-Music-Awards",
+          "caption": "The Fact Music Awards · 2022-10-08",
+          "shoot": "2022-10-08 the-fact-music-awards"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/IVE_Gaeul_%EC%95%84%EC%9D%B4%EB%B8%8C%28IVE%29_%272022_MAMA%27_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_IVE_Airport_Departure_November_28%2C_2022.jpg",
+          "alt": "Gaeul — IVE Gaeul IVE '2022 MAMA' IVE Airport Departure November 28, 2022 (2022-11-28)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_Gaeul_%EC%95%84%EC%9D%B4%EB%B8%8C(IVE)_%272022_MAMA%27_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_IVE_Airport_Departure_November_28,_2022.jpg",
+          "caption": "IVE Gaeul IVE '2022 MAMA' IVE Airport Departure November 28, 2022 · 2022-11-28",
+          "shoot": "2022-11-28 ive-gaeul-ive-2022-mama-ive"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/1/221229-IVE-Twitter-Update-Gaeul-documents-1.jpeg",
+          "alt": "Gaeul — Twitter Update (2022-12-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221229-IVE-Twitter-Update-Gaeul",
+          "caption": "Twitter Update · 2022-12-29",
+          "shoot": "2022-12-29 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/2/230219-IVE-Gaeul-1st-Fan-Concert-The-Prom-Queens-in-Yokohama-Day-2-documents-1.jpeg",
+          "alt": "Gaeul — 1st Fan Concert 'The Prom Queens' in Yokohama Day 2 (2023-02-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230219-IVE-Gaeul-1st-Fan-Concert-The-Prom-Queens-in-Yokohama-Day",
+          "caption": "1st Fan Concert 'The Prom Queens' in Yokohama Day 2 · 2023-02-19",
+          "shoot": "2023-02-19 1st-fan-concert-the"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/0/230327-IVE-Twitter-Update-Gaeul-documents-1.jpeg",
+          "alt": "Gaeul — Twitter Update (2023-03-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230327-IVE-Twitter-Update-Gaeul",
+          "caption": "Twitter Update · 2023-03-27",
+          "shoot": "2023-03-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/1/230414-IVE-Gaeul-KITSCH-at-Music-Bank-documents-1.jpeg",
+          "alt": "Gaeul — 'KITSCH' at Music Bank (2023-04-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230414-IVE-Gaeul-KITSCH-at-Music-Bank",
+          "caption": "'KITSCH' at Music Bank · 2023-04-14",
+          "shoot": "2023-04-14 kitsch-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/1/230427-IVE-Gaeul-I-AM-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Gaeul — 'I AM' at M COUNTDOWN (2023-04-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230427-IVE-Gaeul-I-AM-at-M-COUNTDOWN",
+          "caption": "'I AM' at M COUNTDOWN · 2023-04-27",
+          "shoot": "2023-04-27 i-am-at-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/e4/0/230819-IVE-Gaeul-KCON-LA-documents-1.jpeg",
+          "alt": "Gaeul — Kcon La (2023-08-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230819-IVE-Gaeul-KCON-LA",
+          "caption": "Kcon La · 2023-08-19",
+          "shoot": "2023-08-19 kcon-la"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/MMA_2023_IVE_Gaeul_1.jpg",
+          "alt": "Gaeul — MMA 2023 IVE Gaeul (2023-12-02)",
+          "credit": "TenAsia",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MMA_2023_IVE_Gaeul_1.jpg",
+          "caption": "MMA 2023 IVE Gaeul · 2023-12-02",
+          "shoot": "2023-12-02 mma-2023-ive-gaeul"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/4/231217-Gaeul-at-Fansigning-documents-1.jpeg",
+          "alt": "Gaeul — At Fansigning (2023-12-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231217-Gaeul-at-Fansigning",
+          "caption": "At Fansigning · 2023-12-17",
+          "shoot": "2023-12-17 at-fansigning"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/5/231230-GAEUL-INSTAGRAM-UPDATE-documents-1.jpeg",
+          "alt": "Gaeul — Instagram Update (2023-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231230-GAEUL-INSTAGRAM-UPDATE",
+          "caption": "Instagram Update · 2023-12-30",
+          "shoot": "2023-12-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/72/4/240329-IVE-Gaeul-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Newark-documents-1.jpeg",
+          "alt": "Gaeul — 1st World Tour ‘SHOW WHAT I HAVE’ in Newark (2024-03-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240329-IVE-Gaeul-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Newark",
+          "caption": "1st World Tour ‘SHOW WHAT I HAVE’ in Newark · 2024-03-29",
+          "shoot": "2024-03-29 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/61/0/240330-Gaeul-Instagram-Update-documents-1.jpeg",
+          "alt": "Gaeul — Instagram Update (2024-03-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240330-Gaeul-Instagram-Update",
+          "caption": "Instagram Update · 2024-03-30",
+          "shoot": "2024-03-30 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794625125052-9ueaak-0.jpg",
+          "alt": "Gaeul — At Soundwave Fansign (2024-05-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240512-gaeul-at-soundwave-fansign",
+          "caption": "At Soundwave Fansign · 2024-05-12",
+          "shoot": "2024-05-12 at-soundwave-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/90/3/240516-IVE-Gaeul-Accendio-at-M-Countdown-documents-1.jpeg",
+          "alt": "Gaeul — 'Accendio' at M Countdown (2024-05-16)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240516-IVE-Gaeul-Accendio-at-M-Countdown",
+          "caption": "'Accendio' at M Countdown · 2024-05-16",
+          "shoot": "2024-05-16 accendio-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/4/240725-IVE-Gaeul-1st-World-Tour-Show-What-I-Have-in-Melbourne-documents-1.jpeg",
+          "alt": "Gaeul — 1st World Tour ‘Show What I Have’ in Melbourne (2024-07-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240725-IVE-Gaeul-1st-World-Tour-Show-What-I-Have-in-Melbourne",
+          "caption": "1st World Tour ‘Show What I Have’ in Melbourne · 2024-07-25",
+          "shoot": "2024-07-25 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/3/240728-IVE-Gaeul-1st-World-Tour-Show-What-I-Have-in-Sydney-documents-1.jpeg",
+          "alt": "Gaeul — 1st World Tour ‘Show What I Have’ in Sydney (2024-07-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240728-IVE-Gaeul-1st-World-Tour-Show-What-I-Have-in-Sydney",
+          "caption": "1st World Tour ‘Show What I Have’ in Sydney · 2024-07-28",
+          "shoot": "2024-07-28 1st-world-tour-show"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gaeul_at_Dolce%26Gabbana_photocall%2C_24_October_2024_01.png/960px-Gaeul_at_Dolce%26Gabbana_photocall%2C_24_October_2024_01.png",
+          "alt": "Gaeul — Gaeul at Dolce&Gabbana photocall, 24 October 2024 (2024-10-24)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaeul_at_Dolce%26Gabbana_photocall,_24_October_2024_01.png",
+          "caption": "Gaeul at Dolce&Gabbana photocall, 24 October 2024 · 2024-10-24",
+          "shoot": "2024-10-24 gaeul-at-dolce-gabbana-photocall-24"
+        },
+        {
+          "url": "https://kpopping.com/documents/31/1/241102-IVE-GAEUL-The-First-World-Tour-in-Cinema-Stage-Greetings-documents-1.jpeg",
+          "alt": "Gaeul — The First World Tour in Cinema Stage Greetings (2024-11-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241102-IVE-GAEUL-The-First-World-Tour-in-Cinema-Stage-Greetings",
+          "caption": "The First World Tour in Cinema Stage Greetings · 2024-11-02",
+          "shoot": "2024-11-02 the-first-world-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/1e/4/241225-IVE-TWITTER-UPDATE-GAEUL-documents-1.jpeg",
+          "alt": "Gaeul — Twitter Update | (2024-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-IVE-TWITTER-UPDATE-GAEUL",
+          "caption": "Twitter Update | · 2024-12-25",
+          "shoot": "2024-12-25 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/bb/5/250329-Ive-GAEUL-at-Fansign-Event-in-Tokyo-documents-1.jpeg",
+          "alt": "Gaeul — At Fansign Event in Tokyo (2025-03-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250329-Ive-GAEUL-at-Fansign-Event-in-Tokyo",
+          "caption": "At Fansign Event in Tokyo · 2025-03-29",
+          "shoot": "2025-03-29 at-fansign-event-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/2/250330-GAEUL-Instagram-Update-documents-1.jpeg",
+          "alt": "Gaeul — Instagram Update (2025-03-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250330-GAEUL-Instagram-Update",
+          "caption": "Instagram Update · 2025-03-30",
+          "shoot": "2025-03-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/92/2/250624-GAEUL-Berriz-Update-documents-1.jpeg",
+          "alt": "Gaeul — Berriz Update (2025-06-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250624-GAEUL-Berriz-Update",
+          "caption": "Berriz Update · 2025-06-24",
+          "shoot": "2025-06-24 berriz-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ive_Gaeul_at_Seoul_Fashion_Week%2C_1_September_2025_01.png/960px-Ive_Gaeul_at_Seoul_Fashion_Week%2C_1_September_2025_01.png",
+          "alt": "Gaeul — Ive Gaeul at Seoul Fashion Week, 1 September 2025 (2025-09-01)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ive_Gaeul_at_Seoul_Fashion_Week,_1_September_2025_01.png",
+          "caption": "Ive Gaeul at Seoul Fashion Week, 1 September 2025 · 2025-09-01",
+          "shoot": "2025-09-01 ive-gaeul-at-seoul-fashion-week"
+        },
+        {
+          "url": "https://kpopping.com/documents/46/1/250904-GAEUL-Berriz-Update-documents-1.jpeg",
+          "alt": "Gaeul — Berriz Update (2025-09-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250904-GAEUL-Berriz-Update",
+          "caption": "Berriz Update · 2025-09-04",
+          "shoot": "2025-09-04 berriz-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/94/0/250927-IVE-JAPAN-OFFICIAL-X-UPDATE-WITH-GAEUL-documents-1.jpeg",
+          "alt": "Gaeul — Japan Official X Update With (2025-09-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-IVE-JAPAN-OFFICIAL-X-UPDATE-WITH-GAEUL",
+          "caption": "Japan Official X Update With · 2025-09-27",
+          "shoot": "2025-09-27 japan-official-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/9b/1/251227-IVE-Gaeul-at-Withmuu-Fansign-documents-1.jpeg",
+          "alt": "Gaeul — At Withmuu Fansign (2025-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-IVE-Gaeul-at-Withmuu-Fansign",
+          "caption": "At Withmuu Fansign · 2025-12-27",
+          "shoot": "2025-12-27 at-withmuu-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/23/1/251231-GAEUL-Instagram-Update-documents-1.jpeg",
+          "alt": "Gaeul — Instagram Update (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-GAEUL-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-31",
+          "shoot": "2025-12-31 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773310403661-5emnl8-0.jpg",
+          "alt": "Gaeul — “BANG BANG” at SBS Inkigayo On-Site Photos (2026-03-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260308-gaeul-bang-bang-at-sbs-inkigayo-on-site-photos",
+          "caption": "“BANG BANG” at SBS Inkigayo On-Site Photos · 2026-03-08",
+          "shoot": "2026-03-08 bang-bang-at-sbs"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779461050073-s19dcr-0.jpg",
+          "alt": "Gaeul — Instagram Update (2026-03-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260312-gaeul-instagram-update",
+          "caption": "Instagram Update · 2026-03-12",
+          "shoot": "2026-03-12 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gaeul_of_Ive_at_Senka_Pop-up_Event%2C_May_19%2C_2026_%281%29.png/960px-Gaeul_of_Ive_at_Senka_Pop-up_Event%2C_May_19%2C_2026_%281%29.png",
+          "alt": "Gaeul — Gaeul of Ive at Senka Pop-up Event, May 19, 2026 (2026-05-19)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaeul_of_Ive_at_Senka_Pop-up_Event,_May_19,_2026_(1).png",
+          "caption": "Gaeul of Ive at Senka Pop-up Event, May 19, 2026 · 2026-05-19",
+          "shoot": "2026-05-19 gaeul-of-ive-at-senka-pop"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782647370896-uspxxw-0.jpg",
+          "alt": "Gaeul — At Fansign Event (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-gaeul-at-fansign-event",
+          "caption": "At Fansign Event · 2026-06-28",
+          "shoot": "2026-06-28 at-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791266567689-terj7i-0.jpg",
+          "alt": "Gaeul — Instagram Update (2026-07-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260707-gaeul-ive-instagram-update",
+          "caption": "Instagram Update · 2026-07-07",
+          "shoot": "2026-07-07 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790189811052-ovt6vv-0.jpg",
+          "alt": "Gaeul — At Inkigayo Live in Tokyo 2026 (2026-09-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260923-gaeul-at-inkigayo-live-in-tokyo-2026",
+          "caption": "At Inkigayo Live in Tokyo 2026 · 2026-09-23",
+          "shoot": "2026-09-23 at-inkigayo-live-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795693864777-u5t5z9-0.jpg",
+          "alt": "Gaeul — Instagram Update (2026-11-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261126-gaeul-instagram-update",
+          "caption": "Instagram Update · 2026-11-26",
+          "shoot": "2026-11-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782597191653-31n6xp-0.jpg",
+          "alt": "Gaeul — At Ktown4U Fansign Event (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-gaeul-at-ktown4u-fansign-event",
+          "caption": "At Ktown4U Fansign Event · 2026-06-27",
+          "shoot": "2026-06-27 at-ktown4u-fansign-event"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Gaeul"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Gaeul5"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=IVE%20Gaeul"
+        }
+      ]
+    },
+    {
+      "id": "rei",
+      "stageName": "Rei",
+      "hangul": "레이",
+      "birthName": "Naoi Rei (直井れい)",
+      "birthday": "2004-02-03",
+      "birthplace": "Nagoya, Aichi, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Main Rapper",
+        "Sub-Vocalist"
+      ],
+      "heightCm": "170",
+      "mbti": "INFJ",
+      "symbol": "🐥 Chick",
+      "color": "#f2c230",
+      "recognitionTips": [
+        "The only Japanese member; she leads the group’s Japanese promotions and interviews.",
+        "Main rapper: the high, playful rap parts with a cute, slightly nasal tone are hers.",
+        "Known for quirky, cute styling (pigtails, hair bows) and a soft, airy speaking voice."
+      ],
+      "facts": [
+        "Joined Starship as a trainee in Korea; the members nicknamed her “Kim Rei” because her Korean is so fluent.",
+        "Good at drawing and loves collecting pretty things like roses and butterflies.",
+        "Took a short health break in spring 2023 before returning in late May."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/63/1/211212-IVE-Rei-ELEVEN-at-Inkigayo-documents-1.jpeg",
+          "alt": "Rei — “ELEVEN” at Inkigayo (2021-12-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211212-IVE-Rei-ELEVEN-at-Inkigayo",
+          "caption": "“ELEVEN” at Inkigayo · 2021-12-12",
+          "shoot": "2021-12-12 eleven-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/60/4/211222-IVE-Twitter-Update-Rei-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2021-12-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211222-IVE-Twitter-Update-Rei",
+          "caption": "Twitter Update · 2021-12-22",
+          "shoot": "2021-12-22 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/1/220109-IVE-Rei-ELEVEN-at-Inkigayo-documents-1.jpeg",
+          "alt": "Rei — 'ELEVEN' at Inkigayo (2022-01-09)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220109-IVE-Rei-ELEVEN-at-Inkigayo",
+          "caption": "'ELEVEN' at Inkigayo · 2022-01-09",
+          "shoot": "2022-01-09 eleven-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/9c/0/IVE-REI-attending-SEOUL-Fashion-Week-for-BONBOM-F-W-2022-Collection-documents-1.jpeg",
+          "alt": "Rei — Attending SEOUL Fashion Week for 'BONBOM F/W 2022 Collection' (2022-03-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220318-IVE-REI-attending-SEOUL-Fashion-Week-for-BONBOM-F-W-2022-Collection",
+          "caption": "Attending SEOUL Fashion Week for 'BONBOM F/W 2022 Collection' · 2022-03-18",
+          "shoot": "2022-03-18 attending-seoul-fashion-week"
+        },
+        {
+          "url": "https://kpopping.com/documents/b4/1/220424-IVE-Rei-LOVE-DIVE-at-Inkigayo-documents-1.jpeg",
+          "alt": "Rei — ‘LOVE DIVE’ at Inkigayo (2022-04-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220424-IVE-Rei-LOVE-DIVE-at-Inkigayo",
+          "caption": "‘LOVE DIVE’ at Inkigayo · 2022-04-24",
+          "shoot": "2022-04-24 love-dive-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/2d/3/220501-IVE-Rei-WITHMUU-Fansign-documents-1.jpeg",
+          "alt": "Rei — WITHMUU Fansign (2022-05-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220501-IVE-Rei-WITHMUU-Fansign",
+          "caption": "WITHMUU Fansign · 2022-05-01",
+          "shoot": "2022-05-01 withmuu-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/d9/1/220826-IVE-Rei-documents-1.jpeg",
+          "alt": "Rei — KTown4U Fansign Event (2022-08-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220826-IVE-Rei-KTown4U-Fansign-Event",
+          "caption": "KTown4U Fansign Event · 2022-08-26",
+          "shoot": "2022-08-26 ktown4u-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/3/220930-IVE-Twitter-Update-Rei-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2022-09-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220930-IVE-Twitter-Update-Rei",
+          "caption": "Twitter Update · 2022-09-30",
+          "shoot": "2022-09-30 twitter-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/IVE_Rei_%272022_MAMA%27_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_IVE_Airport_Departure_November_28%2C_2022.jpg",
+          "alt": "Rei — IVE Rei '2022 MAMA' IVE Airport Departure November 28, 2022 (2022-11-28)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_Rei_%272022_MAMA%27_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_IVE_Airport_Departure_November_28,_2022.jpg",
+          "caption": "IVE Rei '2022 MAMA' IVE Airport Departure November 28, 2022 · 2022-11-28",
+          "shoot": "2022-11-28 ive-rei-2022-mama-ive-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/2b/4/221219-IVE-Twitter-Update-Rei-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2022-12-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221219-IVE-Twitter-Update-Rei",
+          "caption": "Twitter Update · 2022-12-19",
+          "shoot": "2022-12-19 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/4/221229-IVE-Rei-After-Like-at-M-Countdown-documents-1.jpeg",
+          "alt": "Rei — 'LOVE DIVE' & 'After Like' at M Countdown (2022-12-29)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221229-IVE-Rei-LOVE-DIVE-After-Like-at-M-Countdown",
+          "caption": "'LOVE DIVE' & 'After Like' at M Countdown · 2022-12-29",
+          "shoot": "2022-12-29 love-dive-after-like"
+        },
+        {
+          "url": "https://kpopping.com/documents/61/5/230219-IVE-Rei-1st-Fan-Concert-The-Prom-Queens-in-Yokohama-Day-2-documents-1.jpeg",
+          "alt": "Rei — 1st Fan Concert 'The Prom Queens' in Yokohama Day 2 (2023-02-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230219-IVE-Rei-1st-Fan-Concert-The-Prom-Queens-in-Yokohama-Day",
+          "caption": "1st Fan Concert 'The Prom Queens' in Yokohama Day 2 · 2023-02-19",
+          "shoot": "2023-02-19 1st-fan-concert-the"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/3/230327-IVE-Twitter-Update-Rei-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2023-03-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230327-IVE-Twitter-Update-Rei",
+          "caption": "Twitter Update · 2023-03-27",
+          "shoot": "2023-03-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e8/5/230625-IVE-Rei-1st-Fan-Concert-The-Prom-Queens-in-Taipei-Day-2-documents-1.jpeg",
+          "alt": "Rei — 1st Fan Concert 'The Prom Queens' in Taipei Day 2 (2023-06-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230625-IVE-Rei-1st-Fan-Concert-The-Prom-Queens-in-Taipei-Day",
+          "caption": "1st Fan Concert 'The Prom Queens' in Taipei Day 2 · 2023-06-25",
+          "shoot": "2023-06-25 1st-fan-concert-the"
+        },
+        {
+          "url": "https://kpopping.com/documents/12/5/230630-IVE-Rei-Twitter-Update-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2023-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230630-IVE-Rei-Twitter-Update",
+          "caption": "Twitter Update · 2023-06-30",
+          "shoot": "2023-06-30 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/0/230817-IVE-Rei-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Rei — At Incheon International Airport (2023-08-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230817-IVE-Rei-at-Incheon-International-Airport",
+          "caption": "At Incheon International Airport · 2023-08-17",
+          "shoot": "2023-08-17 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/f5/4/230928-IVE-Twitter-Update-Rei-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2023-09-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230928-IVE-Twitter-Update-Rei",
+          "caption": "Twitter Update · 2023-09-28",
+          "shoot": "2023-09-28 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b6/0/231013-IVE-Rei-Off-the-Record-at-Music-Bank-documents-1.jpeg",
+          "alt": "Rei — 'Off the Record' at Music Bank (2023-10-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231013-IVE-Rei-Off-the-Record-at-Music-Bank",
+          "caption": "'Off the Record' at Music Bank · 2023-10-13",
+          "shoot": "2023-10-13 off-the-record-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/6a/5/231229-REI-INSTAGRAM-UPDATE-documents-1.jpeg",
+          "alt": "Rei — Instagram Update (2023-12-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231229-REI-INSTAGRAM-UPDATE",
+          "caption": "Instagram Update · 2023-12-29",
+          "shoot": "2023-12-29 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/0/240324-IVE-Rei-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Atlanta-documents-1.jpeg",
+          "alt": "Rei — 1st World Tour ‘SHOW WHAT I HAVE’ in Atlanta (2024-03-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240324-IVE-Rei-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Atlanta",
+          "caption": "1st World Tour ‘SHOW WHAT I HAVE’ in Atlanta · 2024-03-24",
+          "shoot": "2024-03-24 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/1/240326-IVE-Rei-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Rosemont-documents-1.jpeg",
+          "alt": "Rei — 1st World Tour ‘SHOW WHAT I HAVE’ in Rosemont (2024-03-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240326-IVE-Rei-1st-World-Tour-SHOW-WHAT-I-HAVE-in-Rosemont",
+          "caption": "1st World Tour ‘SHOW WHAT I HAVE’ in Rosemont · 2024-03-26",
+          "shoot": "2024-03-26 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/52/2/240623-IVE-Rei-1st-World-Tour-Show-What-I-Have-in-Mexico-City-documents-1.jpeg",
+          "alt": "Rei — 1st World Tour ‘Show What I Have’ in Mexico City (2024-06-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240623-IVE-Rei-1st-World-Tour-Show-What-I-Have-in-Mexico-City",
+          "caption": "1st World Tour ‘Show What I Have’ in Mexico City · 2024-06-23",
+          "shoot": "2024-06-23 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/5/240627-IVE-Rei-Twitter-Update-documents-1.jpeg",
+          "alt": "Rei — Twitter Update (2024-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240627-IVE-Rei-Twitter-Update",
+          "caption": "Twitter Update · 2024-06-27",
+          "shoot": "2024-06-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/20/1/240725-IVE-Rei-1st-World-Tour-Show-What-I-Have-in-Melbourne-documents-1.jpeg",
+          "alt": "Rei — 1st World Tour ‘Show What I Have’ in Melbourne (2024-07-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240725-IVE-Rei-1st-World-Tour-Show-What-I-Have-in-Melbourne",
+          "caption": "1st World Tour ‘Show What I Have’ in Melbourne · 2024-07-25",
+          "shoot": "2024-07-25 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/3/240830-REI-INSTAGRAM-UPDATE-documents-1.jpeg",
+          "alt": "Rei — Instagram Update (2024-08-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240830-REI-INSTAGRAM-UPDATE",
+          "caption": "Instagram Update · 2024-08-30",
+          "shoot": "2024-08-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/5e/5/241228-IVE-TWITTER-UPDATE-REI-documents-1.jpeg",
+          "alt": "Rei — Twitter Update | (2024-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-IVE-TWITTER-UPDATE-REI",
+          "caption": "Twitter Update | · 2024-12-28",
+          "shoot": "2024-12-28 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/2/250207-IVE-Rei-Attitude-at-Music-Bank-documents-1.jpeg",
+          "alt": "Rei — 'Attitude' at Music Bank (2025-02-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250207-IVE-Rei-Attitude-at-Music-Bank",
+          "caption": "'Attitude' at Music Bank · 2025-02-07",
+          "shoot": "2025-02-07 attitude-at-music-bank"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ive%27s_Rei_at_Ralph_Lauren_Hannam_store_opening%2C_26_March_2025_03.png/960px-Ive%27s_Rei_at_Ralph_Lauren_Hannam_store_opening%2C_26_March_2025_03.png",
+          "alt": "Rei — Ive's Rei at Ralph Lauren Hannam store opening, 26 March 2025 (2025-03-26)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ive%27s_Rei_at_Ralph_Lauren_Hannam_store_opening,_26_March_2025_03.png",
+          "caption": "Ive's Rei at Ralph Lauren Hannam store opening, 26 March 2025 · 2025-03-26",
+          "shoot": "2025-03-26 ive-s-rei-at-ralph-lauren"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/4/250331-REI-Instagram-Update-documents-1.jpeg",
+          "alt": "Rei — Instagram Update (2025-03-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250331-REI-Instagram-Update",
+          "caption": "Instagram Update · 2025-03-31",
+          "shoot": "2025-03-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f7/1/250629-IVE-Twitter-Update-with-REI-documents-1.jpeg",
+          "alt": "Rei — SNS Updates (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-REI-SNS-Updates",
+          "caption": "SNS Updates · 2025-06-29",
+          "shoot": "2025-06-29 sns-updates"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/4/250917-REI-Berriz-Update-documents-1.jpeg",
+          "alt": "Rei — Berriz Update (2025-09-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250917-REI-Berriz-Update",
+          "caption": "Berriz Update · 2025-09-17",
+          "shoot": "2025-09-17 berriz-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/4/250927-IVE-Twitter-Update-with-REI-documents-1.jpeg",
+          "alt": "Rei — Japan Twitter Update with (2025-09-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-IVE-Japan-Twitter-Update-with-REI",
+          "caption": "Japan Twitter Update with · 2025-09-27",
+          "shoot": "2025-09-27 japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/d5/2/251231-Rei-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Rei — At 2025 MBC Gayo Daejejeon (2025-12-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Rei-at-2025-MBC-Gayo-Daejejeon",
+          "caption": "At 2025 MBC Gayo Daejejeon · 2025-12-31",
+          "shoot": "2025-12-31 at-2025-mbc-gayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Rei_of_Ive_at_the_Valentino_event%2C_March_20%2C_2026_%281%29.png/960px-Rei_of_Ive_at_the_Valentino_event%2C_March_20%2C_2026_%281%29.png",
+          "alt": "Rei — Rei of Ive at the Valentino event, March 20, 2026 (2026-03-20)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rei_of_Ive_at_the_Valentino_event,_March_20,_2026_(1).png",
+          "caption": "Rei of Ive at the Valentino event, March 20, 2026 · 2026-03-20",
+          "shoot": "2026-03-20 rei-of-ive-at-the-valentino"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774172077816-vjwmio-0.jpg",
+          "alt": "Rei — At “DIVE into ” Fan Concert in Incheon D2 (2026-03-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260322-rei-at-ive-dive-into-ive-fan-concert-in-incheon-d2",
+          "caption": "At “DIVE into ” Fan Concert in Incheon D2 · 2026-03-22",
+          "shoot": "2026-03-22 at-dive-into-fan"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777062419368-1k3b58-0.jpg",
+          "alt": "Rei — Rom'u Official Twitter Update with (2026-04-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260423-romu-official-twitter-update-with-rei",
+          "caption": "Rom'u Official Twitter Update with · 2026-04-23",
+          "shoot": "2026-04-23 romu-official-twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782647172388-3ol6p7-0.jpg",
+          "alt": "Rei — At Fansign Event (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-rei-at-fansign-event",
+          "caption": "At Fansign Event · 2026-06-28",
+          "shoot": "2026-06-28 at-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1790820978676-0t9ih8-0.jpg",
+          "alt": "Rei — At rom’u store opening (2026-09-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260929-rei-at-romu-store-opening",
+          "caption": "At rom’u store opening · 2026-09-29",
+          "shoot": "2026-09-29 at-romu-store-opening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/29092026_IVE_REI_rom%27u_PhotoCall_4.jpg",
+          "alt": "Rei — IVE REI rom'u PhotoCall (2026-09-29)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:29092026_IVE_REI_rom%27u_PhotoCall_4.jpg",
+          "caption": "IVE REI rom'u PhotoCall · 2026-09-29",
+          "shoot": "2026-09-29 at-romu-store-opening"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793393134957-w0vp6f-0.jpg",
+          "alt": "Rei — 'Looks Can Kill' at Show! Music Core (2026-10-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261024-rei-looks-can-kill-at-show-music-core",
+          "caption": "'Looks Can Kill' at Show! Music Core · 2026-10-24",
+          "shoot": "2026-10-24 looks-can-kill-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787231589678-abn407-4.jpg",
+          "alt": "Rei — X Miseki (2026-08-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260820-rei-x-miseki",
+          "caption": "X Miseki · 2026-08-20",
+          "shoot": "2026-08-20 x-miseki"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rei"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Rei2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=IVE%20Rei"
+        }
+      ]
+    },
+    {
+      "id": "wonyoung",
+      "stageName": "Jang Wonyoung",
+      "hangul": "장원영",
+      "birthName": "Jang Won-young (장원영)",
+      "birthday": "2004-08-31",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Dancer",
+        "Visual",
+        "Center"
+      ],
+      "heightCm": "173",
+      "mbti": "ENTJ",
+      "symbol": "🐰 Bunny",
+      "color": "#f06ea9",
+      "recognitionTips": [
+        "The most famous member and usually the centre of the MV and choreography; long hair, very long limbs.",
+        "Tied with Yujin as the tallest (173 cm).",
+        "Famous for her relentlessly upbeat “Lucky Vicky” attitude, which became a meme in Korea."
+      ],
+      "facts": [
+        "Won Produce 48 (ranked #1) in 2018 and debuted in IZ*ONE at 14.",
+        "Former MC of KBS’s Music Bank; a brand ambassador for several luxury and beauty labels.",
+        "Her Revive+ solo “8” reached #17 on the Circle Digital Chart, the highest of the six solos."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781032896785-kdkclk-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2021-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211231-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2021-12-31",
+          "shoot": "2021-12-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/fc/2/220106-WONYOUNG-FANCAFE-UPDATE-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Fancafe Update (2022-01-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220106-WONYOUNG-FANCAFE-UPDATE",
+          "caption": "Fancafe Update · 2022-01-06",
+          "shoot": "2022-01-06 fancafe-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781039080765-s0u141-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2022-04-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220426-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2022-04-26",
+          "shoot": "2022-04-26 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/4/220511-WONYOUNG-FANCAFE-UPDATE-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Fancafe Update (2022-05-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220511-WONYOUNG-FANCAFE-UPDATE",
+          "caption": "Fancafe Update · 2022-05-11",
+          "shoot": "2022-05-11 fancafe-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781039467742-utxs28-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2022-08-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220831-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2022-08-31",
+          "shoot": "2022-08-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/4/220908-IVE-Wonyoung-After-LIKE-at-M-Countdown-documents-1.jpeg",
+          "alt": "Jang Wonyoung — 'After LIKE' at M Countdown (2022-09-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220908-IVE-Wonyoung-After-LIKE-at-M-Countdown",
+          "caption": "'After LIKE' at M Countdown · 2022-09-08",
+          "shoot": "2022-09-08 after-like-at-m"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Jang_Won-young_at_Music_Bank_attending_a_fan_meet_on_September_16%2C_2022.jpg/960px-Jang_Won-young_at_Music_Bank_attending_a_fan_meet_on_September_16%2C_2022.jpg",
+          "alt": "Jang Wonyoung — Jang Won-young at Music Bank attending a fan meet on September 16, 2022 (2022-09-16)",
+          "credit": "Btspurplegalaxy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_at_Music_Bank_attending_a_fan_meet_on_September_16,_2022.jpg",
+          "caption": "Jang Won-young at Music Bank attending a fan meet on September 16, 2022 · 2022-09-16",
+          "shoot": "2022-09-16 jang-won-young-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/8f/2/221229-IVE-Wonyoung-After-Like-at-M-Countdown-documents-1.jpeg",
+          "alt": "Jang Wonyoung — 'LOVE DIVE' & 'After Like' at M Countdown (2022-12-29)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221229-IVE-Wonyoung-LOVE-DIVE-After-Like-at-M-Countdown",
+          "caption": "'LOVE DIVE' & 'After Like' at M Countdown · 2022-12-29",
+          "shoot": "2022-12-29 love-dive-after-like"
+        },
+        {
+          "url": "https://kpopping.com/documents/cc/2/230108-wonyoung-instagram-story-update-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Instagram story update (2023-01-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230108-wonyoung-instagram-story-update",
+          "caption": "Instagram story update · 2023-01-08",
+          "shoot": "2023-01-08 instagram-story-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/4/230123-WONYOUNG-FANCAFE-UPDATE-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Fancafe Update (2023-01-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230123-WONYOUNG-FANCAFE-UPDATE",
+          "caption": "Fancafe Update · 2023-01-23",
+          "shoot": "2023-01-23 fancafe-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a6/1/230511-WONYOUNG-FANCAFE-UPDATE-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Fancafe Update (2023-05-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230511-WONYOUNG-FANCAFE-UPDATE",
+          "caption": "Fancafe Update · 2023-05-11",
+          "shoot": "2023-05-11 fancafe-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781128733769-6kfqal-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Story Update (2023-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230626-wonyoung-instagram-story-update",
+          "caption": "Instagram Story Update · 2023-06-26",
+          "shoot": "2023-06-26 instagram-story-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781128999997-wxfodd-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2023-08-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230829-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2023-08-29",
+          "shoot": "2023-08-29 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d8/4/231015-Wonyoung-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Instagram Story Update (2023-10-15)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231015-Wonyoung-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2023-10-15",
+          "shoot": "2023-10-15 instagram-story-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d9/0/231019-IVE-Wonyoung-Baddie-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Jang Wonyoung — 'Baddie' & 'Off The Record' at M COUNTDOWN (2023-10-19)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231019-IVE-Wonyoung-Baddie-Off-The-Record-at-M-COUNTDOWN",
+          "caption": "'Baddie' & 'Off The Record' at M COUNTDOWN · 2023-10-19",
+          "shoot": "2023-10-19 baddie-off-the-record"
+        },
+        {
+          "url": "https://kpopping.com/documents/30/1/231324-WONYOUNG-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At Fansign Event (2023-13-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231324-WONYOUNG-AT-FANSIGN-EVENT",
+          "caption": "At Fansign Event · 2023-13-24",
+          "shoot": "2023-13-24 at-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/4/240224-WONYOUNG-FANCAFE-UPDATE-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Fancafe Update (2024-02-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240224-WONYOUNG-FANCAFE-UPDATE",
+          "caption": "Fancafe Update · 2024-02-24",
+          "shoot": "2024-02-24 fancafe-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c0/5/240330-Wonyoung-instagram-update-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Instagram update (2024-03-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240330-Wonyoung-instagram-update",
+          "caption": "Instagram update · 2024-03-30",
+          "shoot": "2024-03-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/2/240522-WONYOUNG-ACCENDIO-AT-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Accendio At M Countdown (2024-05-22)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240522-WONYOUNG-ACCENDIO-AT-M-COUNTDOWN",
+          "caption": "Accendio At M Countdown · 2024-05-22",
+          "shoot": "2024-05-22 accendio-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/1/240614-WONYOUNG-INSTAGRAM-UPDATE-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Instagram Update (2024-06-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240614-WONYOUNG-INSTAGRAM-UPDATE",
+          "caption": "Instagram Update · 2024-06-14",
+          "shoot": "2024-06-14 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jang_Wonyoung_%EC%9E%A5%EC%9B%90%EC%98%81_K%C3%A9rastase%E2%80%99s_NEW_Ambassador_02.jpg",
+          "alt": "Jang Wonyoung — Jang Wonyoung Kérastase’s NEW Ambassador (2024-06-17)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jang_Wonyoung_%EC%9E%A5%EC%9B%90%EC%98%81_K%C3%A9rastase%E2%80%99s_NEW_Ambassador_02.jpg",
+          "caption": "Jang Wonyoung Kérastase’s NEW Ambassador · 2024-06-17",
+          "shoot": "2024-06-17 jang-wonyoung-k-rastase-s-new"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781129786128-c2mri9-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2024-07-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240704-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2024-07-04",
+          "shoot": "2024-07-04 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f1/1/241116-WONYOUNG-at-G-STAR-Qiddiya-Gaming-2024-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At G-STAR Qiddiya Gaming 2024 (2024-11-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241116-WONYOUNG-at-G-STAR-Qiddiya-Gaming",
+          "caption": "At G-STAR Qiddiya Gaming 2024 · 2024-11-16",
+          "shoot": "2024-11-16 at-gstar-qiddiya-gaming"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/5/241231-Ive-Wonyoung-at-MBC-Gayo-Daejejeon-2024-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At MBC Gayo Daejejeon 2024 (2024-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241231-Ive-Wonyoung-at-MBC-Gayo-Daejejeon",
+          "caption": "At MBC Gayo Daejejeon 2024 · 2024-12-31",
+          "shoot": "2024-12-31 at-mbc-gayo-daejejeon"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jang_Won-young_of_Ive%2C_March_27%2C_2025.png/960px-Jang_Won-young_of_Ive%2C_March_27%2C_2025.png",
+          "alt": "Jang Wonyoung — Jang Won-young of Ive, March 27, 2025 (2025-03-27)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_March_27,_2025.png",
+          "caption": "Jang Won-young of Ive, March 27, 2025 · 2025-03-27",
+          "shoot": "2025-03-27 jang-won-young-of-ive-march"
+        },
+        {
+          "url": "https://kpopping.com/documents/43/1/250329-WONYOUNG-Instagram-Update-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Instagram Update (2025-03-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250329-WONYOUNG-Instagram-Update",
+          "caption": "Instagram Update · 2025-03-29",
+          "shoot": "2025-03-29 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/4/250330-IVE-Jang-Wonyoung-at-SoundWave-Fansign-Event-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At SoundWave Fansign Event (2025-03-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250330-IVE-Jang-Wonyoung-at-SoundWave-Fansign-Event",
+          "caption": "At SoundWave Fansign Event · 2025-03-30",
+          "shoot": "2025-03-30 at-soundwave-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/78/4/250626-IVE-TWITTER-UPDATE-WONYOUNG-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Twitter Update | (2025-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250626-IVE-TWITTER-UPDATE-WONYOUNG",
+          "caption": "Twitter Update | · 2025-06-26",
+          "shoot": "2025-06-26 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e4/5/250628-WONYOUNG-x-Jim-Beam-Korea-Behind-Photos-documents-1.jpeg",
+          "alt": "Jang Wonyoung — X Jim Beam Korea - Behind Photos (2025-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-WONYOUNG-x-Jim-Beam-Korea-Behind-Photos",
+          "caption": "X Jim Beam Korea - Behind Photos · 2025-06-28",
+          "shoot": "2025-06-28 x-jim-beam-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/3/250927-Wonyoung-at-Music-Bank-in-Lisbon-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At Music Bank in Lisbon (2025-09-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-Wonyoung-at-Music-Bank-in-Lisbon",
+          "caption": "At Music Bank in Lisbon · 2025-09-27",
+          "shoot": "2025-09-27 at-music-bank-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/d2/5/250929-JANG-WONYOUNG-Instagram-Update-documents-1.jpeg",
+          "alt": "Jang Wonyoung — Instagram Update (2025-09-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250929-JANG-WONYOUNG-Instagram-Update",
+          "caption": "Instagram Update · 2025-09-29",
+          "shoot": "2025-09-29 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/0/251208-Wonyoung-at-Medicube-Fancall-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At The Medicube Age-R Seongsu Pop-up store opening event (2025-12-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251208-Wonyoung-at-The-Medicube-Age-R-Seongsu-Pop-up-store-opening-event",
+          "caption": "At The Medicube Age-R Seongsu Pop-up store opening event · 2025-12-08",
+          "shoot": "2025-12-08 at-the-medicube-ager"
+        },
+        {
+          "url": "https://kpopping.com/documents/75/0/251231-Wonyoung-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Jang Wonyoung — At 2025 MBC Gayo Daejejeon (2025-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Wonyoung-at-2025-MBC-Gayo-Daejejeon",
+          "caption": "At 2025 MBC Gayo Daejejeon · 2025-12-31",
+          "shoot": "2025-12-31 at-2025-mbc-gayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jang_Won-young_at_the_Dyson_Launch_Event%2C_April_23%2C_2026_%282%29.png/960px-Jang_Won-young_at_the_Dyson_Launch_Event%2C_April_23%2C_2026_%282%29.png",
+          "alt": "Jang Wonyoung — Jang Won-young at the Dyson Launch Event, April 23, 2026 (2026-04-23)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_at_the_Dyson_Launch_Event,_April_23,_2026_(2).png",
+          "caption": "Jang Won-young at the Dyson Launch Event, April 23, 2026 · 2026-04-23",
+          "shoot": "2026-04-23 jang-won-young-at-the-dyson"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782655098459-6g7tgi-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2026-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2026-06-28",
+          "shoot": "2026-06-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790799734732-gqkr6r-0.jpg",
+          "alt": "Jang Wonyoung — At Dior Summer 2027 Paris Fashion Week (2026-09-29)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260929-wonyoung-at-dior-summer-2027-paris-fashion-week",
+          "caption": "At Dior Summer 2027 Paris Fashion Week · 2026-09-29",
+          "shoot": "2026-09-29 at-dior-summer-2027"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790728619858-513waq-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Updates (2026-09-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260930-wonyoung-instagram-updates",
+          "caption": "Instagram Updates · 2026-09-30",
+          "shoot": "2026-09-30 instagram-updates"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/28102026_JANG_WONYOUNG_BVLGARI_PHOTOCALL_1.jpg",
+          "alt": "Jang Wonyoung — JANG WONYOUNG BVLGARI PHOTOCALL (2026-10-28)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:28102026_JANG_WONYOUNG_BVLGARI_PHOTOCALL_1.jpg",
+          "caption": "JANG WONYOUNG BVLGARI PHOTOCALL · 2026-10-28",
+          "shoot": "2026-10-28 28102026-jang-wonyoung-bvlgari-photocall"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795282204426-xlx4se-0.jpg",
+          "alt": "Jang Wonyoung — At 2026 MAMA Awards D2 (2026-11-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261121-jang-wonyoung-at-2026-mama-awards-d2",
+          "caption": "At 2026 MAMA Awards D2 · 2026-11-21",
+          "shoot": "2026-11-21 at-2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795436640367-bml03i-0.jpg",
+          "alt": "Jang Wonyoung — Instagram Update (2026-11-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-jang-wonyoung-instagram-update",
+          "caption": "Instagram Update · 2026-11-23",
+          "shoot": "2026-11-23 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782786213883-3wle5f-0.jpg",
+          "alt": "Jang Wonyoung — At Dr. Althea Photocall (2026-06-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260630-wonyoung-at-dr-althea-photocall",
+          "caption": "At Dr. Althea Photocall · 2026-06-30",
+          "shoot": "2026-06-30 at-dr-althea-photocall"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jang_Won-young"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Wonyoung"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=IVE%20Jang%20Wonyoung"
+        }
+      ]
+    },
+    {
+      "id": "liz",
+      "stageName": "Liz",
+      "hangul": "리즈",
+      "birthName": "Kim Ji-won (김지원)",
+      "birthday": "2004-11-21",
+      "birthplace": "Jeju, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "heightCm": "171",
+      "mbti": "INFP",
+      "symbol": "🐈‍⬛ Black cat",
+      "color": "#3b82d6",
+      "recognitionTips": [
+        "Main vocalist: the clear, high, belted notes and the softer emotional bridges are usually hers.",
+        "Debuted with platinum-blonde hair and has cycled through very light and pink shades since.",
+        "The quietest member in group talk; often sticks close to Rei (they shared a room as trainees)."
+      ],
+      "facts": [
+        "From Jeju Island.",
+        "Appeared in Taeyeon’s “This Christmas” MV before debut.",
+        "Plays the piano and is a self-described cat person."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/07/4/211214-IVE-Liz-Photoshoot-by-Osen-documents-1.jpeg",
+          "alt": "Liz — Photoshoot by Osen (2021-12-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211214-IVE-Liz-Photoshoot-by-Osen",
+          "caption": "Photoshoot by Osen · 2021-12-14",
+          "shoot": "2021-12-14 photoshoot-by-osen"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/5/211226-IVE-Twitter-Update-Liz-documents-1.jpeg",
+          "alt": "Liz — Twitter Update (2021-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211226-IVE-Twitter-Update-Liz",
+          "caption": "Twitter Update · 2021-12-26",
+          "shoot": "2021-12-26 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/4/220303-IVE-Twitter-Update-Liz-documents-1.jpeg",
+          "alt": "Liz — Twitter Update (2022-03-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220303-IVE-Twitter-Update-Liz",
+          "caption": "Twitter Update · 2022-03-03",
+          "shoot": "2022-03-03 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/2/220310-IVE-Twitter-Update-Liz-documents-1.jpeg",
+          "alt": "Liz — Twitter Update (2022-03-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220310-IVE-Twitter-Update-Liz",
+          "caption": "Twitter Update · 2022-03-10",
+          "shoot": "2022-03-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/2/220421-IVE-s-Liz-Love-Dive-at-M-Countdown-documents-1.jpeg",
+          "alt": "Liz — 's - “Love Dive” at M Countdown (2022-04-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220421-IVE-s-Liz-Love-Dive-at-M-Countdown",
+          "caption": "'s - “Love Dive” at M Countdown · 2022-04-21",
+          "shoot": "2022-04-21 ives-love-dive-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/88/1/220618-IVE-Twitter-Update-Liz-documents-1.jpeg",
+          "alt": "Liz — Twitter Update (2022-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220618-IVE-Twitter-Update-Liz",
+          "caption": "Twitter Update · 2022-06-18",
+          "shoot": "2022-06-18 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/5/220921-IVE-Twitter-Update-Liz-documents-1.jpeg",
+          "alt": "Liz — Twitter Update (2022-09-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220921-IVE-Twitter-Update-Liz",
+          "caption": "Twitter Update · 2022-09-21",
+          "shoot": "2022-09-21 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/91/4/220923-IVE-Liz-Red-Cross-Everyone-Campaign-Photoshoot-by-Dispatch-documents-1.jpeg",
+          "alt": "Liz — Red Cross “Everyone Campaign' Photoshoot by Dispatch (2022-09-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220923-IVE-Liz-Red-Cross-Everyone-Campaign-Photoshoot-by-Dispatch",
+          "caption": "Red Cross “Everyone Campaign' Photoshoot by Dispatch · 2022-09-23",
+          "shoot": "2022-09-23 red-cross-everyone-campaign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794614311406-ap4xcj-0.jpg",
+          "alt": "Liz — Twitter Update (2022-11-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221121-ive-twitter-update-liz",
+          "caption": "Twitter Update · 2022-11-21",
+          "shoot": "2022-11-21 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/92/1/221224-IVE-Liz-2022-SBS-Gayo-Daejeon-Behind-Photos-documents-1.jpeg",
+          "alt": "Liz — 2022 SBS Gayo Daejeon Behind Photos (2022-12-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221224-IVE-Liz-2022-SBS-Gayo-Daejeon-Behind-Photos",
+          "caption": "2022 SBS Gayo Daejeon Behind Photos · 2022-12-24",
+          "shoot": "2022-12-24 2022-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/IVE_Liz_%27%EC%95%84%EB%8A%94%ED%98%95%EB%8B%98%27_%EB%85%B9%ED%99%94_%EC%B6%9C%EA%B7%BC%EA%B8%B8_IVE_%27Knowing_Bros%27_on_the_way_to_work_April_6%2C_2023.jpg",
+          "alt": "Liz — IVE Liz ' ' IVE 'Knowing Bros' on the way to work April 6, 2023 (2023-04-06)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_Liz_%27%EC%95%84%EB%8A%94%ED%98%95%EB%8B%98%27_%EB%85%B9%ED%99%94_%EC%B6%9C%EA%B7%BC%EA%B8%B8_IVE_%27Knowing_Bros%27_on_the_way_to_work_April_6,_2023.jpg",
+          "caption": "IVE Liz ' ' IVE 'Knowing Bros' on the way to work April 6, 2023 · 2023-04-06",
+          "shoot": "2023-04-06 ive-liz-ive-knowing-bros-on"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/4/230427-IVE-Liz-I-AM-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Liz — 'I AM' at M COUNTDOWN (2023-04-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230427-IVE-Liz-I-AM-at-M-COUNTDOWN",
+          "caption": "'I AM' at M COUNTDOWN · 2023-04-27",
+          "shoot": "2023-04-27 i-am-at-m"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794729164632-nazkvl-0.jpg",
+          "alt": "Liz — At Sejong University Festival (2023-05-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230517-ive-liz-at-sejong-university-festival",
+          "caption": "At Sejong University Festival · 2023-05-17",
+          "shoot": "2023-05-17 at-sejong-university-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/38/5/230817-IVE-Liz-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Liz — At Incheon International Airport (2023-08-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230817-IVE-Liz-at-Incheon-International-Airport",
+          "caption": "At Incheon International Airport · 2023-08-17",
+          "shoot": "2023-08-17 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/b8/0/231013-IVE-Liz-Off-the-Record-at-Music-Bank-documents-1.jpeg",
+          "alt": "Liz — 'Off the Record' at Music Bank (2023-10-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231013-IVE-Liz-Off-the-Record-at-Music-Bank",
+          "caption": "'Off the Record' at Music Bank · 2023-10-13",
+          "shoot": "2023-10-13 off-the-record-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/4/231229-IVE-TWITTER-UPDATE-WITH-LIZ-documents-1.jpeg",
+          "alt": "Liz — Twitter Update With (2023-12-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231229-IVE-TWITTER-UPDATE-WITH-LIZ",
+          "caption": "Twitter Update With · 2023-12-29",
+          "shoot": "2023-12-29 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/0/240317-IVE-OFFICIAL-TWITTER-UPDATE-LIZ-documents-1.jpeg",
+          "alt": "Liz — Official Twitter Update | (2024-03-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240317-IVE-OFFICIAL-TWITTER-UPDATE-LIZ",
+          "caption": "Official Twitter Update | · 2024-03-17",
+          "shoot": "2024-03-17 official-twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794623356782-d5znu1-0.jpg",
+          "alt": "Liz — At Soundwave Fansign (2024-05-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240512-liz-at-soundwave-fansign",
+          "caption": "At Soundwave Fansign · 2024-05-12",
+          "shoot": "2024-05-12 at-soundwave-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/c3/0/240516-IVE-Liz-Accendio-at-M-Countdown-documents-1.jpeg",
+          "alt": "Liz — 'Accendio' at M Countdown (2024-05-16)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240516-IVE-Liz-Accendio-at-M-Countdown",
+          "caption": "'Accendio' at M Countdown · 2024-05-16",
+          "shoot": "2024-05-16 accendio-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/5/240725-IVE-Liz-1st-World-Tour-Show-What-I-Have-in-Melbourne-documents-1.jpeg",
+          "alt": "Liz — 1st World Tour ‘Show What I Have’ in Melbourne (2024-07-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240725-IVE-Liz-1st-World-Tour-Show-What-I-Have-in-Melbourne",
+          "caption": "1st World Tour ‘Show What I Have’ in Melbourne · 2024-07-25",
+          "shoot": "2024-07-25 1st-world-tour-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/2/240926-IVE-Liz-Longchamp-pop-up-store-event-documents-1.jpeg",
+          "alt": "Liz — Longchamp pop-up store event (2024-09-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240926-IVE-Liz-Longchamp-pop-up-store-event",
+          "caption": "Longchamp pop-up store event · 2024-09-26",
+          "shoot": "2024-09-26 longchamp-popup-store-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/8a/4/241216-Melon-Magazine-IVE-Liz-Summer-OST-Live-Clip-Recording-Behind-documents-1.jpeg",
+          "alt": "Liz — Melon Magazine- 'Summer' OST Live Clip & Recording Behind (2024-12-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241216-Melon-Magazine-IVE-Liz-Summer-OST-Live-Clip-Recording-Behind",
+          "caption": "Melon Magazine- 'Summer' OST Live Clip & Recording Behind · 2024-12-16",
+          "shoot": "2024-12-16 melon-magazine-summer-ost"
+        },
+        {
+          "url": "https://kpopping.com/documents/d5/2/241225-LIZ-Instagram-Update-documents-1.jpeg",
+          "alt": "Liz — Instagram Update (2024-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-LIZ-Instagram-Update",
+          "caption": "Instagram Update · 2024-12-25",
+          "shoot": "2024-12-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/75/4/250118-LIZ-Rebel-Heart-at-Music-Core-documents-1.jpeg",
+          "alt": "Liz — 'Rebel Heart' - at Music Core (2025-01-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250118-LIZ-Rebel-Heart-at-Music-Core",
+          "caption": "'Rebel Heart' - at Music Core · 2025-01-18",
+          "shoot": "2025-01-18 rebel-heart-at-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Liz_for_Longines%2C_February_2025_01.png",
+          "alt": "Liz — Liz for Longines, February 2025 (2025-02-20)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liz_for_Longines,_February_2025_01.png",
+          "caption": "Liz for Longines, February 2025 · 2025-02-20",
+          "shoot": "2025-02-20 liz-for-longines-february-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/7d/4/250331-LIZ-instagram-update-documents-1.jpeg",
+          "alt": "Liz — Instagram update (2025-03-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250331-LIZ-instagram-update",
+          "caption": "Instagram update · 2025-03-31",
+          "shoot": "2025-03-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/2/250620-IVE-LIZ-at-Valentino-Pop-Up-documents-1.jpeg",
+          "alt": "Liz — At Maison X Valentino Photocall Event (2025-06-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-IVE-LIZ-at-Maison-X-Valentino-Photocall-Event",
+          "caption": "At Maison X Valentino Photocall Event · 2025-06-20",
+          "shoot": "2025-06-20 at-maison-x-valentino"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/4/250629-IVE-LIZ-FIRST-PITCH-FOR-LG-documents-1.jpeg",
+          "alt": "Liz — ’ s FIRST PITCH FOR LG (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-IVE-LIZ-s-FIRST-PITCH-FOR-LG",
+          "caption": "’ s FIRST PITCH FOR LG · 2025-06-29",
+          "shoot": "2025-06-29 s-first-pitch-for"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771608326395-4kqil6-0.webp",
+          "alt": "Liz — Instagram Update (2025-07-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250720-ive-liz-instagram-update",
+          "caption": "Instagram Update · 2025-07-20",
+          "shoot": "2025-07-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/0/250927-IVE-Twitter-Update-with-LIZ-documents-1.jpeg",
+          "alt": "Liz — SNS Updates (2025-09-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-LIZ-SNS-Updates",
+          "caption": "SNS Updates · 2025-09-27",
+          "shoot": "2025-09-27 sns-updates"
+        },
+        {
+          "url": "https://kpopping.com/documents/8e/4/251231-IVE-LIZ-at-the-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Liz — At the 2025 MBC Gayo Daejejeon (2025-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-IVE-LIZ-at-the-2025-MBC-Gayo-Daejejeon",
+          "caption": "At the 2025 MBC Gayo Daejejeon · 2025-12-31",
+          "shoot": "2025-12-31 at-the-2025-mbc"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773310337764-rd1a8g-0.jpg",
+          "alt": "Liz — “BANG BANG” at SBS Inkigayo On-Site Photos (2026-03-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260308-liz-bang-bang-at-sbs-inkigayo-on-site-photos",
+          "caption": "“BANG BANG” at SBS Inkigayo On-Site Photos · 2026-03-08",
+          "shoot": "2026-03-08 bang-bang-at-sbs"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Liz_of_Ive_at_K-SWISS_Flagship_Store_Open_Event%2C_May_7%2C_2026_%281%29.png/960px-Liz_of_Ive_at_K-SWISS_Flagship_Store_Open_Event%2C_May_7%2C_2026_%281%29.png",
+          "alt": "Liz — Liz of Ive at K-SWISS Flagship Store Open Event, May 7, 2026 (2026-05-07)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liz_of_Ive_at_K-SWISS_Flagship_Store_Open_Event,_May_7,_2026_(1).png",
+          "caption": "Liz of Ive at K-SWISS Flagship Store Open Event, May 7, 2026 · 2026-05-07",
+          "shoot": "2026-05-07 liz-of-ive-at-k-swiss"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782647351323-q8huui-0.jpg",
+          "alt": "Liz — At Fansign Event (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-liz-at-fansign-event",
+          "caption": "At Fansign Event · 2026-06-28",
+          "shoot": "2026-06-28 at-fansign-event"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Liz_of_Ive%2C_July_19%2C_2026_%281%29.png/960px-Liz_of_Ive%2C_July_19%2C_2026_%281%29.png",
+          "alt": "Liz — Liz of Ive, July 19, 2026 (2026-07-19)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liz_of_Ive,_July_19,_2026_(1).png",
+          "caption": "Liz of Ive, July 19, 2026 · 2026-07-19",
+          "shoot": "2026-07-19 liz-of-ive-july-19-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790202380377-ftut1p-0.jpg",
+          "alt": "Liz — At GMP Airport (2026-09-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260922-liz-at-gmp-airport",
+          "caption": "At GMP Airport · 2026-09-22",
+          "shoot": "2026-09-22 at-gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790177106107-fwidb2-0.jpg",
+          "alt": "Liz — At Inkigayo Live in Tokyo (2026-09-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260923-liz-at-inkigayo-live-in-tokyo",
+          "caption": "At Inkigayo Live in Tokyo · 2026-09-23",
+          "shoot": "2026-09-23 at-inkigayo-live-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795859761827-c3trd2-0.jpg",
+          "alt": "Liz — Instagram Update (2026-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-liz-instagram-update",
+          "caption": "Instagram Update · 2026-11-28",
+          "shoot": "2026-11-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783631014397-m8ifgo-0.jpg",
+          "alt": "Liz — Twitter Update (2026-04-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260407-ive-twitter-update-liz",
+          "caption": "Twitter Update · 2026-04-07",
+          "shoot": "2026-04-07 twitter-update"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Liz"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Liz2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=IVE%20Liz"
+        }
+      ]
+    },
+    {
+      "id": "leeseo",
+      "stageName": "Leeseo",
+      "hangul": "이서",
+      "birthName": "Lee Hyun-seo (이현서)",
+      "birthday": "2007-02-21",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Lead Dancer",
+        "Sub-Vocalist",
+        "Visual",
+        "Maknae"
+      ],
+      "heightCm": "165",
+      "mbti": "ESTP",
+      "symbol": "🐯 Tiger cub",
+      "color": "#e0453a",
+      "recognitionTips": [
+        "The maknae (youngest), born in 2007; noticeably younger-looking in debut-era photos.",
+        "Very bubbly and energetic; her catchphrase is “I like it!”.",
+        "Was only 14 when IVE debuted with “ELEVEN”."
+      ],
+      "facts": [
+        "Was a child model for SM Kids before joining Starship.",
+        "MC of SBS’s Inkigayo from April 2024 to December 2025.",
+        "Collects perfumes and changes them by season."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791218565205-hdw1yw-0.jpg",
+          "alt": "Leeseo — At Everline Fansign (2021-12-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211211-leeseo-at-everline-fansign",
+          "caption": "At Everline Fansign · 2021-12-11",
+          "shoot": "2021-12-11 at-everline-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/2/211223-IVE-Twitter-Update-Leeseo-documents-1.jpeg",
+          "alt": "Leeseo — Twitter Update (2021-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211223-IVE-Twitter-Update-Leeseo",
+          "caption": "Twitter Update · 2021-12-23",
+          "shoot": "2021-12-23 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/3/220210-IVE-Leeseo-Twitter-Update-documents-1.jpeg",
+          "alt": "Leeseo — Twitter Update (2022-02-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220210-IVE-Leeseo-Twitter-Update",
+          "caption": "Twitter Update · 2022-02-10",
+          "shoot": "2022-02-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/3b/4/220424-IVE-Leeseo-LOVE-DIVE-at-Inkigayo-documents-1.jpeg",
+          "alt": "Leeseo — ‘LOVE DIVE’ at Inkigayo (2022-04-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220424-IVE-Leeseo-LOVE-DIVE-at-Inkigayo",
+          "caption": "‘LOVE DIVE’ at Inkigayo · 2022-04-24",
+          "shoot": "2022-04-24 love-dive-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/61/1/220501-IVE-Leeseo-LOVE-DIVE-at-Inkigayo-documents-1.jpeg",
+          "alt": "Leeseo — 'LOVE DIVE' at Inkigayo (2022-05-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220501-IVE-Leeseo-LOVE-DIVE-at-Inkigayo",
+          "caption": "'LOVE DIVE' at Inkigayo · 2022-05-01",
+          "shoot": "2022-05-01 love-dive-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/c6/1/220923-IVE-Leeseo-Red-Cross-Everyone-Campaign-Photoshoot-by-Dispatch-documents-1.jpeg",
+          "alt": "Leeseo — Red Cross “Everyone Campaign' Photoshoot by Dispatch (2022-09-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220923-IVE-Leeseo-Red-Cross-Everyone-Campaign-Photoshoot-by-Dispatch",
+          "caption": "Red Cross “Everyone Campaign' Photoshoot by Dispatch · 2022-09-23",
+          "shoot": "2022-09-23 red-cross-everyone-campaign"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/4/221225-IVE-Twitter-Update-Leeseo-documents-1.jpeg",
+          "alt": "Leeseo — Twitter Update (2022-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221225-IVE-Twitter-Update-Leeseo",
+          "caption": "Twitter Update · 2022-12-25",
+          "shoot": "2022-12-25 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/13/2/221229-IVE-Leeseo-After-Like-at-M-Countdown-documents-1.jpeg",
+          "alt": "Leeseo — 'LOVE DIVE' & 'After Like' at M Countdown (2022-12-29)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221229-IVE-Leeseo-LOVE-DIVE-After-Like-at-M-Countdown",
+          "caption": "'LOVE DIVE' & 'After Like' at M Countdown · 2022-12-29",
+          "shoot": "2022-12-29 love-dive-after-like"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/4/230414-IVE-Leeseo-KITSCH-at-Music-Bank-documents-1.jpeg",
+          "alt": "Leeseo — 'KITSCH' at Music Bank (2023-04-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230414-IVE-Leeseo-KITSCH-at-Music-Bank",
+          "caption": "'KITSCH' at Music Bank · 2023-04-14",
+          "shoot": "2023-04-14 kitsch-at-music-bank"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/IVE_Leeseo_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_April_28%2C_2023_%281%29.jpg",
+          "alt": "Leeseo — IVE Leeseo April 28, 2023 (2023-04-28)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_Leeseo_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_April_28,_2023_(1).jpg",
+          "caption": "IVE Leeseo April 28, 2023 · 2023-04-28",
+          "shoot": "2023-04-28 ive-leeseo-april-28-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/1/230628-IVE-Leeseo-at-the-CHANEL-Code-Color-Pop-Up-Photo-Call-Event-documents-1.jpeg",
+          "alt": "Leeseo — At the CHANEL Code Color Pop-Up Photo Call Event (2023-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230628-IVE-Leeseo-at-the-CHANEL-Code-Color-Pop-Up-Photo-Call-Event",
+          "caption": "At the CHANEL Code Color Pop-Up Photo Call Event · 2023-06-28",
+          "shoot": "2023-06-28 at-the-chanel-code"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/2/230817-IVE-Leeseo-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Leeseo — At Incheon International Airport (2023-08-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230817-IVE-Leeseo-at-Incheon-International-Airport",
+          "caption": "At Incheon International Airport · 2023-08-17",
+          "shoot": "2023-08-17 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/8f/5/230926-IVE-Twitter-Update-Leeseo-documents-1.jpeg",
+          "alt": "Leeseo — Twitter Update (2023-09-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230926-IVE-Twitter-Update-Leeseo",
+          "caption": "Twitter Update · 2023-09-26",
+          "shoot": "2023-09-26 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/1/231229-IVE-TWITTER-UPDATE-WITH-LEESEO-documents-1.jpeg",
+          "alt": "Leeseo — Twitter Update With (2023-12-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231229-IVE-TWITTER-UPDATE-WITH-LEESEO",
+          "caption": "Twitter Update With · 2023-12-29",
+          "shoot": "2023-12-29 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/0/240325-LEESEO-Show-What-I-have-Concert-in-Atlanta-documents-1.jpeg",
+          "alt": "Leeseo — ‘Show What I have’ Concert in Atlanta (2024-03-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240325-LEESEO-Show-What-I-have-Concert-in-Atlanta",
+          "caption": "‘Show What I have’ Concert in Atlanta · 2024-03-25",
+          "shoot": "2024-03-25 show-what-i-have"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794624100391-34h94s-0.jpg",
+          "alt": "Leeseo — At Soundwave Fansign (2024-05-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240512-leeseo-at-soundwave-fansign",
+          "caption": "At Soundwave Fansign · 2024-05-12",
+          "shoot": "2024-05-12 at-soundwave-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/73/1/240616-Leeseo-IVE-The-1st-World-Tour-SHOW-WHAT-I-HAVE-in-London-documents-1.jpeg",
+          "alt": "Leeseo — The 1st World Tour 'SHOW WHAT I HAVE' in London (2024-06-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240616-Leeseo-IVE-The-1st-World-Tour-SHOW-WHAT-I-HAVE-in-London",
+          "caption": "The 1st World Tour 'SHOW WHAT I HAVE' in London · 2024-06-16",
+          "shoot": "2024-06-16 the-1st-world-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/f0/2/240705-IVE-FANSIGN-EVENT-IN-HONG-KONG-LEESEO-documents-1.jpeg",
+          "alt": "Leeseo — Fansign Event In Hong Kong (2024-07-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240705-IVE-FANSIGN-EVENT-IN-HONG-KONG-LEESEO",
+          "caption": "Fansign Event In Hong Kong · 2024-07-05",
+          "shoot": "2024-07-05 fansign-event-in-hong"
+        },
+        {
+          "url": "https://kpopping.com/documents/bc/4/240929-IVE-Twitter-Update-with-LEESEO-documents-1.jpeg",
+          "alt": "Leeseo — Twitter Update with (2024-09-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240929-IVE-Twitter-Update-with-LEESEO",
+          "caption": "Twitter Update with · 2024-09-29",
+          "shoot": "2024-09-29 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/5d/0/241221-LEESEO-Instagram-Update-documents-1.jpeg",
+          "alt": "Leeseo — Instagram Update (2024-12-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241221-LEESEO-Instagram-Update",
+          "caption": "Instagram Update · 2024-12-21",
+          "shoot": "2024-12-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/27/2/241225-IVE-Leeseo-at-2024-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Leeseo — At 2024 SBS Gayo Daejeon (2024-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-IVE-Leeseo-at-2024-SBS-Gayo-Daejeon",
+          "caption": "At 2024 SBS Gayo Daejeon · 2024-12-25",
+          "shoot": "2024-12-25 at-2024-sbs-gayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/84/4/250329-Ive-LEESEO-at-Fansign-Event-in-Tokyo-documents-1.jpeg",
+          "alt": "Leeseo — At Fansign Event in Tokyo (2025-03-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250329-Ive-LEESEO-at-Fansign-Event-in-Tokyo",
+          "caption": "At Fansign Event in Tokyo · 2025-03-29",
+          "shoot": "2025-03-29 at-fansign-event-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/fc/1/250330-MC-Leeseo-at-Inkigayo-documents-1.jpeg",
+          "alt": "Leeseo — MC at Inkigayo (2025-03-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250330-MC-Leeseo-at-Inkigayo",
+          "caption": "MC at Inkigayo · 2025-03-30",
+          "shoot": "2025-03-30 mc-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/7e/5/250629-MC-LEESEO-at-Inkigayo-documents-1.jpeg",
+          "alt": "Leeseo — MC - at Inkigayo (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-MC-LEESEO-at-Inkigayo",
+          "caption": "MC - at Inkigayo · 2025-06-29",
+          "shoot": "2025-06-29 mc-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/fa/2/250927-LEESEO-Instagram-Update-documents-1.jpeg",
+          "alt": "Leeseo — SNS Updates (2025-09-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-LEESEO-SNS-Updates",
+          "caption": "SNS Updates · 2025-09-27",
+          "shoot": "2025-09-27 sns-updates"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/3/250929-LEESEO-Instagram-Update-documents-1.jpeg",
+          "alt": "Leeseo — Instagram Update (2025-09-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250929-LEESEO-Instagram-Update",
+          "caption": "Instagram Update · 2025-09-29",
+          "shoot": "2025-09-29 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Leeseo_departing_for_Japan_via_Gimpo_International_Airport-_December_13%2C_2025.jpg",
+          "alt": "Leeseo — Leeseo departing for Japan via Gimpo International Airport- December 13, 2025 (2025-12-13)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leeseo_departing_for_Japan_via_Gimpo_International_Airport-_December_13,_2025.jpg",
+          "caption": "Leeseo departing for Japan via Gimpo International Airport- December 13, 2025 · 2025-12-13",
+          "shoot": "2025-12-13 leeseo-departing-for-japan-via-gimpo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/0/251227-Leeseo-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "alt": "Leeseo — At WithMuu Fansign Event (2025-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Leeseo-at-WithMuu-Fansign-Event",
+          "caption": "At WithMuu Fansign Event · 2025-12-27",
+          "shoot": "2025-12-27 at-withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/3/251231-LEESEO-Instagram-Update-documents-1.jpeg",
+          "alt": "Leeseo — Instagram Update (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-LEESEO-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-31",
+          "shoot": "2025-12-31 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Leeseo_of_Ive_at_the_HAHS_Graduation_Ceremony%2C_January_8%2C_2026_%282%29.png/960px-Leeseo_of_Ive_at_the_HAHS_Graduation_Ceremony%2C_January_8%2C_2026_%282%29.png",
+          "alt": "Leeseo — Leeseo of Ive at the HAHS Graduation Ceremony, January 8, 2026 (2026-01-08)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leeseo_of_Ive_at_the_HAHS_Graduation_Ceremony,_January_8,_2026_(2).png",
+          "caption": "Leeseo of Ive at the HAHS Graduation Ceremony, January 8, 2026 · 2026-01-08",
+          "shoot": "2026-01-08 leeseo-of-ive-at-the-hahs"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773310370462-704wrb-0.jpg",
+          "alt": "Leeseo — “BANG BANG” at SBS Inkigayo On-Site Photos (2026-03-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260308-leeseo-bang-bang-at-sbs-inkigayo-on-site-photos",
+          "caption": "“BANG BANG” at SBS Inkigayo On-Site Photos · 2026-03-08",
+          "shoot": "2026-03-08 bang-bang-at-sbs"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774171825913-0zg743-0.jpg",
+          "alt": "Leeseo — At “DIVE into ” Fan Concert in Incheon D2 (2026-03-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260322-leeseo-at-ive-dive-into-ive-fan-concert-in-incheon-d2",
+          "caption": "At “DIVE into ” Fan Concert in Incheon D2 · 2026-03-22",
+          "shoot": "2026-03-22 at-dive-into-fan"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783630898846-op6nel-0.jpg",
+          "alt": "Leeseo — Twitter Update (2026-04-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260414-ive-twitter-update-leeseo",
+          "caption": "Twitter Update · 2026-04-14",
+          "shoot": "2026-04-14 twitter-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/29052026_IVE_LEESEO_CARLYN_PHOTO_CALL_3.png/960px-29052026_IVE_LEESEO_CARLYN_PHOTO_CALL_3.png",
+          "alt": "Leeseo — IVE LEESEO CARLYN PHOTO CALL (2026-05-29)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:29052026_IVE_LEESEO_CARLYN_PHOTO_CALL_3.png",
+          "caption": "IVE LEESEO CARLYN PHOTO CALL · 2026-05-29",
+          "shoot": "2026-05-29 29052026-ive-leeseo-carlyn-photo-call"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782596321521-zas4ok-0.jpg",
+          "alt": "Leeseo — At Ktown4U Fansign Event (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-leeseo-at-ktown4u-fansign-event",
+          "caption": "At Ktown4U Fansign Event · 2026-06-27",
+          "shoot": "2026-06-27 at-ktown4u-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790629805833-2k2smm-0.jpg",
+          "alt": "Leeseo — Instagram Update (2026-09-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260927-leeseo-instagram-update",
+          "caption": "Instagram Update · 2026-09-27",
+          "shoot": "2026-09-27 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790758239518-mknj0p-0.jpg",
+          "alt": "Leeseo — Instagram Update (2026-09-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260930-leeseo-instagram-update",
+          "caption": "Instagram Update · 2026-09-30",
+          "shoot": "2026-09-30 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795324999589-t7vcl1-0.jpg",
+          "alt": "Leeseo — Instagram Update (2026-11-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-leeseo-instagram-update",
+          "caption": "Instagram Update · 2026-11-22",
+          "shoot": "2026-11-22 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793393313369-dt9zon-0.jpg",
+          "alt": "Leeseo — 'Looks Can Kill' at Show! Music Core (2026-10-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261024-leeseo-looks-can-kill-at-show-music-core",
+          "caption": "'Looks Can Kill' at Show! Music Core · 2026-10-24",
+          "shoot": "2026-10-24 looks-can-kill-at"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Leeseo"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Leeseo"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=IVE%20Leeseo"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ive_at_the_40th_Golden_Disc_Awards%2C_January_10%2C_2026_%282%29.png/1280px-Ive_at_the_40th_Golden_Disc_Awards%2C_January_10%2C_2026_%282%29.png",
+      "alt": "IVE — 40th Golden Disc Awards, January 2026 (2026-01-10)",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ive_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(2).png",
+      "caption": "40th Golden Disc Awards, January 2026 · 2026-01-10",
+      "shoot": "2026-01-10 40th-golden-disc-awards-january-2026"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ive_in_Seattle.jpg/1280px-Ive_in_Seattle.jpg",
+      "alt": "IVE — Seattle, August 2026 (2026-08-07)",
+      "credit": "David Lee",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ive_in_Seattle.jpg",
+      "caption": "Seattle, August 2026 · 2026-08-07",
+      "shoot": "2026-08-07 seattle-august-2026"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/IVE_2024_MMA_2.jpg/1280px-IVE_2024_MMA_2.jpg",
+      "alt": "IVE — Melon Music Awards, November 2024 (2024-11-30)",
+      "credit": "10Asia",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_2024_MMA_2.jpg",
+      "caption": "Melon Music Awards, November 2024 · 2024-11-30",
+      "shoot": "2024-11-30 melon-music-awards-november-2024"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ive_at_Rimowa_event_on_13052023_%281%29.png/1280px-Ive_at_Rimowa_event_on_13052023_%281%29.png",
+      "alt": "IVE — Rimowa event, May 2023 (2023-05-13)",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ive_at_Rimowa_event_on_13052023_(1).png",
+      "caption": "Rimowa event, May 2023 · 2023-05-13",
+      "shoot": "2023-05-13 rimowa-event-may-2023"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/IVE_in_2023.jpg/1280px-IVE_in_2023.jpg",
+      "alt": "IVE — Knowing Bros recording, April 2023 (2023-04-06)",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_in_2023.jpg",
+      "caption": "Knowing Bros recording, April 2023 · 2023-04-06",
+      "shoot": "2023-04-06 knowing-bros-recording-april-2023"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/IVE_Music_Bank_2022.jpg/1280px-IVE_Music_Bank_2022.jpg",
+      "alt": "IVE — Music Bank, September 2022 (2022-09-16)",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_Music_Bank_2022.jpg",
+      "caption": "Music Bank, September 2022 · 2022-09-16",
+      "shoot": "2022-09-16 music-bank-september-2022"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/IVE_%28%EC%95%84%EC%9D%B4%EB%B8%8C%29_2022_MAMA_Airport_Departure_November_28%2C_2022_%282%29.jpg/1280px-IVE_%28%EC%95%84%EC%9D%B4%EB%B8%8C%29_2022_MAMA_Airport_Departure_November_28%2C_2022_%282%29.jpg",
+      "alt": "IVE — MAMA airport departure, November 2022 (2022-11-28)",
+      "credit": "팬카이브",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IVE_(%EC%95%84%EC%9D%B4%EB%B8%8C)_2022_MAMA_Airport_Departure_November_28,_2022_(2).jpg",
+      "caption": "MAMA airport departure, November 2022 · 2022-11-28",
+      "shoot": "2022-11-28 mama-airport-departure-november-2022"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/20211223%E2%80%94IVE%28%EC%95%84%EC%9D%B4%EB%B8%8C%29_SBS_Radio.jpg/1280px-20211223%E2%80%94IVE%28%EC%95%84%EC%9D%B4%EB%B8%8C%29_SBS_Radio.jpg",
+      "alt": "IVE — SBS Radio, December 2021 (2021-12-23)",
+      "credit": "SBS Radio",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20211223%E2%80%94IVE(%EC%95%84%EC%9D%B4%EB%B8%8C)_SBS_Radio.jpg",
+      "caption": "SBS Radio, December 2021 · 2021-12-23",
+      "shoot": "2021-12-23 sbs-radio-december-2021"
+    }
+  ],
+  "releases": [
+    {
+      "id": "eleven",
+      "title": "ELEVEN",
+      "type": "single album",
+      "date": "2021-12-01",
+      "titleTracks": [
+        "ELEVEN"
+      ],
+      "circlePeak": 1,
+      "salesKor": 565456,
+      "certification": "KMCA 2× Platinum",
+      "note": "Debut single album."
+    },
+    {
+      "id": "love-dive",
+      "title": "LOVE DIVE",
+      "type": "single album",
+      "date": "2022-04-05",
+      "titleTracks": [
+        "LOVE DIVE"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1046467,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "after-like",
+      "title": "After LIKE",
+      "type": "single album",
+      "date": "2022-08-22",
+      "titleTracks": [
+        "After LIKE"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1760706,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "ive-ive",
+      "title": "I've IVE",
+      "type": "studio album",
+      "date": "2023-04-10",
+      "titleTracks": [
+        "Kitsch",
+        "I AM"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1694574,
+      "certification": "KMCA Million",
+      "note": "First studio album; “Kitsch” was pre-released on 27 March 2023. Won Album of the Year at the 2023 Melon Music Awards."
+    },
+    {
+      "id": "wave",
+      "title": "WAVE",
+      "type": "japanese album",
+      "date": "2023-05-31",
+      "titleTracks": [
+        "WAVE"
+      ],
+      "note": "First Japanese EP (#1 Oricon)."
+    },
+    {
+      "id": "i-want",
+      "title": "I WANT",
+      "type": "digital single",
+      "date": "2023-07-13",
+      "titleTracks": [
+        "I WANT"
+      ],
+      "note": "Promotional single with Pepsi."
+    },
+    {
+      "id": "ive-mine",
+      "title": "I've MINE",
+      "type": "EP",
+      "date": "2023-10-13",
+      "titleTracks": [
+        "Either Way",
+        "Off The Record",
+        "Baddie"
+      ],
+      "circlePeak": 1,
+      "salesKor": 2107847,
+      "certification": "KMCA 2× Million",
+      "note": "“Either Way” and “Off The Record” were pre-released in late September and early October 2023."
+    },
+    {
+      "id": "all-night",
+      "title": "All Night",
+      "type": "digital single",
+      "date": "2024-01-19",
+      "titleTracks": [
+        "All Night"
+      ],
+      "note": "First English single, featuring Saweetie; a remake of Icona Pop’s “All Night”."
+    },
+    {
+      "id": "ive-switch",
+      "title": "IVE SWITCH",
+      "type": "EP",
+      "date": "2024-04-29",
+      "titleTracks": [
+        "HEYA",
+        "Accendio"
+      ],
+      "circlePeak": 2,
+      "salesKor": 1750416,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "summer-festa",
+      "title": "SUMMER FESTA",
+      "type": "digital single",
+      "date": "2024-06-28",
+      "titleTracks": [
+        "SUMMER FESTA"
+      ],
+      "note": "Second promotional single with Pepsi."
+    },
+    {
+      "id": "alive",
+      "title": "ALIVE",
+      "type": "japanese album",
+      "date": "2024-08-28",
+      "titleTracks": [
+        "CRUSH"
+      ],
+      "note": "Second Japanese EP."
+    },
+    {
+      "id": "supernova-love",
+      "title": "Supernova Love",
+      "type": "digital single",
+      "date": "2024-11-08",
+      "titleTracks": [
+        "Supernova Love"
+      ],
+      "note": "English single with David Guetta."
+    },
+    {
+      "id": "ive-empathy",
+      "title": "IVE EMPATHY",
+      "type": "EP",
+      "date": "2025-02-03",
+      "titleTracks": [
+        "REBEL HEART",
+        "ATTITUDE"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1483824,
+      "certification": "KMCA Million",
+      "note": "“REBEL HEART” was pre-released in January 2025."
+    },
+    {
+      "id": "be-alright",
+      "title": "Be Alright",
+      "type": "japanese album",
+      "date": "2025-07-30",
+      "titleTracks": [
+        "Be Alright"
+      ],
+      "note": "Third Japanese EP; also includes the drama theme “Dare Me”."
+    },
+    {
+      "id": "ive-secret",
+      "title": "IVE SECRET",
+      "type": "EP",
+      "date": "2025-08-25",
+      "titleTracks": [
+        "XOXZ"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1213603,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "revive-plus",
+      "title": "REVIVE+",
+      "type": "studio album",
+      "date": "2026-02-23",
+      "titleTracks": [
+        "BANG BANG",
+        "BLACKHOLE"
+      ],
+      "circlePeak": 2,
+      "salesKor": 1066730,
+      "certification": "KMCA 3× Platinum",
+      "note": "Second studio album, with a solo track for every member. “BANG BANG” was pre-released on 9 February 2026 and won Song of the Year at the 2026 Melon Music Awards."
+    },
+    {
+      "id": "lucid-dream",
+      "title": "LUCID DREAM",
+      "type": "japanese album",
+      "date": "2026-05-27",
+      "titleTracks": [
+        "LUCID DREAM"
+      ],
+      "note": "Fourth Japanese EP; “Fashion” was pre-released in April 2026."
+    },
+    {
+      "id": "looks-can-kill",
+      "title": "Looks Can Kill",
+      "type": "EP",
+      "date": "2026-10-26",
+      "titleTracks": [
+        "Looks Can Kill"
+      ],
+      "circlePeak": 1,
+      "salesKor": 788958,
+      "note": "Fifth EP and their first entry on the US Billboard 200."
+    }
+  ],
+  "songs": [
+    {
+      "title": "ELEVEN",
+      "release": "eleven",
+      "year": 2021,
+      "kind": "title",
+      "youtubeId": "--FmExEAsM8",
+      "spotifyId": "7n2FZQsaLb7ZRfRPfEeIvr",
+      "metrics": {
+        "spotifyStreams": 392077470,
+        "spotifyDaily": 86429,
+        "youtubeViews": 269002893,
+        "circlePeak": 2,
+        "globalPeak": 68
+      }
+    },
+    {
+      "title": "Take It",
+      "release": "eleven",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "70EfheCNy3zOrcT2meMQ1g",
+      "metrics": {
+        "spotifyStreams": 29112592,
+        "spotifyDaily": 4263,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "LOVE DIVE",
+      "release": "love-dive",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "Y8JFxS1HlDo",
+      "spotifyId": "0Q5VnK2DYzRyfqQRJuUtvi",
+      "metrics": {
+        "spotifyStreams": 516097163,
+        "spotifyDaily": 115449,
+        "youtubeViews": 343699358,
+        "circlePeak": 1,
+        "globalPeak": 15
+      }
+    },
+    {
+      "title": "ROYAL",
+      "release": "love-dive",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "0LMdtBOxbVgrYoA4n0Vwvv",
+      "metrics": {
+        "spotifyStreams": 45540790,
+        "spotifyDaily": 8176,
+        "youtubeViews": null,
+        "circlePeak": 171,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "After LIKE",
+      "release": "after-like",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "F0B7HDiY-10",
+      "spotifyId": "2gYj9lubBorOPIVWsTXugG",
+      "metrics": {
+        "spotifyStreams": 496061578,
+        "spotifyDaily": 128903,
+        "youtubeViews": 375637647,
+        "circlePeak": 1,
+        "globalPeak": 20
+      },
+      "note": "Built around a sample of Gloria Gaynor’s “I Will Survive”."
+    },
+    {
+      "title": "My Satisfaction",
+      "release": "after-like",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "3Owz3vrIE44Hvt0sLsfwHI",
+      "metrics": {
+        "spotifyStreams": 38238303,
+        "spotifyDaily": 6498,
+        "youtubeViews": null,
+        "circlePeak": 104,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Kitsch",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "pG6iaOMV46I",
+      "spotifyId": "7foeH2Emgq8A3LWk3q6dat",
+      "metrics": {
+        "spotifyStreams": 209795649,
+        "spotifyDaily": 38278,
+        "youtubeViews": 157598406,
+        "circlePeak": 1,
+        "globalPeak": 59
+      }
+    },
+    {
+      "title": "I AM",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "6ZUIwj3FgUY",
+      "spotifyId": "70t7Q6AYG6ZgTYmJWcnkUM",
+      "metrics": {
+        "spotifyStreams": 442122277,
+        "spotifyDaily": 146681,
+        "youtubeViews": 413630010,
+        "circlePeak": 1,
+        "globalPeak": 21
+      }
+    },
+    {
+      "title": "Blue Blood",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "2avdbiswb0d5AFmyyz68xP",
+      "metrics": {
+        "spotifyStreams": 34661125,
+        "spotifyDaily": 9085,
+        "youtubeViews": null,
+        "circlePeak": 61,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Lips",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "0dRSOmb7pqkkmjXCu5BYbe",
+      "metrics": {
+        "spotifyStreams": 32257400,
+        "spotifyDaily": 8816,
+        "youtubeViews": null,
+        "circlePeak": 93,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Heroine",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "171vXOYrexGMVNEMA5rs00",
+      "metrics": {
+        "spotifyStreams": 13697747,
+        "spotifyDaily": 2921,
+        "youtubeViews": null,
+        "circlePeak": 125,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Mine",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "2wsRZURBbDbaQUuVT9piu1",
+      "metrics": {
+        "spotifyStreams": 18957942,
+        "spotifyDaily": 5110,
+        "youtubeViews": null,
+        "circlePeak": 122,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hypnosis (섬찟)",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "1tzeAVyGwvoHcVzDit0UeT",
+      "metrics": {
+        "spotifyStreams": 24354798,
+        "spotifyDaily": 6604,
+        "youtubeViews": null,
+        "circlePeak": 127,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "NOT YOUR GIRL",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "05aq7OhxdoLiUKOigmiqcj",
+      "metrics": {
+        "spotifyStreams": 15820470,
+        "spotifyDaily": 4445,
+        "youtubeViews": null,
+        "circlePeak": 110,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Next Page (궁금해)",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "5vYsQareJoW2jRJjiTFo6K",
+      "metrics": {
+        "spotifyStreams": 13251997,
+        "spotifyDaily": 3328,
+        "youtubeViews": null,
+        "circlePeak": 152,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Cherish",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3cw6T3OEgqLiqEDLDQPSnE",
+      "metrics": {
+        "spotifyStreams": 18476650,
+        "spotifyDaily": 5240,
+        "youtubeViews": null,
+        "circlePeak": 154,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Shine With Me",
+      "release": "ive-ive",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3L7pilDxJhZz1fP6t4D9P9",
+      "metrics": {
+        "spotifyStreams": 15490336,
+        "spotifyDaily": 6593,
+        "youtubeViews": null,
+        "circlePeak": 153,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "WAVE",
+      "release": "wave",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "qD1kP_nJU3o",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 34392243,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese original."
+    },
+    {
+      "title": "I WANT",
+      "release": "i-want",
+      "year": 2023,
+      "kind": "single",
+      "youtubeId": "okVTSehE414",
+      "spotifyId": "1Xnha5ko8j7yY8O3ATe0Vs",
+      "metrics": {
+        "spotifyStreams": 29890537,
+        "spotifyDaily": 7282,
+        "youtubeViews": 45147306,
+        "circlePeak": 35,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Either Way",
+      "release": "ive-mine",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "_Hu4GYtye5U",
+      "spotifyId": "5c1EubDxHdulbausF5CpX5",
+      "metrics": {
+        "spotifyStreams": 72284341,
+        "spotifyDaily": 16485,
+        "youtubeViews": 39734592,
+        "circlePeak": 3,
+        "globalPeak": 160
+      }
+    },
+    {
+      "title": "Off The Record",
+      "release": "ive-mine",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "_ApV7Lm87cg",
+      "spotifyId": "6TNx6kHZeVDByUNMVxkAfa",
+      "metrics": {
+        "spotifyStreams": 104929704,
+        "spotifyDaily": 33010,
+        "youtubeViews": 72543942,
+        "circlePeak": 14,
+        "globalPeak": 181
+      }
+    },
+    {
+      "title": "Baddie",
+      "release": "ive-mine",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "Da4P2uT4mVc",
+      "spotifyId": "7uyeEbG6hyApgXuEypGcsZ",
+      "metrics": {
+        "spotifyStreams": 160449869,
+        "spotifyDaily": 32326,
+        "youtubeViews": 70261658,
+        "circlePeak": 1,
+        "globalPeak": 66
+      }
+    },
+    {
+      "title": "Holy Moly",
+      "release": "ive-mine",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "5q288Nbf39kqh2HtI2H2op",
+      "metrics": {
+        "spotifyStreams": 19375658,
+        "spotifyDaily": 6541,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "OTT",
+      "release": "ive-mine",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "0ANTnEM0En14CMHPxs0MZj",
+      "metrics": {
+        "spotifyStreams": 21177758,
+        "spotifyDaily": 6161,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Payback",
+      "release": "ive-mine",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "1RYK0mKtwjWaNLe7Mi6jYN",
+      "metrics": {
+        "spotifyStreams": 12647790,
+        "spotifyDaily": 3565,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "All Night (feat. Saweetie)",
+      "release": "all-night",
+      "year": 2024,
+      "kind": "single",
+      "youtubeId": "xU8mQMLx0tk",
+      "spotifyId": "1hkeifGMiDQjXlvAsIoDaa",
+      "metrics": {
+        "spotifyStreams": 43237539,
+        "spotifyDaily": 16462,
+        "youtubeViews": 21743754,
+        "circlePeak": 104,
+        "globalPeak": null
+      },
+      "note": "English-language remake of Icona Pop’s “All Night”."
+    },
+    {
+      "title": "HEYA (해야)",
+      "release": "ive-switch",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "07EzMbVH3QE",
+      "spotifyId": "4gOwpU4kMZZNDWkoHYUj1Z",
+      "metrics": {
+        "spotifyStreams": 116396909,
+        "spotifyDaily": 37978,
+        "youtubeViews": 107670014,
+        "circlePeak": 2,
+        "globalPeak": 56
+      }
+    },
+    {
+      "title": "Accendio",
+      "release": "ive-switch",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "PGLx4V680J8",
+      "spotifyId": "1BAtAtx0VgWgAMROWK9WYf",
+      "metrics": {
+        "spotifyStreams": 67100107,
+        "spotifyDaily": 28670,
+        "youtubeViews": 58700995,
+        "circlePeak": 32,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Blue Heart",
+      "release": "ive-switch",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "00wTgWOnpWPlTvFsAkZBme",
+      "metrics": {
+        "spotifyStreams": 13314704,
+        "spotifyDaily": 4386,
+        "youtubeViews": null,
+        "circlePeak": 128,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Ice Queen",
+      "release": "ive-switch",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5h0QtLzRxaGI9ujUMugAhr",
+      "metrics": {
+        "spotifyStreams": 12569150,
+        "spotifyDaily": 5172,
+        "youtubeViews": null,
+        "circlePeak": 145,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "WOW",
+      "release": "ive-switch",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "19rjGep5T6DeFqfzn0bPgM",
+      "metrics": {
+        "spotifyStreams": 12142022,
+        "spotifyDaily": 4530,
+        "youtubeViews": null,
+        "circlePeak": 160,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "RESET",
+      "release": "ive-switch",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "4hoBqEeOJbrmakqA2Oe4xs",
+      "metrics": {
+        "spotifyStreams": 7778977,
+        "spotifyDaily": 2187,
+        "youtubeViews": null,
+        "circlePeak": 183,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "SUMMER FESTA",
+      "release": "summer-festa",
+      "year": 2024,
+      "kind": "single",
+      "youtubeId": "9adnWMIVHQ0",
+      "spotifyId": "4QYmuMAQ1iBzspZKCaMZuB",
+      "metrics": {
+        "spotifyStreams": 8251083,
+        "spotifyDaily": 3767,
+        "youtubeViews": 13758303,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "CRUSH",
+      "release": "alive",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "D-geLVTaBAo",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 11110340,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese original."
+    },
+    {
+      "title": "Will (Korean version)",
+      "year": 2024,
+      "kind": "ost",
+      "spotifyId": "5bFmrudRoxSGLVLH9ZEkKW",
+      "metrics": {
+        "spotifyStreams": 2222194,
+        "spotifyDaily": 2065,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Opening theme of the anime Pokémon Horizons (Terastal Debut arc); the original is in Japanese."
+    },
+    {
+      "title": "Supernova Love (with David Guetta)",
+      "release": "supernova-love",
+      "year": 2024,
+      "kind": "collab",
+      "credited": "IVE & David Guetta",
+      "youtubeId": "fyk6vjwI3wc",
+      "spotifyId": "5sTLGx6c7YRwnrWm6O091n",
+      "metrics": {
+        "spotifyStreams": 73997576,
+        "spotifyDaily": 87200,
+        "youtubeViews": 18894228,
+        "circlePeak": 142,
+        "globalPeak": 160
+      }
+    },
+    {
+      "title": "REBEL HEART",
+      "release": "ive-empathy",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "g36q0ZLvygQ",
+      "spotifyId": "0qdPpfbrgdBs6ie9bTtQ1d",
+      "metrics": {
+        "spotifyStreams": 111643665,
+        "spotifyDaily": 81664,
+        "youtubeViews": 77292982,
+        "circlePeak": 1,
+        "globalPeak": 97
+      }
+    },
+    {
+      "title": "ATTITUDE",
+      "release": "ive-empathy",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "38xYeot-ciM",
+      "spotifyId": "49oOgXKqm6xTavBtekzVHg",
+      "metrics": {
+        "spotifyStreams": 97494008,
+        "spotifyDaily": 74786,
+        "youtubeViews": 72751517,
+        "circlePeak": 7,
+        "globalPeak": 143
+      }
+    },
+    {
+      "title": "FLU",
+      "release": "ive-empathy",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "52fjXTCvI3aLFojY8GTO2u",
+      "metrics": {
+        "spotifyStreams": 11505040,
+        "spotifyDaily": 8219,
+        "youtubeViews": null,
+        "circlePeak": 145,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "You Wanna Cry",
+      "release": "ive-empathy",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "29Iuo8dqiWQAm1yUfLSBLJ",
+      "metrics": {
+        "spotifyStreams": 6906756,
+        "spotifyDaily": 4940,
+        "youtubeViews": null,
+        "circlePeak": 191,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Thank U",
+      "release": "ive-empathy",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "5byscDL6SmZhKr8MbcoJcb",
+      "metrics": {
+        "spotifyStreams": 6488024,
+        "spotifyDaily": 3999,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "TKO",
+      "release": "ive-empathy",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "7tNJeoUZeWrVOCfvpAHWT1",
+      "metrics": {
+        "spotifyStreams": 11172889,
+        "spotifyDaily": 7975,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Dare Me",
+      "release": "be-alright",
+      "year": 2025,
+      "kind": "ost",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese-language opening theme of the Nippon TV drama “Damemane!”."
+    },
+    {
+      "title": "Be Alright",
+      "release": "be-alright",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "gC7cURZsiH8",
+      "spotifyId": "0OnWu3G0i9Kg4Mqha5QvvH",
+      "metrics": {
+        "spotifyStreams": 9121734,
+        "spotifyDaily": 6565,
+        "youtubeViews": 14946249,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese original."
+    },
+    {
+      "title": "XOXZ",
+      "release": "ive-secret",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "B1ShLiq3EVc",
+      "spotifyId": "2c6xH9usslUoHnOzsRhpcP",
+      "metrics": {
+        "spotifyStreams": 74617954,
+        "spotifyDaily": 57804,
+        "youtubeViews": 48812829,
+        "circlePeak": 6,
+        "globalPeak": 89
+      }
+    },
+    {
+      "title": "Wild Bird",
+      "release": "ive-secret",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "7ktFNZOuZutkJ31WvfqtgW",
+      "metrics": {
+        "spotifyStreams": 6210936,
+        "spotifyDaily": 5298,
+        "youtubeViews": null,
+        "circlePeak": 165,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Dear, My Feelings",
+      "release": "ive-secret",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "7zFPHaIEdYLyAj3yl7E2jj",
+      "metrics": {
+        "spotifyStreams": 5611900,
+        "spotifyDaily": 5382,
+        "youtubeViews": null,
+        "circlePeak": 198,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "GOTCHA (Baddest Eros)",
+      "release": "ive-secret",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0EF8giBEKbgk9wtAa9e3Bh",
+      "metrics": {
+        "spotifyStreams": 6569179,
+        "spotifyDaily": 5994,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "♥beats (삐빅)",
+      "release": "ive-secret",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1bseZqodHd7pUCgCwt62nV",
+      "metrics": {
+        "spotifyStreams": 6813608,
+        "spotifyDaily": 6461,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Midnight Kiss",
+      "release": "ive-secret",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "18glJAiiuCqnm9UzawRdtJ",
+      "metrics": {
+        "spotifyStreams": 5558492,
+        "spotifyDaily": 5733,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "BANG BANG",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "9qkpcLK422o",
+      "spotifyId": "5VtwUrgljtOyBa773AGSr4",
+      "metrics": {
+        "spotifyStreams": 93509229,
+        "spotifyDaily": 216592,
+        "youtubeViews": 75619426,
+        "circlePeak": 2,
+        "globalPeak": 61
+      },
+      "note": "Song of the Year at the 2026 Melon Music Awards."
+    },
+    {
+      "title": "BLACKHOLE",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "1Lmy7qwmSMc",
+      "spotifyId": "0ITUAjt6O8FIzGPHNQpvKu",
+      "metrics": {
+        "spotifyStreams": 33283260,
+        "spotifyDaily": 57658,
+        "youtubeViews": 31593048,
+        "circlePeak": 9,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Hush (숨바꼭질)",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0mHw54pVj1X5N7JxsPypFP",
+      "metrics": {
+        "spotifyStreams": 5126951,
+        "spotifyDaily": 7248,
+        "youtubeViews": null,
+        "circlePeak": 200,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Stuck In Your Head (악성코드)",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1VLivvmEDvq5MpltFTs9Dp",
+      "metrics": {
+        "spotifyStreams": 4167850,
+        "spotifyDaily": 6720,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Fireworks",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1eKulh2Qn10MZWnKPdkYbm",
+      "metrics": {
+        "spotifyStreams": 5694631,
+        "spotifyDaily": 9735,
+        "youtubeViews": null,
+        "circlePeak": 177,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "HOT COFFEE",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1PBvL2B7bQTVX1PZsHCC5H",
+      "metrics": {
+        "spotifyStreams": 4514406,
+        "spotifyDaily": 7064,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "8",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Jang Wonyoung (solo)",
+      "spotifyId": "62XO0fvwNWnInO9xqxuGCJ",
+      "metrics": {
+        "spotifyStreams": 7500020,
+        "spotifyDaily": 12979,
+        "youtubeViews": null,
+        "circlePeak": 17,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Odd",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Gaeul (solo)",
+      "spotifyId": "4Sqi0WMJ6RrHx13WI2iV12",
+      "metrics": {
+        "spotifyStreams": 11652145,
+        "spotifyDaily": 18733,
+        "youtubeViews": null,
+        "circlePeak": 109,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Super ICY",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Leeseo (solo)",
+      "spotifyId": "6ufr0FZFYyzbll3rIZlMEi",
+      "metrics": {
+        "spotifyStreams": 4322145,
+        "spotifyDaily": 6911,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Unreal",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Liz (solo)",
+      "spotifyId": "5B9x9u2LVH4EuhYMjlotnU",
+      "metrics": {
+        "spotifyStreams": 5317973,
+        "spotifyDaily": 10237,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "In Your Heart",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Rei (solo)",
+      "spotifyId": "5vM0ZUaQnkqurL7xP88kyC",
+      "metrics": {
+        "spotifyStreams": 7119815,
+        "spotifyDaily": 10923,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Force",
+      "release": "revive-plus",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "An Yujin (solo)",
+      "spotifyId": "10AmXt6EfyzuSC4CCsji9O",
+      "metrics": {
+        "spotifyStreams": 5330836,
+        "spotifyDaily": 8534,
+        "youtubeViews": null,
+        "circlePeak": 61,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Fashion",
+      "release": "lucid-dream",
+      "year": 2026,
+      "kind": "pre-release",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese original."
+    },
+    {
+      "title": "LUCID DREAM",
+      "release": "lucid-dream",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "trlOTS4nKO4",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 3508310,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese original."
+    },
+    {
+      "title": "Looks Can Kill",
+      "release": "looks-can-kill",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "rsNhWkC4neE",
+      "spotifyId": "79kqYxIkS29va2I9AeL9ak",
+      "metrics": {
+        "spotifyStreams": 18146602,
+        "spotifyDaily": 350643,
+        "youtubeViews": 30114333,
+        "circlePeak": 4,
+        "globalPeak": 194
+      }
+    },
+    {
+      "title": "Mirror Mirror",
+      "release": "looks-can-kill",
+      "year": 2026,
+      "kind": "b-side",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Snakeskin",
+      "release": "looks-can-kill",
+      "year": 2026,
+      "kind": "b-side",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Crumbs",
+      "release": "looks-can-kill",
+      "year": 2026,
+      "kind": "b-side",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Girls Girls Girls",
+      "release": "looks-can-kill",
+      "year": 2026,
+      "kind": "b-side",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Glow Motion",
+      "release": "looks-can-kill",
+      "year": 2026,
+      "kind": "b-side",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — IVE Spotify songs (data dated 2026-11-27)",
+      "url": "https://kworb.net/spotify/artist/6RHTUrRF63xao58xh9FXYJ_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts read on 2026-11-28); kworb IVE channel page for the video list",
+      "url": "https://kworb.net/youtube/artist/ive.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — IVE videography (BANG BANG video ID)",
+      "url": "https://imvdb.com/n/ive",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — Ive discography",
+      "url": "https://en.wikipedia.org/wiki/Ive_discography",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Wikipedia — IVE album articles",
+      "url": "https://en.wikipedia.org/wiki/Revive%2B",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "Kprofiles — IVE members profile",
+      "url": "https://kprofiles.com/ive-members-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "group": {
+      "name": "Wikipedia — Ive (group)",
+      "url": "https://en.wikipedia.org/wiki/Ive_(group)",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Ive",
+      "url": "https://commons.wikimedia.org/wiki/Category:Ive",
+      "retrieved": "2026-11-28"
+    },
+    "photosFan": {
+      "name": "kpopping — IVE member galleries",
+      "url": "https://kpopping.com/profiles/group/IVE",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "MV views are exact counts read from each YouTube watch page on 2026-11-28 (kworb’s IVE channel page was months stale and missing the 2026 MVs). Japanese MVs are on Sony Music Japan’s channel; the English singles are on IVE’s own channel.",
+    "WAVE, CRUSH, LUCID DREAM, Fashion and Dare Me are not on kworb’s IVE Spotify list, so they are ranked without Spotify data; Japanese songs have no Circle or Billboard Global entry, so those metrics are unknown for them. No official MV was found for “Dare Me” or “Fashion”.",
+    "The five Looks Can Kill b-sides (Mirror Mirror, Snakeskin, Crumbs, Girls Girls Girls, Glow Motion) are not on kworb yet and are not in any chart table, so they have no metrics; refresh them next time.",
+    "“Stuck In Your Head” and “HOT COFFEE” (Revive+) are not in Wikipedia’s chart tables, so their Circle peak is unknown rather than “NC”.",
+    "Dropped: “ELEVEN -Japanese version-”, “After LIKE - Holiday Remix”, “Supernova Love - Extended Mix”, the LUCID DREAM remixes, and “Queen of Hearts” (on kworb’s list but not on any IVE track list on Wikipedia; identify it on the next refresh).",
+    "Pre-release dates for Kitsch, Either Way, Off The Record and REBEL HEART are summarised in release notes rather than separate releases.",
+    "Member heights and MBTIs are self-reported (kprofiles). Liz’s height is given as 171–172 cm. Positions follow kprofiles/Melon.",
+    "Most member photos come from kpopping fan, press and SNS galleries and are hotlinked; 4–5 per member are freely licensed Wikimedia Commons press photos."
+  ]
+}
