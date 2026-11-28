@@ -10,8 +10,8 @@ const tip = (r) =>
     .map(([k, m]) => `${m.short}: ${r.parts[k] === null ? 'skipped (no data)' : (r.parts[k] * 100).toFixed(0) + '/100 × ' + m.weight}`)
     .join('\n');
 ---
-<section id="songs">
-  <h2>Most popular songs</h2>
+<section id="songs" class="section">
+  <div class="section-head"><h2 class="display">Most popular songs</h2></div>
   <input type="checkbox" id="showall" class="sr-only" />
   <div class="table-scroll">
     <table>
@@ -26,19 +26,21 @@ const tip = (r) =>
       <tbody>
         {ranked.map((r) => (
           <tr class={r.rank > top ? 'extra' : ''}>
-            <td class="num rank">{r.rank}</td>
+            <td class="num rank display">{r.rank}</td>
             <td class="song">
-              <strong>{r.song.title}</strong>
-              {r.song.youtubeId && <a class="mv" href={`https://www.youtube.com/watch?v=${r.song.youtubeId}`} title="Watch the MV">▶ MV</a>}
+              <div class="title">
+                <strong>{r.song.title}</strong>
+                {r.song.youtubeId && <a class="mv" href={`https://www.youtube.com/watch?v=${r.song.youtubeId}`} title="Watch the MV">MV</a>}
+              </div>
               <div class="small muted">
                 {r.song.release ? releaseTitle[r.song.release] : 'Single'} · {r.song.year}
-                {r.song.kind !== 'b-side' && <span class="pill accent">{r.song.kind}</span>}
-                {r.song.credited && <span class="pill">{r.song.credited}</span>}
+                {r.song.kind !== 'b-side' && <> · <span class={r.song.kind === 'title' ? 'kind is-title' : 'kind'}>{r.song.kind}</span></>}
+                {r.song.credited && <> · {r.song.credited}</>}
               </div>
             </td>
             <td class="score" title={tip(r)}>
               <div class="bar"><span style={`width:${r.score.toFixed(1)}%`}></span></div>
-              <span class="small">{r.score.toFixed(0)}</span>
+              <span class="val">{r.score.toFixed(0)}</span>
             </td>
             {Object.keys(METRICS).map((k) => (
               <td class={`num ${r.parts[k] === null ? 'muted' : ''}`}>{fmt(k, r.song.metrics[k])}</td>
@@ -49,21 +51,30 @@ const tip = (r) =>
     </table>
   </div>
   {ranked.length > top && (
-    <label for="showall" class="toggle">
+    <label for="showall" class="text-button">
       <span class="more">Show all {ranked.length} songs</span><span class="less">Show top {top} only</span>
     </label>
   )}
 </section>
 <style>
-  .sr-only { position: absolute; opacity: 0; pointer-events: none; }
   #showall:not(:checked) ~ .table-scroll tr.extra { display: none; }
-  .toggle { display: inline-block; cursor: pointer; color: var(--accent); margin: 0.75rem 0; font-weight: 600; }
-  #showall:checked ~ .toggle .more, #showall:not(:checked) ~ .toggle .less { display: none; }
-  .rank { font-weight: 700; color: var(--muted); width: 2.5rem; }
-  .song { min-width: 220px; }
-  .song .pill { margin-left: 0.4rem; }
-  .mv { margin-left: 0.5rem; font-size: 0.8rem; white-space: nowrap; }
-  .score { min-width: 130px; white-space: nowrap; }
-  .bar { display: inline-block; width: 90px; height: 8px; border-radius: 4px; background: var(--surface-2); vertical-align: middle; margin-right: 0.4rem; overflow: hidden; }
-  .bar span { display: block; height: 100%; background: var(--bar); border-radius: 4px; }
+  #showall:checked ~ .text-button .more, #showall:not(:checked) ~ .text-button .less { display: none; }
+  #showall:focus-visible ~ .text-button { outline: 2px solid var(--accent); outline-offset: 2px; }
+  tbody tr:hover { background: var(--surface); }
+  .rank { font-size: 1.35rem; color: var(--muted); width: 2.75rem; }
+  tbody tr:nth-child(-n + 3) .rank { color: var(--text); }
+  .song { min-width: 230px; }
+  .title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.6rem; }
+  .title strong { font-size: 1rem; font-weight: 700; }
+  .kind.is-title { color: var(--text); }
+  .score { min-width: 140px; white-space: nowrap; }
+  .bar { display: inline-block; width: 96px; height: 4px; background: var(--line); vertical-align: middle; margin-right: 0.6rem; }
+  .bar span { display: block; height: 100%; background: var(--accent); }
+  .val { font-variant-numeric: tabular-nums; font-weight: 600; }
+  @media (max-width: 560px) {
+    .rank { width: 2rem; }
+    .song { min-width: 180px; }
+    .score { min-width: 0; }
+    .bar { width: 40px; margin-right: 0.45rem; }
+  }
 </style>

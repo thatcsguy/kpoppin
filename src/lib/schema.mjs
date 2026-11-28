@@ -57,7 +57,7 @@ export const Member = z.object({
   mbti: z.string().optional(),
   symbol: z.string().optional(), // representative animal/emoji
   color: z.string().optional(), // representative colour as a CSS colour
-  recognitionTips: z.array(z.string()).default([]), // "how to tell her apart"
+  recognitionTips: z.array(z.string()).default([]), // "how to tell them apart"
   facts: z.array(z.string()).default([]),
   photos: z.array(Photo).default([]),
   photoSearch: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),

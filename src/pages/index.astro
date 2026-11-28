@@ -5,31 +5,44 @@ import { date } from '../lib/format.mjs';
 const base = import.meta.env.BASE_URL;
 ---
 <Base title="kpoppin — get into a K-pop group fast">
-  <h1>Get into a group, fast.</h1>
-  <p class="muted lead">Each page gives you the songs worth hearing first (ranked across several platforms, not just one), every member with lots of photos so you can tell them apart, and the full discography.</p>
-  <div class="grid">
-    {groups.map((g) => {
+  <h1 class="display">Get into a group, fast.</h1>
+  <p class="lead">The songs to hear first, ranked across several platforms instead of one. Every member, with enough photos to tell them apart. The full discography.</p>
+  <ol class="index">
+    {groups.map((g, i) => {
       const cover = g.groupPhotos[0] ?? g.members.find((m) => m.photos.length)?.photos[0];
       return (
-        <a class="card group" href={`${base}groups/${g.slug}/`}>
-          {cover && <img referrerpolicy="no-referrer" src={cover.url} alt={cover.alt} loading="lazy" />}
-          <div class="body">
-            <h2>{g.name} {g.hangul && <span class="muted ko">{g.hangul}</span>}</h2>
-            <p class="small muted">{g.agency} · debuted {date(g.debut)} · {g.members.length} members</p>
-            <p class="small">{g.tagline}</p>
-          </div>
-        </a>
+        <li>
+          <a href={`${base}groups/${g.slug}/`}>
+            <span class="no display">{String(i + 1).padStart(2, '0')}</span>
+            <div class="who">
+              <h2 class="display">{g.name} {g.hangul && <span class="ko">{g.hangul}</span>}</h2>
+              <p class="tagline">{g.tagline}</p>
+              <p class="label">{g.agency} · {date(g.debut)} · {g.members.length} members</p>
+            </div>
+            {cover && <img referrerpolicy="no-referrer" src={cover.url} alt={cover.alt} loading="lazy" />}
+          </a>
+        </li>
       );
     })}
-  </div>
+  </ol>
 </Base>
 <style>
-  .lead { max-width: 640px; font-size: 1.05rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-  .group { color: inherit; overflow: hidden; }
-  .group:hover { text-decoration: none; border-color: var(--accent); }
-  .group img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-  .group .body { padding: 1rem; }
-  .group h2 { margin: 0 0 0.25rem; font-size: 1.3rem; }
-  .ko { font-weight: 400; font-size: 1rem; }
+  h1 { font-size: clamp(3rem, 11vw, 7.5rem); line-height: 0.9; text-transform: uppercase; max-width: 9em; }
+  .lead { max-width: 34em; font-size: 1.15rem; color: var(--muted); margin: 1.5rem 0 0; }
+  .index { list-style: none; padding: 0; margin: 4rem 0 0; border-top: 1px solid var(--line-strong); }
+  .index li { border-bottom: 1px solid var(--line); }
+  .index a { display: grid; grid-template-columns: 3.5rem 1fr 240px; gap: 1.5rem; align-items: center; padding: 1.5rem 0; text-decoration: none; color: inherit; }
+  .no { font-size: 1.1rem; color: var(--muted); align-self: start; padding-top: 0.6rem; }
+  h2 { font-size: clamp(2.25rem, 6vw, 4rem); line-height: 0.95; transition: color 0.15s; }
+  h2 .ko { font-size: 1rem; margin-left: 0.4rem; white-space: nowrap; }
+  .index a:hover h2 { color: var(--accent); }
+  .tagline { margin: 0.6rem 0 0.75rem; max-width: 40em; color: var(--text); }
+  .label { margin: 0; }
+  .index img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2px; filter: saturate(0.9); transition: filter 0.15s; }
+  .index a:hover img { filter: none; }
+  @media (max-width: 720px) {
+    .index a { grid-template-columns: 1fr; gap: 1rem; padding: 1.5rem 0 1.75rem; }
+    .index img { order: -1; aspect-ratio: 16 / 9; }
+    .no { display: none; }
+  }
 </style>

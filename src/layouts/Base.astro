@@ -1,24 +1,32 @@
 ---
+import '@fontsource-variable/archivo/wdth.css';
 import '../styles/global.css';
-interface Props { title: string; description?: string }
-const { title, description = 'Fast, data-driven intros to K-pop groups.' } = Astro.props;
+import { groups } from '../lib/groups.mjs';
+interface Props { title: string; description?: string; current?: string }
+const { title, description = 'Fast, data-driven intros to K-pop groups.', current } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const icon = `data:image/svg+xml,${encodeURIComponent(
+  "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='#0f0e0d'/><path d='M9 6h4v9l6-9h5l-6.5 9L24 26h-5l-4.3-7.6L13 20.8V26H9z' fill='#ff6a3d'/></svg>",
+)}`;
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f0e0d" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="icon" href={`data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>`} />
+    <link rel="icon" href={icon} />
   </head>
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href={base}>kpoppin</a>
-        <nav>
-          <a href={base}>Groups</a>
+        <a class="brand display" href={base}>kpoppin</a>
+        <nav aria-label="Groups">
+          {groups.map((g) => (
+            <a href={`${base}groups/${g.slug}/`} aria-current={g.slug === current ? 'page' : undefined}>{g.name}</a>
+          ))}
         </nav>
       </div>
     </header>
