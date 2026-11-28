@@ -7,11 +7,15 @@ and refuses to build if anything is malformed.
 
 `data/groups/nmixx.json` is the reference example. Copy its shape.
 
+**How to actually find each piece of data (tools, snippets, dead ends): see
+[`RESEARCH_PLAYBOOK.md`](RESEARCH_PLAYBOOK.md).**
+
 ## The prompt
 
 Paste this into Claude (in this repo), replacing the group name:
 
-> Add a page for **<GROUP>** following `docs/ADDING_A_GROUP.md`. Use
+> Add a page for **<GROUP>** following `docs/ADDING_A_GROUP.md` and
+> `docs/RESEARCH_PLAYBOOK.md`. Use
 > `data/groups/nmixx.json` as the template. Real numbers only, with sources;
 > if you can't get a number, leave it `null` and add a caveat. Then run
 > `npm run build` and open a PR with a short summary of the top 10 songs and
@@ -31,13 +35,6 @@ and add any new releases, songs and photos.
 | Track lists | Wikipedia album articles | Each song's `release` must match a release `id`. |
 | Member profiles | Wikipedia + kprofiles.com | Paraphrase; don't copy text. `recognitionTips` should be things that genuinely help tell members apart (height, role in songs, habits), not guesses about looks. |
 | Photos | Wikimedia Commons only | Run `node scripts/commons-photos.mjs "Category:Members of <Group>" "Category:<Group> by year"`. Hotlink the URLs, keep `credit`, `license` and `sourceUrl` for every photo. Never re-host or use photos without a free licence. |
-
-## Network notes
-
-Claude's cloud sandbox may not reach kworb, Wikipedia or Commons directly.
-What worked for NMIXX: web-fetch for kworb/Wikipedia/IMVDb, and the Claude
-desktop app's built-in browser (running the `commons-photos.mjs` logic in the
-console on a commons.wikimedia.org page) for photos.
 
 ## Checklist before opening the PR
 
