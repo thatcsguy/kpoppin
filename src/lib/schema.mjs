@@ -91,7 +91,8 @@ export const Group = z.object({
   groupPhotos: z.array(Photo).default([]),
   releases: z.array(Release),
   songs: z.array(Song),
-  sources: z.record(z.string(), Source), // keyed by metric name or topic
-  lastUpdated: isoDate,
+  // Research record only: kept in the JSON for refreshes, never shown on the site.
+  sources: z.record(z.string(), Source).default({}), // keyed by metric name or topic
+  lastUpdated: isoDate, // also the 'as of' date for member ages
   caveats: z.array(z.string()).default([]),
 });
