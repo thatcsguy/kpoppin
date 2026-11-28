@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { METRICS, UNRANKED_KINDS } from '../lib/ranking.mjs';
+---
+<Base title="How rankings work — kpoppin">
+  <h1>How the song rankings work</h1>
+  <p class="lead">Any single chart gives a skewed picture of a K-pop group. Spotify over-represents international listeners and older songs, YouTube is inflated by organised fandom streaming and only counts songs with MVs, and Korean charts reflect the domestic general public, who often like different songs from overseas fans. So every song gets a blended score instead.</p>
+
+  <h2>The metrics and their weights</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Metric</th><th class="num">Weight</th><th>Why it's in the blend</th></tr></thead>
+      <tbody>
+        {Object.values(METRICS).map((m) => (
+          <tr><td><strong>{m.label}</strong></td><td class="num">{Math.round(m.weight * 100)}%</td><td class="small">{m.why}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How a song's score is calculated</h2>
+  <ol>
+    <li><strong>Counts</strong> (streams, views) are put on a log scale and stretched between the group's least- and most-played songs, giving 0 to 1. Log scale means going from 10M to 100M counts as much as 100M to 1B, so one viral song doesn't flatten everything else.</li>
+    <li><strong>Chart peaks</strong> score <code>1 − log(peak) / log(201)</code>: #1 = 1.0, #10 ≈ 0.57, #50 ≈ 0.26, #100 ≈ 0.13. A song the source confirms <em>never charted</em> (NC) gets 0.</li>
+    <li><strong>Missing data is skipped, not zeroed.</strong> A b-side with no MV is scored on its other metrics, and their weights are scaled up to fill the gap. Songs scored on less than 75% of the weight are marked with *.</li>
+    <li>Final score = weighted average × 100. Hover any score on a group page to see the per-metric breakdown.</li>
+  </ol>
+  <p class="small muted">Not ranked: {[...UNRANKED_KINDS].join(', ')} tracks (songs led by another artist, soundtracks), instrumentals, and alternate-language or remix versions.</p>
+
+  <h2>Known limitations</h2>
+  <ul>
+    <li>Data is a snapshot taken when the page was generated, not live.</li>
+    <li>Melon and Genie (Korean streaming services) aren't scraped directly yet; Circle Digital Chart peaks stand in for Korean popularity.</li>
+    <li>Brand-new releases are low on all-time totals; the daily-streams metric is there to give them a fair shot.</li>
+    <li>The weights are a judgement call. They live in one file (<code>src/lib/ranking.mjs</code>) and are easy to change.</li>
+  </ul>
+</Base>
+<style>
+  .lead { max-width: 720px; font-size: 1.05rem; }
+  ol li, ul li { margin-bottom: 0.5rem; max-width: 760px; }
+  code { background: var(--surface-2); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.9em; }
+</style>

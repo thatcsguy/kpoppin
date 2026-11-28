@@ -1,0 +1,99 @@
+---
+import { date, age } from '../lib/format.mjs';
+const { group } = Astro.props;
+const asOf = group.lastUpdated;
+---
+<section id="members">
+  <h2>Members</h2>
+  <nav class="jump small">
+    {group.members.map((m) => <a href={`#m-${m.id}`} style={m.color ? `--c:${m.color}` : ''}>{m.stageName}</a>)}
+  </nav>
+  {group.members.map((m) => (
+    <article class="card member" id={`m-${m.id}`} style={m.color ? `--c:${m.color}` : ''}>
+      <header>
+        {m.photos.length > 0 && <img class="avatar" src={m.photos.at(-1).url} alt={m.photos.at(-1).alt} loading="lazy" />}
+        <div>
+          <h3>{m.stageName} {m.hangul && <span class="muted ko">{m.hangul}</span>}</h3>
+          <div class="small muted">{m.birthName}</div>
+          <div class="pills">
+            {m.positions.map((p) => <span class="pill accent">{p}</span>)}
+          </div>
+        </div>
+      </header>
+      <dl class="facts small">
+        {m.birthday && <><dt>Born</dt><dd>{date(m.birthday)} (age {age(m.birthday, asOf)})</dd></>}
+        {m.birthplace && <><dt>From</dt><dd>{m.birthplace}</dd></>}
+        {m.nationality && <><dt>Nationality</dt><dd>{m.nationality}</dd></>}
+        {m.heightCm && <><dt>Height</dt><dd>{m.heightCm} cm</dd></>}
+        {m.mbti && <><dt>MBTI</dt><dd>{m.mbti}</dd></>}
+        {m.symbol && <><dt>Symbol</dt><dd>{m.symbol}</dd></>}
+      </dl>
+      {m.recognitionTips.length > 0 && (
+        <div class="tips">
+          <strong class="small">How to spot her</strong>
+          <ul class="small">{m.recognitionTips.map((t) => <li>{t}</li>)}</ul>
+        </div>
+      )}
+      {m.facts.length > 0 && <ul class="small more-facts">{m.facts.map((f) => <li>{f}</li>)}</ul>}
+      <div class="gallery">
+        {m.photos.map((p) => (
+          <figure>
+            <button type="button" class="zoom" data-src={p.url} data-credit={`${p.caption ?? ''} · ${p.credit} · ${p.license}`} data-source={p.sourceUrl}>
+              <img src={p.url} alt={p.alt} loading="lazy" />
+            </button>
+            <figcaption><a href={p.sourceUrl} title={`${p.credit} · ${p.license}`}>{p.caption?.split(' · ').pop()} · {p.license}</a></figcaption>
+          </figure>
+        ))}
+      </div>
+      {m.photoSearch.length > 0 && (
+        <p class="small muted more-photos">More photos: {m.photoSearch.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.label}</a></>)}</p>
+      )}
+    </article>
+  ))}
+  <dialog id="lightbox">
+    <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
+    <img alt="" />
+    <p class="small"><span class="credit"></span> · <a class="source" href="#">source</a></p>
+  </dialog>
+</section>
+<script>
+  const box = document.getElementById('lightbox') as HTMLDialogElement;
+  const img = box.querySelector('img')!;
+  document.querySelectorAll<HTMLButtonElement>('.zoom').forEach((b) =>
+    b.addEventListener('click', () => {
+      img.src = b.dataset.src!;
+      img.alt = b.querySelector('img')!.alt;
+      box.querySelector('.credit')!.textContent = b.dataset.credit!;
+      (box.querySelector('.source') as HTMLAnchorElement).href = b.dataset.source!;
+      box.showModal();
+    }),
+  );
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+</script>
+<style>
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+  .jump a { padding: 0.25rem 0.75rem; border-radius: 999px; border: 2px solid var(--c, var(--border)); color: var(--text); }
+  .member { padding: 1.25rem; margin-bottom: 1.25rem; border-top: 4px solid var(--c, var(--accent)); scroll-margin-top: 1rem; }
+  .member header { display: flex; gap: 1rem; align-items: center; margin-bottom: 0.75rem; }
+  .avatar { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: top; flex: none; border: 3px solid var(--c, var(--border)); }
+  .member h3 { font-size: 1.4rem; margin: 0; }
+  .ko { font-weight: 400; font-size: 1rem; }
+  .pills { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; }
+  .facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 0.75rem; margin: 0 0 0.75rem; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+  .tips { background: var(--surface-2); border-radius: 8px; padding: 0.6rem 0.8rem; margin-bottom: 0.5rem; }
+  .tips ul, .more-facts { margin: 0.25rem 0 0.5rem; padding-left: 1.2rem; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 0.5rem; margin-top: 0.75rem; }
+  .gallery figure { margin: 0; }
+  .zoom { padding: 0; border: 0; background: none; cursor: zoom-in; width: 100%; display: block; }
+  .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 8px; background: var(--surface-2); }
+  .gallery figcaption { font-size: 0.7rem; margin-top: 0.2rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gallery figcaption a { color: var(--muted); }
+  .more-photos { margin: 0.75rem 0 0; }
+  dialog { border: 0; border-radius: var(--radius); padding: 0.75rem; max-width: min(92vw, 900px); background: var(--surface); color: var(--text); }
+  dialog::backdrop { background: rgb(0 0 0 / 0.7); }
+  dialog img { max-height: 78vh; margin: 0 auto; border-radius: 8px; }
+  dialog p { margin: 0.5rem 0 0; }
+  .close { position: absolute; right: 0.5rem; top: 0.5rem; border: 0; background: var(--surface); color: var(--text); border-radius: 50%; width: 2rem; height: 2rem; cursor: pointer; }
+</style>

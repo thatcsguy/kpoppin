@@ -1,0 +1,55 @@
+---
+import { date, full, peak } from '../lib/format.mjs';
+const { group } = Astro.props;
+const releases = [...group.releases].sort((a, b) => b.date.localeCompare(a.date));
+const tracks = (id) => group.songs.filter((s) => s.release === id);
+const loose = group.songs.filter((s) => !s.release);
+---
+<section id="discography">
+  <h2>Discography</h2>
+  <p class="muted small">Korean releases, newest first. Title tracks are bold; ▶ links to the MV.</p>
+  <ol class="timeline">
+    {releases.map((r) => (
+      <li class="card">
+        <div class="head">
+          <div>
+            <h3>{r.title}</h3>
+            <div class="small muted">{r.type} · {date(r.date)}</div>
+          </div>
+          <div class="stats small">
+            {r.circlePeak != null && <span class="pill">Circle album {peak(r.circlePeak)}</span>}
+            {r.salesKor != null && <span class="pill">{full(r.salesKor)} sold (KOR)</span>}
+            {r.certification && <span class="pill">{r.certification}</span>}
+          </div>
+        </div>
+        {r.note && <p class="small">{r.note}</p>}
+        <ul class="tracks small">
+          {tracks(r.id).map((s) => (
+            <li class={r.titleTracks.includes(s.title) ? 'title' : ''}>
+              {s.title}{s.credited && <span class="muted"> ({s.credited})</span>}
+              {s.youtubeId && <a href={`https://www.youtube.com/watch?v=${s.youtubeId}`}> ▶</a>}
+            </li>
+          ))}
+        </ul>
+      </li>
+    ))}
+  </ol>
+  {loose.length > 0 && (
+    <>
+      <h3>Other singles &amp; collaborations</h3>
+      <ul class="small">
+        {loose.map((s) => <li>{s.title} <span class="muted">({s.year}, {s.kind})</span></li>)}
+      </ul>
+    </>
+  )}
+</section>
+<style>
+  .timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; }
+  .timeline li.card { padding: 1rem 1.1rem; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
+  .head h3 { margin: 0; font-size: 1.1rem; }
+  .stats { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: flex-start; }
+  .tracks { columns: 2 220px; margin: 0.5rem 0 0; padding-left: 1.2rem; }
+  .tracks .title { font-weight: 700; }
+  p.small { margin: 0.5rem 0 0; }
+</style>

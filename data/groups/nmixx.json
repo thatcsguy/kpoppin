@@ -1,0 +1,1806 @@
+{
+  "slug": "nmixx",
+  "name": "NMIXX",
+  "hangul": "엔믹스",
+  "agency": "JYP Entertainment (SQU4D label)",
+  "debut": "2022-02-22",
+  "debutSong": "O.O",
+  "fandom": "NSWER (엔써)",
+  "tagline": "JYP’s vocal-heavy “MIXX POP” group: songs that switch genres mid-track, and a run that finally peaked with a #1 in Korea.",
+  "intro": "NMIXX debuted in 2022 with a signature style they call MIXX POP, splicing two or more very different genres into one song (the debut “O.O” lurches from a trap-pop chorus into a marching-band bridge). Early releases split opinion, but the group built a reputation for strong live vocals, and “Love Me Like This”, “DASH” and the Fe3O4 trilogy grew their audience until the 2025 title track “Blue Valentine” went to #1 on Korea’s Circle Digital Chart. They have six members after Jinni left in December 2022.",
+  "startHere": [
+    {
+      "title": "Blue Valentine",
+      "why": "Their biggest domestic hit (#1 Circle) and the easiest entry point."
+    },
+    {
+      "title": "DICE",
+      "why": "Their most-streamed song on Spotify and most-viewed MV: peak MIXX POP chaos."
+    },
+    {
+      "title": "Love Me Like This",
+      "why": "The breakthrough: a cleaner, catchier pop song that won over sceptics."
+    },
+    {
+      "title": "O.O",
+      "why": "The debut. Divisive, but it explains what “MIXX POP” means."
+    },
+    {
+      "title": "Heavy Serenade",
+      "why": "Their most recent big title track (2026)."
+    }
+  ],
+  "formerMembers": [
+    {
+      "name": "Jinni",
+      "left": "2022-12-09",
+      "note": "Left for personal reasons; the group continued as six."
+    }
+  ],
+  "members": [
+    {
+      "id": "haewon",
+      "stageName": "Haewon",
+      "hangul": "해원",
+      "birthName": "Oh Hae-won (오해원)",
+      "birthday": "2003-02-25",
+      "birthplace": "Incheon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Main Vocalist"
+      ],
+      "heightCm": "162.8",
+      "mbti": "ISTP",
+      "symbol": "🐻 Bear",
+      "color": "#e8e8e8",
+      "recognitionTips": [
+        "The leader: usually the one talking first in interviews and introductions.",
+        "Has a habit of touching her hair a lot."
+      ],
+      "facts": [
+        "Has been singing since she was young and is good at English.",
+        "Often called one of the group’s mood makers.",
+        "Likes Americano and pumpkin."
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/221013_Haewon_%28NMIXX%29_Airport_Departure.jpg/960px-221013_Haewon_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:221013_Haewon_(NMIXX)_Airport_Departure.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "alt": "Haewon — Airport departure (2022-10-13)",
+          "caption": "Airport departure · 2022-10-13"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Haewon_for_Marie_Claire_Korea.jpg/960px-Haewon_for_Marie_Claire_Korea.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haewon_for_Marie_Claire_Korea.jpg",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "alt": "Haewon — Marie Claire Korea (2025-05-28)",
+          "caption": "Marie Claire Korea · 2025-05-28"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/250627_Haewon_%28NMIXX%29_Airport_Departure.jpg/960px-250627_Haewon_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250627_Haewon_(NMIXX)_Airport_Departure.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Haewon — Airport departure (2025-06-27)",
+          "caption": "Airport departure · 2025-06-27"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/20260320_NMIXX_Amsterdam_concert_05_Haewon.jpg/960px-20260320_NMIXX_Amsterdam_concert_05_Haewon.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_05_Haewon.jpg",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — On stage, Amsterdam concert (2026-03-20)",
+          "caption": "On stage, Amsterdam concert · 2026-03-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/11092026_Haewon_NMIXX_Airport_Departure_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Haewon_NMIXX_Airport_Departure_1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/11092026_Haewon_NMIXX_Airport_Departure_3.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Haewon_NMIXX_Airport_Departure_3.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_3.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_3.png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — Innisfree × Marie Claire Korea (2026-09-23)",
+          "caption": "Innisfree × Marie Claire Korea · 2026-09-23"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_2.png/960px-092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_2.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_2.png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — Innisfree × Marie Claire Korea (2026-09-23)",
+          "caption": "Innisfree × Marie Claire Korea · 2026-09-23"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_1.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_1.png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — Innisfree × Marie Claire Korea (2026-09-23)",
+          "caption": "Innisfree × Marie Claire Korea · 2026-09-23"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_4.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:092026_HAEWON_X_INNISFREE_X_MARIE_CLAIRE_KOREA_4.png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "alt": "Haewon — Innisfree × Marie Claire Korea (2026-09-23)",
+          "caption": "Innisfree × Marie Claire Korea · 2026-09-23"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Haewon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=NMIXX%20Haewon"
+        }
+      ]
+    },
+    {
+      "id": "lily",
+      "stageName": "Lily",
+      "hangul": "릴리",
+      "birthName": "Lily Jin Morrow (Korean name Park Jin, 박진)",
+      "birthday": "2002-10-17",
+      "birthplace": "Marysville, Victoria, Australia",
+      "nationality": "Korean-Australian",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "heightCm": "163–164",
+      "mbti": "ENFP",
+      "symbol": "🐨 Koala",
+      "color": "#9ccbf0",
+      "recognitionTips": [
+        "The oldest member, and the one speaking native English (she grew up in Australia).",
+        "Takes the highest, most powerful vocal parts."
+      ],
+      "facts": [
+        "Placed 4th on K-pop Star Season 4, which led to her JYP trainee contract.",
+        "Was a child model and actress before training.",
+        "Was reportedly once slated to debut in ITZY.",
+        "Last NMIXX member to be revealed (Nov 19, 2021)."
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/221013_Lily_%28NMIXX%29_Airport_Departure.jpg/960px-221013_Lily_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:221013_Lily_(NMIXX)_Airport_Departure.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "alt": "Lily — Airport departure (2022-10-13)",
+          "caption": "Airport departure · 2022-10-13"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/NMIXX%27s_Lily_%26_Sullyoon_2023.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX%27s_Lily_%26_Sullyoon_2023.png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "alt": "Lily — With Sullyoon, Marie Claire Korea (2023-05-19)",
+          "caption": "With Sullyoon, Marie Claire Korea · 2023-05-19"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lily_2025.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lily_2025.png",
+          "credit": "TV10",
+          "license": "CC BY 3.0",
+          "alt": "Lily — June 2025 (2025-06-26)",
+          "caption": "June 2025 · 2025-06-26"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/20260320_NMIXX_Amsterdam_concert_04_Lily.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_04_Lily.jpg",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "alt": "Lily — On stage, Amsterdam concert (2026-03-20)",
+          "caption": "On stage, Amsterdam concert · 2026-03-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/NMIXX_%2855195140897%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_(55195140897).jpg",
+          "credit": "David Lee",
+          "license": "CC BY 4.0",
+          "alt": "Lily — On stage, April 2026 (2026-04-07)",
+          "caption": "On stage, April 2026 · 2026-04-07"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/NMIXX_%2855196024481%29.jpg/960px-NMIXX_%2855196024481%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_(55196024481).jpg",
+          "credit": "David Lee",
+          "license": "CC BY 4.0",
+          "alt": "Lily — On stage, April 2026 (2026-04-07)",
+          "caption": "On stage, April 2026 · 2026-04-07"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/NMIXX_%2855196181053%29.jpg/960px-NMIXX_%2855196181053%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_(55196181053).jpg",
+          "credit": "David Lee",
+          "license": "CC BY 4.0",
+          "alt": "Lily — On stage, April 2026 (2026-04-07)",
+          "caption": "On stage, April 2026 · 2026-04-07"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/NMIXX_%2855195140987%29.jpg/960px-NMIXX_%2855195140987%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_(55195140987).jpg",
+          "credit": "David Lee",
+          "license": "CC BY 4.0",
+          "alt": "Lily — On stage, April 2026 (2026-04-07)",
+          "caption": "On stage, April 2026 · 2026-04-07"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/11092026_Lily_NMIXX_Airport_Departure_4.png/960px-11092026_Lily_NMIXX_Airport_Departure_4.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Lily_NMIXX_Airport_Departure_4.png",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Lily — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/11092026_Lily_NMIXX_Airport_Departure_3.png/960px-11092026_Lily_NMIXX_Airport_Departure_3.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Lily_NMIXX_Airport_Departure_3.png",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Lily — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Lily"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=NMIXX%20Lily"
+        }
+      ]
+    },
+    {
+      "id": "sullyoon",
+      "stageName": "Sullyoon",
+      "hangul": "설윤",
+      "birthName": "Seol Yoon-a (설윤아)",
+      "birthday": "2004-01-26",
+      "birthplace": "Daejeon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Lead Vocalist",
+        "Dancer"
+      ],
+      "heightCm": "167–168",
+      "mbti": "ISFJ",
+      "symbol": "🐰 Bunny",
+      "color": "#1f3a93",
+      "recognitionTips": [
+        "One of the taller members, after Bae.",
+        "Trained in ballet from toddler age, which shows in her lines and posture on stage."
+      ],
+      "facts": [
+        "Describes herself as a hamster.",
+        "Went to Hanlim Multi Arts High School.",
+        "Joined JYP via a private audition in 2020 after passing several agencies’ auditions.",
+        "Dislikes wearing heels."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%EC%97%94%EB%AF%B9%EC%8A%A4_-_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_NMIXX%27s_Sullyoon_at_MusicBank_%28cropped%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%97%94%EB%AF%B9%EC%8A%A4_-_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_NMIXX%27s_Sullyoon_at_MusicBank_(cropped).jpg",
+          "credit": "mang2goon (YouTube)",
+          "license": "CC BY 3.0",
+          "alt": "Sullyoon — Music Bank commute (2022-06-24)",
+          "caption": "Music Bank commute · 2022-06-24"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/NMIXX%27s_Sullyoon_2023_02.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX%27s_Sullyoon_2023_02.png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "alt": "Sullyoon — Marie Claire Korea (2023-05-19)",
+          "caption": "Marie Claire Korea · 2023-05-19"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/NMIXX%27s_Sullyoon_2023_05.jpg/960px-NMIXX%27s_Sullyoon_2023_05.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX%27s_Sullyoon_2023_05.jpg",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "alt": "Sullyoon — Marie Claire Korea (2023-05-19)",
+          "caption": "Marie Claire Korea · 2023-05-19"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Sullyoon_%28%EC%84%A4%EC%9C%A4%29_2024_04.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sullyoon_(%EC%84%A4%EC%9C%A4)_2024_04.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Sullyoon — July 2024 (2024-07-23)",
+          "caption": "July 2024 · 2024-07-23"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sullyoon_%28%EC%84%A4%EC%9C%A4%29_2024_10.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sullyoon_(%EC%84%A4%EC%9C%A4)_2024_10.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Sullyoon — July 2024 (2024-07-23)",
+          "caption": "July 2024 · 2024-07-23"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/27082025_NMIXX_SULLYOON_ETRO_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:27082025_NMIXX_SULLYOON_ETRO_1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Sullyoon — ETRO event (2025-08-27)",
+          "caption": "ETRO event · 2025-08-27"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/27082025_NMIXX_SULLYOON_ETRO_6.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:27082025_NMIXX_SULLYOON_ETRO_6.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Sullyoon — ETRO event (2025-08-27)",
+          "caption": "ETRO event · 2025-08-27"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/30042026_SULLYOON_X_CHAGEE_3.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:30042026_SULLYOON_X_CHAGEE_3.png",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Sullyoon — CHAGEE event (2026-04-30)",
+          "caption": "CHAGEE event · 2026-04-30"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/30042026_SULLYOON_X_CHAGEE_14.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:30042026_SULLYOON_X_CHAGEE_14.png",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Sullyoon — CHAGEE event (2026-04-30)",
+          "caption": "CHAGEE event · 2026-04-30"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/05092026_NMIXX_SULLYOON_Seoul_Fashion_Week_6.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:05092026_NMIXX_SULLYOON_Seoul_Fashion_Week_6.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Sullyoon — Seoul Fashion Week (2026-09-05)",
+          "caption": "Seoul Fashion Week · 2026-09-05"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Sullyoon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=NMIXX%20Sullyoon"
+        }
+      ]
+    },
+    {
+      "id": "bae",
+      "stageName": "Bae",
+      "hangul": "배이",
+      "birthName": "Bae Jin-sol (배진솔)",
+      "birthday": "2004-12-28",
+      "birthplace": "Yangsan, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Lead Vocalist",
+        "Dancer"
+      ],
+      "heightCm": "170",
+      "mbti": "ENTP",
+      "symbol": "🐥 Chick",
+      "color": "#f5c518",
+      "recognitionTips": [
+        "The tallest member (about 170 cm).",
+        "Has a habit of raising her eyebrows; collects berets."
+      ],
+      "facts": [
+        "Nickname: YiYi.",
+        "Was scouted by a JYP staffer in front of her school; she was in the school dance club.",
+        "Joined JYP in December 2018."
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/221013_Bae_%28NMIXX%29_Airport_Departure.jpg/960px-221013_Bae_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:221013_Bae_(NMIXX)_Airport_Departure.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "alt": "Bae — Airport departure (2022-10-13)",
+          "caption": "Airport departure · 2022-10-13"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/250627_Bae_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250627_Bae_(NMIXX)_Airport_Departure.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Bae — Airport departure (2025-06-27)",
+          "caption": "Airport departure · 2025-06-27"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20260320_NMIXX_Amsterdam_concert_08_Bae.jpg/960px-20260320_NMIXX_Amsterdam_concert_08_Bae.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_08_Bae.jpg",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "alt": "Bae — On stage, Amsterdam concert (2026-03-20)",
+          "caption": "On stage, Amsterdam concert · 2026-03-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/11092026_Bae_NMIXX_Airport_Departure_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Bae_NMIXX_Airport_Departure_1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Bae — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Bae"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=NMIXX%20Bae"
+        }
+      ]
+    },
+    {
+      "id": "jiwoo",
+      "stageName": "Jiwoo",
+      "hangul": "지우",
+      "birthName": "Kim Ji-woo (김지우)",
+      "birthday": "2005-04-13",
+      "birthplace": "Namyangju, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Rapper",
+        "Vocalist",
+        "Dancer"
+      ],
+      "heightCm": "161",
+      "mbti": "ISTP",
+      "symbol": "🐶 Puppy",
+      "color": "#d7263d",
+      "recognitionTips": [
+        "The main rapper: if it’s a rap verse, it’s probably Jiwoo or Kyujin.",
+        "The shortest member."
+      ],
+      "facts": [
+        "Trained at DASTREET DANCE and joined JYP in 2018.",
+        "Enjoys making perfume and doing nail art.",
+        "Changes her phone every year."
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/221013_Jiwoo_%28NMIXX%29_Airport_Departure.jpg/960px-221013_Jiwoo_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:221013_Jiwoo_(NMIXX)_Airport_Departure.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "alt": "Jiwoo — Airport departure (2022-10-13)",
+          "caption": "Airport departure · 2022-10-13"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nmixx%27s_Jiwoo_in_April_2023.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nmixx%27s_Jiwoo_in_April_2023.jpg",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Jiwoo — April 2023 (2023-04-22)",
+          "caption": "April 2023 · 2023-04-22"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jiwoo_Nmixx_in_Happy_Jiwoo_Day_livestream.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiwoo_Nmixx_in_Happy_Jiwoo_Day_livestream.png",
+          "credit": "DrinksOrCoffee",
+          "license": "CC0",
+          "alt": "Jiwoo — Birthday livestream (2025-04-12)",
+          "caption": "Birthday livestream · 2025-04-12"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/250627_Jiwoo_%28NMIXX%29_Airport_Departure.jpg/960px-250627_Jiwoo_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250627_Jiwoo_(NMIXX)_Airport_Departure.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Jiwoo — Airport departure (2025-06-27)",
+          "caption": "Airport departure · 2025-06-27"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20260320_NMIXX_Amsterdam_concert_09_Jiwoo.jpg/960px-20260320_NMIXX_Amsterdam_concert_09_Jiwoo.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_09_Jiwoo.jpg",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "alt": "Jiwoo — On stage, Amsterdam concert (2026-03-20)",
+          "caption": "On stage, Amsterdam concert · 2026-03-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/260520_Kim_Jiwoo_from_NMIXX.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:260520_Kim_Jiwoo_from_NMIXX.png",
+          "credit": "BEARS TV",
+          "license": "CC BY 4.0",
+          "alt": "Jiwoo — May 2026 (2026-05-20)",
+          "caption": "May 2026 · 2026-05-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/11092026_Jiwoo_NMIXX_Airport_Departure_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Jiwoo_NMIXX_Airport_Departure_1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Jiwoo — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/11092026_Jiwoo_NMIXX_Airport_Departure_2.jpg/960px-11092026_Jiwoo_NMIXX_Airport_Departure_2.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Jiwoo_NMIXX_Airport_Departure_2.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Jiwoo — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/11092026_Jiwoo_NMIXX_Airport_Departure_3.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Jiwoo_NMIXX_Airport_Departure_3.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Jiwoo — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/11092026_Jiwoo_NMIXX_Airport_Departure_4.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Jiwoo_NMIXX_Airport_Departure_4.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Jiwoo — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jiwoo"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=NMIXX%20Jiwoo"
+        }
+      ]
+    },
+    {
+      "id": "kyujin",
+      "stageName": "Kyujin",
+      "hangul": "규진",
+      "birthName": "Jang Kyu-jin (장규진)",
+      "birthday": "2006-05-26",
+      "birthplace": "Seongnam, Gyeonggi, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Dancer",
+        "Dance Leader",
+        "Rapper",
+        "Vocalist",
+        "Maknae"
+      ],
+      "heightCm": "164",
+      "mbti": "ENFJ",
+      "symbol": "🐱 Cat",
+      "color": "#f49ac2",
+      "recognitionTips": [
+        "The maknae (youngest) and the dance leader: watch who anchors the sharpest choreo.",
+        "Raps as well as dances."
+      ],
+      "facts": [
+        "Lily calls her the group’s “mom” for how she looks after everyone.",
+        "Says she can split her tongue in two and talks in her sleep.",
+        "Trained at Withbill Dance Academy; joined JYP in 2018."
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/221013_Kyujin_%28NMIXX%29_Airport_Departure.jpg/960px-221013_Kyujin_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:221013_Kyujin_(NMIXX)_Airport_Departure.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "alt": "Kyujin — Airport departure (2022-10-13)",
+          "caption": "Airport departure · 2022-10-13"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Nmixx%27s_Kyujin_in_April_2023.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nmixx%27s_Kyujin_in_April_2023.jpg",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Kyujin — April 2023 (2023-04-22)",
+          "caption": "April 2023 · 2023-04-22"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2025.1.23_%EA%B7%9C%EC%A7%84_NMIXX_KYUJIN_%28cropped%29.png/960px-2025.1.23_%EA%B7%9C%EC%A7%84_NMIXX_KYUJIN_%28cropped%29.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025.1.23_%EA%B7%9C%EC%A7%84_NMIXX_KYUJIN_(cropped).png",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "alt": "Kyujin — Marie Claire Korea (2025-01-23)",
+          "caption": "Marie Claire Korea · 2025-01-23"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/250627_Kyujin_%28NMIXX%29_Airport_Departure.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:250627_Kyujin_(NMIXX)_Airport_Departure.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Kyujin — Airport departure (2025-06-27)",
+          "caption": "Airport departure · 2025-06-27"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/NMIXX_Kyujin_251225_%283%29.jpg/960px-NMIXX_Kyujin_251225_%283%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_Kyujin_251225_(3).jpg",
+          "credit": "Kyusav",
+          "license": "CC BY 1.0",
+          "alt": "Kyujin — December 2025 (2025-12-25)",
+          "caption": "December 2025 · 2025-12-25"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/NMIXX_Kyujin_251225_%282%29.jpg/960px-NMIXX_Kyujin_251225_%282%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_Kyujin_251225_(2).jpg",
+          "credit": "Kyusav",
+          "license": "CC BY 1.0",
+          "alt": "Kyujin — December 2025 (2025-12-25)",
+          "caption": "December 2025 · 2025-12-25"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/20260320_NMIXX_Amsterdam_concert_13_Kyujin.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_13_Kyujin.jpg",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "alt": "Kyujin — On stage, Amsterdam concert (2026-03-20)",
+          "caption": "On stage, Amsterdam concert · 2026-03-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/11092026_Kyujin_NMIXX_Airport_Departure_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Kyujin_NMIXX_Airport_Departure_1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Kyujin — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/11092026_Kyujin_NMIXX_Airport_Departure_2.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Kyujin_NMIXX_Airport_Departure_2.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Kyujin — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/11092026_Kyujin_NMIXX_Airport_Departure_3.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:11092026_Kyujin_NMIXX_Airport_Departure_3.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "alt": "Kyujin — Airport departure (2026-09-11)",
+          "caption": "Airport departure · 2026-09-11"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Kyujin"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=NMIXX%20Kyujin"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20260320_NMIXX_Amsterdam_concert_02.jpg/960px-20260320_NMIXX_Amsterdam_concert_02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_02.jpg",
+      "credit": "Robbie Klinkenberg",
+      "license": "CC BY 4.0",
+      "alt": "NMIXX — Amsterdam concert, March 2026 (2026-03-20)",
+      "caption": "Amsterdam concert, March 2026 · 2026-03-20"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NMIXX_220618.png/960px-NMIXX_220618.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_220618.png",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "alt": "NMIXX — June 2022 (2022-06-18)",
+      "caption": "June 2022 · 2022-06-18"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/NMIXX_%2855196024581%29.jpg/960px-NMIXX_%2855196024581%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMIXX_(55196024581).jpg",
+      "credit": "David Lee",
+      "license": "CC BY 4.0",
+      "alt": "NMIXX — On stage, April 2026 (2026-04-07)",
+      "caption": "On stage, April 2026 · 2026-04-07"
+    }
+  ],
+  "releases": [
+    {
+      "id": "ad-mare",
+      "title": "Ad Mare",
+      "type": "single album",
+      "date": "2022-02-22",
+      "titleTracks": [
+        "O.O"
+      ],
+      "circlePeak": 1,
+      "salesKor": 498432,
+      "certification": "KMCA 2× Platinum",
+      "note": "Debut. Includes “TANK”."
+    },
+    {
+      "id": "entwurf",
+      "title": "Entwurf",
+      "type": "single album",
+      "date": "2022-09-19",
+      "titleTracks": [
+        "DICE"
+      ],
+      "circlePeak": 1,
+      "salesKor": 562596,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "expergo",
+      "title": "Expérgo",
+      "type": "EP",
+      "date": "2023-03-20",
+      "titleTracks": [
+        "Love Me Like This",
+        "Young, Dumb, Stupid"
+      ],
+      "circlePeak": 2,
+      "salesKor": 953087,
+      "certification": "KMCA 3× Platinum",
+      "note": "First EP. “Young, Dumb, Stupid” was pre-released Mar 13."
+    },
+    {
+      "id": "midsummer",
+      "title": "A Midsummer NMIXX's Dream",
+      "type": "single album",
+      "date": "2023-07-11",
+      "titleTracks": [
+        "Party O'Clock",
+        "Roller Coaster"
+      ],
+      "circlePeak": 3,
+      "salesKor": 859961,
+      "certification": "KMCA 3× Platinum"
+    },
+    {
+      "id": "fe3o4-break",
+      "title": "Fe3O4: Break",
+      "type": "EP",
+      "date": "2024-01-15",
+      "titleTracks": [
+        "DASH",
+        "Soñar (Breaker)"
+      ],
+      "circlePeak": 1,
+      "salesKor": 781710,
+      "certification": "KMCA 3× Platinum",
+      "note": "Start of the Fe3O4 trilogy. “Soñar (Breaker)” pre-released Dec 2023."
+    },
+    {
+      "id": "fe3o4-stick-out",
+      "title": "Fe3O4: Stick Out",
+      "type": "EP",
+      "date": "2024-08-19",
+      "titleTracks": [
+        "See That? (별별별)"
+      ],
+      "circlePeak": 1,
+      "salesKor": 648880,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "fe3o4-forward",
+      "title": "Fe3O4: Forward",
+      "type": "EP",
+      "date": "2025-03-17",
+      "titleTracks": [
+        "KNOW ABOUT ME",
+        "High Horse"
+      ],
+      "circlePeak": 1,
+      "salesKor": 746276,
+      "certification": "KMCA 2× Platinum",
+      "note": "Closes the Fe3O4 trilogy. “High Horse” was the pre-release."
+    },
+    {
+      "id": "blue-valentine",
+      "title": "Blue Valentine",
+      "type": "studio album",
+      "date": "2025-10-13",
+      "titleTracks": [
+        "Blue Valentine"
+      ],
+      "circlePeak": 2,
+      "salesKor": 685680,
+      "certification": "KMCA 2× Platinum",
+      "note": "First full album. Title track hit #1 on the Circle Digital Chart."
+    },
+    {
+      "id": "tic-tic",
+      "title": "TIC TIC (feat. Pabllo Vittar)",
+      "type": "digital single",
+      "date": "2026-02-26",
+      "titleTracks": [
+        "TIC TIC (feat. Pabllo Vittar)"
+      ]
+    },
+    {
+      "id": "heavy-serenade",
+      "title": "Heavy Serenade",
+      "type": "EP",
+      "date": "2026-05-11",
+      "titleTracks": [
+        "Heavy Serenade",
+        "Crescendo"
+      ],
+      "circlePeak": 1,
+      "salesKor": 389437,
+      "certification": "KMCA Platinum",
+      "note": "“Crescendo” MV pre-released Apr 28."
+    },
+    {
+      "id": "strange-muse",
+      "title": "Strange Muse",
+      "type": "EP",
+      "date": "2026-10-19",
+      "titleTracks": [
+        "Birthday Wish (긴 소원)"
+      ],
+      "circlePeak": 2,
+      "salesKor": 395079,
+      "note": "Includes three unit tracks (Lily & Haewon, Sullyoon & Bae, Jiwoo & Kyujin)."
+    }
+  ],
+  "songs": [
+    {
+      "title": "O.O",
+      "release": "ad-mare",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "3GWscde8rM8",
+      "spotifyId": "2cVSllqody1nJtg0Tq0CVz",
+      "metrics": {
+        "spotifyStreams": 207896362,
+        "spotifyDaily": 30325,
+        "youtubeViews": 121963638,
+        "circlePeak": 81,
+        "globalPeak": 138
+      }
+    },
+    {
+      "title": "TANK",
+      "release": "ad-mare",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "18ZiFyeZANBwiTMb1sJj2A",
+      "metrics": {
+        "spotifyStreams": 69707770,
+        "spotifyDaily": 8035,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "DICE",
+      "release": "entwurf",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "p1bjnyDqI9k",
+      "spotifyId": "5idIhKJGTSHOYQD2HWjnfd",
+      "metrics": {
+        "spotifyStreams": 213006134,
+        "spotifyDaily": 41996,
+        "youtubeViews": 131840603,
+        "circlePeak": 49,
+        "globalPeak": 155
+      }
+    },
+    {
+      "title": "COOL (Your rainbow)",
+      "release": "entwurf",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "5CHbgFkJyzKl7UL72Wruc7",
+      "metrics": {
+        "spotifyStreams": 30923037,
+        "spotifyDaily": 6154,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Funky Glitter Christmas",
+      "year": 2022,
+      "kind": "single",
+      "spotifyId": "1R8kam26UwvsSOyamOzMOz",
+      "note": "MV views from IMVDb (rounded).",
+      "metrics": {
+        "spotifyStreams": 8046048,
+        "spotifyDaily": 4624,
+        "youtubeViews": 8400000,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Young, Dumb, Stupid",
+      "release": "expergo",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "5eh6Vj_vVg4",
+      "spotifyId": "10lgPOtLbQXnXMlepMtBnc",
+      "metrics": {
+        "spotifyStreams": 57266462,
+        "spotifyDaily": 10592,
+        "youtubeViews": 57544756,
+        "circlePeak": 50,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Love Me Like This",
+      "release": "expergo",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "EDnwWcFpObo",
+      "spotifyId": "2JFub7OvVhDVkIj8b8XXwx",
+      "metrics": {
+        "spotifyStreams": 158175455,
+        "spotifyDaily": 39586,
+        "youtubeViews": 106539218,
+        "circlePeak": 11,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "PAXXWORD",
+      "release": "expergo",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "0lhI7RY186GWCWYuloxUUC",
+      "metrics": {
+        "spotifyStreams": 9266730,
+        "spotifyDaily": 2693,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Just Did It",
+      "release": "expergo",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "5q95MsAUsB4n3ykBK8SPmR",
+      "metrics": {
+        "spotifyStreams": 7926333,
+        "spotifyDaily": 1973,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "My Gosh",
+      "release": "expergo",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "1cEKttFKvgAcv1CktC5j5c",
+      "metrics": {
+        "spotifyStreams": 9302940,
+        "spotifyDaily": 2589,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "HOME",
+      "release": "expergo",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "1xo8k0DdY6F3Ev00Sa1GJX",
+      "metrics": {
+        "spotifyStreams": 6653263,
+        "spotifyDaily": 1921,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Party O'Clock",
+      "release": "midsummer",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "Rd2wppggYxo",
+      "note": "Not listed on kworb’s NMIXX Spotify page, so Spotify metrics are unknown and skipped.",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 68790450,
+        "circlePeak": 139,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Roller Coaster",
+      "release": "midsummer",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "fqBAzCH4-9g",
+      "note": "Not listed on kworb’s NMIXX Spotify page, so Spotify metrics are unknown and skipped.",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 38310078,
+        "circlePeak": 100,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Soñar (Breaker)",
+      "release": "fe3o4-break",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "MMtRxcy8PX0",
+      "spotifyId": "2owwT7X0Ojf4FUKl9FyXHb",
+      "metrics": {
+        "spotifyStreams": 63938949,
+        "spotifyDaily": 13076,
+        "youtubeViews": 36843455,
+        "circlePeak": 111,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "DASH",
+      "release": "fe3o4-break",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "7UecFm_bSTU",
+      "spotifyId": "2AtMuyHg46gZKZskC9nRYr",
+      "metrics": {
+        "spotifyStreams": 90698593,
+        "spotifyDaily": 21305,
+        "youtubeViews": 47586479,
+        "circlePeak": 75,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Run For Roses",
+      "release": "fe3o4-break",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6oUSUA8bgOx1iXCkEHfAAu",
+      "metrics": {
+        "spotifyStreams": 38965171,
+        "spotifyDaily": 18737,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "BOOM",
+      "release": "fe3o4-break",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6ibzjCjSDXcCCHpSOMWyI0",
+      "metrics": {
+        "spotifyStreams": 13101244,
+        "spotifyDaily": 4550,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Passionfruit",
+      "release": "fe3o4-break",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "4rfNjkqShlXFhKIwZgd7Zp",
+      "metrics": {
+        "spotifyStreams": 20187180,
+        "spotifyDaily": 6849,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "XOXO",
+      "release": "fe3o4-break",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6VJhU8poVuSZDFF5rs79xE",
+      "metrics": {
+        "spotifyStreams": 9829765,
+        "spotifyDaily": 4049,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Break The Wall",
+      "release": "fe3o4-break",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "2qNCDA6RE31ZZjeaSJKxoD",
+      "metrics": {
+        "spotifyStreams": 7501273,
+        "spotifyDaily": 4272,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "See That? (별별별)",
+      "release": "fe3o4-stick-out",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "_Q8Jskeps9w",
+      "spotifyId": "3Zice5cXhiPVLwrdBJlyHc",
+      "metrics": {
+        "spotifyStreams": 31818395,
+        "spotifyDaily": 11239,
+        "youtubeViews": 34368346,
+        "circlePeak": 22,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "SICKUHH (feat. Kid Milli)",
+      "release": "fe3o4-stick-out",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0Mwj2BjoZwV6ZsYlqj6vB0",
+      "metrics": {
+        "spotifyStreams": 5784693,
+        "spotifyDaily": 2717,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Red light sign, but we go",
+      "release": "fe3o4-stick-out",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7h6zQBXlsrUb9990J8x0vr",
+      "metrics": {
+        "spotifyStreams": 6821533,
+        "spotifyDaily": 4331,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "BEAT BEAT",
+      "release": "fe3o4-stick-out",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3P8l7sbL5dxKlS4gcJ1qJI",
+      "metrics": {
+        "spotifyStreams": 8895470,
+        "spotifyDaily": 5146,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Moving On",
+      "release": "fe3o4-stick-out",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0SnYOVoJPIH7BxSc0KumBI",
+      "metrics": {
+        "spotifyStreams": 5339141,
+        "spotifyDaily": 4674,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Love Is Lonely",
+      "release": "fe3o4-stick-out",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "4IAjCbrxOPyfMqbVasSjwc",
+      "metrics": {
+        "spotifyStreams": 11864411,
+        "spotifyDaily": 9766,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "FEIFEI (蜚蜚)",
+      "year": 2024,
+      "kind": "single",
+      "spotifyId": "3xHoqEgh1tknyT2h7mKZnB",
+      "metrics": {
+        "spotifyStreams": 2318095,
+        "spotifyDaily": 1851,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "High Horse",
+      "release": "fe3o4-forward",
+      "year": 2025,
+      "kind": "pre-release",
+      "spotifyId": "2tVhQGh2RBes4ucWS4bcqz",
+      "note": "Released with a performance visualizer rather than a full MV, so MV views are skipped.",
+      "metrics": {
+        "spotifyStreams": 17920368,
+        "spotifyDaily": 11734,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "KNOW ABOUT ME",
+      "release": "fe3o4-forward",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "aFrQIJ5cbRc",
+      "spotifyId": "5yfhzEct1ulyU6g5oVRraj",
+      "metrics": {
+        "spotifyStreams": 47654128,
+        "spotifyDaily": 30622,
+        "youtubeViews": 41813328,
+        "circlePeak": 78,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Slingshot (<★)",
+      "release": "fe3o4-forward",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3Z70RwHBC0wUyZbH1y1N63",
+      "metrics": {
+        "spotifyStreams": 6046043,
+        "spotifyDaily": 4108,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Golden Recipe",
+      "release": "fe3o4-forward",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "6AMbc3k1v4ev0DiTnvdVo9",
+      "metrics": {
+        "spotifyStreams": 4388153,
+        "spotifyDaily": 2891,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Papillon",
+      "release": "fe3o4-forward",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "5hcfx0GaIpU5cLiiN2l8mX",
+      "metrics": {
+        "spotifyStreams": 15497729,
+        "spotifyDaily": 14499,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Ocean",
+      "release": "fe3o4-forward",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3Tguah9qCyyk1cxpOIYsS9",
+      "metrics": {
+        "spotifyStreams": 8780532,
+        "spotifyDaily": 7686,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Blue Valentine",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "title",
+      "spotifyId": "4OmhROPSFf2CGU1iFza4rC",
+      "note": "MV views from IMVDb (rounded).",
+      "metrics": {
+        "spotifyStreams": 84661017,
+        "spotifyDaily": 111374,
+        "youtubeViews": 59400000,
+        "circlePeak": 1,
+        "globalPeak": 59
+      }
+    },
+    {
+      "title": "SPINNIN' ON IT",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2VrWtWk99OXIfdWACfuYzc",
+      "note": "Got its own music video. MV views from IMVDb (rounded).",
+      "metrics": {
+        "spotifyStreams": 16435186,
+        "spotifyDaily": 18657,
+        "youtubeViews": 10400000,
+        "circlePeak": 102,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Phoenix",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "6976YaUQxpWAyr2AHvgGtP",
+      "metrics": {
+        "spotifyStreams": 8520323,
+        "spotifyDaily": 9393,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Reality Hurts",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3l5UFjK9TLsB3dNetepnDg",
+      "metrics": {
+        "spotifyStreams": 7022397,
+        "spotifyDaily": 7111,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "RICO",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0LaFY9EhmbCNK4OWvPY7TM",
+      "metrics": {
+        "spotifyStreams": 5674311,
+        "spotifyDaily": 5061,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Game Face",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "00Qh92vWzytOreLAIomjFf",
+      "metrics": {
+        "spotifyStreams": 4650414,
+        "spotifyDaily": 4571,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "PODIUM",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "12aAlKHVh1qtNhQX9LXgsO",
+      "metrics": {
+        "spotifyStreams": 6745903,
+        "spotifyDaily": 6604,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Crush On You",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3lHDsdmsNwXpk4l6v4guw6",
+      "metrics": {
+        "spotifyStreams": 6318452,
+        "spotifyDaily": 6951,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "ADORE U",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0RRQplPsADEpvlVtI7mfhb",
+      "metrics": {
+        "spotifyStreams": 8374923,
+        "spotifyDaily": 12236,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Shape of Love",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "5Zl1KQE1ostPzhw0ea7cW8",
+      "metrics": {
+        "spotifyStreams": 5956214,
+        "spotifyDaily": 6811,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "O.O Part 1 (Baila)",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1LHrD9OyUkCknIWc3K45HL",
+      "metrics": {
+        "spotifyStreams": 4663821,
+        "spotifyDaily": 4382,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "O.O Part 2 (Superhero)",
+      "release": "blue-valentine",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "30ccTUYnMEUgT0Hk1LZ0vT",
+      "metrics": {
+        "spotifyStreams": 3855667,
+        "spotifyDaily": 3553,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "TIC TIC (feat. Pabllo Vittar)",
+      "release": "tic-tic",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "5EHugdmfYO4d428N5IX8AU",
+      "note": "MV views from IMVDb (rounded).",
+      "metrics": {
+        "spotifyStreams": 16538043,
+        "spotifyDaily": 20291,
+        "youtubeViews": 7200000,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Crescendo",
+      "release": "heavy-serenade",
+      "year": 2026,
+      "kind": "pre-release",
+      "spotifyId": "7pauGQxCVkdonnbRZiJh8l",
+      "note": "MV views from IMVDb (rounded).",
+      "metrics": {
+        "spotifyStreams": 14018853,
+        "spotifyDaily": 26670,
+        "youtubeViews": 8000000,
+        "circlePeak": 154,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Heavy Serenade",
+      "release": "heavy-serenade",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "6Ycn9qZK09I",
+      "spotifyId": "1Sjs93mMgi9bX06FFU9Mcv",
+      "note": "MV views from IMVDb (rounded).",
+      "metrics": {
+        "spotifyStreams": 42926665,
+        "spotifyDaily": 120824,
+        "youtubeViews": 55600000,
+        "circlePeak": 8,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "IDESERVEIT",
+      "release": "heavy-serenade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6cbhVmzwAPEfFlid9TmhRZ",
+      "metrics": {
+        "spotifyStreams": 4963918,
+        "spotifyDaily": 6114,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Different Girl",
+      "release": "heavy-serenade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6oACKQBsGW6cWKT7yixgUo",
+      "metrics": {
+        "spotifyStreams": 4999192,
+        "spotifyDaily": 6932,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Superior",
+      "release": "heavy-serenade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6W7Os38A7KTRi7uzIvQ305",
+      "metrics": {
+        "spotifyStreams": 4237132,
+        "spotifyDaily": 5733,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "LOUD",
+      "release": "heavy-serenade",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "73lfEYepfxPGdHnplkgaNl",
+      "metrics": {
+        "spotifyStreams": 13997674,
+        "spotifyDaily": 29971,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Birthday Wish (긴 소원)",
+      "release": "strange-muse",
+      "year": 2026,
+      "kind": "title",
+      "spotifyId": "6cnhP7JmTV1CHJJEonNC4b",
+      "note": "Released Oct 2026; MV view count not yet collected.",
+      "metrics": {
+        "spotifyStreams": 7580884,
+        "spotifyDaily": 105770,
+        "youtubeViews": null,
+        "circlePeak": 24,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Kerosene",
+      "release": "strange-muse",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "42jwUTLbBKXTkyQRyxnJxn",
+      "metrics": {
+        "spotifyStreams": 1756431,
+        "spotifyDaily": 16856,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "RudE TaLK",
+      "release": "strange-muse",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6AbUztDXIkR59FQIauKhvk",
+      "metrics": {
+        "spotifyStreams": 1990627,
+        "spotifyDaily": 20211,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Sing to the Moon",
+      "release": "strange-muse",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Lily & Haewon",
+      "spotifyId": "0KIto4hjONbcWFeTg4CTDG",
+      "metrics": {
+        "spotifyStreams": 1392216,
+        "spotifyDaily": 13115,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hot 'n Unbothered",
+      "release": "strange-muse",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Sullyoon & Bae",
+      "spotifyId": "1RMcCdYxkB7V1a2AuFu3B8",
+      "metrics": {
+        "spotifyStreams": 1643692,
+        "spotifyDaily": 16934,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "WHIP",
+      "release": "strange-muse",
+      "year": 2026,
+      "kind": "unit",
+      "credited": "Jiwoo & Kyujin",
+      "spotifyId": "0QlRS2XCfC0A9cePXVqcDv",
+      "metrics": {
+        "spotifyStreams": 1885298,
+        "spotifyDaily": 23563,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Like Magic (with J.Y. Park, Stray Kids, ITZY)",
+      "year": 2024,
+      "kind": "collab",
+      "spotifyId": "1bN4ejW5IMmL4CRVG6Fxfk",
+      "metrics": {
+        "spotifyStreams": 14562877,
+        "spotifyDaily": 6071,
+        "youtubeViews": 11500000,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "MEXE (with Pabllo Vittar)",
+      "year": 2025,
+      "kind": "collab",
+      "spotifyId": "43x4drok2kDJqm9dgRr685",
+      "metrics": {
+        "spotifyStreams": 12307702,
+        "spotifyDaily": 7441,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Come On (with Dimitri Vegas & Like Mike)",
+      "year": 2024,
+      "kind": "collab",
+      "spotifyId": "52qhCExC8StLsHWJB7QqQN",
+      "metrics": {
+        "spotifyStreams": 2583609,
+        "spotifyDaily": 1629,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Caution (with Anderson .Paak)",
+      "year": 2026,
+      "kind": "ost",
+      "spotifyId": "6Rslq7198TpICmKw7sjwae",
+      "metrics": {
+        "spotifyStreams": 1899448,
+        "spotifyDaily": 1745,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — NMIXX Spotify songs (data dated 2026-11-22)",
+      "url": "https://kworb.net/spotify/artist/28ot3wh4oNmoFOdVajibBl_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "kworb.net — JYP Entertainment YouTube channel stats",
+      "url": "https://kworb.net/youtube/artist/jypentertainment.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — NMIXX videography (for MVs kworb didn’t list; rounded)",
+      "url": "https://imvdb.com/n/nmixx",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — Nmixx discography (Circle + Billboard peaks)",
+      "url": "https://en.wikipedia.org/wiki/Nmixx_discography",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "Kprofiles — NMIXX members profile",
+      "url": "https://kprofiles.com/nmixx-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "group": {
+      "name": "Wikipedia — Nmixx",
+      "url": "https://en.wikipedia.org/wiki/Nmixx",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Nmixx",
+      "url": "https://commons.wikimedia.org/wiki/Category:Nmixx",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "MV view counts for Blue Valentine, Heavy Serenade, Crescendo, SPINNIN’ ON IT, TIC TIC and Funky Glitter Christmas come from IMVDb and are rounded to 0.1M; the rest are exact kworb figures. Where both sources list a video they agree.",
+    "“Party O’Clock” and “Roller Coaster” do not appear on kworb’s NMIXX Spotify list, so they are ranked without Spotify data.",
+    "Birthday Wish (Oct 2026) has no MV view count yet, and its all-time totals are still small because it is new; the momentum metric is what lifts it.",
+    "Global chart peaks are only known for singles; for b-sides that metric is skipped rather than counted as zero.",
+    "Track-to-album placement for Strange Muse is based on release year and unit credits; verify on the next refresh."
+  ]
+}

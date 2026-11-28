@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { groups } from '../lib/groups.mjs';
+import { date } from '../lib/format.mjs';
+const base = import.meta.env.BASE_URL;
+---
+<Base title="kpoppin — get into a K-pop group fast">
+  <h1>Get into a group, fast.</h1>
+  <p class="muted lead">Each page gives you the songs worth hearing first (ranked across several platforms, not just one), every member with lots of photos so you can tell them apart, and the full discography.</p>
+  <div class="grid">
+    {groups.map((g) => {
+      const cover = g.groupPhotos[0] ?? g.members.find((m) => m.photos.length)?.photos[0];
+      return (
+        <a class="card group" href={`${base}groups/${g.slug}/`}>
+          {cover && <img src={cover.url} alt={cover.alt} loading="lazy" />}
+          <div class="body">
+            <h2>{g.name} {g.hangul && <span class="muted ko">{g.hangul}</span>}</h2>
+            <p class="small muted">{g.agency} · debuted {date(g.debut)} · {g.members.length} members</p>
+            <p class="small">{g.tagline}</p>
+          </div>
+        </a>
+      );
+    })}
+  </div>
+</Base>
+<style>
+  .lead { max-width: 640px; font-size: 1.05rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .group { color: inherit; overflow: hidden; }
+  .group:hover { text-decoration: none; border-color: var(--accent); }
+  .group img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .group .body { padding: 1rem; }
+  .group h2 { margin: 0 0 0.25rem; font-size: 1.3rem; }
+  .ko { font-weight: 400; font-size: 1rem; }
+</style>
