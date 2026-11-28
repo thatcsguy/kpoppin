@@ -41,12 +41,13 @@ and add any new releases, songs and photos.
 | Circle Digital Chart peaks, Billboard global peaks, album sales and certifications | Wikipedia "<Group> discography" | `"NC"` only when the table lists the song with "—". If the song isn't in any table, use `null` (unknown). The ranking treats these differently on purpose. |
 | Track lists | Wikipedia album articles | Each song's `release` must match a release `id`. |
 | Member profiles | Wikipedia + kprofiles.com | Paraphrase; don't copy text. `recognitionTips` should be things that genuinely help tell members apart (height, role in songs, habits), not guesses about looks. |
-| Photos | Wikimedia Commons only | Run `node scripts/commons-photos.mjs "Category:Members of <Group>" "Category:<Group> by year"`. Hotlink the URLs, keep `credit`, `license` and `sourceUrl` for every photo. Never re-host or use photos without a free licence. |
+| Photos | Wikimedia Commons (free licences) + kpopping fan/press galleries | Commons: `node scripts/commons-photos.mjs "Category:Members of <Group>" "Category:<Group> by year"` (or `scripts/browser/commons-photos.js`); kpopping: playbook §5b. Hotlink the URLs, keep `credit`, `license`, `sourceUrl` and a `shoot` key for every photo. Then curate for variety (playbook §5c): at most 2 photos per shoot/outfit, judged by actually looking at a contact sheet. |
 
 ## Checklist before opening the PR
 
 - [ ] `npm run build` passes (it runs `npm run validate` first)
 - [ ] Every member has photos; group has at least one `groupPhotos` entry (the first is the hero image)
+- [ ] Galleries curated for variety (playbook §5c): looked at every member's contact sheet, no more than 2 photos of the same shoot/outfit, ~18+ distinct looks per member, last photo is a clear face shot
 - [ ] `sources` has an entry for every source used, with `retrieved` dates (internal record, not shown)
 - [ ] `caveats` lists anything missing, estimated or inferred (internal record, not shown)
 - [ ] No disclaimer or methodology text added to the site

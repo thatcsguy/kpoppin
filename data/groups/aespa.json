@@ -68,7 +68,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/201128-aespa-Instagram-update-with-KARINA",
-          "caption": "Instagram update · 2020-11-28"
+          "caption": "Instagram update · 2020-11-28",
+          "shoot": "2020-11-28 instagram-update"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/09/1788546222873-w5yxxb-0.webp",
@@ -76,7 +77,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/201225-karina-at-2020-sbs-gayo-daejeon",
-          "caption": "2020 SBS Gayo Daejeon · 2020-12-25"
+          "caption": "2020 SBS Gayo Daejeon · 2020-12-25",
+          "shoot": "2020-12-25 2020-sbs-gayo-daejeon"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%EC%B9%B4%EB%A6%AC%EB%82%98%28KARINA%29_SBS_Radio.png",
@@ -84,7 +86,8 @@
           "credit": "SBS Radio 에라오",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%B9%B4%EB%A6%AC%EB%82%98%28KARINA%29_SBS_Radio.png",
-          "caption": "SBS Radio, May 2021 · 2021-05-19"
+          "caption": "SBS Radio, May 2021 · 2021-05-19",
+          "shoot": "2021-05-19 sbs-radio-may-2021"
         },
         {
           "url": "https://legacy.kpopping.com/22/1/211217-aespa-Karina-documents-1.jpeg",
@@ -92,7 +95,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211217-aespa-Karina-KBS-Song-Festival",
-          "caption": "KBS Song Festival · 2021-12-17"
+          "caption": "KBS Song Festival · 2021-12-17",
+          "shoot": "2021-12-17 kbs-song-festival"
         },
         {
           "url": "https://legacy.kpopping.com/e1/1/211225-AESPA-Twitter-Update-Karina-documents-1.jpeg",
@@ -100,7 +104,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211225-AESPA-Twitter-Update-Karina",
-          "caption": "Twitter post · 2021-12-25"
+          "caption": "Twitter post · 2021-12-25",
+          "shoot": "2021-12-25 twitter-post"
         },
         {
           "url": "https://legacy.kpopping.com/64/2/220423-AESPA-Twitter-Update-Karina-at-Coachella-documents-1.jpeg",
@@ -108,7 +113,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220423-AESPA-Twitter-Update-Karina-at-Coachella",
-          "caption": "Twitter post - Coachella · 2022-04-23"
+          "caption": "Twitter post - Coachella · 2022-04-23",
+          "shoot": "2022-04-23 twitter-post-coachella"
         },
         {
           "url": "https://legacy.kpopping.com/a6/1/220502-aespa-Karina-documents-1.jpeg",
@@ -116,7 +122,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220502-aespa-Karina-Kyungbok-Festival",
-          "caption": "Kyungbok Festival · 2022-05-02"
+          "caption": "Kyungbok Festival · 2022-05-02",
+          "shoot": "2022-05-02 kyungbok-festival"
         },
         {
           "url": "https://legacy.kpopping.com/2e/1/220708-aespa-Karina-for-GMA-Summer-Concert-At-Central-Park-2022-documents-1.jpeg",
@@ -124,7 +131,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220708-aespa-Karina-GMA-Summer-Concert",
-          "caption": "GMA Summer Concert · 2022-07-08"
+          "caption": "GMA Summer Concert · 2022-07-08",
+          "shoot": "2022-07-08 gma-summer-concert"
         },
         {
           "url": "https://legacy.kpopping.com/ce/0/220724-aespa-Illusion-Girls-at-SBS-Inkigayo-documents-1(1).jpeg",
@@ -132,7 +140,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220724-aespa-Karina-Illusion-Girls-at-SBS-Inkigayo",
-          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24"
+          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24",
+          "shoot": "2022-07-24 illusion-girls-sbs-inkigayo"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Aespa_Karina_at_Acqua_Di_Parma_Event_November_2022.jpg/960px-Aespa_Karina_at_Acqua_Di_Parma_Event_November_2022.jpg",
@@ -140,7 +149,8 @@
           "credit": "K-POPIT 케이팝잇 TV10",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_at_Acqua_Di_Parma_Event_November_2022.jpg",
-          "caption": "Acqua Di Parma Event, November 2022 · 2022-11"
+          "caption": "Acqua Di Parma Event, November 2022 · 2022-11",
+          "shoot": "2022-11 acqua-di-parma-event-november-2022"
         },
         {
           "url": "https://legacy.kpopping.com/f9/5/230119-aespa-Karina-Seoul-Music-Awards-2023-documents-1.jpeg",
@@ -148,7 +158,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230119-aespa-Karina-Seoul-Music-Awards",
-          "caption": "Seoul Music Awards 2023 · 2023-01-19"
+          "caption": "Seoul Music Awards 2023 · 2023-01-19",
+          "shoot": "2023-01-19 seoul-music-awards-2023"
         },
         {
           "url": "https://legacy.kpopping.com/1f/1/230511-aespa-Karina-Salty-Sweet-at-M-Countdown-documents-1.jpeg",
@@ -156,7 +167,8 @@
           "credit": "kpopping (music show)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230511-aespa-Karina-Salty-Sweet-at-M-Countdown",
-          "caption": "'Salty & Sweet' M Countdown · 2023-05-11"
+          "caption": "'Salty & Sweet' M Countdown · 2023-05-11",
+          "shoot": "2023-05-11 salty-sweet-m-countdown"
         },
         {
           "url": "https://legacy.kpopping.com/91/0/231009-KARINA-Instagram-Update-documents-1.jpeg",
@@ -164,7 +176,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/231009-KARINA-Instagram-Update",
-          "caption": "Instagram post · 2023-10-09"
+          "caption": "Instagram post · 2023-10-09",
+          "shoot": "2023-10-09 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/f8/1/231112-aespa-Karina-Drama-at-Inkigayo-documents-1.jpeg",
@@ -172,7 +185,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/231112-aespa-Karina-Drama-at-Inkigayo",
-          "caption": "\"Drama\" Inkigayo · 2023-11-12"
+          "caption": "\"Drama\" Inkigayo · 2023-11-12",
+          "shoot": "2023-11-12 drama-inkigayo"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/2023_MMA_aespa_Karina_2.jpg",
@@ -180,15 +194,8 @@
           "credit": "TenAsia",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_MMA_aespa_Karina_2.jpg",
-          "caption": "Melon Music Awards, December 2023 · 2023-12-02"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/231202_Karina_of_aespa_%40Melon_Music_Awards_05.jpg/960px-231202_Karina_of_aespa_%40Melon_Music_Awards_05.jpg",
-          "alt": "Karina — Melon Music Awards, December 2023 (2023-12-02)",
-          "credit": "snow plumflower",
-          "license": "CC BY-SA 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:231202_Karina_of_aespa_%40Melon_Music_Awards_05.jpg",
-          "caption": "Melon Music Awards, December 2023 · 2023-12-02"
+          "caption": "Melon Music Awards, December 2023 · 2023-12-02",
+          "shoot": "2023-12-02 melon-music-awards-december-2023"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/231225_Karina_of_aespa_%40SBS_Gayo_Daejeon_08.jpg/960px-231225_Karina_of_aespa_%40SBS_Gayo_Daejeon_08.jpg",
@@ -196,7 +203,8 @@
           "credit": "plumflower snow",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:231225_Karina_of_aespa_%40SBS_Gayo_Daejeon_08.jpg",
-          "caption": "SBS Gayo Daejeon, December 2023 · 2023-12-25"
+          "caption": "SBS Gayo Daejeon, December 2023 · 2023-12-25",
+          "shoot": "2023-12-25 sbs-gayo-daejeon-december-2023"
         },
         {
           "url": "https://legacy.kpopping.com/ff/4/240430-YSL-Beauty-Instagram-Update-with-KARINA-documents-1.jpeg",
@@ -204,7 +212,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240430-YSL-Beauty-Instagram-Update-with-KARINA",
-          "caption": "YSL Beauty Instagram post · 2024-04-30"
+          "caption": "YSL Beauty Instagram post · 2024-04-30",
+          "shoot": "2024-04-30 ysl-beauty-instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/ea/0/240517-KARINA-Instagram-Update-documents-1.jpeg",
@@ -212,7 +221,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240517-KARINA-Instagram-Update",
-          "caption": "Instagram post · 2024-05-17"
+          "caption": "Instagram post · 2024-05-17",
+          "shoot": "2024-05-17 instagram-post"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_07.png/960px-Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_07.png",
@@ -220,7 +230,8 @@
           "credit": "티비텐",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_07.png",
-          "caption": "June 2024 · 2024-06-18"
+          "caption": "June 2024 · 2024-06-18",
+          "shoot": "2024-06-18 june-2024"
         },
         {
           "url": "https://legacy.kpopping.com/1c/1/241005-aespa-Karina-K-Link-Festival-documents-1.jpeg",
@@ -228,7 +239,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/241005-aespa-Karina-K-Link-Festival",
-          "caption": "K-Link Festival · 2024-10-05"
+          "caption": "K-Link Festival · 2024-10-05",
+          "shoot": "2024-10-05 k-link-festival"
         },
         {
           "url": "https://legacy.kpopping.com/24/5/241027-aespa-Karina-Whiplash-at-M-Countdown-documents-1.jpeg",
@@ -236,7 +248,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/241027-aespa-Karina-Whiplash-at-Inkigayo",
-          "caption": "Whiplash Inkigayo · 2024-10-27"
+          "caption": "Whiplash Inkigayo · 2024-10-27",
+          "shoot": "2024-10-27 whiplash-inkigayo"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/250111_aespa_Karina_03.jpg/960px-250111_aespa_Karina_03.jpg",
@@ -244,7 +257,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250111_aespa_Karina_03.jpg",
-          "caption": "January 2025 · 2025-01-11"
+          "caption": "January 2025 · 2025-01-11",
+          "shoot": "2025-01-11 january-2025"
         },
         {
           "url": "https://legacy.kpopping.com/0b/4/250111-aespa-KARINA-at-SMTown-Live-2025-documents-1.jpeg",
@@ -252,7 +266,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250111-aespa-KARINA-at-SMTown-Live-2025-in-Seoul-Day",
-          "caption": "SMTown Live 2025 Seoul Day 1 · 2025-01-11"
+          "caption": "SMTown Live 2025 Seoul Day 1 · 2025-01-11",
+          "shoot": "2025-01-11 smtown-live-2025-seoul-day-1"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Aespa_KARINA_Airport_Departure_on_20250226_04.png/960px-Aespa_KARINA_Airport_Departure_on_20250226_04.png",
@@ -260,7 +275,8 @@
           "credit": "TV10",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_KARINA_Airport_Departure_on_20250226_04.png",
-          "caption": "Airport, February 2025 · 2025-02-26"
+          "caption": "Airport, February 2025 · 2025-02-26",
+          "shoot": "2025-02-26 airport-february-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/250315-16_aespa_Karina_05.jpg/960px-250315-16_aespa_Karina_05.jpg",
@@ -268,7 +284,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Karina_05.jpg",
-          "caption": "March 2025 · 2025-03-15"
+          "caption": "March 2025 · 2025-03-15",
+          "shoot": "2025-03-15 march-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/250705_aespa_Karina_06.jpg/960px-250705_aespa_Karina_06.jpg",
@@ -276,7 +293,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250705_aespa_Karina_06.jpg",
-          "caption": "July 2025 · 2025-07-05"
+          "caption": "July 2025 · 2025-07-05",
+          "shoot": "2025-07-05 july-2025"
         },
         {
           "url": "https://legacy.kpopping.com/f8/3/251002-KARINA-Instagram-Update-documents-1.jpeg",
@@ -284,7 +302,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/251002-KARINA-Instagram-Update",
-          "caption": "Instagram post · 2025-10-02"
+          "caption": "Instagram post · 2025-10-02",
+          "shoot": "2025-10-02 instagram-post"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/09/1789650544685-7jxgg5-0.jpg",
@@ -292,7 +311,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/260207-karina-at-aespa-live-tour-synk-aexis-line-in-hong-kong-day-1",
-          "caption": "LIVE TOUR - SYNK : aeXIS LINE in Hong Kong Day 1 · 2026-02-07"
+          "caption": "LIVE TOUR - SYNK : aeXIS LINE in Hong Kong Day 1 · 2026-02-07",
+          "shoot": "2026-02-07 live-tour-synk-aexis-line-in"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Karina_at_Mise-en-Scene_event_on_19022026_%283%29.png/960px-Karina_at_Mise-en-Scene_event_on_19022026_%283%29.png",
@@ -300,7 +320,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karina_at_Mise-en-Scene_event_on_19022026_%283%29.png",
-          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19",
+          "shoot": "2026-02-19 mise-en-scene-event-february-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/31072026_KARINA_AESPA_AIRPORT_DEPARTURE_6.png/960px-31072026_KARINA_AESPA_AIRPORT_DEPARTURE_6.png",
@@ -308,7 +329,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:31072026_KARINA_AESPA_AIRPORT_DEPARTURE_6.png",
-          "caption": "Airport, July 2026 · 2026-07-31"
+          "caption": "Airport, July 2026 · 2026-07-31",
+          "shoot": "2026-07-31 airport-july-2026"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/11/1795621806129-u19ljj-17.jpg",
@@ -316,7 +338,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/261125-karina-instagram-update",
-          "caption": "Instagram post · 2026-11-25"
+          "caption": "Instagram post · 2026-11-25",
+          "shoot": "2026-11-25 instagram-post"
         }
       ],
       "photoSearch": [
@@ -366,7 +389,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/201127-giselle-at-kbs-music-bank",
-          "caption": "KBS Music Bank · 2020-11-27"
+          "caption": "KBS Music Bank · 2020-11-27",
+          "shoot": "2020-11-27 kbs-music-bank"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%EC%A7%80%EC%A0%A4%28GISELLE%29_SBS_Radio.png",
@@ -374,7 +398,8 @@
           "credit": "SBS Radio 에라오",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%A7%80%EC%A0%A4%28GISELLE%29_SBS_Radio.png",
-          "caption": "SBS Radio, May 2021 · 2021-05-19"
+          "caption": "SBS Radio, May 2021 · 2021-05-19",
+          "shoot": "2021-05-19 sbs-radio-may-2021"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Giselle_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%282%29.jpg",
@@ -382,7 +407,8 @@
           "credit": "이터널 리턴",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%282%29.jpg",
-          "caption": "Eternal Return collab shoot, November 2021 · 2021-11-15"
+          "caption": "Eternal Return collab shoot, November 2021 · 2021-11-15",
+          "shoot": "2021-11-15 eternal-return-collab-shoot-november-2021"
         },
         {
           "url": "https://legacy.kpopping.com/07/4/211202-aespa-Giselle-Asia-Artist-Awards-documents-1.jpeg",
@@ -390,7 +416,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211202-aespa-Giselle-Asia-Artist-Awards",
-          "caption": "Asia Artist Awards · 2021-12-02"
+          "caption": "Asia Artist Awards · 2021-12-02",
+          "shoot": "2021-12-02 asia-artist-awards"
         },
         {
           "url": "https://legacy.kpopping.com/5c/4/211217-aespa-Giselle-at-KBS-Song-Festival-documents-1.jpeg",
@@ -398,7 +425,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211217-aespa-Giselle-at-KBS-Song-Festival",
-          "caption": "KBS Song Festival · 2021-12-17"
+          "caption": "KBS Song Festival · 2021-12-17",
+          "shoot": "2021-12-17 kbs-song-festival"
         },
         {
           "url": "https://legacy.kpopping.com/2d/3/220420-aespa-Giselle-at-Incheon-International-Airport-documents-1.jpeg",
@@ -406,7 +434,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220420-aespa-Giselle-at-Incheon-International-Airport",
-          "caption": "Incheon International Airport · 2022-04-20"
+          "caption": "Incheon International Airport · 2022-04-20",
+          "shoot": "2022-04-20 incheon-international-airport"
         },
         {
           "url": "https://legacy.kpopping.com/e8/0/220627-aespa-Giselle-documents-1.jpeg",
@@ -414,7 +443,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220627-aespa-Giselle-SYNK-in-LA",
-          "caption": "SYNK in LA · 2022-06-27"
+          "caption": "SYNK in LA · 2022-06-27",
+          "shoot": "2022-06-27 synk-in-la"
         },
         {
           "url": "https://legacy.kpopping.com/03/0/220724-aespa-Giselle-Illusion-Girls-at-SBS-Inkigayo-documents-1.jpeg",
@@ -422,7 +452,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220724-aespa-Giselle-Illusion-Girls-at-SBS-Inkigayo",
-          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24"
+          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24",
+          "shoot": "2022-07-24 illusion-girls-sbs-inkigayo"
         },
         {
           "url": "https://legacy.kpopping.com/11/4/230520-aespa-Giselle-Spicy-Encore-Stage-at-Music-Core-documents-1.jpeg",
@@ -430,7 +461,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230520-aespa-Giselle-Spicy-Encore-Stage-at-Music-Core",
-          "caption": "'Spicy' & Encore Stage Music Core · 2023-05-20"
+          "caption": "'Spicy' & Encore Stage Music Core · 2023-05-20",
+          "shoot": "2023-05-20 spicy-encore-stage-music-core"
         },
         {
           "url": "https://legacy.kpopping.com/e1/4/230618-aespa-Giselle-Seen-Festival-documents-1.jpeg",
@@ -438,7 +470,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230618-aespa-Giselle-Seen-Festival",
-          "caption": "Seen Festival · 2023-06-18"
+          "caption": "Seen Festival · 2023-06-18",
+          "shoot": "2023-06-18 seen-festival"
         },
         {
           "url": "https://legacy.kpopping.com/3a/4/231010-aespa-Giselle-The-Fact-Music-Awards-documents-1.jpeg",
@@ -446,7 +479,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/231010-aespa-Giselle-The-Fact-Music-Awards",
-          "caption": "The Fact Music Awards · 2023-10-10"
+          "caption": "The Fact Music Awards · 2023-10-10",
+          "shoot": "2023-10-10 the-fact-music-awards"
         },
         {
           "url": "https://legacy.kpopping.com/ba/0/231112-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -454,7 +488,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/231112-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2023-11-12"
+          "caption": "Instagram post · 2023-11-12",
+          "shoot": "2023-11-12 instagram-post"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_231124_Love_Your_W.png",
@@ -462,7 +497,8 @@
           "credit": "TV10",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_231124_Love_Your_W.png",
-          "caption": "Love Your W, November 2023 · 2023-11-24"
+          "caption": "Love Your W, November 2023 · 2023-11-24",
+          "shoot": "2023-11-24 love-your-w-november-2023"
         },
         {
           "url": "https://legacy.kpopping.com/4c/1/240206-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -470,7 +506,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240206-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2024-02-06"
+          "caption": "Instagram post · 2024-02-06",
+          "shoot": "2024-02-06 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/ff/5/240517-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -478,7 +515,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240517-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2024-05-17"
+          "caption": "Instagram post · 2024-05-17",
+          "shoot": "2024-05-17 instagram-post"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Giselle_of_Aespa%2C_July_25%2C_2024.png/960px-Giselle_of_Aespa%2C_July_25%2C_2024.png",
@@ -486,7 +524,8 @@
           "credit": "티비텐",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_of_Aespa%2C_July_25%2C_2024.png",
-          "caption": "July 2024 · 2024-07-25"
+          "caption": "July 2024 · 2024-07-25",
+          "shoot": "2024-07-25 july-2024"
         },
         {
           "url": "https://legacy.kpopping.com/c7/2/241103-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -494,7 +533,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/241103-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2024-11-03"
+          "caption": "Instagram post · 2024-11-03",
+          "shoot": "2024-11-03 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/4a/0/241225-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -502,7 +542,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/241225-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2024-12-25"
+          "caption": "Instagram post · 2024-12-25",
+          "shoot": "2024-12-25 instagram-post"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/250111_aespa_Giselle_01.jpg/960px-250111_aespa_Giselle_01.jpg",
@@ -510,7 +551,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250111_aespa_Giselle_01.jpg",
-          "caption": "January 2025 · 2025-01-11"
+          "caption": "January 2025 · 2025-01-11",
+          "shoot": "2025-01-11 january-2025"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/GISELLE_-_AESPA_-_2025.01.28.jpg",
@@ -518,7 +560,8 @@
           "credit": "David Lee",
           "license": "CC BY 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:GISELLE_-_AESPA_-_2025.01.28.jpg",
-          "caption": "January 2025 · 2025-01-28"
+          "caption": "January 2025 · 2025-01-28",
+          "shoot": "2025-01-28 january-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/250315-16_aespa_Giselle_02.jpg/960px-250315-16_aespa_Giselle_02.jpg",
@@ -526,7 +569,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Giselle_02.jpg",
-          "caption": "March 2025 · 2025-03-15"
+          "caption": "March 2025 · 2025-03-15",
+          "shoot": "2025-03-15 march-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg/960px-250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg",
@@ -534,7 +578,8 @@
           "credit": "sublimitas viii",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg",
-          "caption": "SYNK PARALLEL LINE Encore, March 2025 · 2025-03-15"
+          "caption": "SYNK PARALLEL LINE Encore, March 2025 · 2025-03-15",
+          "shoot": "2025-03-15 synk-parallel-line-encore-march-2025"
         },
         {
           "url": "https://legacy.kpopping.com/66/3/250615-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -542,7 +587,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250615-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2025-06-15"
+          "caption": "Instagram post · 2025-06-15",
+          "shoot": "2025-06-15 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/2b/2/250619-aespa-GISELLE-at-2025-MY-K-Festa-documents-1.jpeg",
@@ -550,7 +596,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250619-aespa-GISELLE-at-2025-MY-K-Festa",
-          "caption": "2025 MY K-Festa · 2025-06-19"
+          "caption": "2025 MY K-Festa · 2025-06-19",
+          "shoot": "2025-06-19 2025-my-k-festa"
         },
         {
           "url": "https://legacy.kpopping.com/0b/2/251002-GISELLE-Instagram-Update-documents-1.jpeg",
@@ -558,7 +605,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/251002-GISELLE-Instagram-Update",
-          "caption": "Instagram post · 2025-10-02"
+          "caption": "Instagram post · 2025-10-02",
+          "shoot": "2025-10-02 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/cb/0/251220-Giselle-at-The-17th-MELON-MUSIC-AWARDS-2025-documents-1.jpeg",
@@ -566,7 +614,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/251220-Giselle-at-The-17th-MELON-MUSIC-AWARDS",
-          "caption": "The 17th MELON MUSIC AWARDS 2025 · 2025-12-20"
+          "caption": "The 17th MELON MUSIC AWARDS 2025 · 2025-12-20",
+          "shoot": "2025-12-20 the-17th-melon-music-awards-2025"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Giselle_at_Mise-en-Scene_event_on_19022026_%281%29.png",
@@ -574,7 +623,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Mise-en-Scene_event_on_19022026_%281%29.png",
-          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19",
+          "shoot": "2026-02-19 mise-en-scene-event-february-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Giselle_at_Incheon_Airport_on_March_4%2C_2026_04.jpg/960px-Giselle_at_Incheon_Airport_on_March_4%2C_2026_04.jpg",
@@ -582,15 +632,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4%2C_2026_04.jpg",
-          "caption": "Incheon Airport, March 2026 · 2026-03-04"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/05032026_aespa_GISELLE_Airport_Departure_4.jpg",
-          "alt": "Giselle — Airport, March 2026 (2026-03-05)",
-          "credit": "K-POPIT 케이팝잇",
-          "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:05032026_aespa_GISELLE_Airport_Departure_4.jpg",
-          "caption": "Airport, March 2026 · 2026-03-05"
+          "caption": "Incheon Airport, March 2026 · 2026-03-04",
+          "shoot": "2026-03 airport-beige-jacket"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/10/1792875187143-0cpccj-0.png",
@@ -598,7 +641,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/260424-giselle-senka-photoshoot",
-          "caption": "SENKA Photoshoot · 2026-04-24"
+          "caption": "SENKA Photoshoot · 2026-04-24",
+          "shoot": "2026-04-24 senka-photoshoot"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/11/1795684883410-1d6em3-0.jpg",
@@ -606,7 +650,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/261126-giselle-instagram-update",
-          "caption": "Instagram post · 2026-11-26"
+          "caption": "Instagram post · 2026-11-26",
+          "shoot": "2026-11-26 instagram-post"
         }
       ],
       "photoSearch": [
@@ -656,7 +701,8 @@
           "credit": "SBS Radio 에라오",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_in_SBS_Radio_on_100221.jpg",
-          "caption": "SBS Radio, February 2021 · 2021-02-10"
+          "caption": "SBS Radio, February 2021 · 2021-02-10",
+          "shoot": "2021-02-10 sbs-radio-february-2021"
         },
         {
           "url": "https://legacy.kpopping.com/7e/1/210601-aespa-Winter-documents-1.jpeg",
@@ -664,7 +710,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/210601-aespa-Winter-Seulgi-Zip-Commute",
-          "caption": "'Seulgi Zip' Commute · 2021-06-01"
+          "caption": "'Seulgi Zip' Commute · 2021-06-01",
+          "shoot": "2021-06-01 seulgi-zip-commute"
         },
         {
           "url": "https://legacy.kpopping.com/1d/1/211124-aespa-Winter-documents-1.jpeg",
@@ -672,7 +719,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211124-aespa-Winter-at-New-York-City",
-          "caption": "New York City · 2021-11-24"
+          "caption": "New York City · 2021-11-24",
+          "shoot": "2021-11-24 new-york-city"
         },
         {
           "url": "https://legacy.kpopping.com/9b/0/211217-aespa-Winter-2021-KBS-Gayo-Daechukje-documents-1.jpeg",
@@ -680,7 +728,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211217-aespa-Winter-2021-KBS-Gayo-Daechukje",
-          "caption": "2021 KBS Gayo Daechukje · 2021-12-17"
+          "caption": "2021 KBS Gayo Daechukje · 2021-12-17",
+          "shoot": "2021-12-17 2021-kbs-gayo-daechukje"
         },
         {
           "url": "https://legacy.kpopping.com/57/4/211228-aespa-Twitter-Update-Winter-documents-1.jpeg",
@@ -688,7 +737,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211228-aespa-Twitter-Update-Winter",
-          "caption": "Twitter post · 2021-12-28"
+          "caption": "Twitter post · 2021-12-28",
+          "shoot": "2021-12-28 twitter-post"
         },
         {
           "url": "https://legacy.kpopping.com/71/4/220502-aespa-Winter-at-Gyeongbok-High-School-101st-anniversary-ceremony-documents-1.jpeg",
@@ -696,7 +746,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220502-aespa-Winter-at-Gyeongbok-High-School-101st-anniversary-ceremony",
-          "caption": "Gyeongbok High School 101st anniversary ceremony · 2022-05-02"
+          "caption": "Gyeongbok High School 101st anniversary ceremony · 2022-05-02",
+          "shoot": "2022-05-02 gyeongbok-high-school-101st-anniversary-ceremony"
         },
         {
           "url": "https://legacy.kpopping.com/00/5/Winter-for-Korea-University-Festival-documents-4.jpeg",
@@ -704,7 +755,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220526-aespa-Winter-Korea-University-Festival",
-          "caption": "Korea University Festival · 2022-05-26"
+          "caption": "Korea University Festival · 2022-05-26",
+          "shoot": "2022-05-26 korea-university-festival"
         },
         {
           "url": "https://legacy.kpopping.com/ba/1/220724-aespa-Winter-Illusion-Girls-at-SBS-Inkigayo-documents-1.jpeg",
@@ -712,7 +764,8 @@
           "credit": "kpopping (music show)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220724-aespa-Winter-Illusion-Girls-at-SBS-Inkigayo",
-          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24"
+          "caption": "'Illusion' & 'Girls' SBS Inkigayo · 2022-07-24",
+          "shoot": "2022-07-24 illusion-girls-sbs-inkigayo"
         },
         {
           "url": "https://legacy.kpopping.com/19/1/221224-aespa-Winter-documents-1.jpeg",
@@ -720,7 +773,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/221224-aespa-Winter-SBS-Gayo-Daejeon",
-          "caption": "SBS Gayo Daejeon · 2022-12-24"
+          "caption": "SBS Gayo Daejeon · 2022-12-24",
+          "shoot": "2022-12-24 sbs-gayo-daejeon"
         },
         {
           "url": "https://legacy.kpopping.com/0f/4/230521-aespa-Winter-Spicy-at-Inkigayo-documents-1.jpeg",
@@ -728,7 +782,8 @@
           "credit": "kpopping (music show)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230521-aespa-Winter-Spicy-at-Inkigayo",
-          "caption": "‘Spicy’ Inkigayo · 2023-05-21"
+          "caption": "‘Spicy’ Inkigayo · 2023-05-21",
+          "shoot": "2023-05-21 spicy-inkigayo"
         },
         {
           "url": "https://legacy.kpopping.com/89/5/230619-WINTER-Instagram-Update-documents-1.jpeg",
@@ -736,7 +791,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230619-WINTER-Instagram-Update",
-          "caption": "Instagram post · 2023-06-19"
+          "caption": "Instagram post · 2023-06-19",
+          "shoot": "2023-06-19 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/0a/1/230824-aespa-Winter-Better-Things-at-M-COUNTDOWN-documents-1.jpeg",
@@ -744,7 +800,8 @@
           "credit": "kpopping (music show)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230824-aespa-Winter-Better-Things-at-M-COUNTDOWN",
-          "caption": "'Better Things' M COUNTDOWN · 2023-08-24"
+          "caption": "'Better Things' M COUNTDOWN · 2023-08-24",
+          "shoot": "2023-08-24 better-things-m-countdown"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Winter_for_Synk_Hyper_Line_World_Tour_in_Atlanta_on_230825.jpg",
@@ -752,7 +809,8 @@
           "credit": "4ever__only",
           "license": "CC BY-SA 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_for_Synk_Hyper_Line_World_Tour_in_Atlanta_on_230825.jpg",
-          "caption": "Synk Hyper Line World Tour Atlanta, August 2023 · 2023-08-25"
+          "caption": "Synk Hyper Line World Tour Atlanta, August 2023 · 2023-08-25",
+          "shoot": "2023-08-25 synk-hyper-line-world-tour-atlanta"
         },
         {
           "url": "https://legacy.kpopping.com/70/0/230828-aespa-Winter-ORD-Airport-documents-1.jpeg",
@@ -760,7 +818,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230828-aespa-Winter-ORD-Airport",
-          "caption": "ORD Airport · 2023-08-28"
+          "caption": "ORD Airport · 2023-08-28",
+          "shoot": "2023-08-28 ord-airport"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aespa%27s_Winter_8.jpg/960px-Aespa%27s_Winter_8.jpg",
@@ -768,7 +827,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa%27s_Winter_8.jpg",
-          "caption": "November 2023 · 2023-11-24"
+          "caption": "November 2023 · 2023-11-24",
+          "shoot": "2023-11-24 november-2023"
         },
         {
           "url": "https://legacy.kpopping.com/8b/5/240402-Winter-Officially-Cool-MV-Behind-Photos-By-Melon-documents-1.jpeg",
@@ -776,7 +836,8 @@
           "credit": "kpopping (official)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240402-Winter-Officially-Cool-MV-Behind-Photos-By-Melon",
-          "caption": "\"Officially Cool\" MV Behind Photos By Melon · 2024-04-02"
+          "caption": "\"Officially Cool\" MV Behind Photos By Melon · 2024-04-02",
+          "shoot": "2024-04-02 officially-cool-mv-behind-photos-by"
         },
         {
           "url": "https://legacy.kpopping.com/03/4/240530-aespa-Winter-Armageddon-at-M-Countdown-documents-1.jpeg",
@@ -784,7 +845,8 @@
           "credit": "kpopping (music show)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240530-aespa-Winter-Armageddon-Supernova-Encore-Stage-at-M-Countdown",
-          "caption": "'Armageddon' + 'Supernova' Encore Stage M Countdown · 2024-05-30"
+          "caption": "'Armageddon' + 'Supernova' Encore Stage M Countdown · 2024-05-30",
+          "shoot": "2024-05-30 armageddon-supernova-encore-stage-m-countdown"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/241005_Winter_K-Link_Festival.jpg/960px-241005_Winter_K-Link_Festival.jpg",
@@ -792,7 +854,8 @@
           "credit": "plumflower snow",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:241005_Winter_K-Link_Festival.jpg",
-          "caption": "K Link Festival, October 2024 · 2024-10-05"
+          "caption": "K Link Festival, October 2024 · 2024-10-05",
+          "shoot": "2024-10-05 k-link-festival-october-2024"
         },
         {
           "url": "https://legacy.kpopping.com/41/0/241019-WINTER-Instagram-Update-documents-1.jpeg",
@@ -800,7 +863,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/241019-WINTER-Instagram-Update",
-          "caption": "Instagram post · 2024-10-19"
+          "caption": "Instagram post · 2024-10-19",
+          "shoot": "2024-10-19 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/64/4/241119-WINTER-Instagram-Update-documents-1.jpeg",
@@ -808,7 +872,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/241119-WINTER-Instagram-Update",
-          "caption": "Instagram post · 2024-11-19"
+          "caption": "Instagram post · 2024-11-19",
+          "shoot": "2024-11-19 instagram-post"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/250111_aespa_Winter_03.jpg/960px-250111_aespa_Winter_03.jpg",
@@ -816,7 +881,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250111_aespa_Winter_03.jpg",
-          "caption": "January 2025 · 2025-01-11"
+          "caption": "January 2025 · 2025-01-11",
+          "shoot": "2025-01-11 january-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/250315-16_aespa_Winter_02.jpg/960px-250315-16_aespa_Winter_02.jpg",
@@ -824,7 +890,8 @@
           "credit": "snow plumflower",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Winter_02.jpg",
-          "caption": "March 2025 · 2025-03-15"
+          "caption": "March 2025 · 2025-03-15",
+          "shoot": "2025-03-15 march-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WINTER_%28%EC%9C%88%ED%84%B0%29_%E2%80%93_POLO_RALPH_LAUREN_%E2%80%93_2025.03.26_%E2%80%93_P1.jpg/960px-WINTER_%28%EC%9C%88%ED%84%B0%29_%E2%80%93_POLO_RALPH_LAUREN_%E2%80%93_2025.03.26_%E2%80%93_P1.jpg",
@@ -832,7 +899,8 @@
           "credit": "티비텐 (TV10)",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:WINTER_%28%EC%9C%88%ED%84%B0%29_%E2%80%93_POLO_RALPH_LAUREN_%E2%80%93_2025.03.26_%E2%80%93_P1.jpg",
-          "caption": "POLO RALPH LAUREN, March 2025 · 2025-03-26"
+          "caption": "POLO RALPH LAUREN, March 2025 · 2025-03-26",
+          "shoot": "2025-03-26 polo-ralph-lauren-march-2025"
         },
         {
           "url": "https://legacy.kpopping.com/4e/1/250516-WINTER-Instagram-Update-documents-1.jpeg",
@@ -840,7 +908,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250516-WINTER-Instagram-Update",
-          "caption": "Instagram post · 2025-05-16"
+          "caption": "Instagram post · 2025-05-16",
+          "shoot": "2025-05-16 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/62/4/250521-WINTER-INSTAGRAM-UPDATE-documents-1.jpeg",
@@ -848,7 +917,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250521-WINTER-INSTAGRAM-UPDATE",
-          "caption": "Instagram post · 2025-05-21"
+          "caption": "Instagram post · 2025-05-21",
+          "shoot": "2025-05-21 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/14/4/250721-WINTER-Instagram-Update-documents-1.jpeg",
@@ -856,7 +926,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250721-WINTER-Instagram-Update",
-          "caption": "Instagram post · 2025-07-21"
+          "caption": "Instagram post · 2025-07-21",
+          "shoot": "2025-07-21 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/3f/4/250729-WINTER-Instagram-Update-documents-1.jpeg",
@@ -864,7 +935,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250729-WINTER-Instagram-Update",
-          "caption": "Instagram post · 2025-07-29"
+          "caption": "Instagram post · 2025-07-29",
+          "shoot": "2025-07-29 instagram-post"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Winter_at_Kilian_Paris_event_on_27012026_%281%29.png/960px-Winter_at_Kilian_Paris_event_on_27012026_%281%29.png",
@@ -872,7 +944,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Kilian_Paris_event_on_27012026_%281%29.png",
-          "caption": "Kilian Paris event, January 2026 · 2026-01-27"
+          "caption": "Kilian Paris event, January 2026 · 2026-01-27",
+          "shoot": "2026-01-27 kilian-paris-event-january-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Winter_at_Mise-en-Scene_event_on_19022026_%281%29.png/960px-Winter_at_Mise-en-Scene_event_on_19022026_%281%29.png",
@@ -880,7 +953,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Mise-en-Scene_event_on_19022026_%281%29.png",
-          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19",
+          "shoot": "2026-02-19 mise-en-scene-event-february-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Winter_at_Incheon_Airport_on_July_10%2C_2026_02.png/960px-Winter_at_Incheon_Airport_on_July_10%2C_2026_02.png",
@@ -888,7 +962,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_at_Incheon_Airport_on_July_10%2C_2026_02.png",
-          "caption": "Incheon Airport, July 2026 · 2026-07-10"
+          "caption": "Incheon Airport, July 2026 · 2026-07-10",
+          "shoot": "2026-07-10 incheon-airport-july-2026"
         }
       ],
       "photoSearch": [
@@ -939,7 +1014,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/201122-aespa-Ningning-at-Inkigayo",
-          "caption": "Inkigayo · 2020-11-22"
+          "caption": "Inkigayo · 2020-11-22",
+          "shoot": "2020-11-22 inkigayo"
         },
         {
           "url": "https://legacy.kpopping.com/2f/3/201128-aespa-Instagram-update-with-NINGNING-documents-1.jpeg",
@@ -947,7 +1023,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/201128-aespa-Instagram-update-with-NINGNING",
-          "caption": "Instagram update · 2020-11-28"
+          "caption": "Instagram update · 2020-11-28",
+          "shoot": "2020-11-28 instagram-update"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ningning_in_SBS_Radio_on_061021.jpg",
@@ -955,7 +1032,8 @@
           "credit": "SBS Radio 에라오",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_in_SBS_Radio_on_061021.jpg",
-          "caption": "SBS Radio, October 2021 · 2021-10-06"
+          "caption": "SBS Radio, October 2021 · 2021-10-06",
+          "shoot": "2021-10-06 sbs-radio-october-2021"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ningning_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%28cropped%29.jpg",
@@ -963,7 +1041,8 @@
           "credit": "이터널 리턴",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_for_Eternal_Return_%C3%97_aespa_collaboration_BTS_photoshoot_%28cropped%29.jpg",
-          "caption": "Eternal Return collab shoot, November 2021 · 2021-11-15"
+          "caption": "Eternal Return collab shoot, November 2021 · 2021-11-15",
+          "shoot": "2021-11-15 eternal-return-collab-shoot-november-2021"
         },
         {
           "url": "https://legacy.kpopping.com/9f/0/211125-aespa-Ningning-Macy-s-Thanksgiving-Parade-documents-1.jpeg",
@@ -971,7 +1050,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/211125-aespa-Ningning-Macy-s-Thanksgiving-Parade",
-          "caption": "Macy's Thanksgiving Parade · 2021-11-25"
+          "caption": "Macy's Thanksgiving Parade · 2021-11-25",
+          "shoot": "2021-11-25 macy-s-thanksgiving-parade"
         },
         {
           "url": "https://legacy.kpopping.com/8b/4/220421-aespa-Ningning-documents-1.jpeg",
@@ -979,7 +1059,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220421-aespa-Ningning-Hollywood-Previews",
-          "caption": "Hollywood Previews · 2022-04-21"
+          "caption": "Hollywood Previews · 2022-04-21",
+          "shoot": "2022-04-21 hollywood-previews"
         },
         {
           "url": "https://legacy.kpopping.com/9a/4/220423-aespa-Ningning-Coachella-documents-1.jpeg",
@@ -987,7 +1068,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220423-aespa-Ningning-Coachella",
-          "caption": "Coachella · 2022-04-23"
+          "caption": "Coachella · 2022-04-23",
+          "shoot": "2022-04-23 coachella"
         },
         {
           "url": "https://legacy.kpopping.com/9a/2/220828-aespa-Ningning-documents-1.jpeg",
@@ -995,7 +1077,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220828-aespa-Ningning-SMTOWN-Tokyo",
-          "caption": "SMTOWN Tokyo · 2022-08-28"
+          "caption": "SMTOWN Tokyo · 2022-08-28",
+          "shoot": "2022-08-28 smtown-tokyo"
         },
         {
           "url": "https://legacy.kpopping.com/e5/1/220902-aespa-Ningning-documents-1.jpeg",
@@ -1003,7 +1086,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/220902-aespa-Ningning-at-Gimpo-International-Airport",
-          "caption": "Gimpo International Airport · 2022-09-02"
+          "caption": "Gimpo International Airport · 2022-09-02",
+          "shoot": "2022-09-02 gimpo-international-airport"
         },
         {
           "url": "https://legacy.kpopping.com/42/1/230523-aespa-Ningning-documents-1.jpeg",
@@ -1011,7 +1095,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/230523-aespa-Ningning-in-Nice-France",
-          "caption": "in Nice, France · 2023-05-23"
+          "caption": "in Nice, France · 2023-05-23",
+          "shoot": "2023-05-23 in-nice-france"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aespa%27s_Ningning_4.jpg/960px-Aespa%27s_Ningning_4.jpg",
@@ -1019,7 +1104,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa%27s_Ningning_4.jpg",
-          "caption": "November 2023 · 2023-11-24"
+          "caption": "November 2023 · 2023-11-24",
+          "shoot": "2023-11-24 november-2023"
         },
         {
           "url": "https://legacy.kpopping.com/a2/4/231203-NINGNING-Instagram-Update-documents-1.jpeg",
@@ -1027,7 +1113,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/231203-NINGNING-Instagram-Update",
-          "caption": "Instagram post · 2023-12-03"
+          "caption": "Instagram post · 2023-12-03",
+          "shoot": "2023-12-03 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/01/4/231226-NINGNING-Instagram-Update-documents-1.jpeg",
@@ -1035,7 +1122,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/231226-NINGNING-Instagram-Update",
-          "caption": "Instagram post · 2023-12-26"
+          "caption": "Instagram post · 2023-12-26",
+          "shoot": "2023-12-26 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/ec/2/240522-NINGNING-Instagram-Update-documents-1.jpeg",
@@ -1043,7 +1131,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240522-NINGNING-Instagram-Update",
-          "caption": "Instagram post · 2024-05-22"
+          "caption": "Instagram post · 2024-05-22",
+          "shoot": "2024-05-22 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/13/1/240531-NINGNING-Instagram-Update-documents-1.jpeg",
@@ -1051,7 +1140,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240531-NINGNING-Instagram-Update",
-          "caption": "Instagram post · 2024-05-31"
+          "caption": "Instagram post · 2024-05-31",
+          "shoot": "2024-05-31 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/03/3/240921-aespa-NINGNING-at-Kookmin-Bank-s-KB-Joy-Olpak-Festival-documents-1.jpeg",
@@ -1059,7 +1149,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/240921-aespa-NINGNING-at-Kookmin-Bank-s-KB-Joy-Olpak-Festival",
-          "caption": "Kookmin Bank’s KB Joy Olpak Festival · 2024-09-21"
+          "caption": "Kookmin Bank’s KB Joy Olpak Festival · 2024-09-21",
+          "shoot": "2024-09-21 kookmin-bank-s-kb-joy-olpak"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Aespa_Ningning_2024_MMA.jpg",
@@ -1067,7 +1158,8 @@
           "credit": "10Asia",
           "license": "CC BY 3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_Ningning_2024_MMA.jpg",
-          "caption": "Melon Music Awards, November 2024 · 2024-11-30"
+          "caption": "Melon Music Awards, November 2024 · 2024-11-30",
+          "shoot": "2024-11-30 melon-music-awards-november-2024"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/NINGNING_-_AESPA_-_2025.01.28.jpg/960px-NINGNING_-_AESPA_-_2025.01.28.jpg",
@@ -1075,7 +1167,8 @@
           "credit": "David Lee",
           "license": "CC BY 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:NINGNING_-_AESPA_-_2025.01.28.jpg",
-          "caption": "January 2025 · 2025-01-28"
+          "caption": "January 2025 · 2025-01-28",
+          "shoot": "2025-01-28 january-2025"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_3.jpg/960px-250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_3.jpg",
@@ -1083,7 +1176,8 @@
           "credit": "plumflower snow",
           "license": "CC BY-SA 2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_3.jpg",
-          "caption": "SYNK PARALLEL LINE Encore, March 2025 · 2025-03-16"
+          "caption": "SYNK PARALLEL LINE Encore, March 2025 · 2025-03-16",
+          "shoot": "2025-03-16 synk-parallel-line-encore-march-2025"
         },
         {
           "url": "https://legacy.kpopping.com/8f/4/250625-NINGNING-Instagram-Story-Update-documents-1.jpeg",
@@ -1091,7 +1185,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/250625-NINGNING-Instagram-Story-Update",
-          "caption": "Instagram Story Update · 2025-06-25"
+          "caption": "Instagram Story Update · 2025-06-25",
+          "shoot": "2025-06-25 instagram-story-update"
         },
         {
           "url": "https://legacy.kpopping.com/54/1/251116-NINGNING-Instagram-Update-documents-1.jpeg",
@@ -1099,7 +1194,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/251116-NINGNING-Instagram-Update",
-          "caption": "Instagram post · 2025-11-16"
+          "caption": "Instagram post · 2025-11-16",
+          "shoot": "2025-11-16 instagram-post"
         },
         {
           "url": "https://legacy.kpopping.com/38/2/251220-aespa-Ningning-at-The-17th-MELON-MUSIC-AWARDS-2025-documents-1.jpeg",
@@ -1107,7 +1203,8 @@
           "credit": "kpopping (press/event)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/251220-aespa-Ningning-at-The-17th-MELON-MUSIC-AWARDS",
-          "caption": "The 17th MELON MUSIC AWARDS 2025 · 2025-12-20"
+          "caption": "The 17th MELON MUSIC AWARDS 2025 · 2025-12-20",
+          "shoot": "2025-12-20 the-17th-melon-music-awards-2025"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/09/1789620458182-d1mdo0-0.jpg",
@@ -1115,7 +1212,8 @@
           "credit": "kpopping (fan-taken)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/260206-ningning-at-icnhkg-airport",
-          "caption": "ICN/HKG Airport · 2026-02-06"
+          "caption": "ICN/HKG Airport · 2026-02-06",
+          "shoot": "2026-02-06 icn-hkg-airport"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ningning_at_Mise-en-Scene_event_on_19022026_%282%29.png/960px-Ningning_at_Mise-en-Scene_event_on_19022026_%282%29.png",
@@ -1123,7 +1221,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Mise-en-Scene_event_on_19022026_%282%29.png",
-          "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+          "caption": "Mise en Scene event, February 2026 · 2026-02-19",
+          "shoot": "2026-02-19 mise-en-scene-event-february-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ningning_at_Incheon_Airport_on_25022026_%281%29.png/960px-Ningning_at_Incheon_Airport_on_25022026_%281%29.png",
@@ -1131,7 +1230,8 @@
           "credit": "티비텐 TV10",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningning_at_Incheon_Airport_on_25022026_%281%29.png",
-          "caption": "Incheon Airport, February 2026 · 2026-02-25"
+          "caption": "Incheon Airport, February 2026 · 2026-02-25",
+          "shoot": "2026-02-25 incheon-airport-february-2026"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/06/1780470600605-gfjb2b-0.jpg",
@@ -1139,7 +1239,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/260603-ningning-instagram-update",
-          "caption": "Instagram post · 2026-06-03"
+          "caption": "Instagram post · 2026-06-03",
+          "shoot": "2026-06-03 instagram-post"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/072926_Ningning_at_Gucci_photocall_02.jpg/960px-072926_Ningning_at_Gucci_photocall_02.jpg",
@@ -1147,7 +1248,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:072926_Ningning_at_Gucci_photocall_02.jpg",
-          "caption": "Gucci photocall, July 2026 · 2026-07-29"
+          "caption": "Gucci photocall, July 2026 · 2026-07-29",
+          "shoot": "2026-07-29 gucci-photocall-july-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/31072026_NINGNING_AESPA_AIRPORT_DEPARTURE_1.png/960px-31072026_NINGNING_AESPA_AIRPORT_DEPARTURE_1.png",
@@ -1155,7 +1257,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:31072026_NINGNING_AESPA_AIRPORT_DEPARTURE_1.png",
-          "caption": "Airport, July 2026 · 2026-07-31"
+          "caption": "Airport, July 2026 · 2026-07-31",
+          "shoot": "2026-07-31 airport-july-2026"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/03112026_Aespa_NingNing_Airport_Departure_4.png/960px-03112026_Aespa_NingNing_Airport_Departure_4.png",
@@ -1163,7 +1266,8 @@
           "credit": "K-POPIT 케이팝잇",
           "license": "CC BY 4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:03112026_Aespa_NingNing_Airport_Departure_4.png",
-          "caption": "Airport, November 2026 · 2026-11-03"
+          "caption": "Airport, November 2026 · 2026-11-03",
+          "shoot": "2026-11-03 airport-november-2026"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/11/1793698516094-yj88be-0.jpg",
@@ -1171,7 +1275,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/261103-ningning-instagram-update",
-          "caption": "Instagram post · 2026-11-03"
+          "caption": "Instagram post · 2026-11-03",
+          "shoot": "2026-11-03 instagram-post"
         },
         {
           "url": "https://cdn.kpopping.com/kpics/2026/11/1795451698854-nnfdti-0.jpg",
@@ -1179,7 +1284,8 @@
           "credit": "kpopping (sns)",
           "license": "Fan/press photo, hotlinked with credit",
           "sourceUrl": "https://kpopping.com/kpics/261124-ningning-instagram-update",
-          "caption": "Instagram post · 2026-11-24"
+          "caption": "Instagram post · 2026-11-24",
+          "shoot": "2026-11-24 instagram-post"
         }
       ],
       "photoSearch": [
@@ -1205,7 +1311,8 @@
       "credit": "Justin Higuchi",
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_%40_East_End_Studios_11_13_2025_%2854995788267%29.jpg",
-      "caption": "East End Studios, November 2025 · 2025-11-13"
+      "caption": "East End Studios, November 2025 · 2025-11-13",
+      "shoot": "2025-11-13 east-end-studios-november-2025"
     },
     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_CCMA_2023.jpg/960px-Aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_CCMA_2023.jpg",
@@ -1213,7 +1320,8 @@
       "credit": "plumflower snow",
       "license": "CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_%28%EC%97%90%EC%8A%A4%ED%8C%8C%29_CCMA_2023.jpg",
-      "caption": "CCMA, February 2023 · 2023-02-18"
+      "caption": "CCMA, February 2023 · 2023-02-18",
+      "shoot": "2023-02-18 ccma-february-2023"
     },
     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20241115_aespa_TikTok_Awards_Korea_2024_Red_Carpet.jpg/960px-20241115_aespa_TikTok_Awards_Korea_2024_Red_Carpet.jpg",
@@ -1221,7 +1329,8 @@
       "credit": "K-POPIT 케이팝잇",
       "license": "CC BY 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241115_aespa_TikTok_Awards_Korea_2024_Red_Carpet.jpg",
-      "caption": "TikTok Awards Korea Red Carpet, November 2024 · 2024-11-15"
+      "caption": "TikTok Awards Korea Red Carpet, November 2024 · 2024-11-15",
+      "shoot": "2024-11-15 tiktok-awards-korea-red-carpet-november"
     },
     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Aespa_%40_East_End_Studios_11_13_2025_%2854996971635%29.jpg/960px-Aespa_%40_East_End_Studios_11_13_2025_%2854996971635%29.jpg",
@@ -1229,7 +1338,8 @@
       "credit": "Justin Higuchi",
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_%40_East_End_Studios_11_13_2025_%2854996971635%29.jpg",
-      "caption": "East End Studios, November 2025 · 2025-11-13"
+      "caption": "East End Studios, November 2025 · 2025-11-13",
+      "shoot": "2025-11-13 east-end-studios-november-2025"
     },
     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Aespa_at_Mise-en-Scene_event_on_19022026_%288%29.png/960px-Aespa_at_Mise-en-Scene_event_on_19022026_%288%29.png",
@@ -1237,7 +1347,8 @@
       "credit": "티비텐 TV10",
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_at_Mise-en-Scene_event_on_19022026_%288%29.png",
-      "caption": "Mise en Scene event, February 2026 · 2026-02-19"
+      "caption": "Mise en Scene event, February 2026 · 2026-02-19",
+      "shoot": "2026-02-19 mise-en-scene-event-february-2026"
     }
   ],
   "releases": [
