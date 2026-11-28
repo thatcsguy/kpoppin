@@ -16,7 +16,7 @@ npm run dev      # http://localhost:4321
 npm run build    # validates data, then builds to dist/
 ```
 
-Built with [Astro](https://astro.build). `dist/` is plain HTML/CSS and can be hosted anywhere (GitHub Pages, Netlify, Cloudflare Pages).
+Built with [Astro](https://astro.build). `dist/` is plain HTML/CSS. Pushes to `main` deploy to GitHub Pages (https://thatcsguy.github.io/kpoppin/) via `.github/workflows/deploy.yml`.
 
 ## Add a group
 
