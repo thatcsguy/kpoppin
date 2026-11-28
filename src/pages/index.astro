@@ -12,7 +12,7 @@ const base = import.meta.env.BASE_URL;
       const cover = g.groupPhotos[0] ?? g.members.find((m) => m.photos.length)?.photos[0];
       return (
         <a class="card group" href={`${base}groups/${g.slug}/`}>
-          {cover && <img src={cover.url} alt={cover.alt} loading="lazy" />}
+          {cover && <img referrerpolicy="no-referrer" src={cover.url} alt={cover.alt} loading="lazy" />}
           <div class="body">
             <h2>{g.name} {g.hangul && <span class="muted ko">{g.hangul}</span>}</h2>
             <p class="small muted">{g.agency} · debuted {date(g.debut)} · {g.members.length} members</p>

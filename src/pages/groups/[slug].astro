@@ -31,7 +31,7 @@ const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
     </div>
     {hero && (
       <figure class="hero-img">
-        <img src={hero.url} alt={hero.alt} />
+        <img referrerpolicy="no-referrer" src={hero.url} alt={hero.alt} />
         <figcaption class="small muted"><a href={hero.sourceUrl}>{hero.caption}</a> · {hero.credit} · {hero.license}</figcaption>
       </figure>
     )}

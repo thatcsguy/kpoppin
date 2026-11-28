@@ -11,7 +11,7 @@ const asOf = group.lastUpdated;
   {group.members.map((m) => (
     <article class="card member" id={`m-${m.id}`} style={m.color ? `--c:${m.color}` : ''}>
       <header>
-        {m.photos.length > 0 && <img class="avatar" src={m.photos.at(-1).url} alt={m.photos.at(-1).alt} loading="lazy" />}
+        {m.photos.length > 0 && <img referrerpolicy="no-referrer" class="avatar" src={m.photos.at(-1).url} alt={m.photos.at(-1).alt} loading="lazy" />}
         <div>
           <h3>{m.stageName} {m.hangul && <span class="muted ko">{m.hangul}</span>}</h3>
           <div class="small muted">{m.birthName}</div>
@@ -35,16 +35,20 @@ const asOf = group.lastUpdated;
         </div>
       )}
       {m.facts.length > 0 && <ul class="small more-facts">{m.facts.map((f) => <li>{f}</li>)}</ul>}
+      <input type="checkbox" id={`more-${m.id}`} class="sr-only more-toggle" />
       <div class="gallery">
-        {m.photos.map((p) => (
-          <figure>
+        {m.photos.map((p, i) => (
+          <figure class={i >= 12 ? 'extra' : ''}>
             <button type="button" class="zoom" data-src={p.url} data-credit={`${p.caption ?? ''} · ${p.credit} · ${p.license}`} data-source={p.sourceUrl}>
-              <img src={p.url} alt={p.alt} loading="lazy" />
+              <img referrerpolicy="no-referrer" src={p.url} alt={p.alt} loading="lazy" />
             </button>
-            <figcaption><a href={p.sourceUrl} title={`${p.credit} · ${p.license}`}>{p.caption?.split(' · ').pop()} · {p.license}</a></figcaption>
+            <figcaption><a href={p.sourceUrl} title={`${p.credit} · ${p.license}`}>{p.caption?.split(' · ').pop()} · {p.credit}</a></figcaption>
           </figure>
         ))}
       </div>
+      {m.photos.length > 12 && (
+        <label for={`more-${m.id}`} class="more-label small"><span class="show">Show all {m.photos.length} photos</span><span class="hide">Show fewer</span></label>
+      )}
       {m.photoSearch.length > 0 && (
         <p class="small muted more-photos">More photos: {m.photoSearch.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.label}</a></>)}</p>
       )}
@@ -52,7 +56,7 @@ const asOf = group.lastUpdated;
   ))}
   <dialog id="lightbox">
     <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
-    <img alt="" />
+    <img referrerpolicy="no-referrer" alt="" />
     <p class="small"><span class="credit"></span> · <a class="source" href="#">source</a></p>
   </dialog>
 </section>
@@ -69,6 +73,12 @@ const asOf = group.lastUpdated;
     }),
   );
   box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  // Hotlinked photos can disappear upstream; hide any that fail to load.
+  document.querySelectorAll<HTMLImageElement>('.gallery img').forEach((im) => {
+    const hide = () => im.closest('figure')?.remove();
+    if (im.complete && im.naturalWidth === 0) hide();
+    else im.addEventListener('error', hide);
+  });
 </script>
 <style>
   .jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
@@ -91,6 +101,10 @@ const asOf = group.lastUpdated;
   .gallery figcaption { font-size: 0.7rem; margin-top: 0.2rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .gallery figcaption a { color: var(--muted); }
   .more-photos { margin: 0.75rem 0 0; }
+  .sr-only { position: absolute; opacity: 0; pointer-events: none; }
+  .more-toggle:not(:checked) + .gallery figure.extra { display: none; }
+  .more-label { display: inline-block; margin-top: 0.5rem; cursor: pointer; color: var(--accent); font-weight: 600; }
+  .more-toggle:checked ~ .more-label .show, .more-toggle:not(:checked) ~ .more-label .hide { display: none; }
   dialog { border: 0; border-radius: var(--radius); padding: 0.75rem; max-width: min(92vw, 900px); background: var(--surface); color: var(--text); }
   dialog::backdrop { background: rgb(0 0 0 / 0.7); }
   dialog img { max-height: 78vh; margin: 0 auto; border-radius: 8px; }
