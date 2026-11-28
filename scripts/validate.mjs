@@ -19,6 +19,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
     for (const s of g.songs) if (s.release && !releaseIds.has(s.release)) problems.push(`song "${s.title}" references unknown release "${s.release}"`);
     const titles = new Set();
     for (const s of g.songs) { if (titles.has(s.title)) problems.push(`duplicate song "${s.title}"`); titles.add(s.title); }
+    for (const s of g.songs) if (s.metrics.youtubeViews != null && !s.youtubeId && s.kind !== 'collab') problems.push(`song "${s.title}" has MV views but no youtubeId`);
     for (const m of g.members) if (m.photos.length === 0) console.warn(`  warn: ${file}: ${m.stageName} has no photos`);
   }
   if (problems.length) { failed = true; console.error(`✗ ${file}\n  ${problems.join('\n  ')}`); }
