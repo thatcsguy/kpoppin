@@ -1,0 +1,1592 @@
+{
+  "slug": "allday-project",
+  "name": "ALLDAY PROJECT",
+  "hangul": "올데이 프로젝트",
+  "agency": "THEBLACKLABEL",
+  "debut": "2025-06-23",
+  "debutSong": "FAMOUS",
+  "fandom": "DAY ONE (데이원)",
+  "tagline": "THEBLACKLABEL’s rap-heavy co-ed five: three women and two men, and a debut single that went straight to #1 in Korea.",
+  "intro": "ALLDAY PROJECT (often shortened to ADP) is Teddy’s co-ed group at THEBLACKLABEL, the label behind MEOVV. The five members arrived with stories already attached: a famous choreographer (Bailey), an ex-R U Next? finalist (Youngseo), a former child rapper from Show Me the Money (Woochan), a contemporary-dance champion turned model (Tarzzan) and a Columbia graduate from one of Korea’s best-known business families (Annie). Their sound is hip-hop first, with most members rapping and Youngseo carrying the melodies. “FAMOUS” topped the Circle chart within weeks of the June 2025 debut, and they swept rookie awards that winter.",
+  "startHere": [
+    {
+      "title": "FAMOUS",
+      "why": "The debut and still their biggest song: #1 on Circle and their most-streamed track."
+    },
+    {
+      "title": "ONE MORE TIME",
+      "why": "A melodic drum-and-bass turn that reached #2 in Korea and charted globally."
+    },
+    {
+      "title": "WICKED",
+      "why": "The weird, aggressive B-side to the debut; a fan favourite and a good test of whether their style is for you."
+    },
+    {
+      "title": "CRASH",
+      "why": "The 2026 title track and their fastest-growing song right now."
+    },
+    {
+      "title": "WHERE YOU AT",
+      "why": "The Annie and Woochan unit song, the most-streamed of the EP’s non-singles."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "annie",
+      "stageName": "Annie",
+      "hangul": "애니",
+      "birthName": "Moon Seo-yoon (문서윤); English name Annie Moon",
+      "birthday": "2002-01-23",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Rapper"
+      ],
+      "heightCm": "168",
+      "mbti": "ESTJ",
+      "color": "#3fa34d",
+      "recognitionTips": [
+        "The tallest of the three women (about 168 cm).",
+        "Raps, and pairs with Woochan on the unit track “WHERE YOU AT”.",
+        "Was away from some group schedules from January to May 2026 for a semester at Columbia, so she is missing from some spring 2026 content."
+      ],
+      "facts": [
+        "Grew up in New York from third grade onwards and graduated from Columbia University (art history and visual arts).",
+        "Granddaughter of Shinsegae chairwoman Lee Myung-hee; her family initially opposed an idol career.",
+        "Decided she wanted to be a singer at seven after seeing 2NE1 and BIGBANG perform “Lollipop”.",
+        "Was among the leaked 2024 THEBLACKLABEL trainee photos, before MEOVV debuted without her."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/f0/4/250623-ALLDAY-PROJECT-ANNIE-at-Debut-Commemorative-Pop-up-Photo-Call-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250623-ALLDAY-PROJECT-ANNIE-at-Debut-Commemorative-Pop-up-Photo-Call",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Debut Commemorative Pop-up Photo Call (2025-06-23)",
+          "caption": "Debut Commemorative Pop-up Photo Call · 2025-06-23"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/2/250719-ANNIE-FAMOUS-at-SHOW-Music-Core-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250719-ANNIE-FAMOUS-at-SHOW-Music-Core",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — 'FAMOUS' at SHOW! Music Core (2025-07-19)",
+          "caption": "'FAMOUS' at SHOW! Music Core · 2025-07-19"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/AllDay_Project_Annie_250902.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Annie_250902.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Annie — Press photo (2025-09-02)",
+          "caption": "Press photo · 2025-09-02"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Annie_Moon_Love_Your_W_2025.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annie_Moon_Love_Your_W_2025.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Annie — Love Your W event (2025-10-15)",
+          "caption": "Love Your W event · 2025-10-15"
+        },
+        {
+          "url": "https://kpopping.com/documents/04/3/251129-Annie-at-2025-MAMA-Awards-in-Hong-Kong-D2-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251129-Annie-at-2025-MAMA-Awards-in-Hong-Kong-D2",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — 2025 MAMA Awards in Hong Kong D2 (2025-11-29)",
+          "caption": "2025 MAMA Awards in Hong Kong D2 · 2025-11-29"
+        },
+        {
+          "url": "https://kpopping.com/documents/97/1/251213-ALLDAY-PROJECT-Annie-LOOK-AT-ME-at-Show-Music-Core-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251213-ALLDAY-PROJECT-Annie-LOOK-AT-ME-at-Show-Music-Core",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — LOOK AT ME at Show! Music Core (2025-12-13)",
+          "caption": "LOOK AT ME at Show! Music Core · 2025-12-13"
+        },
+        {
+          "url": "https://kpopping.com/documents/93/0/251220-ANNIE-at-2025-Melon-Music-Awards-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251220-ANNIE-at-2025-Melon-Music-Awards",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — 2025 Melon Music Awards (2025-12-20)",
+          "caption": "2025 Melon Music Awards · 2025-12-20"
+        },
+        {
+          "url": "https://kpopping.com/documents/37/4/251221-Annie-at-Fansign-event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251221-Annie-at-Fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Fansign event (2025-12-21)",
+          "caption": "Fansign event · 2025-12-21"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/1/251225-Annie-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251225-ADP-Annie-at-2025-SBS-Gayo-Daejeon",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — 2025 SBS Gayo Daejeon (2025-12-25)",
+          "caption": "2025 SBS Gayo Daejeon · 2025-12-25"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/1/251229-Annie-at-Fansign-event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251229-Annie-at-Fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Fansign event (2025-12-29)",
+          "caption": "Fansign event · 2025-12-29"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/4/251231-Annie-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Annie-at-2025-MBC-Gayo-Daejejeon",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — 2025 MBC Gayo Daejeon (2025-12-31)",
+          "caption": "2025 MBC Gayo Daejeon · 2025-12-31"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771974541588-ufiw95-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/annie-for-vogue-korea-march-2026-cover",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — VOGUE Korea March 2026 Cover (2026-02-17)",
+          "caption": "VOGUE Korea March 2026 Cover · 2026-02-17"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773653752052-1n9sim-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260316-annie-at-gmp-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — GMP Airport (2026-03-16)",
+          "caption": "GMP Airport · 2026-03-16"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773871866263-e6bwqz-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260318-annie-at-makestar-singapore-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — MAKESTAR Singapore Fansign Event (2026-03-18)",
+          "caption": "MAKESTAR Singapore Fansign Event · 2026-03-18"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774856384348-kbdruu-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260328-annie-at-pubg-9th-anniversary-festivalim",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — PUBG 9th Anniversary Festival (2026-03-28)",
+          "caption": "PUBG 9th Anniversary Festival · 2026-03-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779787798350-olm7jd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260522-annie-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Instagram Update (2026-05-22)",
+          "caption": "Instagram Update · 2026-05-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779938076929-z1en7a-7.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260527-annie-at-hanyang-university-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Hanyang University Festival (2026-05-27)",
+          "caption": "Hanyang University Festival · 2026-05-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782636080480-c2mzy4-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260628-annie-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Instagram Update (2026-06-28)",
+          "caption": "Instagram Update · 2026-06-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787435154212-lcdpor-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-annie-at-hkg-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — HKG Airport (2026-08-22)",
+          "caption": "HKG Airport · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787435142374-z54cvz-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-annie-at-tmelive-international-music-awards-tima-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — TMElive International Music Awards [TIMA] 2026 (2026-08-22)",
+          "caption": "TMElive International Music Awards [TIMA] 2026 · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791087362989-vlac2u-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261003-annie-at-ktown4u-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Ktown4U Fansign (2026-10-03)",
+          "caption": "Ktown4U Fansign · 2026-10-03"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793984813196-28q5g1-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261106-annie-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Instagram Update (2026-11-06)",
+          "caption": "Instagram Update · 2026-11-06"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794659882557-8jp6ah-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261114-annie-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Instagram Update (2026-11-14)",
+          "caption": "Instagram Update · 2026-11-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795437098585-wcqff8-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261123-annie-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Instagram Update (2026-11-23)",
+          "caption": "Instagram Update · 2026-11-23"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794525429157-18ipg0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/annie-for-elle-koreas-november-special-edition-hello-little-love-2026",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — ELLE Korea’s November Special Edition ‘Hello, Little Love 2026’",
+          "caption": "ELLE Korea’s November Special Edition ‘Hello, Little Love 2026’"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771360272425-mvp458-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/annie-for-harpers-bazaar-korea-2026-february-issue",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Annie — Harper's Bazaar Korea 2026 February Issue",
+          "caption": "Harper's Bazaar Korea 2026 February Issue"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Annie_Moon"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/kpics?idol=Annie"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ALLDAY%20PROJECT%20Annie"
+        }
+      ]
+    },
+    {
+      "id": "tarzzan",
+      "stageName": "Tarzzan",
+      "hangul": "타잔",
+      "birthName": "Lee Chae-won (이채원)",
+      "birthday": "2002-09-27",
+      "birthplace": "Ulsan, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Rapper",
+        "Dancer"
+      ],
+      "heightCm": "179",
+      "mbti": "ENFP",
+      "color": "#d64545",
+      "recognitionTips": [
+        "One of the two men; slightly shorter than Woochan (about 179 cm vs 181 cm).",
+        "A trained contemporary dancer and runway model: the most fluid, theatrical mover on stage.",
+        "Has the solo track “MEDUSA” and the unit song “HOT” with Bailey."
+      ],
+      "facts": [
+        "Won consecutive gold medals at the Dong-A International Contemporary Dance Competition (2019 and 2020).",
+        "Studied modern dance at Busan Arts High School and the Korea National University of Arts.",
+        "Modelled at Seoul Fashion Week from 2022 and appeared in NewJeans’ “Supernatural” and i-dle’s “I Do” music videos before debut.",
+        "Spent part of elementary school in Arizona."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/36/4/250623-ALLDAY-PROJECT-TARZZAN-at-Debut-Commemorative-Pop-up-Photo-Call-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250623-ALLDAY-PROJECT-TARZZAN-at-Debut-Commemorative-Pop-up-Photo-Call",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Debut Commemorative Pop-up Photo Call (2025-06-23)",
+          "caption": "Debut Commemorative Pop-up Photo Call · 2025-06-23"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/AllDay_Project_at_SBS_Radio_250629-2_%28cropped%29.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_at_SBS_Radio_250629-2_(cropped).png",
+          "credit": "Seoul Broadcasting System",
+          "license": "CC BY 3.0",
+          "alt": "Tarzzan — SBS Radio, debut week (2025-06-29)",
+          "caption": "SBS Radio, debut week · 2025-06-29"
+        },
+        {
+          "url": "https://kpopping.com/documents/94/3/250719-TARZZAN-FAMOUS-at-SHOW-Music-Core-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250719-TARZZAN-FAMOUS-at-SHOW-Music-Core",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — 'FAMOUS' at SHOW! Music Core (2025-07-19)",
+          "caption": "'FAMOUS' at SHOW! Music Core · 2025-07-19"
+        },
+        {
+          "url": "https://kpopping.com/documents/a0/5/250820-TARZZAN-INSTAGRAM-STORY-UPDATE-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/250820-TARZZAN-INSTAGRAM-STORY-UPDATE",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — INSTAGRAM STORY UPDATE (2025-08-20)",
+          "caption": "INSTAGRAM STORY UPDATE · 2025-08-20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/AllDay_Project_Trazzan_250902.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Trazzan_250902.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Tarzzan — Press photo (2025-09-02)",
+          "caption": "Press photo · 2025-09-02"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/1/251122-Tarzzan-ONE-MORE-TIME-at-MBC-Music-Core-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251122-Tarzzan-ONE-MORE-TIME-at-MBC-Music-Core",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — “ONE MORE TIME” at MBC Music Core (2025-11-22)",
+          "caption": "“ONE MORE TIME” at MBC Music Core · 2025-11-22"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/251127_Tarzzan_Airport_Departure.png/960px-251127_Tarzzan_Airport_Departure.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:251127_Tarzzan_Airport_Departure.png",
+          "credit": "K-POPIT 케이팝잇 (formerly 티비텐 TV10)",
+          "license": "CC BY 4.0",
+          "alt": "Tarzzan — Airport departure (2025-11-27)",
+          "caption": "Airport departure · 2025-11-27"
+        },
+        {
+          "url": "https://kpopping.com/documents/fc/5/251213-ALLDAY-PROJECT-Tarzzan-LOOK-AT-ME-at-Show-Music-Core-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251213-ALLDAY-PROJECT-Tarzzan-LOOK-AT-ME-at-Show-Music-Core",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — LOOK AT ME at Show! Music Core (2025-12-13)",
+          "caption": "LOOK AT ME at Show! Music Core · 2025-12-13"
+        },
+        {
+          "url": "https://kpopping.com/documents/1c/1/251217-Tarzzan-at-KBS-Radio-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251217-Tarzzan-at-KBS-Radio",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — KBS Radio (2025-12-17)",
+          "caption": "KBS Radio · 2025-12-17"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/1/251221-Tarzzan-at-Fansign-event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251221-Tarzzan-at-Fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Fansign event (2025-12-21)",
+          "caption": "Fansign event · 2025-12-21"
+        },
+        {
+          "url": "https://kpopping.com/documents/03/5/251229-Tarzzan-at-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251229-Tarzzan-at-Fansign-Event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Fansign Event (2025-12-29)",
+          "caption": "Fansign Event · 2025-12-29"
+        },
+        {
+          "url": "https://kpopping.com/documents/ae/4/251231-Tarzzan-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Tarzzan-at-2025-MBC-Gayo-Daejejeon",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — 2025 MBC Gayo Daejeon (2025-12-31)",
+          "caption": "2025 MBC Gayo Daejeon · 2025-12-31"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772952124881-v7mpp2-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260308-tarzzan-at-fansign-event-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Fansign Event in Tokyo (2026-03-08)",
+          "caption": "Fansign Event in Tokyo · 2026-03-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773144808111-a8d00x-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260308-tarzzan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Update (2026-03-08)",
+          "caption": "Instagram Update · 2026-03-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774895937490-6u0zun-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260330-tarzzan-at-salmokji-movie-vip-premiere",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — 'Salmokji' Movie VIP Premiere (2026-03-30)",
+          "caption": "'Salmokji' Movie VIP Premiere · 2026-03-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779787726788-jecx7m-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260523-tarzzan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Update (2026-05-23)",
+          "caption": "Instagram Update · 2026-05-23"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779938516877-7a5qy3-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260527-tarzzan-at-hanyang-university-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Hanyang University Festival (2026-05-27)",
+          "caption": "Hanyang University Festival · 2026-05-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1780410179344-1f9uu2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/tarzzan-x-gucci-for-gq-korea-2026-june-digital-cover",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Gucci for GQ Korea 2026 June Digital Cover (2026-06-02)",
+          "caption": "Gucci for GQ Korea 2026 June Digital Cover · 2026-06-02"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781195136902-7wxdy3-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260611-tarzzan-instagram-story-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Story Update (2026-06-11)",
+          "caption": "Instagram Story Update · 2026-06-11"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782631898493-dgni5d-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260628-tarzzan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Update (2026-06-28)",
+          "caption": "Instagram Update · 2026-06-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785320303089-5pnjy3-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-tarzzan-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — The KMA 2026 (2026-07-25)",
+          "caption": "The KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786290166307-0qss44-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260809-tarzzan-at-sbs-gayo-daejeon-summer",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — SBS Gayo Daejeon Summer (2026-08-09)",
+          "caption": "SBS Gayo Daejeon Summer · 2026-08-09"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789361076600-dy2dwd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/tarzzan-for-the-cover-of-wwd-korea-october-2026",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — The cover of WWD KOREA OCTOBER 2026 (2026-09-14)",
+          "caption": "The cover of WWD KOREA OCTOBER 2026 · 2026-09-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985119635-ldje97-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261008-tarzzan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Update (2026-10-08)",
+          "caption": "Instagram Update · 2026-10-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985065004-s2l7vt-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261013-tarzzan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Update (2026-10-13)",
+          "caption": "Instagram Update · 2026-10-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787138044313-btqp77-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/tarzzan-x-narciso-rodriguez-musc-collection-for-w-korea-2026-september-digital-cover",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Narciso Rodriguez Musc Collection for W Korea 2026 September Digital Cover",
+          "caption": "Narciso Rodriguez Musc Collection for W Korea 2026 September Digital Cover"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985021137-wt3t1k-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261022-tarzzan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Tarzzan — Instagram Update",
+          "caption": "Instagram Update"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Tarzzan"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/kpics?idol=Tarzzan"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ALLDAY%20PROJECT%20Tarzzan"
+        }
+      ]
+    },
+    {
+      "id": "bailey",
+      "stageName": "Bailey",
+      "hangul": "베일리",
+      "birthName": "Bailey Drew Sok; Korean name Sok Yu-jin (석유진)",
+      "birthday": "2004-02-24",
+      "birthplace": "Placentia, California, USA",
+      "nationality": "Korean-American",
+      "positions": [
+        "Main Dancer",
+        "Rapper"
+      ],
+      "heightCm": "165",
+      "mbti": "INFJ",
+      "color": "#e6b800",
+      "recognitionTips": [
+        "The main dancer: a well-known choreographer before debut, and usually the sharpest dancer in the frame.",
+        "Speaks with an American (Southern California) accent in English content.",
+        "Pairs with Tarzzan on the unit track “HOT”."
+      ],
+      "facts": [
+        "Started dancing at two and a half and was teaching and choreographing by 14.",
+        "Appeared on America’s Got Talent as a child and on World of Dance.",
+        "Worked on choreography for K/DA’s “POP/STARS” and appeared in Jackson Wang’s “Cruel” MV.",
+        "Knew little about K-pop until she was asked to choreograph for a girl group."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bailey_Sok_250708.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailey_Sok_250708.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Bailey — Press photo (2025-07-08)",
+          "caption": "Press photo · 2025-07-08"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/AllDay_Project_Bailey_250902.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Bailey_250902.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Bailey — Press photo (2025-09-02)",
+          "caption": "Press photo · 2025-09-02"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bailey_Sok_Love_Your_W_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailey_Sok_Love_Your_W_1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Bailey — Love Your W event (2025-10-15)",
+          "caption": "Love Your W event · 2025-10-15"
+        },
+        {
+          "url": "https://kpopping.com/documents/5b/1/251122-Bailey-ONE-MORE-TIME-at-MBC-Music-Core-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251122-Bailey-ONE-MORE-TIME-at-MBC-Music-Core",
+          "credit": "kpopping (music show)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — “ONE MORE TIME” at MBC Music Core (2025-11-22)",
+          "caption": "“ONE MORE TIME” at MBC Music Core · 2025-11-22"
+        },
+        {
+          "url": "https://kpopping.com/documents/01/5/251129-Bailey-at-2025-MAMA-Awards-in-Hong-Kong-D2-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251129-Bailey-at-2025-MAMA-Awards-in-Hong-Kong-D2",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — 2025 MAMA Awards in Hong Kong D2 (2025-11-29)",
+          "caption": "2025 MAMA Awards in Hong Kong D2 · 2025-11-29"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/5/251215-Bailey-at-Park-Myungsoo-Radio-Commute-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251215-Bailey-at-Park-Myungsoo-Radio-Commute",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Park Myungsoo Radio Commute (2025-12-15)",
+          "caption": "Park Myungsoo Radio Commute · 2025-12-15"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/0/251216-Bailey-at-VT-Cosmetics-Photoshoot-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251216-Bailey-at-VT-Cosmetics-Photoshoot",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — VT Cosmetics Photoshoot (2025-12-16)",
+          "caption": "VT Cosmetics Photoshoot · 2025-12-16"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/4/251217-Bailey-at-KBS-Radio-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251217-Bailey-at-KBS-Radio",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — KBS Radio (2025-12-17)",
+          "caption": "KBS Radio · 2025-12-17"
+        },
+        {
+          "url": "https://kpopping.com/documents/d3/1/251221-Bailey-at-Fansign-event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251221-Bailey-at-Fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Fansign event (2025-12-21)",
+          "caption": "Fansign event · 2025-12-21"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/1/251229-Bailey-at-Fansign-Event-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251229-Bailey-at-Fansign-Event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Fansign Event (2025-12-29)",
+          "caption": "Fansign Event · 2025-12-29"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/0/251231-Bailey-at-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/251231-Bailey-at-2025-MBC-Gayo-Daejejeon",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — 2025 MBC Gayo Daejeon (2025-12-31)",
+          "caption": "2025 MBC Gayo Daejeon · 2025-12-31"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771889764752-auvrdc-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/bailey-for-harpers-bazaar-korea-march-2026-issue",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Harper's Bazaar Korea - March 2026 Issue (2026-02-23)",
+          "caption": "Harper's Bazaar Korea - March 2026 Issue · 2026-02-23"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772952071025-n5fbg0-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260308-bailey-at-fansign-event-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Fansign Event in Tokyo (2026-03-08)",
+          "caption": "Fansign Event in Tokyo · 2026-03-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778521946132-5k9vvx-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260313-bailey-sok-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-03-13)",
+          "caption": "Instagram Update · 2026-03-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774895895604-jx7rbj-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260330-bailey-at-salmokji-movie-vip-premiere",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — 'Salmokji' Movie VIP Premiere (2026-03-30)",
+          "caption": "'Salmokji' Movie VIP Premiere · 2026-03-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778653111853-sfe3rm-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/bailey-for-singles-korea-june-2026-cover",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Singles Korea June 2026 Cover (2026-05-12)",
+          "caption": "Singles Korea June 2026 Cover · 2026-05-12"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786296913157-zvn7rr-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260525-bailey-sok-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-05-25)",
+          "caption": "Instagram Update · 2026-05-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779938163176-4wfu7y-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260527-bailey-at-hanyang-university-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Hanyang University Festival (2026-05-27)",
+          "caption": "Hanyang University Festival · 2026-05-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781797172307-d1t848-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260618-bailey-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-06-18)",
+          "caption": "Instagram Update · 2026-06-18"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786290267365-nctybb-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260809-bailey-at-sbs-gayo-daejeon-summer",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — SBS Gayo Daejeon Summer (2026-08-09)",
+          "caption": "SBS Gayo Daejeon Summer · 2026-08-09"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787435138521-sph99d-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-bailey-at-hkg-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — HKG Airport (2026-08-22)",
+          "caption": "HKG Airport · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787435121632-4knjq3-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-bailey-at-tmelive-international-music-awards-tima-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — TMElive International Music Awards [TIMA] 2026 (2026-08-22)",
+          "caption": "TMElive International Music Awards [TIMA] 2026 · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791087372933-gdf9q1-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261003-bailey-at-ktown4u-fansign",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Ktown4U Fansign (2026-10-03)",
+          "caption": "Ktown4U Fansign · 2026-10-03"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794852324272-5m5orm-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261117-bailey-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-11-17)",
+          "caption": "Instagram Update · 2026-11-17"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794936411246-bn02t3-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261118-bailey-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-11-18)",
+          "caption": "Instagram Update · 2026-11-18"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795215860940-j42nyl-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261121-bailey-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-11-21)",
+          "caption": "Instagram Update · 2026-11-21"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795715062355-uxjvbg-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261127-bailey-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Bailey — Instagram Update (2026-11-27)",
+          "caption": "Instagram Update · 2026-11-27"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Bailey_Sok"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/kpics?idol=Bailey"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ALLDAY%20PROJECT%20Bailey"
+        }
+      ]
+    },
+    {
+      "id": "woochan",
+      "stageName": "Woochan",
+      "hangul": "우찬",
+      "birthName": "Jo Woo-chan (조우찬)",
+      "birthday": "2005-01-20",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Rapper"
+      ],
+      "heightCm": "181",
+      "mbti": "ENFP",
+      "color": "#3b6fd6",
+      "recognitionTips": [
+        "The taller of the two men (about 181 cm).",
+        "The most hip-hop-seasoned rapper: he was a finalist on Show Me the Money 6 at 12.",
+        "Pairs with Annie on the unit track “WHERE YOU AT”."
+      ],
+      "facts": [
+        "Nicknamed “Lil Dok2” as the youngest-ever contestant on Show Me the Money 6 (2017).",
+        "Trained at Cube Entertainment and later BigHit Music, where he was set to debut in the cancelled “Trainee A” group.",
+        "Was a child actor and model in commercials before rapping.",
+        "Attended Hanlim Arts School."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/191222%EC%A1%B0%EC%9A%B0%EC%B0%ACJoWoochan.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:191222%EC%A1%B0%EC%9A%B0%EC%B0%ACJoWoochan.jpg",
+          "credit": "조우찬Jo woochan",
+          "license": "CC BY 3.0",
+          "alt": "Woochan — Pre-debut, as a teenage rapper (2019-12-22)",
+          "caption": "Pre-debut, as a teenage rapper · 2019-12-22"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Woochan_250708.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woochan_250708.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Woochan — Press photo (2025-07-08)",
+          "caption": "Press photo · 2025-07-08"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/AllDay_Project_Woochan_250902.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Woochan_250902.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Woochan — Press photo (2025-09-02)",
+          "caption": "Press photo · 2025-09-02"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/4/260108-Woochan-at-ICN-Airport-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260108-Woochan-at-ICN-Airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — ICN Airport (2026-01-08)",
+          "caption": "ICN Airport · 2026-01-08"
+        },
+        {
+          "url": "https://kpopping.com/documents/29/2/260111-Woochan-at-ICN-Airport-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260111-Woochan-at-ICN-Airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — ICN Airport (2026-01-11)",
+          "caption": "ICN Airport · 2026-01-11"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771123304921-x811wc-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/woochan-x-golden-goose-for-marie-claire-korea-march-2026-special-cover",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Golden Goose for marie claire Korea March 2026 Special Cover (2026-02-15)",
+          "caption": "Golden Goose for marie claire Korea March 2026 Special Cover · 2026-02-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772882046089-haowl0-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260307-woochan-at-fansign-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Fansign Event (2026-03-07)",
+          "caption": "Fansign Event · 2026-03-07"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772865426413-32iffw-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260307-woochan-at-gmp-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — GMP Airport (2026-03-07)",
+          "caption": "GMP Airport · 2026-03-07"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772952148990-500ugq-0.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/260308-woochan-at-fansign-event-in-tokyo",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Fansign Event in Tokyo (2026-03-08)",
+          "caption": "Fansign Event in Tokyo · 2026-03-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774896080887-tm5n64-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260330-woochan-at-salmokji-movie-vip-premiere",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — 'Salmokji' Movie VIP Premiere (2026-03-30)",
+          "caption": "'Salmokji' Movie VIP Premiere · 2026-03-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775756397844-auui72-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260409-woochan-at-ami-paris-store-opening-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — AMI PARIS Store opening event (2026-04-09)",
+          "caption": "AMI PARIS Store opening event · 2026-04-09"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779938449559-39rs56-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260527-woochan-at-hanyang-university-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Hanyang University Festival (2026-05-27)",
+          "caption": "Hanyang University Festival · 2026-05-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782888789941-y3adr0-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260630-woochan-dayoff-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — DAYOFF Update (2026-06-30)",
+          "caption": "DAYOFF Update · 2026-06-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785320571120-zbzcnw-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-woochan-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — The KMA 2026 (2026-07-25)",
+          "caption": "The KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786290510258-4c2bvj-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260809-woochan-at-sbs-gayo-daejeon-summer",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — SBS Gayo Daejeon Summer (2026-08-09)",
+          "caption": "SBS Gayo Daejeon Summer · 2026-08-09"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793984829536-378udp-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261022-woochan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Instagram Update (2026-10-22)",
+          "caption": "Instagram Update · 2026-10-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793984784835-le4a3m-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261025-woochan-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Instagram Update (2026-10-25)",
+          "caption": "Instagram Update · 2026-10-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795596898954-1bglxe-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/woochan-x-cartier-for-allure-korea-2026-december-cover",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Woochan — Cartier for Allure Korea 2026 December Cover",
+          "caption": "Cartier for Allure Korea 2026 December Cover"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jo_Woo-chan"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/kpics?idol=Woochan"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ALLDAY%20PROJECT%20Woochan"
+        }
+      ]
+    },
+    {
+      "id": "youngseo",
+      "stageName": "Youngseo",
+      "hangul": "영서",
+      "birthName": "Lee Young-seo (이영서)",
+      "birthday": "2005-11-13",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Maknae"
+      ],
+      "mbti": "ESTJ",
+      "color": "#8e5bd1",
+      "recognitionTips": [
+        "The youngest member and the group’s main singer: if a line is sung rather than rapped, it is usually her.",
+        "“YOU AND I” is built around her vocals with the others rapping."
+      ],
+      "facts": [
+        "Finished second on the 2023 survival show R U Next? and won a place in ILLIT, but left before that group debuted.",
+        "Previously trained at SM Entertainment and Source Music.",
+        "Joined THEBLACKLABEL by sending in singing and dancing videos; names Billie Eilish as her role model."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/05/4/R-U-Next-YOUNGSEO-Profile-Film-2-documents-1.jpeg",
+          "sourceUrl": "https://kpopping.com/kpics/youngseo-r-u-next-promotional-photos",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — R U Next? promotional photos (pre-debut) (2023-06-16)",
+          "caption": "R U Next? promotional photos (pre-debut) · 2023-06-16"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/AllDay_Project_Youngseo_250902.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_Youngseo_250902.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "alt": "Youngseo — Press photo (2025-09-02)",
+          "caption": "Press photo · 2025-09-02"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782988035715-zl2kam-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260110-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-01-10)",
+          "caption": "Instagram Update · 2026-01-10"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782987986337-hi8hph-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260114-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-01-14)",
+          "caption": "Instagram Update · 2026-01-14"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782987883485-tyf4ug-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260130-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-01-30)",
+          "caption": "Instagram Update · 2026-01-30"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782987720424-x9ao20-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260208-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-02-08)",
+          "caption": "Instagram Update · 2026-02-08"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771554262243-rjvxr4-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/youngseo-for-elle-korea-march-2026-issue",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — ELLE Korea March 2026 Issue (2026-02-20)",
+          "caption": "ELLE Korea March 2026 Issue · 2026-02-20"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774856340426-ku6d8q-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260328-youngseo-at-pubg-9th-anniversary-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — PUBG 9th Anniversary Festival (2026-03-28)",
+          "caption": "PUBG 9th Anniversary Festival · 2026-03-28"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775756435060-5zhpzm-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260409-youngseo-at-ami-paris-store-opening-event",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — AMI PARIS Store opening event (2026-04-09)",
+          "caption": "AMI PARIS Store opening event · 2026-04-09"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777692311083-1eqgit-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260429-youngseo-at-anderson-ball-event",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Anderson Ball Event (2026-04-29)",
+          "caption": "Anderson Ball Event · 2026-04-29"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777427343549-55otvd-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260429-youngseo-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — ICN Airport (2026-04-29)",
+          "caption": "ICN Airport · 2026-04-29"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779937973267-xeg5cy-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260527-youngseo-at-hanyang-university-festival",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Hanyang University Festival (2026-05-27)",
+          "caption": "Hanyang University Festival · 2026-05-27"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785320770478-tyjstv-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260725-youngseo-at-the-kma-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — The KMA 2026 (2026-07-25)",
+          "caption": "The KMA 2026 · 2026-07-25"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786843585467-pkdrma-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260815-youngseo-at-icn-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — ICN AIRPORT (2026-08-15)",
+          "caption": "ICN AIRPORT · 2026-08-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787435175710-vdulvw-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-youngseo-at-hkg-airport",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — HKG Airport (2026-08-22)",
+          "caption": "HKG Airport · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787435169117-my608q-3.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-youngseo-at-tmelive-international-music-awards-tima-2026",
+          "credit": "kpopping (fan-taken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — TMElive International Music Awards [TIMA] 2026 (2026-08-22)",
+          "caption": "TMElive International Music Awards [TIMA] 2026 · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787394543380-p3jumh-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260822-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-08-22)",
+          "caption": "Instagram Update · 2026-08-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985648046-s84t8d-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/260924-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-09-24)",
+          "caption": "Instagram Update · 2026-09-24"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985527064-0zgdfw-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261013-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-10-13)",
+          "caption": "Instagram Update · 2026-10-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985556581-4fyoo9-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261015-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-10-15)",
+          "caption": "Instagram Update · 2026-10-15"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793985320864-78p8q9-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261022-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-10-22)",
+          "caption": "Instagram Update · 2026-10-22"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794570095426-svzmaa-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261113-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-11-13)",
+          "caption": "Instagram Update · 2026-11-13"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795112382574-75janq-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/261119-youngseo-instagram-update",
+          "credit": "kpopping (SNS)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Instagram Update (2026-11-19)",
+          "caption": "Instagram Update · 2026-11-19"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775537741416-ev2mw2-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/youngseo-x-ugg-for-w-korea-digital-cover-april-2026",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — UGG for W Korea Digital Cover - April 2026",
+          "caption": "UGG for W Korea Digital Cover - April 2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774401654170-o24yv4-0.jpg",
+          "sourceUrl": "https://kpopping.com/kpics/youngseo-x-issey-miyake-parfums-for-w-beauty-march-2026",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "alt": "Youngseo — Issey Miyake Parfums for W Beauty - March 2026",
+          "caption": "Issey Miyake Parfums for W Beauty - March 2026"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Youngseo"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/kpics?idol=Youngseo"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ALLDAY%20PROJECT%20Youngseo"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Allday_Project_40th_GDA_2.jpg/960px-Allday_Project_40th_GDA_2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allday_Project_40th_GDA_2.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "alt": "ALLDAY PROJECT — 40th Golden Disc Awards (2026-01-10)",
+      "caption": "40th Golden Disc Awards · 2026-01-10"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Allday_Project_40th_GDA_1.jpg/960px-Allday_Project_40th_GDA_1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allday_Project_40th_GDA_1.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "alt": "ALLDAY PROJECT — 40th Golden Disc Awards (2026-01-10)",
+      "caption": "40th Golden Disc Awards · 2026-01-10"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/AllDay_Project_250902.jpg/960px-AllDay_Project_250902.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_250902.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "alt": "ALLDAY PROJECT — Press photo (2025-09-02)",
+      "caption": "Press photo · 2025-09-02"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Allday_Project_250802.jpg/960px-Allday_Project_250802.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allday_Project_250802.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "alt": "ALLDAY PROJECT — Press photo (2025-08-02)",
+      "caption": "Press photo · 2025-08-02"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/AllDay_Project_250708.jpg/960px-AllDay_Project_250708.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_250708.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "alt": "ALLDAY PROJECT — Press photo (2025-07-08)",
+      "caption": "Press photo · 2025-07-08"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/AllDay_Project_at_SBS_Radio_250629.png/960px-AllDay_Project_at_SBS_Radio_250629.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllDay_Project_at_SBS_Radio_250629.png",
+      "credit": "Seoul Broadcasting System",
+      "license": "CC BY 3.0",
+      "alt": "ALLDAY PROJECT — SBS Radio, debut week (2025-06-29)",
+      "caption": "SBS Radio, debut week · 2025-06-29"
+    }
+  ],
+  "releases": [
+    {
+      "id": "famous",
+      "title": "FAMOUS",
+      "type": "single album",
+      "date": "2025-06-23",
+      "titleTracks": [
+        "FAMOUS",
+        "WICKED"
+      ],
+      "circlePeak": 12,
+      "salesKor": 142555,
+      "note": "Debut single album. The “FAMOUS” MV dropped a week early, on 2025-06-16."
+    },
+    {
+      "id": "allday-project-ep",
+      "title": "ALLDAY PROJECT",
+      "type": "EP",
+      "date": "2025-12-08",
+      "titleTracks": [
+        "LOOK AT ME"
+      ],
+      "circlePeak": 2,
+      "salesKor": 148534,
+      "note": "First EP. Includes the pre-release “ONE MORE TIME”, two unit songs and Tarzzan’s solo “MEDUSA”."
+    },
+    {
+      "id": "crash",
+      "title": "CRASH",
+      "type": "EP",
+      "date": "2026-09-28",
+      "titleTracks": [
+        "CRASH"
+      ],
+      "circlePeak": 13,
+      "salesKor": 31789,
+      "note": "Second EP, preceded by “TALK” (Sep 21) and “DO IT LIKE THIS” (Sep 24). #69 on Oricon."
+    },
+    {
+      "id": "i-dont-bargain",
+      "title": "I DON'T BARGAIN",
+      "type": "digital single",
+      "date": "2026-03-10",
+      "titleTracks": [
+        "I DON'T BARGAIN"
+      ],
+      "note": "Collaboration single with PUBG: Battlegrounds for the game’s 9th anniversary."
+    }
+  ],
+  "songs": [
+    {
+      "title": "FAMOUS",
+      "release": "famous",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "VjvzYjU1mY0",
+      "spotifyId": "598bDTl82CSTSDnZG0XhGK",
+      "metrics": {
+        "spotifyStreams": 98528753,
+        "spotifyDaily": 68634,
+        "youtubeViews": 71235882,
+        "circlePeak": 1,
+        "globalPeak": 43
+      },
+      "note": "#1 on Circle; their first music-show win came 10 days after debut."
+    },
+    {
+      "title": "WICKED",
+      "release": "famous",
+      "year": 2025,
+      "kind": "title",
+      "spotifyId": "6zRZyfYNsvgl1y6H5mkR1x",
+      "metrics": {
+        "spotifyStreams": 56037750,
+        "spotifyDaily": 31483,
+        "youtubeViews": null,
+        "circlePeak": 8,
+        "globalPeak": "NC"
+      },
+      "note": "Second single from the debut; promoted with performance videos rather than an MV."
+    },
+    {
+      "title": "ONE MORE TIME",
+      "release": "allday-project-ep",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "OgEwJ8a1OoY",
+      "spotifyId": "7l6Yqy7Iy5JuSXqLGrMHJP",
+      "metrics": {
+        "spotifyStreams": 40896377,
+        "spotifyDaily": 42228,
+        "youtubeViews": 28557567,
+        "circlePeak": 2,
+        "globalPeak": 111
+      },
+      "note": "MV views are kworb’s last tracked total (March 2026), so the current figure is higher."
+    },
+    {
+      "title": "LOOK AT ME",
+      "release": "allday-project-ep",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "9nOrPNxjvck",
+      "spotifyId": "41FzP8TjIK1aK4LTVY5TUy",
+      "metrics": {
+        "spotifyStreams": 35909339,
+        "spotifyDaily": 48273,
+        "youtubeViews": 24535492,
+        "circlePeak": 23,
+        "globalPeak": "NC"
+      },
+      "note": "MV views are kworb’s last tracked total (April 2026), so the current figure is higher."
+    },
+    {
+      "title": "YOU AND I",
+      "release": "allday-project-ep",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "7p8cT7NabH4RPLAdDPX65a",
+      "metrics": {
+        "spotifyStreams": 6030483,
+        "spotifyDaily": 7156,
+        "youtubeViews": null,
+        "circlePeak": 144,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "WHERE YOU AT",
+      "release": "allday-project-ep",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Annie & Woochan",
+      "spotifyId": "6vfcaWsN8gBLpfpSCru0Co",
+      "metrics": {
+        "spotifyStreams": 14263770,
+        "spotifyDaily": 15785,
+        "youtubeViews": null,
+        "circlePeak": 113,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "HOT",
+      "release": "allday-project-ep",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Tarzzan & Bailey",
+      "spotifyId": "0MTI88R1tdCE4vaVT0Rtg1",
+      "metrics": {
+        "spotifyStreams": 5987995,
+        "spotifyDaily": 7177,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "MEDUSA",
+      "release": "allday-project-ep",
+      "year": 2025,
+      "kind": "unit",
+      "credited": "Tarzzan (solo)",
+      "spotifyId": "0h92GAgmGAHkSVw4NrIhQ2",
+      "metrics": {
+        "spotifyStreams": 2354226,
+        "spotifyDaily": 1675,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "I DON'T BARGAIN",
+      "release": "i-dont-bargain",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "0auFYte8i9KPYvcsOUFk9Y",
+      "metrics": {
+        "spotifyStreams": 4988401,
+        "spotifyDaily": 9459,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "PUBG: Battlegrounds collaboration."
+    },
+    {
+      "title": "TALK",
+      "release": "crash",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "1Qx6ktR3CEk",
+      "spotifyId": "39dzUeR0B8aUxu6yQ2S3KW",
+      "metrics": {
+        "spotifyStreams": 5033385,
+        "spotifyDaily": 37243,
+        "youtubeViews": 13477425,
+        "circlePeak": 161,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "DO IT LIKE THIS",
+      "release": "crash",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "KQM9hYlMXsI",
+      "spotifyId": "3UfJtQGQNEWQnX0OwRHox5",
+      "metrics": {
+        "spotifyStreams": 3573258,
+        "spotifyDaily": 25961,
+        "youtubeViews": 8600000,
+        "circlePeak": 186,
+        "globalPeak": "NC"
+      },
+      "note": "MV views from IMVDb, rounded to 0.1M."
+    },
+    {
+      "title": "CRASH",
+      "release": "crash",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "lQ-w9M447w0",
+      "spotifyId": "1pU7ywmV4nJsgJcnuPMLyw",
+      "metrics": {
+        "spotifyStreams": 11304792,
+        "spotifyDaily": 119965,
+        "youtubeViews": 17392918,
+        "circlePeak": 11,
+        "globalPeak": "NC"
+      },
+      "note": "Their current most-streamed song day to day."
+    },
+    {
+      "title": "NO 한도 (NO LIMIT)",
+      "release": "crash",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3KcVnfIJKEsSDanTLG8WLN",
+      "metrics": {
+        "spotifyStreams": 1664137,
+        "spotifyDaily": 9459,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "UP ALL NIGHT",
+      "release": "crash",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6JeLSyo4INFUBNoUYzAaty",
+      "metrics": {
+        "spotifyStreams": 1698552,
+        "spotifyDaily": 15004,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — ALLDAY PROJECT Spotify songs (data dated 2026-11-26)",
+      "url": "https://kworb.net/spotify/artist/4gEMn0YPOdotLOygnk0Ng2_songs.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtube": {
+      "name": "kworb.net — YouTube video pages for each ALLDAY PROJECT MV",
+      "url": "https://kworb.net/youtube/video/VjvzYjU1mY0.html",
+      "retrieved": "2026-11-28"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — ALLDAY PROJECT videography",
+      "url": "https://imvdb.com/n/allday-project",
+      "retrieved": "2026-11-28"
+    },
+    "charts": {
+      "name": "Wikipedia — AllDay Project (discography section: Circle + Billboard peaks, sales)",
+      "url": "https://en.wikipedia.org/wiki/AllDay_Project",
+      "retrieved": "2026-11-28"
+    },
+    "tracklists": {
+      "name": "Wikipedia — AllDay Project (EP) and Famous (single album); kpopofficial for CRASH",
+      "url": "https://en.wikipedia.org/wiki/AllDay_Project_(EP)",
+      "retrieved": "2026-11-28"
+    },
+    "profiles": {
+      "name": "Kprofiles — ALLDAY PROJECT members profile",
+      "url": "https://kprofiles.com/allday-project-members-profile/",
+      "retrieved": "2026-11-28"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:AllDay Project",
+      "url": "https://commons.wikimedia.org/wiki/Category:AllDay_Project",
+      "retrieved": "2026-11-28"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/ALLDAY-PROJECT",
+      "retrieved": "2026-11-28"
+    }
+  },
+  "lastUpdated": "2026-11-28",
+  "caveats": [
+    "MV totals for ONE MORE TIME and LOOK AT ME are kworb’s last tracked figures (March and April 2026), so they undercount; DO IT LIKE THIS is IMVDb’s rounded figure.",
+    "WICKED has only performance videos, no MV, so it is ranked without YouTube data.",
+    "HOT, MEDUSA, NO 한도, UP ALL NIGHT and I DON’T BARGAIN are not in any Circle table on Wikipedia, so their chart metric is skipped.",
+    "The CRASH track list comes from kpopofficial (no Wikipedia article yet).",
+    "Youngseo’s height is not published."
+  ]
+}
