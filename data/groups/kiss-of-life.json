@@ -1,0 +1,2111 @@
+{
+  "slug": "kiss-of-life",
+  "name": "KISS OF LIFE",
+  "hangul": "키스 오브 라이프",
+  "agency": "S2 Entertainment",
+  "debut": "2023-07-05",
+  "debutSong": "Shhh",
+  "fandom": "KISSY",
+  "tagline": "S2 Entertainment’s R&B-leaning girl group of four strong vocalists and rappers, who broke out with the summer hit “Sticky” and the viral b-side “Igloo”.",
+  "intro": "KISS OF LIFE (often shortened to KIOF) debuted in July 2023 with “Shhh” and an EP that gave each member a solo song, a rare move that showed off Julie’s rapping, Natty’s dancing, Belle’s vocals and Haneul’s tone from day one. Their sound leans on 2000s-style R&B and hip-hop pop rather than typical idol pop. “Midas Touch” (2024) made them a name, “Sticky” went to #3 on the Circle Digital Chart that summer, and “Igloo”, a b-side from Lose Yourself, became their most-streamed song. Natty already had a solo career and Belle was a songwriter before debut, and the members write and compose on many of their tracks. In 2026 they released “Who is she”, “SWEAT” and the winter single “Greedy”.",
+  "startHere": [
+    {
+      "title": "Sticky",
+      "why": "Their breakout summer hit: #3 on the Circle chart and their most-viewed MV."
+    },
+    {
+      "title": "Igloo",
+      "why": "The b-side that went viral and is now their most-streamed song on Spotify."
+    },
+    {
+      "title": "Midas Touch",
+      "why": "The 2000s-pop throwback that first made them a hit."
+    },
+    {
+      "title": "Who is she",
+      "why": "Their 2026 comeback and one of their fastest-growing MVs."
+    },
+    {
+      "title": "Sugarcoat",
+      "why": "Natty’s pre-debut solo, a sleeper hit that still streams like a title track."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "julie",
+      "stageName": "Julie",
+      "hangul": "쥴리",
+      "birthName": "Julie Han (한줄리)",
+      "birthday": "2000-03-29",
+      "birthplace": "Hawaii, United States",
+      "nationality": "American",
+      "positions": [
+        "Leader",
+        "Main Rapper",
+        "Lead Dancer"
+      ],
+      "heightCm": "163",
+      "mbti": "ENFP",
+      "symbol": "🐱 Cat",
+      "color": "#e5484d",
+      "recognitionTips": [
+        "The leader and main rapper: she leads the group greeting and takes most of the rap verses.",
+        "The shortest member (163 cm), noticeably shorter than the other three.",
+        "Grew up in Hawaii and speaks fluent, American-accented English in interviews."
+      ],
+      "facts": [
+        "Moved to Korea at 13 and trained at TheBlackLabel before joining S2.",
+        "Co-wrote lyrics for “Shhh” and “Nobody Knows”, and sings the solo “Kitty Cat” on the debut EP.",
+        "Her older brother is the Korean-American author Joseph Han.",
+        "Featured with Natty on “SUPERPOWER”, the VALORANT Champions 2024 anthem."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/06/5/230630-KISS-OF-LIFE-Twitter-Update-Julie-documents-1.jpeg",
+          "alt": "Julie — Twitter update (2023-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230630-KISS-OF-LIFE-Twitter-Update-Julie",
+          "caption": "Twitter update · 2023-06-30",
+          "shoot": "2023-06-30 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/0/230719-KISS-OF-LIFE-Twitter-Update-Julie-documents-1.jpeg",
+          "alt": "Julie — Twitter update (2023-07-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230719-KISS-OF-LIFE-Twitter-Update-Julie",
+          "caption": "Twitter update · 2023-07-19",
+          "shoot": "2023-07-19 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/18/1/230725-KISS-OF-LIFE-Twitter-Update-Julie-documents-1.jpeg",
+          "alt": "Julie — Twitter update (2023-07-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230725-KISS-OF-LIFE-Twitter-Update-Julie",
+          "caption": "Twitter update · 2023-07-25",
+          "shoot": "2023-07-25 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/4/230804-KISS-OF-LIFE-Twitter-X-Update-Julie-documents-1.jpeg",
+          "alt": "Julie — X update (2023-08-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230804-KISS-OF-LIFE-Twitter-X-Update-Julie",
+          "caption": "X update · 2023-08-04",
+          "shoot": "2023-08-04 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/78/0/230814-KISS-OF-LIFE-Twitter-X-Update-Julie-documents-1.jpeg",
+          "alt": "Julie — X update (2023-08-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230814-KISS-OF-LIFE-Twitter-X-Update-Julie",
+          "caption": "X update · 2023-08-14",
+          "shoot": "2023-08-14 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/1/230820-KISS-OF-LIFE-Twitter-X-Update-Julie-documents-1.jpeg",
+          "alt": "Julie — X update (2023-08-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230820-KISS-OF-LIFE-Twitter-X-Update-Julie",
+          "caption": "X update · 2023-08-20",
+          "shoot": "2023-08-20 x-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/KISS_OF_LIFE_%28%ED%82%A4%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%94%84%29_Julie_at_MMA_2023.png",
+          "alt": "Julie — Melon Music Awards 2023 (2023-12-02)",
+          "credit": "YouTube (CC BY)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_(키스오브라이프)_Julie_at_MMA_2023.png",
+          "caption": "Melon Music Awards 2023 · 2023-12-02",
+          "shoot": "2023-12-02 melon-music-awards-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/3/240404-KISS-OF-LIFE-Julie-Midas-Touch-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Julie — “Midas Touch” at M Countdown (2024-04-04)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240404-KISS-OF-LIFE-Julie-Midas-Touch-at-M-COUNTDOWN",
+          "caption": "“Midas Touch” at M Countdown · 2024-04-04",
+          "shoot": "2024-04-04 midas-touch-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/61/0/240504-KISS-OF-LIFE-Julie-Boseong-Green-Tea-Festival-documents-1.jpeg",
+          "alt": "Julie — Boseong Green Tea Festival (2024-05-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240504-KISS-OF-LIFE-Julie-Boseong-Green-Tea-Festival",
+          "caption": "Boseong Green Tea Festival · 2024-05-04",
+          "shoot": "2024-05-04 boseong-green-tea-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/2c/1/240522-KISS-OF-LIFE-Julie-Hanyang-University-Festival-documents-1.jpeg",
+          "alt": "Julie — Hanyang University Festival (2024-05-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240522-KISS-OF-LIFE-Julie-Hanyang-University-Festival",
+          "caption": "Hanyang University Festival · 2024-05-22",
+          "shoot": "2024-05-22 hanyang-university-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/1/240530-KISS-OF-LIFE-Instagram-Update-with-Julie-documents-1.jpeg",
+          "alt": "Julie — Instagram update (2024-05-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240530-KISS-OF-LIFE-Instagram-Update-with-Julie",
+          "caption": "Instagram update · 2024-05-30",
+          "shoot": "2024-05-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/31/4/241017-KISS-OF-LIFE-Julie-Get-Loud-at-M-Countdown-documents-1.jpeg",
+          "alt": "Julie — “Get Loud” at M Countdown (2024-10-17)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241017-KISS-OF-LIFE-Julie-Get-Loud-at-M-Countdown",
+          "caption": "“Get Loud” at M Countdown · 2024-10-17",
+          "shoot": "2024-10-17 get-loud-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/4/241225-KISS-OF-LIFE-Instagram-Update-with-JULIE-documents-1.jpeg",
+          "alt": "Julie — Instagram update (2024-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-KISS-OF-LIFE-Instagram-Update-with-JULIE",
+          "caption": "Instagram update · 2024-12-25",
+          "shoot": "2024-12-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/5/241227-KISS-OF-LIFE-Julie-at-the-Asia-Artist-Awards-2024-in-Thailand-documents-1.jpeg",
+          "alt": "Julie — Asia Artist Awards 2024 (2024-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241227-KISS-OF-LIFE-Julie-at-the-Asia-Artist-Awards-2024-in-Thailand",
+          "caption": "Asia Artist Awards 2024 · 2024-12-27",
+          "shoot": "2024-12-27 asia-artist-awards-2024"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/4/241228-Julie-at-Yuewen-Music-Festival-in-Singapore-documents-1.jpeg",
+          "alt": "Julie — Yuewen Music Festival, Singapore (2024-12-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-Julie-at-Yuewen-Music-Festival-in-Singapore",
+          "caption": "Yuewen Music Festival, Singapore · 2024-12-28",
+          "shoot": "2024-12-28 yuewen-music-festival-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/20250224_KISS_OF_LIFE_Utrecht_concert_07_Julie.jpg/1280px-20250224_KISS_OF_LIFE_Utrecht_concert_07_Julie.jpg",
+          "alt": "Julie — Kiss Road concert in Utrecht (2025-02-24)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250224_KISS_OF_LIFE_Utrecht_concert_07_Julie.jpg",
+          "caption": "Kiss Road concert in Utrecht · 2025-02-24",
+          "shoot": "2025-02-24 utrecht-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/f8/4/250620-JULIE-AT-APPLE-MUSIC-FANSIGN-documents-1.jpeg",
+          "alt": "Julie — Apple Music fansign (2025-06-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-JULIE-AT-APPLE-MUSIC-FANSIGN",
+          "caption": "Apple Music fansign · 2025-06-20",
+          "shoot": "2025-06-20 apple-music-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/4/250622-JULIE-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Julie — Fansign event (2025-06-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250622-JULIE-AT-FANSIGN-EVENT",
+          "caption": "Fansign event · 2025-06-22",
+          "shoot": "2025-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/1/250626-KISS-OF-LIFE-Twitter-Update-with-JULIE-documents-1.jpeg",
+          "alt": "Julie — Twitter update (2025-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250626-KISS-OF-LIFE-Twitter-Update-with-JULIE",
+          "caption": "Twitter update · 2025-06-26",
+          "shoot": "2025-06-26 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/93/2/250628-KISS-OF-LIFE-Instagram-Update-with-JULIE-documents-1.jpeg",
+          "alt": "Julie — Instagram update (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-KISS-OF-LIFE-Instagram-Update-with-JULIE",
+          "caption": "Instagram update · 2025-06-28",
+          "shoot": "2025-06-28 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7d/0/251219-KISS-OF-LIFE-Instagram-Update-with-JULIE-documents-1.jpeg",
+          "alt": "Julie — Instagram update (2025-12-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251219-KISS-OF-LIFE-Instagram-Update-with-JULIE",
+          "caption": "Instagram update · 2025-12-19",
+          "shoot": "2025-12-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/3/251220-KISS-OF-LIFE-Instagram-Update-with-JULIE-documents-1.jpeg",
+          "alt": "Julie — Instagram update (2025-12-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251220-KISS-OF-LIFE-Instagram-Update-with-JULIE",
+          "caption": "Instagram update · 2025-12-20",
+          "shoot": "2025-12-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/cc/1/251224-Julie-at-B-stage-X-mas-Event-documents-1.jpeg",
+          "alt": "Julie — b.stage Christmas event (2025-12-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251224-Julie-at-B-stage-X-mas-Event",
+          "caption": "b.stage Christmas event · 2025-12-24",
+          "shoot": "2025-12-24 b-stage-christmas-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/4a/5/251225-KISS-OF-LIFE-Instagram-Update-with-JULIE-documents-1.jpeg",
+          "alt": "Julie — SNS update (2025-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-KISS-OF-LIFE-SNS-Updates-with-JULIE",
+          "caption": "SNS update · 2025-12-25",
+          "shoot": "2025-12-25 sns-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1780619953733-fcxzdx-0.jpg",
+          "alt": "Julie — Incheon & Bangkok airports (2026-06-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260605-julie-at-icn-bkk-airport",
+          "caption": "Incheon & Bangkok airports · 2026-06-05",
+          "shoot": "2026-06-05 incheon-bangkok-airports"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789167893740-ng69ha-0.jpg",
+          "alt": "Julie — Cheonan K-Culture Expo (2026-09-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260905-julie-at-the-2026-cheonan-k-culture-expo-cultwo-show",
+          "caption": "Cheonan K-Culture Expo · 2026-09-05",
+          "shoot": "2026-09-05 cheonan-k-culture-expo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/16102026_KISS_OF_LIFE_DAUSPICE_JULIE_1.jpg",
+          "alt": "Julie — DAUSPICE event (2026-10-16)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16102026_KISS_OF_LIFE_DAUSPICE_JULIE_1.jpg",
+          "caption": "DAUSPICE event · 2026-10-16",
+          "shoot": "2026-10-16 dauspice-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793286793344-hzm97j-0.jpg",
+          "alt": "Julie — Instagram update (2026-10-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261028-kiss-of-life-instagram-update-julie",
+          "caption": "Instagram update · 2026-10-28",
+          "shoot": "2026-10-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793454699966-5h3s42-0.jpg",
+          "alt": "Julie — Instagram update (2026-10-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261031-kiss-of-life-instagram-update-julie",
+          "caption": "Instagram update · 2026-10-31",
+          "shoot": "2026-10-31 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776322282649-jsp05p-0.png",
+          "alt": "Julie — “Who is she” at Music Core (2026-04-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260411-julie-who-is-she-at-mbc-music-core",
+          "caption": "“Who is she” at Music Core · 2026-04-11",
+          "shoot": "2026-04-11 who-is-she-at-music-core"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Julie2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KISS%20OF%20LIFE%20Julie"
+        }
+      ]
+    },
+    {
+      "id": "natty",
+      "stageName": "Natty",
+      "hangul": "나띠",
+      "birthName": "Anatchaya Suputtipong",
+      "birthday": "2002-05-30",
+      "birthplace": "Bangkok, Thailand",
+      "nationality": "Thai",
+      "positions": [
+        "Main Dancer",
+        "Lead Rapper",
+        "Sub Vocalist"
+      ],
+      "heightCm": "167",
+      "mbti": "INFP",
+      "symbol": "🖤",
+      "color": "#9b9ba6",
+      "recognitionTips": [
+        "The main dancer: she takes the centre in dance breaks and the hardest choreography.",
+        "The only Thai member; she speaks Thai, Korean, Japanese and English.",
+        "Sings the solo “Sugarcoat”, which became one of the group’s biggest songs."
+      ],
+      "facts": [
+        "Was a contestant on Sixteen (2015) and Idol School (2017).",
+        "Debuted as a soloist in May 2020 with “NINETEEN”, three years before KISS OF LIFE.",
+        "Trained for about ten years in total.",
+        "Featured on Jay Park’s “Taxi Blurr” in 2024."
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/KISS_OF_LIFE_NATTY_Gucci_photo_call.jpg",
+          "alt": "Natty — Gucci photo call",
+          "credit": "Ten Asia",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_NATTY_Gucci_photo_call.jpg",
+          "caption": "Gucci photo call",
+          "shoot": "undated gucci-photo-call"
+        },
+        {
+          "url": "https://kpopping.com/documents/a8/0/n13.webp",
+          "alt": "Natty — Solo “NINETEEN” MV behind the scenes (2020-05-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200507-natty-nineteen-mv-behind-the-scenes",
+          "caption": "Solo “NINETEEN” MV behind the scenes · 2020-05-07",
+          "shoot": "2020-05-07 solo-nineteen-mv-behind-the-scenes"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/1/A209E020-CC8C-4710-9E77-F70F1D406529.webp",
+          "alt": "Natty — Solo “NINETEEN” at M Countdown (2020-05-19)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200519-natty-nineteen-at-mcountdown",
+          "caption": "Solo “NINETEEN” at M Countdown · 2020-05-19",
+          "shoot": "2020-05-19 solo-nineteen-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/4/230605-Natty-Instagram-Update-documents-1.jpeg",
+          "alt": "Natty — Instagram update (2023-06-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230605-Natty-Instagram-Update",
+          "caption": "Instagram update · 2023-06-05",
+          "shoot": "2023-06-05 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/71/4/230628-KISS-OF-LIFE-Twitter-Update-Natty-documents-1.jpeg",
+          "alt": "Natty — Twitter update (2023-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230628-KISS-OF-LIFE-Twitter-Update-Natty",
+          "caption": "Twitter update · 2023-06-28",
+          "shoot": "2023-06-28 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/3/230709-Natty-Instagram-Update-documents-1.jpeg",
+          "alt": "Natty — Instagram update (2023-07-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230709-Natty-Instagram-Update",
+          "caption": "Instagram update · 2023-07-09",
+          "shoot": "2023-07-09 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/0/230804-Natty-Instagram-Update-documents-1.jpeg",
+          "alt": "Natty — Instagram update (2023-08-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230804-Natty-Instagram-Update",
+          "caption": "Instagram update · 2023-08-04",
+          "shoot": "2023-08-04 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/4/231112-KISS-OF-LIFE-Natty-Bad-News-at-Inkigayo-documents-1.jpeg",
+          "alt": "Natty — “Bad News” at Inkigayo (2023-11-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231112-KISS-OF-LIFE-Natty-Bad-News-at-Inkigayo",
+          "caption": "“Bad News” at Inkigayo · 2023-11-12",
+          "shoot": "2023-11-12 bad-news-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/5/231202-KISS-OF-LIFE-Natty-Melon-Music-Awards-2023-documents-1.jpeg",
+          "alt": "Natty — Melon Music Awards 2023 (2023-12-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231202-natty-melon-music-awards-2023",
+          "caption": "Melon Music Awards 2023 · 2023-12-02",
+          "shoot": "2023-12-02 melon-music-awards-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/9b/4/240407-KISS-OF-LIFE-Natty-documents-1.jpeg",
+          "alt": "Natty — Makestar fansign (2024-04-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240407-natty-at-makestar-fansign",
+          "caption": "Makestar fansign · 2024-04-07",
+          "shoot": "2024-04-07 makestar-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/1c/2/240530-KISS-OF-LIFE-Natty-Taxi-Blurr-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Natty — “Taxi Blurr” (with Jay Park) at M Countdown (2024-05-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240530-KISS-OF-LIFE-Natty-Taxi-Blurr-at-M-COUNTDOWN",
+          "caption": "“Taxi Blurr” (with Jay Park) at M Countdown · 2024-05-30",
+          "shoot": "2024-05-30 taxi-blurr-with-jay-park-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/4/241017-KISS-OF-LIFE-Natty-Get-Loud-at-M-Countdown-documents-1.jpeg",
+          "alt": "Natty — “Get Loud” at M Countdown (2024-10-17)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241017-KISS-OF-LIFE-Natty-Get-Loud-at-M-Countdown",
+          "caption": "“Get Loud” at M Countdown · 2024-10-17",
+          "shoot": "2024-10-17 get-loud-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/8a/1/241228-Natty-at-Yuewen-Music-Festival-in-Singapore-documents-1.jpeg",
+          "alt": "Natty — Yuewen Music Festival, Singapore (2024-12-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-Natty-at-Yuewen-Music-Festival-in-Singapore",
+          "caption": "Yuewen Music Festival, Singapore · 2024-12-28",
+          "shoot": "2024-12-28 yuewen-music-festival-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/20250224_KISS_OF_LIFE_Utrecht_concert_10_Natty.jpg/1280px-20250224_KISS_OF_LIFE_Utrecht_concert_10_Natty.jpg",
+          "alt": "Natty — Kiss Road concert in Utrecht (2025-02-24)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250224_KISS_OF_LIFE_Utrecht_concert_10_Natty.jpg",
+          "caption": "Kiss Road concert in Utrecht · 2025-02-24",
+          "shoot": "2025-02-24 utrecht-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/1/250620-NATTY-AT-APPLE-MUSIC-FANSIGN-documents-1.jpeg",
+          "alt": "Natty — Apple Music fansign (2025-06-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-NATTY-AT-APPLE-MUSIC-FANSIGN",
+          "caption": "Apple Music fansign · 2025-06-20",
+          "shoot": "2025-06-20 apple-music-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/6e/4/250621-KISS-OF-LIFE-Instagram-Update-with-NATTY-documents-1.jpeg",
+          "alt": "Natty — Instagram update (2025-06-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-KISS-OF-LIFE-Instagram-Update-with-NATTY",
+          "caption": "Instagram update · 2025-06-21",
+          "shoot": "2025-06-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b3/3/250622-NATTY-Instagram-Update-documents-1.jpeg",
+          "alt": "Natty — Instagram update (2025-06-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250622-NATTY-Instagram-Update",
+          "caption": "Instagram update · 2025-06-22",
+          "shoot": "2025-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/1e/4/250622-NATTY-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Natty — Fansign event (2025-06-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250622-NATTY-AT-FANSIGN-EVENT",
+          "caption": "Fansign event · 2025-06-22",
+          "shoot": "2025-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/4/251224-Natty-at-B-stage-X-mas-Event-documents-1.jpeg",
+          "alt": "Natty — b.stage Christmas event (2025-12-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251224-Natty-at-B-stage-X-mas-Event",
+          "caption": "b.stage Christmas event · 2025-12-24",
+          "shoot": "2025-12-24 b-stage-christmas-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/4/251227-Natty-at-TOKYO-MISSION-START-Fansign-Event-documents-1.jpeg",
+          "alt": "Natty — Tokyo Mission Start fansign (2025-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Natty-at-TOKYO-MISSION-START-Fansign-Event",
+          "caption": "Tokyo Mission Start fansign · 2025-12-27",
+          "shoot": "2025-12-27 tokyo-mission-start-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/b6/0/251230-KISS-OF-LIFE-Instagram-Update-with-NATTY-documents-1.jpeg",
+          "alt": "Natty — Instagram update (2025-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251230-KISS-OF-LIFE-Instagram-Update-with-NATTY",
+          "caption": "Instagram update · 2025-12-30",
+          "shoot": "2025-12-30 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782433935568-4psptk-0.jpg",
+          "alt": "Natty — Gimpo Airport (2026-06-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260626-natty-at-gmp-airport",
+          "caption": "Gimpo Airport · 2026-06-26",
+          "shoot": "2026-06-26 gimpo-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793933462722-wm80ul-0.jpg",
+          "alt": "Natty — Waterbomb Kaohsiung (2026-09-13)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260913-natty-at-waterbomb-in-kaohsiung",
+          "caption": "Waterbomb Kaohsiung · 2026-09-13",
+          "shoot": "2026-09-13 waterbomb-kaohsiung"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/16102026_KISS_OF_LIFE_DAUSPICE_NATTY_1.jpg",
+          "alt": "Natty — DAUSPICE event (2026-10-16)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16102026_KISS_OF_LIFE_DAUSPICE_NATTY_1.jpg",
+          "caption": "DAUSPICE event · 2026-10-16",
+          "shoot": "2026-10-16 dauspice-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794225894890-o8vx2c-0.jpg",
+          "alt": "Natty — Instagram update (2026-11-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261109-kiss-of-life-instagram-update-natty",
+          "caption": "Instagram update · 2026-11-09",
+          "shoot": "2026-11-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794394431133-8in8uh-0.jpg",
+          "alt": "Natty — Instagram update (2026-11-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261111-natty-instagram-update",
+          "caption": "Instagram update · 2026-11-11",
+          "shoot": "2026-11-11 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776322403444-lj7lua-0.png",
+          "alt": "Natty — “Who is she” at Music Core (2026-04-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260411-natty-who-is-she-at-mbc-music-core",
+          "caption": "“Who is she” at Music Core · 2026-04-11",
+          "shoot": "2026-04-11 who-is-she-at-music-core"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Natty"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KISS%20OF%20LIFE%20Natty"
+        }
+      ]
+    },
+    {
+      "id": "belle",
+      "stageName": "Belle",
+      "hangul": "벨",
+      "birthName": "Shim Hye-won (심혜원), also known as Anabelle Shim",
+      "birthday": "2004-03-20",
+      "birthplace": "Seattle, Washington, United States",
+      "nationality": "Korean-American",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "heightCm": "168",
+      "mbti": "ENFP",
+      "symbol": "🧚 Fairy",
+      "color": "#f17ab0",
+      "recognitionTips": [
+        "The main vocalist: she takes the high notes and the big belted lines.",
+        "A songwriter: her name is in the credits of many of their songs, starting with “Shhh”.",
+        "Spent her early childhood in Seattle and speaks fluent English."
+      ],
+      "facts": [
+        "Daughter of the singer Shim Shin.",
+        "Wrote songs for other artists before debuting, including tracks for LE SSERAFIM and i-dle’s Miyeon.",
+        "Sings the solo “Countdown” on the debut EP, which she co-composed.",
+        "Her cousin is the singer Cherry Coke."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/cf/3/230721-KISS-OF-LIFE-Twitter-Update-Belle-documents-1.jpeg",
+          "alt": "Belle — Twitter update (2023-07-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230721-KISS-OF-LIFE-Twitter-Update-Belle",
+          "caption": "Twitter update · 2023-07-21",
+          "shoot": "2023-07-21 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/1/230730-KISS-OF-LIFE-Twitter-Update-Belle-documents-1.jpeg",
+          "alt": "Belle — Twitter update (2023-07-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230730-KISS-OF-LIFE-Twitter-Update-Belle",
+          "caption": "Twitter update · 2023-07-30",
+          "shoot": "2023-07-30 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/5/230819-KISS-OF-LIFE-Twitter-X-Update-Belle-documents-1.jpeg",
+          "alt": "Belle — X update (2023-08-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230819-KISS-OF-LIFE-Twitter-X-Update-Belle",
+          "caption": "X update · 2023-08-19",
+          "shoot": "2023-08-19 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a9/4/231112-KISS-OF-LIFE-Belle-Bad-News-at-Inkigayo-documents-1.jpeg",
+          "alt": "Belle — “Bad News” at Inkigayo (2023-11-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231112-KISS-OF-LIFE-Belle-Bad-News-at-Inkigayo",
+          "caption": "“Bad News” at Inkigayo · 2023-11-12",
+          "shoot": "2023-11-12 bad-news-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/0/231202-KISS-OF-LIFE-Belle-Melon-Music-Awards-2023-documents-1.jpeg",
+          "alt": "Belle — Melon Music Awards 2023 (2023-12-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231202-KISS-OF-LIFE-Belle-Melon-Music-Awards",
+          "caption": "Melon Music Awards 2023 · 2023-12-02",
+          "shoot": "2023-12-02 melon-music-awards-2023"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/KISS_OF_LIFE_%28%ED%82%A4%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%94%84%29_Belle_at_MMA_2023_01.png",
+          "alt": "Belle — Melon Music Awards 2023 (2023-12-02)",
+          "credit": "YouTube (CC BY)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_(키스오브라이프)_Belle_at_MMA_2023_01.png",
+          "caption": "Melon Music Awards 2023 · 2023-12-02",
+          "shoot": "2023-12-02 melon-music-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/1c/4/240404-KISS-OF-LIFE-Belle-Midas-Touch-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Belle — “Midas Touch” at M Countdown (2024-04-04)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240404-KISS-OF-LIFE-Belle-Midas-Touch-at-M-COUNTDOWN",
+          "caption": "“Midas Touch” at M Countdown · 2024-04-04",
+          "shoot": "2024-04-04 midas-touch-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/81/1/240610-KISS-OF-LIFE-Twitter-Update-with-Belle-documents-1.jpeg",
+          "alt": "Belle — Twitter update (2024-06-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240610-KISS-OF-LIFE-Twitter-Update-with-Belle",
+          "caption": "Twitter update · 2024-06-10",
+          "shoot": "2024-06-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ae/1/240614-KISS-OF-LIFE-Instagram-Update-Belle-documents-1.jpeg",
+          "alt": "Belle — Instagram update (2024-06-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240614-KISS-OF-LIFE-Instagram-Update-Belle",
+          "caption": "Instagram update · 2024-06-14",
+          "shoot": "2024-06-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/1/240616-KISS-OF-LIFE-X-Update-Belle-documents-1.jpeg",
+          "alt": "Belle — X update (2024-06-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240616-KISS-OF-LIFE-X-Update-Belle",
+          "caption": "X update · 2024-06-16",
+          "shoot": "2024-06-16 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/5/241017-KISS-OF-LIFE-Belle-Get-Loud-at-M-Countdown-documents-1.jpeg",
+          "alt": "Belle — “Get Loud” at M Countdown (2024-10-17)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241017-KISS-OF-LIFE-Belle-Get-Loud-at-M-Countdown",
+          "caption": "“Get Loud” at M Countdown · 2024-10-17",
+          "shoot": "2024-10-17 get-loud-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/2/241227-KISS-OF-LIFE-Twitter-Update-with-BELLE-documents-1.jpeg",
+          "alt": "Belle — SNS update (2024-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241227-KISS-OF-LIFE-SNS-Update-with-BELLE",
+          "caption": "SNS update · 2024-12-27",
+          "shoot": "2024-12-27 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/5c/4/241228-Belle-at-Yuewen-Music-Festival-in-Singapore-documents-1.jpeg",
+          "alt": "Belle — Yuewen Music Festival, Singapore (2024-12-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-Belle-at-Yuewen-Music-Festival-in-Singapore",
+          "caption": "Yuewen Music Festival, Singapore · 2024-12-28",
+          "shoot": "2024-12-28 yuewen-music-festival-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/20250224_KISS_OF_LIFE_Utrecht_concert_01_Belle.jpg/1280px-20250224_KISS_OF_LIFE_Utrecht_concert_01_Belle.jpg",
+          "alt": "Belle — Kiss Road concert in Utrecht (2025-02-24)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250224_KISS_OF_LIFE_Utrecht_concert_01_Belle.jpg",
+          "caption": "Kiss Road concert in Utrecht · 2025-02-24",
+          "shoot": "2025-02-24 utrecht-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/0/250616-KISS-OF-LIFE-Instagram-Update-with-BELLE-documents-1.jpeg",
+          "alt": "Belle — Instagram update (2025-06-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250616-KISS-OF-LIFE-Instagram-Update-with-BELLE",
+          "caption": "Instagram update · 2025-06-16",
+          "shoot": "2025-06-16 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/4/250622-BELLE-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Belle — Fansign event (2025-06-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250622-BELLE-AT-FANSIGN-EVENT",
+          "caption": "Fansign event · 2025-06-22",
+          "shoot": "2025-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/1/250623-KISS-OF-LIFE-SNS-Updates-with-BELLE-documents-1.jpeg",
+          "alt": "Belle — SNS update (2025-06-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250623-KISS-OF-LIFE-SNS-Updates-with-BELLE",
+          "caption": "SNS update · 2025-06-23",
+          "shoot": "2025-06-23 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/1/250630-KISS-OF-LIFE-Twitter-Update-with-BELLE-documents-1.jpeg",
+          "alt": "Belle — Twitter update (2025-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-KISS-OF-LIFE-Twitter-Update-with-BELLE",
+          "caption": "Twitter update · 2025-06-30",
+          "shoot": "2025-06-30 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/5/251206-BELLE-at-Asia-Artist-Awards-2025-documents-1.jpeg",
+          "alt": "Belle — Asia Artist Awards 2025 (2025-12-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-BELLE-at-Asia-Artist-Awards",
+          "caption": "Asia Artist Awards 2025 · 2025-12-06",
+          "shoot": "2025-12-06 asia-artist-awards-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/1/251227-Belle-at-TOKYO-MISSION-START-Fansign-Event-documents-1.jpeg",
+          "alt": "Belle — Tokyo Mission Start fansign (2025-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Belle-at-TOKYO-MISSION-START-Fansign-Event",
+          "caption": "Tokyo Mission Start fansign · 2025-12-27",
+          "shoot": "2025-12-27 tokyo-mission-start-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/4/251230-KISS-OF-LIFE-Instagram-Update-with-BELLE-documents-1.jpeg",
+          "alt": "Belle — Instagram update (2025-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251230-KISS-OF-LIFE-Instagram-Update-with-BELLE",
+          "caption": "Instagram update · 2025-12-30",
+          "shoot": "2025-12-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b4/4/251231-KISS-OF-LIFE-Twitter-Update-with-BELLE-documents-1.jpeg",
+          "alt": "Belle — Twitter update (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-KISS-OF-LIFE-Twitter-Update-with-BELLE",
+          "caption": "Twitter update · 2025-12-31",
+          "shoot": "2025-12-31 twitter-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/260520_Belle_from_Kiss_of_Life.png",
+          "alt": "Belle — Baseball ceremonial pitch (BEARS TV) (2026-05-20)",
+          "credit": "BEARS TV",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:260520_Belle_from_Kiss_of_Life.png",
+          "caption": "Baseball ceremonial pitch (BEARS TV) · 2026-05-20",
+          "shoot": "2026-05-20 bears-tv"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786049804046-eg3ry9-0.jpg",
+          "alt": "Belle — Déjà Vu fan meeting in Taipei (2026-06-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-belle-at-kiss-of-life-asia-fanmeeting-tour-deja-vu-in-taipei",
+          "caption": "Déjà Vu fan meeting in Taipei · 2026-06-13",
+          "shoot": "2026-06-13 d-j-vu-fan-meeting-in-taipei"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782634572598-12uf83-0.jpg",
+          "alt": "Belle — Gimpo Airport (2026-06-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260626-belle-at-gmp-airport",
+          "caption": "Gimpo Airport · 2026-06-26",
+          "shoot": "2026-06-26 gimpo-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788222065703-gha5ti-0.jpg",
+          "alt": "Belle — Gimpo Airport (2026-09-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260901-belle-at-gmp-airport",
+          "caption": "Gimpo Airport · 2026-09-01",
+          "shoot": "2026-09-01 gimpo-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789166946866-gmylju-0.jpg",
+          "alt": "Belle — SPOTV K-Pop Awards (2026-09-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260906-belle-at-2026-spotv-k-pop-awards",
+          "caption": "SPOTV K-Pop Awards · 2026-09-06",
+          "shoot": "2026-09-06 spotv-k-pop-awards"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/16102026_KISS_OF_LIFE_DAUSPICE_BELLE_1.jpg",
+          "alt": "Belle — DAUSPICE event (2026-10-16)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16102026_KISS_OF_LIFE_DAUSPICE_BELLE_1.jpg",
+          "caption": "DAUSPICE event · 2026-10-16",
+          "shoot": "2026-10-16 dauspice-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795156848908-3xzius-0.jpg",
+          "alt": "Belle — Instagram update (2026-11-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-kiss-of-life-instagram-update-belle",
+          "caption": "Instagram update · 2026-11-20",
+          "shoot": "2026-11-20 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776322370511-i3wyon-0.png",
+          "alt": "Belle — “Who is she” at Music Core (2026-04-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260411-belle-who-is-she-at-mbc-music-core",
+          "caption": "“Who is she” at Music Core · 2026-04-11",
+          "shoot": "2026-04-11 who-is-she-at-music-core"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Belle"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KISS%20OF%20LIFE%20Belle"
+        }
+      ]
+    },
+    {
+      "id": "haneul",
+      "stageName": "Haneul",
+      "hangul": "하늘",
+      "birthName": "Won Ha-neul (원하늘)",
+      "birthday": "2005-05-25",
+      "birthplace": "Suwon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Lead Vocalist",
+        "Maknae"
+      ],
+      "heightCm": "169",
+      "mbti": "ISTJ",
+      "symbol": "🦋 Butterfly",
+      "color": "#4c8dff",
+      "recognitionTips": [
+        "The maknae (youngest) and the tallest member at 169 cm.",
+        "The only member born and raised in Korea.",
+        "Lead vocalist; sings the solo “Play Love Games” on the debut EP."
+      ],
+      "facts": [
+        "Nicknamed “Boss Baby” by the members.",
+        "Plays guitar and is a big Olivia Rodrigo fan.",
+        "Trained for just over a year before debuting."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/25/5/230622-KISS-OF-LIFE-Twitter-Update-Haneul-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2023-06-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230622-KISS-OF-LIFE-Twitter-Update-Haneul",
+          "caption": "Twitter update · 2023-06-22",
+          "shoot": "2023-06-22 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/5/230625-KISS-OF-LIFE-Twitter-Update-Haneul-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2023-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230625-KISS-OF-LIFE-Twitter-Update-Haneul",
+          "caption": "Twitter update · 2023-06-25",
+          "shoot": "2023-06-25 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/88/3/230717-KISS-OF-LIFE-Twitter-Update-Haneul-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2023-07-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230717-KISS-OF-LIFE-Twitter-Update-Haneul",
+          "caption": "Twitter update · 2023-07-17",
+          "shoot": "2023-07 cat-ears-selfie"
+        },
+        {
+          "url": "https://kpopping.com/documents/03/4/230718-KISS-OF-LIFE-Twitter-Update-Haneul-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2023-07-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230718-KISS-OF-LIFE-Twitter-Update-Haneul",
+          "caption": "Twitter update · 2023-07-18",
+          "shoot": "2023-07 cat-ears-selfie"
+        },
+        {
+          "url": "https://kpopping.com/documents/25/1/20230719-KISS-OF-LIFE-s-Haneul-Instagram-Update-documents-1.jpeg",
+          "alt": "Haneul — Instagram update (2023-07-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/20230719-KISS-OF-LIFE-s-Haneul-Instagram-Update",
+          "caption": "Instagram update · 2023-07-19",
+          "shoot": "2023-07-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/1/230729-KISS-OF-LIFE-Twitter-X-Update-Haneul-documents-1.jpeg",
+          "alt": "Haneul — X update (2023-07-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230729-KISS-OF-LIFE-Twitter-X-Update-Haneul",
+          "caption": "X update · 2023-07-29",
+          "shoot": "2023-07-29 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/6d/1/230809-KISS-OF-LIFE-Twitter-X-Update-Haneul-documents-1.jpeg",
+          "alt": "Haneul — X update (2023-08-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230809-KISS-OF-LIFE-Twitter-X-Update-Haneul",
+          "caption": "X update · 2023-08-09",
+          "shoot": "2023-08-09 x-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/KISS_OF_LIFE_%28%ED%82%A4%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%94%84%29_Haneul_at_MMA_2023.png",
+          "alt": "Haneul — Melon Music Awards 2023 (2023-12-02)",
+          "credit": "YouTube (CC BY)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_(키스오브라이프)_Haneul_at_MMA_2023.png",
+          "caption": "Melon Music Awards 2023 · 2023-12-02",
+          "shoot": "2023-12-02 melon-music-awards-2023"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/240327_Hanuel_%28Kiss_of_Life%29.png",
+          "alt": "Haneul — Press event (2024-03-27)",
+          "credit": "티비텐 (TV10)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240327_Hanuel_(Kiss_of_Life).png",
+          "caption": "Press event · 2024-03-27",
+          "shoot": "2024-03-27 press-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/24/1/240404-KISS-OF-LIFE-Haneul-Midas-Touch-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Haneul — “Midas Touch” at M Countdown (2024-04-04)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240404-KISS-OF-LIFE-Haneul-Midas-Touch-at-M-COUNTDOWN",
+          "caption": "“Midas Touch” at M Countdown · 2024-04-04",
+          "shoot": "2024-04-04 midas-touch-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/1/240507-KISS-OF-LIFE-Website-update-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Official website photo (2024-05-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240507-KISS-OF-LIFE-Website-update-HANEUL",
+          "caption": "Official website photo · 2024-05-07",
+          "shoot": "2024-05-07 official-website-photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/b3/5/240624-KISS-OF-LIFE-Twitter-Update-with-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2024-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240624-KISS-OF-LIFE-Twitter-Update-with-HANEUL",
+          "caption": "Twitter update · 2024-06-24",
+          "shoot": "2024-06-24 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/4/241017-KISS-OF-LIFE-Haneul-Get-Loud-at-M-Countdown-documents-1.jpeg",
+          "alt": "Haneul — “Get Loud” at M Countdown (2024-10-17)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241017-KISS-OF-LIFE-Haneul-Get-Loud-at-M-Countdown",
+          "caption": "“Get Loud” at M Countdown · 2024-10-17",
+          "shoot": "2024-10-17 get-loud-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/4/241121-KISS-ROAD-NY-Haneul-documents-1.jpeg",
+          "alt": "Haneul — Kiss Road tour, New York (2024-11-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241121-KISS-ROAD-NY-Haneul",
+          "caption": "Kiss Road tour, New York · 2024-11-21",
+          "shoot": "2024-11-21 kiss-road-tour-new-york"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/1/241209-KISS-OF-LIFE-Instagram-Update-with-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Instagram update (2024-12-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241209-KISS-OF-LIFE-Instagram-Update-with-HANEUL",
+          "caption": "Instagram update · 2024-12-09",
+          "shoot": "2024-12-09 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/2/241228-KISS-OF-LIFE-Twitter-Update-with-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2024-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-KISS-OF-LIFE-Twitter-Update-with-HANEUL",
+          "caption": "Twitter update · 2024-12-28",
+          "shoot": "2024-12-28 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/4/241228-Haneul-at-Yuewen-Music-Festival-in-Singapore-documents-1.jpeg",
+          "alt": "Haneul — Yuewen Music Festival, Singapore (2024-12-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-Haneul-at-Yuewen-Music-Festival-in-Singapore",
+          "caption": "Yuewen Music Festival, Singapore · 2024-12-28",
+          "shoot": "2024-12-28 yuewen-music-festival-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/20250224_KISS_OF_LIFE_Utrecht_concert_03_Haneul.jpg/1280px-20250224_KISS_OF_LIFE_Utrecht_concert_03_Haneul.jpg",
+          "alt": "Haneul — Kiss Road concert in Utrecht (2025-02-24)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250224_KISS_OF_LIFE_Utrecht_concert_03_Haneul.jpg",
+          "caption": "Kiss Road concert in Utrecht · 2025-02-24",
+          "shoot": "2025-02-24 utrecht-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/4d/1/250620-HANEUL-AT-APPLE-MUSIC-FANSIGN-documents-1.jpeg",
+          "alt": "Haneul — Apple Music fansign (2025-06-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-HANEUL-AT-APPLE-MUSIC-FANSIGN",
+          "caption": "Apple Music fansign · 2025-06-20",
+          "shoot": "2025-06-20 apple-music-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/5/250622-HANEUL-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Haneul — Fansign event (2025-06-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250622-HANEUL-AT-FANSIGN-EVENT",
+          "caption": "Fansign event · 2025-06-22",
+          "shoot": "2025-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/e6/4/250627-KISS-OF-LIFE-Instagram-Update-with-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Instagram update (2025-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250627-KISS-OF-LIFE-Instagram-Update-with-HANEUL",
+          "caption": "Instagram update · 2025-06-27",
+          "shoot": "2025-06-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/4/251227-Haneul-at-TOKYO-MISSION-START-Fansign-Event-documents-1.jpeg",
+          "alt": "Haneul — Tokyo Mission Start fansign (2025-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Haneul-at-TOKYO-MISSION-START-Fansign-Event",
+          "caption": "Tokyo Mission Start fansign · 2025-12-27",
+          "shoot": "2025-12-27 tokyo-mission-start-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/70/5/251228-KISS-OF-LIFE-Twitter-Update-with-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Twitter update (2025-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251228-KISS-OF-LIFE-Twitter-Update-with-HANEUL",
+          "caption": "Twitter update · 2025-12-28",
+          "shoot": "2025-12-28 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776322442134-2upwff-0.png",
+          "alt": "Haneul — “Who is she” at Music Core (2026-04-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260411-haneul-who-is-she-at-mbc-music-core",
+          "caption": "“Who is she” at Music Core · 2026-04-11",
+          "shoot": "2026-04-11 who-is-she-at-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782378083066-s1719c-0.jpg",
+          "alt": "Haneul — Instagram update (2026-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260625-kiss-of-life-instagram-update-haneul",
+          "caption": "Instagram update · 2026-06-25",
+          "shoot": "2026-06-25 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782433904382-qttwq5-0.jpg",
+          "alt": "Haneul — Gimpo Airport (2026-06-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260626-haneul-at-gmp-airport",
+          "caption": "Gimpo Airport · 2026-06-26",
+          "shoot": "2026-06-26 gimpo-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789166919268-qq2qby-0.jpg",
+          "alt": "Haneul — SPOTV K-Pop Awards (2026-09-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260906-haneul-at-2026-spotv-k-pop-awards",
+          "caption": "SPOTV K-Pop Awards · 2026-09-06",
+          "shoot": "2026-09-06 spotv-k-pop-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793933733265-5puik3-0.jpg",
+          "alt": "Haneul — Waterbomb Kaohsiung (2026-09-13)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260913-haneul-at-waterbomb-kaohsiung-2026",
+          "caption": "Waterbomb Kaohsiung · 2026-09-13",
+          "shoot": "2026-09-13 waterbomb-kaohsiung"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/16102026_KISS_OF_LIFE_DAUSPICE_HANEUL_1.jpg",
+          "alt": "Haneul — DAUSPICE event (2026-10-16)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16102026_KISS_OF_LIFE_DAUSPICE_HANEUL_1.jpg",
+          "caption": "DAUSPICE event · 2026-10-16",
+          "shoot": "2026-10-16 dauspice-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795685043885-0lv1ct-0.jpg",
+          "alt": "Haneul — Instagram update (2026-11-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261126-kiss-of-life-instagram-update-haneul",
+          "caption": "Instagram update · 2026-11-26",
+          "shoot": "2026-11-26 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/db/2/251226-KISS-OF-LIFE-Instagram-Update-with-HANEUL-documents-1.jpeg",
+          "alt": "Haneul — Instagram update (2025-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251226-KISS-OF-LIFE-Instagram-Update-with-HANEUL",
+          "caption": "Instagram update · 2025-12-26",
+          "shoot": "2025-12-26 instagram-update"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Haneul"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=KISS%20OF%20LIFE%20Haneul"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/28082026_Kiss_of_Life_Newsis_Hallyu_Expo_1.png/1280px-28082026_Kiss_of_Life_Newsis_Hallyu_Expo_1.png",
+      "alt": "KISS OF LIFE — Newsis Hallyu Expo (2026-08-28)",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:28082026_Kiss_of_Life_Newsis_Hallyu_Expo_1.png",
+      "caption": "Newsis Hallyu Expo · 2026-08-28",
+      "shoot": "2026-08-28 newsis-hallyu-expo"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Kiss_of_Life_Debut_Showcase.jpg",
+      "alt": "KISS OF LIFE — Debut showcase (2023-07-05)",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiss_of_Life_Debut_Showcase.jpg",
+      "caption": "Debut showcase · 2023-07-05",
+      "shoot": "2023-07-05 debut-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/MMA_2023_Kiss_of_Life.jpg/1280px-MMA_2023_Kiss_of_Life.jpg",
+      "alt": "KISS OF LIFE — Melon Music Awards 2023 (2023-12-02)",
+      "credit": "티비텐 (TV10)",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MMA_2023_Kiss_of_Life.jpg",
+      "caption": "Melon Music Awards 2023 · 2023-12-02",
+      "shoot": "2023-12-02 melon-music-awards-2023"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kiss_of_Life_at_showcase_for_promotions_of_Midas_Touch_on_April_3%2C_2024.jpg/1280px-Kiss_of_Life_at_showcase_for_promotions_of_Midas_Touch_on_April_3%2C_2024.jpg",
+      "alt": "KISS OF LIFE — Midas Touch showcase (2024-04-03)",
+      "credit": "티비텐 (TV10)",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiss_of_Life_at_showcase_for_promotions_of_Midas_Touch_on_April_3,_2024.jpg",
+      "caption": "Midas Touch showcase · 2024-04-03",
+      "shoot": "2024-04-03 midas-touch-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/KISS_OF_LIFE_at_Lose_Yourself_showcase.png/1280px-KISS_OF_LIFE_at_Lose_Yourself_showcase.png",
+      "alt": "KISS OF LIFE — Lose Yourself showcase (2024-10-15)",
+      "credit": "TV10 (YouTube)",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_at_Lose_Yourself_showcase.png",
+      "caption": "Lose Yourself showcase · 2024-10-15",
+      "shoot": "2024-10-15 lose-yourself-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20250224_KISS_OF_LIFE_Utrecht_concert_13.jpg/1280px-20250224_KISS_OF_LIFE_Utrecht_concert_13.jpg",
+      "alt": "KISS OF LIFE — Kiss Road concert in Utrecht (2025-02-24)",
+      "credit": "Robbie Klinkenberg",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250224_KISS_OF_LIFE_Utrecht_concert_13.jpg",
+      "caption": "Kiss Road concert in Utrecht · 2025-02-24",
+      "shoot": "2025-02-24 kiss-road-concert-in-utrecht"
+    }
+  ],
+  "releases": [
+    {
+      "id": "kiss-of-life",
+      "title": "KISS OF LIFE",
+      "type": "EP",
+      "date": "2023-07-05",
+      "titleTracks": [
+        "Shhh"
+      ],
+      "circlePeak": 18,
+      "salesKor": 25665,
+      "note": "Debut EP, with a solo song for each member."
+    },
+    {
+      "id": "born-to-be-xx",
+      "title": "Born to Be XX",
+      "type": "EP",
+      "date": "2023-11-08",
+      "titleTracks": [
+        "Bad News",
+        "Nobody Knows"
+      ],
+      "circlePeak": 12,
+      "salesKor": 59092
+    },
+    {
+      "id": "midas-touch",
+      "title": "Midas Touch",
+      "type": "single album",
+      "date": "2024-04-03",
+      "titleTracks": [
+        "Midas Touch"
+      ],
+      "circlePeak": 8,
+      "salesKor": 100607
+    },
+    {
+      "id": "sticky",
+      "title": "Sticky",
+      "type": "digital single",
+      "date": "2024-07-01",
+      "titleTracks": [
+        "Sticky"
+      ],
+      "note": "Summer single; b-side “Te Quiero”."
+    },
+    {
+      "id": "lose-yourself",
+      "title": "Lose Yourself",
+      "type": "EP",
+      "date": "2024-10-15",
+      "titleTracks": [
+        "Get Loud"
+      ],
+      "circlePeak": 6,
+      "salesKor": 120259,
+      "note": "English pre-release “R.E.M” came out on 2024-10-04."
+    },
+    {
+      "id": "kiss-road",
+      "title": "Kiss Road",
+      "type": "digital single",
+      "date": "2025-05-07",
+      "titleTracks": [
+        "Live, Love, Laugh"
+      ],
+      "note": "Special digital single."
+    },
+    {
+      "id": "224",
+      "title": "224",
+      "type": "EP",
+      "date": "2025-06-09",
+      "titleTracks": [
+        "Lips Hips Kiss"
+      ],
+      "circlePeak": 6,
+      "salesKor": 102519
+    },
+    {
+      "id": "tokyo-mission-start",
+      "title": "Tokyo Mission Start",
+      "type": "japanese album",
+      "date": "2025-11-05",
+      "titleTracks": [
+        "Lucky"
+      ],
+      "note": "Japanese debut EP; the other tracks are Japanese versions and remixes."
+    },
+    {
+      "id": "who-is-she",
+      "title": "Who is she",
+      "type": "single album",
+      "date": "2026-04-06",
+      "titleTracks": [
+        "Who is she"
+      ],
+      "circlePeak": 4,
+      "salesKor": 72173
+    },
+    {
+      "id": "sweat",
+      "title": "SWEAT",
+      "type": "single album",
+      "date": "2026-08-04",
+      "titleTracks": [
+        "SWEAT"
+      ]
+    },
+    {
+      "id": "greedy",
+      "title": "Greedy",
+      "type": "digital single",
+      "date": "2026-11-25",
+      "titleTracks": [
+        "Greedy"
+      ],
+      "note": "Winter digital single."
+    }
+  ],
+  "songs": [
+    {
+      "title": "Shhh",
+      "release": "kiss-of-life",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "mIfpVrYIhvM",
+      "spotifyId": "76qqDJijAjFph7sjUxNVG8",
+      "metrics": {
+        "spotifyStreams": 95531264,
+        "spotifyDaily": 13980,
+        "youtubeViews": 27014487,
+        "circlePeak": 173,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Bye My Neverland",
+      "release": "kiss-of-life",
+      "year": 2023,
+      "kind": "b-side",
+      "youtubeId": "VOUPWUr9hSk",
+      "spotifyId": "7n6L2QVQ0eDqXUVRZ8qpY8",
+      "metrics": {
+        "spotifyStreams": 17880205,
+        "spotifyDaily": 4819,
+        "youtubeViews": 7495800,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Sugarcoat",
+      "release": "kiss-of-life",
+      "year": 2023,
+      "kind": "unit",
+      "credited": "Natty solo",
+      "youtubeId": "NaIRQ5v0914",
+      "spotifyId": "0NoeYUnwpb9R26mpylHcR9",
+      "metrics": {
+        "spotifyStreams": 139122685,
+        "spotifyDaily": 46133,
+        "youtubeViews": 36655708,
+        "circlePeak": 83,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Countdown",
+      "release": "kiss-of-life",
+      "year": 2023,
+      "kind": "unit",
+      "credited": "Belle solo",
+      "youtubeId": "A-BQ__sYVlU",
+      "spotifyId": "3pJbio7BQLvqNne62Xe73I",
+      "metrics": {
+        "spotifyStreams": 10681917,
+        "spotifyDaily": 2123,
+        "youtubeViews": 3111462,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Kitty Cat",
+      "release": "kiss-of-life",
+      "year": 2023,
+      "kind": "unit",
+      "credited": "Julie solo",
+      "youtubeId": "6AyJvoDtZwc",
+      "spotifyId": "6MiodzZmp1bKamgF3qhmre",
+      "metrics": {
+        "spotifyStreams": 7510866,
+        "spotifyDaily": 1180,
+        "youtubeViews": 2582437,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Play Love Games",
+      "release": "kiss-of-life",
+      "year": 2023,
+      "kind": "unit",
+      "credited": "Haneul solo",
+      "youtubeId": "hrjYEAB5sWQ",
+      "spotifyId": "0VTUCVuiOcMnCdGf63ywHu",
+      "metrics": {
+        "spotifyStreams": 5767376,
+        "spotifyDaily": 965,
+        "youtubeViews": 2025197,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Bad News",
+      "release": "born-to-be-xx",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "U8A5sK5PRCI",
+      "spotifyId": "7AGq5qaaF9awHDaKuCvVjj",
+      "metrics": {
+        "spotifyStreams": 46229189,
+        "spotifyDaily": 8309,
+        "youtubeViews": 31902381,
+        "circlePeak": 101,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Nobody Knows",
+      "release": "born-to-be-xx",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "unLuba-TQiE",
+      "spotifyId": "70efTlnBNM8BvfhfPiqOBN",
+      "metrics": {
+        "spotifyStreams": 92592297,
+        "spotifyDaily": 24009,
+        "youtubeViews": 26517246,
+        "circlePeak": 130,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "My 808",
+      "release": "born-to-be-xx",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "4eYHnUeE6mVXKg6S7kOatk",
+      "metrics": {
+        "spotifyStreams": 5291896,
+        "spotifyDaily": 989,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "TTG",
+      "release": "born-to-be-xx",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3qqwxYn7GZhwRa93L388oA",
+      "metrics": {
+        "spotifyStreams": 9149007,
+        "spotifyDaily": 1883,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Gentleman",
+      "release": "born-to-be-xx",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "5JjVCxjqX1zwZc5MRa39ly",
+      "metrics": {
+        "spotifyStreams": 4324436,
+        "spotifyDaily": 785,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Says It",
+      "release": "born-to-be-xx",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "76QiMQU5Nu61OWrxbp6RI8",
+      "metrics": {
+        "spotifyStreams": 5897127,
+        "spotifyDaily": 1354,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Midas Touch",
+      "release": "midas-touch",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "oKVYm8mIUdo",
+      "spotifyId": "0vaxYDAuAO1nPolC6bQp7V",
+      "metrics": {
+        "spotifyStreams": 173174271,
+        "spotifyDaily": 38390,
+        "youtubeViews": 51467141,
+        "circlePeak": 31,
+        "globalPeak": 165
+      }
+    },
+    {
+      "title": "Nothing",
+      "release": "midas-touch",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3ym9bzwGG4uxVaJ0pLoQbM",
+      "metrics": {
+        "spotifyStreams": 33768482,
+        "spotifyDaily": 10646,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Sixth Sense",
+      "year": 2024,
+      "kind": "other",
+      "spotifyId": "15k9Fupgj4Mpikch02XcCw",
+      "metrics": {
+        "spotifyStreams": 3787962,
+        "spotifyDaily": 1180,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Cover of Brown Eyed Girls’ song, released as a digital single from MBC’s Songstealer."
+    },
+    {
+      "title": "Sticky",
+      "release": "sticky",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "IajeQM00yfE",
+      "spotifyId": "4e1aewX6ATPcdfQIqr7gqO",
+      "metrics": {
+        "spotifyStreams": 189255839,
+        "spotifyDaily": 44618,
+        "youtubeViews": 68035479,
+        "circlePeak": 3,
+        "globalPeak": 87
+      }
+    },
+    {
+      "title": "Te Quiero",
+      "release": "sticky",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5yilfTuo2JyDZUoBPQ4Vjs",
+      "metrics": {
+        "spotifyStreams": 25034269,
+        "spotifyDaily": 6690,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "SUPERPOWER",
+      "year": 2024,
+      "kind": "collab",
+      "credited": "Julie & Natty with Mark Tuan",
+      "youtubeId": "DX4BE9GmpH4",
+      "spotifyId": "7adlbYpN7XNzgCMOO35671",
+      "metrics": {
+        "spotifyStreams": 31961066,
+        "spotifyDaily": 19498,
+        "youtubeViews": 11397342,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "VALORANT Champions 2024 anthem; MV on the VALORANT channel."
+    },
+    {
+      "title": "Maestro of My Heart",
+      "year": 2024,
+      "kind": "ost",
+      "spotifyId": "4RNpWVTCjYeNYaPonXE8sT",
+      "metrics": {
+        "spotifyStreams": 8604763,
+        "spotifyDaily": 2934,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "From Stage Fighter (STF) Original Vol. 1 (produced by Czaer)."
+    },
+    {
+      "title": "R.E.M",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "VhZk2yUO3AY",
+      "spotifyId": "0RbfBh91M6Xh1OL1ZUJYF1",
+      "metrics": {
+        "spotifyStreams": 21675429,
+        "spotifyDaily": 7528,
+        "youtubeViews": 8577526,
+        "circlePeak": 185,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Get Loud",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "yXRlrix-pPk",
+      "spotifyId": "7zi7dD55ORKCGEjDNwSa1n",
+      "metrics": {
+        "spotifyStreams": 23163670,
+        "spotifyDaily": 4271,
+        "youtubeViews": 15075015,
+        "circlePeak": 106,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Chemistry",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6Gp5KgUbpWHQPKKSYHXGzY",
+      "metrics": {
+        "spotifyStreams": 5769341,
+        "spotifyDaily": 1854,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Igloo",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "2DbDefRFJ5YOfXCKOeCJJh",
+      "metrics": {
+        "spotifyStreams": 258335234,
+        "spotifyDaily": 96967,
+        "youtubeViews": null,
+        "circlePeak": 26,
+        "globalPeak": 199
+      },
+      "note": "A b-side that went viral and became their most-streamed song; no official MV."
+    },
+    {
+      "title": "Too Many Alex",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "18mNgpNYZu7WwbLUH0uIqb",
+      "metrics": {
+        "spotifyStreams": 3502568,
+        "spotifyDaily": 944,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Back To Me",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "421MeODimwUOz9IaK8EKU6",
+      "metrics": {
+        "spotifyStreams": 4394256,
+        "spotifyDaily": 1409,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "No One But Us",
+      "release": "lose-yourself",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0F1UVfq04oh3d9F05cioVI",
+      "metrics": {
+        "spotifyStreams": 5531741,
+        "spotifyDaily": 2064,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Live, Love, Laugh",
+      "release": "kiss-road",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "04AYO2utjJ4",
+      "spotifyId": "5PtLa8S310oSz6HdxDTc5T",
+      "metrics": {
+        "spotifyStreams": 1714946,
+        "spotifyDaily": 807,
+        "youtubeViews": 1723351,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Lips Hips Kiss",
+      "release": "224",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "52IyDIMyejQ",
+      "spotifyId": "5Q4DLsIx0Fl0IDCCWHsLlH",
+      "metrics": {
+        "spotifyStreams": 37394996,
+        "spotifyDaily": 25032,
+        "youtubeViews": 23581512,
+        "circlePeak": 88,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Tell Me",
+      "release": "224",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4s5QYMH0h3kmoHMpzlPCuW",
+      "metrics": {
+        "spotifyStreams": 4930258,
+        "spotifyDaily": 2415,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "k bye",
+      "release": "224",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3ByurcMfnnP5Af9ezJ4DEa",
+      "metrics": {
+        "spotifyStreams": 7085389,
+        "spotifyDaily": 3815,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Painting",
+      "release": "224",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "6BbcnyiQoeSdLEi88KZI30",
+      "metrics": {
+        "spotifyStreams": 2346313,
+        "spotifyDaily": 1093,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Slide",
+      "release": "224",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2uO0hNlrRFgVwgv5aoXS67",
+      "metrics": {
+        "spotifyStreams": 2885883,
+        "spotifyDaily": 1484,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Heart of Gold",
+      "release": "224",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3DqLegKG72qjYinYtHFqXY",
+      "metrics": {
+        "spotifyStreams": 1632978,
+        "spotifyDaily": 864,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Think Twice",
+      "release": "224",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1e03k728U6T3zpyutshO7y",
+      "metrics": {
+        "spotifyStreams": 1314640,
+        "spotifyDaily": 699,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "W.House",
+      "year": 2025,
+      "kind": "other",
+      "spotifyId": "1UDsA7aAZBK5vNCGnmX4CT",
+      "metrics": {
+        "spotifyStreams": 2115340,
+        "spotifyDaily": 1885,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Non-album song."
+    },
+    {
+      "title": "Lucky",
+      "release": "tokyo-mission-start",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "j6OqLm0lQ68",
+      "spotifyId": "0HjCJdh1WQrNZuiMG6WiaD",
+      "metrics": {
+        "spotifyStreams": 4037912,
+        "spotifyDaily": 2654,
+        "youtubeViews": 6686599,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese song; MV views are for the Japanese MV."
+    },
+    {
+      "title": "Who is she",
+      "release": "who-is-she",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "ygYPwsjyCzQ",
+      "spotifyId": "16iOs2f9G9qRknDgM9cfAw",
+      "metrics": {
+        "spotifyStreams": 27870107,
+        "spotifyDaily": 39105,
+        "youtubeViews": 47555491,
+        "circlePeak": 100,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Don't mind me",
+      "release": "who-is-she",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "561DbHbrzgHdPmPgyiDLQz",
+      "metrics": {
+        "spotifyStreams": 2712572,
+        "spotifyDaily": 2418,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "BREAK IT",
+      "year": 2026,
+      "kind": "ost",
+      "spotifyId": "3ocRE4rjwPl3sLGrjraVJh",
+      "metrics": {
+        "spotifyStreams": 871750,
+        "spotifyDaily": 1575,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese OST released by Nippon Columbia."
+    },
+    {
+      "title": "SWEAT",
+      "release": "sweat",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "eTvUZymLyGY",
+      "spotifyId": "503e19tHN0QmaraGxAQzt7",
+      "metrics": {
+        "spotifyStreams": 8603149,
+        "spotifyDaily": 32923,
+        "youtubeViews": 36379853,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "WHAT!",
+      "release": "sweat",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "EJ2fIbl35Oc",
+      "spotifyId": "5QryuTOhGQ8IHvMb1bcwdK",
+      "metrics": {
+        "spotifyStreams": 1921048,
+        "spotifyDaily": 6264,
+        "youtubeViews": 5854319,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Views are for the official “special video”."
+    },
+    {
+      "title": "Greedy",
+      "release": "greedy",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "9AzCkUyVmdE",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 9413014,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Released 2026-11-25; not on Spotify trackers yet."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — KISS OF LIFE Spotify songs (data dated 2026-11-22)",
+      "url": "https://kworb.net/spotify/artist/4TEK9tIkcoxib4GxT3O4ky_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts read on 2026-11-29)",
+      "url": "https://www.youtube.com/@KISSOFLIFE_official/videos",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — Kiss of Life (group), discography tables",
+      "url": "https://en.wikipedia.org/wiki/Kiss_of_Life_(group)",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — KISS OF LIFE EP and single album articles",
+      "url": "https://en.wikipedia.org/wiki/Lose_Yourself_(EP)",
+      "retrieved": "2026-11-29"
+    },
+    "releases2026": {
+      "name": "Kpop Wiki (Fandom) — KISS OF LIFE discography (SWEAT, Greedy, BREAK IT)",
+      "url": "https://kpop.fandom.com/wiki/KISS_OF_LIFE",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — KISS OF LIFE members profile",
+      "url": "https://kprofiles.com/kiss-of-life-members-profile/",
+      "retrieved": "2026-11-29"
+    },
+    "group": {
+      "name": "Wikipedia — Kiss of Life (group)",
+      "url": "https://en.wikipedia.org/wiki/Kiss_of_Life_(group)",
+      "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Kiss of Life files",
+      "url": "https://commons.wikimedia.org/w/index.php?search=intitle%3A%22Kiss+of+Life%22&ns6=1",
+      "retrieved": "2026-11-29"
+    },
+    "photosFan": {
+      "name": "kpopping — KISS OF LIFE member galleries",
+      "url": "https://kpopping.com/profiles/group/KISS-OF-LIFE",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "MV views are exact counts read from each YouTube watch page on 2026-11-29. “Igloo” has no official MV (the top search hit is a fan upload), so it is ranked without YouTube views. “WHAT!” uses its official special video. “SUPERPOWER” is on the VALORANT channel; “Lucky” is the Japanese MV.",
+    "Wikipedia’s chart tables stop at Who is she (April 2026): SWEAT, WHAT!, Greedy, Lucky and BREAK IT have unknown Circle and Billboard Global peaks (null), and the SWEAT single album’s chart peak and sales are unknown. Refresh them next time.",
+    "“Greedy” came out on 2026-11-25, after kworb’s last update (2026-11-22), so it has no Spotify data yet.",
+    "Born to Be XX: the group article gives a Circle Album peak of 12, while the EP’s own article says 49; the group article’s 12 is used.",
+    "“Kitty Cat” and “Play Love Games” are not in any Wikipedia chart table, so their Circle peak is unknown rather than “NC”. “Sixth Sense”, “SUPERPOWER” and “Maestro of My Heart” only have Circle Download peaks, so their Circle Digital peak is null.",
+    "Dropped from the song list: “Bad News (ENG Ver.)”, “Nobody Knows - Remix”, “R.E.M - Remix”, “Shhh - Japanese Ver.”, “Lucky (Korean Ver.)” and the instrumentals. The Japanese EP “Sweat -Japanese EP-” (2026-09-16) is mostly Japanese versions and is not listed as a release.",
+    "Kiss Road (“Live, Love, Laugh”) is dated by its MV release (2025-05-07). Sticky is dated 2024-07-01 per Wikipedia (the MV premiered the evening before, US time).",
+    "Member heights, MBTIs and representative emojis are self-reported or fan-compiled (kprofiles). Belle’s birthday is her Korean-registered date; she was born on 19 March in Seattle time. Belle’s and Haneul’s MBTIs have changed over time.",
+    "Most member photos come from kpopping fan, press and SNS galleries and are hotlinked; 3–4 per member are freely licensed Wikimedia Commons photos. The Natty Gucci photo call photo is undated."
+  ]
+}
