@@ -1,0 +1,1988 @@
+{
+  "slug": "cortis",
+  "name": "CORTIS",
+  "hangul": "코르티스",
+  "agency": "BigHit Music",
+  "debut": "2025-08-18",
+  "debutSong": "What You Want",
+  "fandom": "COER (코어)",
+  "tagline": "BigHit’s teenage “young creator crew”: five members who write, produce, choreograph and direct their own hip-hop, and went to #1 within a year of debut.",
+  "intro": "CORTIS (short for “COLOR OUTSIDE THE LINES”) is BigHit Music’s first boy group since TXT, and debuted in August 2025 with “What You Want”. The members co-write their songs, make their own choreography and co-direct their MVs, and several were already producing for other HYBE acts before debut. Their sound is raw, playful hip-hop with rock and EDM edges. The debut EP sold over two million copies and won them Best New Artist at the 2025 MAMA Awards; in 2026 “REDRED” became their first #1 on the Circle Digital Chart and GREENGREEN reached #3 on the Billboard 200. The members are Martin (leader), James, Juhoon, Seonghyeon and Keonho.",
+  "startHere": [
+    {
+      "title": "REDRED",
+      "why": "Their breakout: #1 on the Circle chart and their most-streamed song."
+    },
+    {
+      "title": "FaSHioN",
+      "why": "Their most-viewed MV, a cheeky track about clothes and attitude."
+    },
+    {
+      "title": "GO!",
+      "why": "The pre-debut single that introduced them, with choreography the members made themselves."
+    },
+    {
+      "title": "What You Want",
+      "why": "The official debut single: laid-back, guitar-driven hip-hop."
+    },
+    {
+      "title": "ACAI",
+      "why": "A fan-favourite GREENGREEN b-side that charted in Korea on its own."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "martin",
+      "stageName": "Martin",
+      "hangul": "마틴",
+      "birthName": "Martin Edwards (Korean name Park Woo-joo, 박우주)",
+      "birthday": "2008-03-20",
+      "birthplace": "Songpa-gu, Seoul, South Korea",
+      "nationality": "Korean-Canadian",
+      "positions": [
+        "Leader"
+      ],
+      "heightCm": "190.5",
+      "mbti": "INFP/ENFP",
+      "symbol": "🐕 Italian greyhound",
+      "color": "#e5484d",
+      "recognitionTips": [
+        "By far the tallest member (about 190 cm): he towers over the others in group shots.",
+        "The leader, and by the members’ own account the loudest one in the room.",
+        "Has worn bleached blond hair for most of the group’s promotions so far."
+      ],
+      "facts": [
+        "Already a working producer before debut, with credits for TXT, ILLIT, LE SSERAFIM and ENHYPEN.",
+        "Has writing credits on every song of the debut EP and helped make the “GO!” choreography.",
+        "Grew up partly in Ottawa, Canada; sang in a children’s choir at the 2018 PyeongChang Winter Olympics."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/eb/5/250815-CORTIS-INSTAGRAM-UPDATE-MARTIN-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-08-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250815-CORTIS-INSTAGRAM-UPDATE-MARTIN",
+          "caption": "Instagram update · 2025-08-15",
+          "shoot": "2025-08-15 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/38/0/250821-CORTIS-INSTAGRAM-UPDATE-MARTIN-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-08-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250821-CORTIS-INSTAGRAM-UPDATE-MARTIN",
+          "caption": "Instagram update · 2025-08-21",
+          "shoot": "2025-08-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/25/0/250824-CORTIS-MARTIN-What-You-Want-at-INKIGAYO-documents-1.jpeg",
+          "alt": "Martin — 'What You Want' at Inkigayo (2025-08-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250824-CORTIS-MARTIN-What-You-Want-at-INKIGAYO",
+          "caption": "'What You Want' at Inkigayo · 2025-08-24",
+          "shoot": "2025-08-24 what-you-want-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/b1/1/250829-CORTIS-MARTIN-at-Music-Bank-documents-1.jpeg",
+          "alt": "Martin — Music Bank (2025-08-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250829-CORTIS-MARTIN-at-Music-Bank",
+          "caption": "Music Bank · 2025-08-29",
+          "shoot": "2025-08-29 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/75/3/250904-CORTIS-INSTAGRAM-UPDATE-MARTIN-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-09-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250904-CORTIS-INSTAGRAM-UPDATE-MARTIN",
+          "caption": "Instagram update · 2025-09-04",
+          "shoot": "2025-09-04 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/4/250911-CORTIS-INSTAGRAM-UPDATE-MARTIN-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-09-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250911-CORTIS-INSTAGRAM-UPDATE-MARTIN",
+          "caption": "Instagram update · 2025-09-11",
+          "shoot": "2025-09-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/4/250914-CORTIS-INSTAGRAM-UPDATE-MARTIN-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-09-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250914-CORTIS-INSTAGRAM-UPDATE-MARTIN",
+          "caption": "Instagram update · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/MARTIN_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "alt": "Martin — SBS Cultwo Show (2025-09-14)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MARTIN_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "caption": "SBS Cultwo Show · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d3/1/240916-CORTIS-MARTIN-at-Musicplant-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Martin — Musicplant Offline Fansign Event (2025-09-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240916-CORTIS-MARTIN-at-Musicplant-Offline-Fansign-Event",
+          "caption": "Musicplant Offline Fansign Event · 2025-09-16",
+          "shoot": "2025-09-16 musicplant-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/2c/5/250919-CORTIS-MARTIN-at-Music-Bank-Pre-recording-documents-1.jpeg",
+          "alt": "Martin — Music Bank Pre-recording (2025-09-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250919-CORTIS-MARTIN-at-Music-Bank-Pre-recording",
+          "caption": "Music Bank Pre-recording · 2025-09-19",
+          "shoot": "2025-09-19 music-bank-pre-recording"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/2/250928-CORTIS-MARTIN-at-Jo-Eun-Music-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Martin — Jo-Eun Music Offline Fansign Event (2025-09-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250928-CORTIS-MARTIN-at-Jo-Eun-Music-Offline-Fansign-Event",
+          "caption": "Jo-Eun Music Offline Fansign Event · 2025-09-28",
+          "shoot": "2025-09-28 jo-eun-music-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/db/0/251006-CORTIS-INSTAGRAM-UPDATE-MARTIN-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-10-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251006-CORTIS-INSTAGRAM-UPDATE-MARTIN",
+          "caption": "Instagram update · 2025-10-06",
+          "shoot": "2025-10-06 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Cortis_Martin_at_TikTok_Awards_Korea.jpg",
+          "alt": "Martin — TikTok Awards Korea (2025-10-25)",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_Martin_at_TikTok_Awards_Korea.jpg",
+          "caption": "TikTok Awards Korea · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/e9/4/251026-CORTIS-MARTIN-at-Weverse-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Martin — Weverse Offline Fansign Event (2025-10-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251026-CORTIS-MARTIN-at-Weverse-Offline-Fansign-Event",
+          "caption": "Weverse Offline Fansign Event · 2025-10-26",
+          "shoot": "2025-10-26 weverse-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/3/251207-Martin-at-KHH-Airport-documents-1.jpeg",
+          "alt": "Martin — KHH Airport (2025-12-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-Martin-at-KHH-Airport",
+          "caption": "KHH Airport · 2025-12-07",
+          "shoot": "2025-12-07 khh-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/1/251218-Cortis-Instagram-update-Martin-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-12-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251218-Cortis-Instagram-update-Martin",
+          "caption": "Instagram update · 2025-12-18",
+          "shoot": "2025-12-18 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7b/1/251227-CORTIS-Instagram-Update-Martin-documents-1.jpeg",
+          "alt": "Martin — Instagram update (2025-12-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-CORTIS-Instagram-Update-Martin",
+          "caption": "Instagram update · 2025-12-27",
+          "shoot": "2025-12-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2a/5/260108-CORTIS-Martin-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Martin — ICN Airport (2026-01-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260108-cortis-martin-at-icn-airport",
+          "caption": "ICN Airport · 2026-01-08",
+          "shoot": "2026-01-08 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774345726589-xiy3ht-0.webp",
+          "alt": "Martin — Instagram update (2026-03-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260321-cortis-instagram-update-martin",
+          "caption": "Instagram update · 2026-03-21",
+          "shoot": "2026-03-21 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777637477024-czm8px-0.png",
+          "alt": "Martin — “REDRED” at MBC Music Core (2026-04-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260425-martin-redred-at-mbc-music-core",
+          "caption": "“REDRED” at MBC Music Core · 2026-04-25",
+          "shoot": "2026-04-25 redred-at-mbc-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777931128674-rgsvcw-0.jpg",
+          "alt": "Martin — ‘GREENGREEN’ Release Party (2026-05-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260504-martin-at-greengreen-release-party",
+          "caption": "‘GREENGREEN’ Release Party · 2026-05-04",
+          "shoot": "2026-05-04 greengreen-release-party"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778846657028-hk5jlo-0.jpg",
+          "alt": "Martin — 'TNT' at Inkigayo On-site Photo (2026-05-10)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260510-martin-tnt-at-inkigayo-on-site-photo",
+          "caption": "'TNT' at Inkigayo On-site Photo · 2026-05-10",
+          "shoot": "2026-05-10 tnt-at-inkigayo-on-site-photo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793050099759-18d816-0.jpg",
+          "alt": "Martin — Music Korea Fansign (2026-05-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260522-martin-at-music-korea-fansign",
+          "caption": "Music Korea Fansign · 2026-05-22",
+          "shoot": "2026-05-22 music-korea-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780029588476-g1ix41-0.jpg",
+          "alt": "Martin — Kyunghee University Festival (2026-05-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260528-martin-at-kyunghee-university-festival",
+          "caption": "Kyunghee University Festival · 2026-05-28",
+          "shoot": "2026-05-28 kyunghee-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045477661-q2qwyg-0.jpg",
+          "alt": "Martin — Allobank Festival (2026-06-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260620-martin-at-allobank-festival",
+          "caption": "Allobank Festival · 2026-06-20",
+          "shoot": "2026-06-20 allobank-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793037311607-al31kh-0.jpg",
+          "alt": "Martin — PYPD in Incheon Day 1 (2026-07-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260718-martin-pypd-in-incheon-day-1",
+          "caption": "PYPD in Incheon Day 1 · 2026-07-18",
+          "shoot": "2026-07-18 pypd-in-incheon-day-1"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787474164284-ib4wur-4.jpg",
+          "alt": "Martin — PYPD in Seoul Day 1 (2026-08-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260822-martin-at-pypd-in-seoul-day-1",
+          "caption": "PYPD in Seoul Day 1 · 2026-08-22",
+          "shoot": "2026-08-22 pypd-in-seoul-day-1"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794918541966-p6kjog-0.jpg",
+          "alt": "Martin — ‘GREENGREEN_playextended’ (Vinyl Ver.) Fansign (2026-11-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-martin-at-greengreenplayextended-vinyl-ver-fansign",
+          "caption": "‘GREENGREEN_playextended’ (Vinyl Ver.) Fansign · 2026-11-17",
+          "shoot": "2026-11-17 greengreen-playextended-vinyl-ver-fansig"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793114825643-g0rlyj-0.webp",
+          "alt": "Martin — ACUVUE Korea Instagram update (2026-10-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261027-acuvuekr-instagram-update-with-martin",
+          "caption": "ACUVUE Korea Instagram update · 2026-10-27",
+          "shoot": "2026-10-27 acuvuekr-instagram-update-with"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Martin_(singer)"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Martin"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=CORTIS%20Martin"
+        }
+      ]
+    },
+    {
+      "id": "james",
+      "stageName": "James",
+      "hangul": "제임스",
+      "birthName": "Chao Yufan (趙雨凡)",
+      "birthday": "2005-10-14",
+      "birthplace": "Hong Kong",
+      "nationality": "Thai-Taiwanese",
+      "positions": [],
+      "heightCm": "176–178",
+      "mbti": "INTP",
+      "symbol": "🦅 Eagle",
+      "color": "#30a46c",
+      "recognitionTips": [
+        "The oldest member (born 2005), a few years older than the rest.",
+        "The non-Korean member: born in Hong Kong, of Thai and Chinese descent, and speaks five languages.",
+        "Known first as a choreographer and producer: he was in BigHit’s pre-debut “Trainee A” project."
+      ],
+      "facts": [
+        "Co-produced TXT’s “Deja Vu” and “Miracle” and ILLIT’s “Magnetic” before debuting.",
+        "Has credits on “GO!”, “JoyRide” and “Lullaby”, and helped make the “GO!” choreography."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/86/0/250815-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-08-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250815-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-08-15",
+          "shoot": "2025-08-15 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/59/1/250821-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-08-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250821-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-08-21",
+          "shoot": "2025-08-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ca/4/250824-CORTIS-JAMES-What-You-Want-at-INKIGAYO-documents-1.jpeg",
+          "alt": "James — 'What You Want' at Inkigayo (2025-08-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250824-CORTIS-JAMES-What-You-Want-at-INKIGAYO",
+          "caption": "'What You Want' at Inkigayo · 2025-08-24",
+          "shoot": "2025-08-24 what-you-want-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/9c/4/250829-CORTIS-JAMES-at-Music-Bank-documents-1.jpeg",
+          "alt": "James — Music Bank (2025-08-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250829-CORTIS-JAMES-at-Music-Bank",
+          "caption": "Music Bank · 2025-08-29",
+          "shoot": "2025-08-29 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/81/5/250904-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-09-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250904-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-09-04",
+          "shoot": "2025-09-04 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e4/4/250911-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-09-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250911-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-09-11",
+          "shoot": "2025-09-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/0/250914-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-09-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250914-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b8/4/240916-CORTIS-JAMES-at-Musicplant-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "James — Musicplant Offline Fansign Event (2025-09-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240916-CORTIS-JAMES-at-Musicplant-Offline-Fansign-Event",
+          "caption": "Musicplant Offline Fansign Event · 2025-09-16",
+          "shoot": "2025-09-16 musicplant-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/31/5/250919-CORTIS-JAMES-at-Music-Bank-Pre-recording-documents-1.jpeg",
+          "alt": "James — Music Bank Pre-recording (2025-09-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250919-CORTIS-JAMES-at-Music-Bank-Pre-recording",
+          "caption": "Music Bank Pre-recording · 2025-09-19",
+          "shoot": "2025-09-19 music-bank-pre-recording"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/4/250923-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-09-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250923-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-09-23",
+          "shoot": "2025-09-23 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/60/3/250928-CORTIS-JAMES-at-Jo-Eun-Music-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "James — Jo-Eun Music Offline Fansign Event (2025-09-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250928-CORTIS-JAMES-at-Jo-Eun-Music-Offline-Fansign-Event",
+          "caption": "Jo-Eun Music Offline Fansign Event · 2025-09-28",
+          "shoot": "2025-09-28 jo-eun-music-offline-fansign-event"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/JAMES_of_CORTIS_at_Airport_in_20251001.png",
+          "alt": "James — Airport departure (2025-10-01)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAMES_of_CORTIS_at_Airport_in_20251001.png",
+          "caption": "Airport departure · 2025-10-01",
+          "shoot": "2025-10-01 airport-departure"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/4/251006-CORTIS-INSTAGRAM-UPDATE-JAMES-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-10-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251006-CORTIS-INSTAGRAM-UPDATE-JAMES",
+          "caption": "Instagram update · 2025-10-06",
+          "shoot": "2025-10-06 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/1/251025-CORTIS-JAMES-at-Fanplee-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "James — Fanplee Offline Fansign Event (2025-10-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-CORTIS-JAMES-at-Fanplee-Offline-Fansign-Event",
+          "caption": "Fanplee Offline Fansign Event · 2025-10-25",
+          "shoot": "2025-10-25 fanplee-offline-fansign-event"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Cortis_James_at_TikTok_Awards_Korea.jpg",
+          "alt": "James — TikTok Awards Korea (2025-10-25)",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_James_at_TikTok_Awards_Korea.jpg",
+          "caption": "TikTok Awards Korea · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/84/3/251121-CORTIS-Instagram-Update-James-documents-1.jpeg",
+          "alt": "James — Instagram update (2025-11-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251121-CORTIS-Instagram-Update-James",
+          "caption": "Instagram update · 2025-11-21",
+          "shoot": "2025-11-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ca/4/251206-James-at-2025-Asia-Artist-Awards-documents-1.jpeg",
+          "alt": "James — 2025 Asia Artist Awards (2025-12-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-James-at-2025-Asia-Artist-Awards",
+          "caption": "2025 Asia Artist Awards · 2025-12-06",
+          "shoot": "2025-12-06 2025-asia-artist-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/21/3/251214-James-at-KBS-Music-Bank-Festival-2025-in-Japan-documents-1.jpeg",
+          "alt": "James — KBS Music Bank Festival 2025 in Japan (2025-12-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-James-at-KBS-Music-Bank-Festival-2025-in-Japan",
+          "caption": "KBS Music Bank Festival 2025 in Japan · 2025-12-14",
+          "shoot": "2025-12-14 kbs-music-bank-festival-2025-in-japan"
+        },
+        {
+          "url": "https://kpopping.com/documents/1b/2/251225-James-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "James — 2025 SBS Gayo Daejeon (2025-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-CORTIS-James-at-2025-SBS-Gayo-Daejeon",
+          "caption": "2025 SBS Gayo Daejeon · 2025-12-25",
+          "shoot": "2025-12-25 2025-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/13/4/251231-CORTIS-James-at-the-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "James — 2025 MBC Gayo Daejejeon (2025-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-CORTIS-James-at-the-2025-MBC-Gayo-Daejejeon",
+          "caption": "2025 MBC Gayo Daejejeon · 2025-12-31",
+          "shoot": "2025-12-31 the-2025-mbc-gayo-daejejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/4/260107-CORTIS-James-at-Dior-Event-documents-1.jpeg",
+          "alt": "James — Dior Event (2026-01-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260107-cortis-james-at-dior-event",
+          "caption": "Dior Event · 2026-01-07",
+          "shoot": "2026-01-07 dior-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785738975314-munjte-0.jpg",
+          "alt": "James — Instagram update (2026-01-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260127-cortis-instagram-update-james",
+          "caption": "Instagram update · 2026-01-27",
+          "shoot": "2026-01-27 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772871917786-xniy4h-0.jpeg",
+          "alt": "James — Busking Hongdae (2026-03-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260307-james-at-busking-hongdae",
+          "caption": "Busking Hongdae · 2026-03-07",
+          "shoot": "2026-03-07 busking-hongdae"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777637511760-s2uap5-0.png",
+          "alt": "James — “REDRED” at MBC Music Core (2026-04-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260425-james-redred-at-mbc-music-core",
+          "caption": "“REDRED” at MBC Music Core · 2026-04-25",
+          "shoot": "2026-04-25 redred-at-mbc-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777931050391-7nuvgb-0.jpg",
+          "alt": "James — ‘GREENGREEN’ Release Party (2026-05-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260504-james-at-greengreen-release-party",
+          "caption": "‘GREENGREEN’ Release Party · 2026-05-04",
+          "shoot": "2026-05-04 greengreen-release-party"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778846529542-4y97nd-0.jpg",
+          "alt": "James — 'TNT' at Inkigayo On-site Photo (2026-05-10)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260510-james-tnt-at-inkigayo-on-site-photo",
+          "caption": "'TNT' at Inkigayo On-site Photo · 2026-05-10",
+          "shoot": "2026-05-10 tnt-at-inkigayo-on-site-photo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779301713844-nvxw87-0.jpg",
+          "alt": "James — Korea University Daedongje Festival (2026-05-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260519-james-at-korea-university-daedongje-festival",
+          "caption": "Korea University Daedongje Festival · 2026-05-19",
+          "shoot": "2026-05-19 korea-university-daedongje-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780029492365-i642ze-0.jpg",
+          "alt": "James — Kyunghee University Festival (2026-05-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260528-james-at-kyunghee-university-festival",
+          "caption": "Kyunghee University Festival · 2026-05-28",
+          "shoot": "2026-05-28 kyunghee-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793044508651-ayb6iz-1.jpg",
+          "alt": "James — Fnac Fansign Event in Paris (2026-07-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260725-james-at-the-fnac-fansign-event-in-paris",
+          "caption": "Fnac Fansign Event in Paris · 2026-07-25",
+          "shoot": "2026-07-25 the-fnac-fansign-event-in-paris"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787491183212-cjnyds-0.jpg",
+          "alt": "James — PYPD in Seoul Day 2 (2026-08-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260823-james-at-pypd-in-seoul-day-2",
+          "caption": "PYPD in Seoul Day 2 · 2026-08-23",
+          "shoot": "2026-08-23 pypd-in-seoul-day-2"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789247038741-zv1tpe-2.jpg",
+          "alt": "James — Music Bank Barcelona (2026-09-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260912-james-at-music-bank-barcelona",
+          "caption": "Music Bank Barcelona · 2026-09-12",
+          "shoot": "2026-09-12 music-bank-barcelona"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794928325470-8dkb33-0.webp",
+          "alt": "James — ACUVUE Korea Instagram update (2026-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-acuvuekr-instagram-update-james",
+          "caption": "ACUVUE Korea Instagram update · 2026-11-17",
+          "shoot": "2026-11-17 acuvuekr-instagram-update"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:James_(singer)"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/James"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=CORTIS%20James"
+        }
+      ]
+    },
+    {
+      "id": "juhoon",
+      "stageName": "Juhoon",
+      "hangul": "주훈",
+      "birthName": "Kim Ju-hoon (김주훈)",
+      "birthday": "2008-01-03",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "175–176",
+      "mbti": "ISFP",
+      "symbol": "🐢 Turtle",
+      "color": "#3e63dd",
+      "recognitionTips": [
+        "The calm, quiet one: James picked him as the member he’d want on a desert island because he’s the calmest.",
+        "The last to join: he only became a BigHit trainee in 2023–24.",
+        "The food member: asks everyone what they want to eat every day, and (per Martin) eats the most."
+      ],
+      "facts": [
+        "Was a child model and played youth basketball before training.",
+        "Has writing credits on “GO!”, “What You Want”, “FaSHioN” and “JoyRide”."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/9c/4/250815-CORTIS-INSTAGRAM-UPDATE-JUHOON-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-08-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250815-CORTIS-INSTAGRAM-UPDATE-JUHOON",
+          "caption": "Instagram update · 2025-08-15",
+          "shoot": "2025-08-15 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/27/1/250821-CORTIS-INSTAGRAM-UPDATE-JUHOON-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-08-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250821-CORTIS-INSTAGRAM-UPDATE-JUHOON",
+          "caption": "Instagram update · 2025-08-21",
+          "shoot": "2025-08-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/1/250824-CORTIS-JUHOON-What-You-Want-at-INKIGAYO-documents-1.jpeg",
+          "alt": "Juhoon — 'What You Want' at Inkigayo (2025-08-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250824-CORTIS-JUHOON-What-You-Want-at-INKIGAYO",
+          "caption": "'What You Want' at Inkigayo · 2025-08-24",
+          "shoot": "2025-08-24 what-you-want-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/3/250829-CORTIS-JUHOON-at-Music-Bank-documents-1.jpeg",
+          "alt": "Juhoon — Music Bank (2025-08-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250829-CORTIS-JUHOON-at-Music-Bank",
+          "caption": "Music Bank · 2025-08-29",
+          "shoot": "2025-08-29 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/c4/4/250905-CORTIS-JUHOON-at-2025-K-Festa-documents-1.jpeg",
+          "alt": "Juhoon — 2025 K-Festa (2025-09-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250905-CORTIS-JUHOON-at-2025-K-Festa",
+          "caption": "2025 K-Festa · 2025-09-05",
+          "shoot": "2025-09-05 2025-k-festa"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/4/250911-CORTIS-INSTAGRAM-UPDATE-JUHOON-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-09-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250911-CORTIS-INSTAGRAM-UPDATE-JUHOON",
+          "caption": "Instagram update · 2025-09-11",
+          "shoot": "2025-09-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e9/1/250914-CORTIS-INSTAGRAM-UPDATE-JUHOON-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-09-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250914-CORTIS-INSTAGRAM-UPDATE-JUHOON",
+          "caption": "Instagram update · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/JUHOON_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "alt": "Juhoon — SBS Cultwo Show (2025-09-14)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JUHOON_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "caption": "SBS Cultwo Show · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/5/240916-CORTIS-JUHOON-at-Musicplant-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Juhoon — Musicplant Offline Fansign Event (2025-09-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240916-CORTIS-JUHOON-at-Musicplant-Offline-Fansign-Event",
+          "caption": "Musicplant Offline Fansign Event · 2025-09-16",
+          "shoot": "2025-09-16 musicplant-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/58/4/250920-CORTIS-JUHOON-at-Bluedream-Media-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Juhoon — Bluedream Media Offline Fansign Event (2025-09-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250920-CORTIS-JUHOON-at-Bluedream-Media-Offline-Fansign-Event",
+          "caption": "Bluedream Media Offline Fansign Event · 2025-09-20",
+          "shoot": "2025-09-20 bluedream-media-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/5/250923-CORTIS-INSTAGRAM-UPDATE-JUHOON-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-09-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250923-CORTIS-INSTAGRAM-UPDATE-JUHOON",
+          "caption": "Instagram update · 2025-09-23",
+          "shoot": "2025-09-23 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c2/4/250928-Juhoon-Special-MC-at-SBS-Inkigayo-On-Site-Photos-documents-1.jpeg",
+          "alt": "Juhoon — Special MC at SBS Inkigayo On-Site Photos (2025-09-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250928-Juhoon-Special-MC-at-SBS-Inkigayo-On-Site-Photos",
+          "caption": "Special MC at SBS Inkigayo On-Site Photos · 2025-09-28",
+          "shoot": "2025-09-28 special-mc-at-sbs-inkigayo-on-site-photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/6a/2/251011-CORTIS-JUHOON-at-Red-Bull-Dance-Your-Style-World-Finals-documents-1.jpeg",
+          "alt": "Juhoon — Red Bull Dance Your Style World Finals (2025-10-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251011-CORTIS-JUHOON-at-Red-Bull-Dance-Your-Style-World-Finals",
+          "caption": "Red Bull Dance Your Style World Finals · 2025-10-11",
+          "shoot": "2025-10-11 red-bull-dance-your-style-world-finals"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cortis_Juhoon_at_TikTok_Awards_Korea.jpg",
+          "alt": "Juhoon — TikTok Awards Korea (2025-10-25)",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_Juhoon_at_TikTok_Awards_Korea.jpg",
+          "caption": "TikTok Awards Korea · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/d2/1/251026-CORTIS-JUHOON-at-Weverse-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Juhoon — Weverse Offline Fansign Event (2025-10-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251026-CORTIS-JUHOON-at-Weverse-Offline-Fansign-Event",
+          "caption": "Weverse Offline Fansign Event · 2025-10-26",
+          "shoot": "2025-10-26 weverse-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/89/4/251118-Juhoon-at-World-Cup-Stadium-in-Seoul-documents-1.jpeg",
+          "alt": "Juhoon — World Cup Stadium in Seoul (2025-11-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251118-Juhoon-at-World-Cup-Stadium-in-Seoul",
+          "caption": "World Cup Stadium in Seoul · 2025-11-18",
+          "shoot": "2025-11-18 world-cup-stadium-in-seoul"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/2/251211-Cortis-Instagram-update-Juhoon-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-12-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251211-Cortis-Instagram-update-Juhoon",
+          "caption": "Instagram update · 2025-12-11",
+          "shoot": "2025-12-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/cd/4/251227-CORTIS-Instagram-Update-Juhoon-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2025-12-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-CORTIS-Instagram-Update-Juhoon",
+          "caption": "Instagram update · 2025-12-27",
+          "shoot": "2025-12-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7d/0/260105-CORTIS-Instagram-Update-Juhoon-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2026-01-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260105-CORTIS-Instagram-Update-Juhoon",
+          "caption": "Instagram update · 2026-01-05",
+          "shoot": "2026-01-05 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/4/260109-CORTIS-Instagram-Update-Juhoon-documents-1.jpeg",
+          "alt": "Juhoon — Instagram update (2026-01-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260109-CORTIS-Instagram-Update-Juhoon",
+          "caption": "Instagram update · 2026-01-09",
+          "shoot": "2026-01-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776306553461-o5zu2x-0.jpg",
+          "alt": "Juhoon — GMP Airport (2026-04-16)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260416-juhoon-at-gmp-airport",
+          "caption": "GMP Airport · 2026-04-16",
+          "shoot": "2026-04-16 gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777188044632-xy28yn-0.jpg",
+          "alt": "Juhoon — SBS Inkigayo \"Inkigayo ON THE GO\" (2026-04-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260426-juhoon-at-sbs-inkigayo-inkigayo-on-the-go",
+          "caption": "SBS Inkigayo \"Inkigayo ON THE GO\" · 2026-04-26",
+          "shoot": "2026-04-26 sbs-inkigayo-inkigayo-on-the-go"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777930916395-nqds1g-0.jpg",
+          "alt": "Juhoon — ‘GREENGREEN’ Release Party (2026-05-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260504-juhoon-at-greengreen-release-party",
+          "caption": "‘GREENGREEN’ Release Party · 2026-05-04",
+          "shoot": "2026-05-04 greengreen-release-party"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778846417452-6hynjv-0.jpg",
+          "alt": "Juhoon — 'TNT' at Inkigayo On-site Photo (2026-05-10)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260510-juhoon-tnt-at-inkigayo-on-site-photo",
+          "caption": "'TNT' at Inkigayo On-site Photo · 2026-05-10",
+          "shoot": "2026-05-10 tnt-at-inkigayo-on-site-photo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779301861684-e7hwgi-0.jpg",
+          "alt": "Juhoon — Korea University Daedongje Festival (2026-05-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260519-juhoon-at-korea-university-daedongje-festival",
+          "caption": "Korea University Daedongje Festival · 2026-05-19",
+          "shoot": "2026-05-19 korea-university-daedongje-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780029213525-brz10e-0.jpg",
+          "alt": "Juhoon — Kyunghee University Festival (2026-05-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260528-juhoon-at-kyunghee-university-festival",
+          "caption": "Kyunghee University Festival · 2026-05-28",
+          "shoot": "2026-05-28 kyunghee-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782558257463-qebp6h-1.jpg",
+          "alt": "Juhoon — ICN Airport (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-juhoon-at-icn-airport",
+          "caption": "ICN Airport · 2026-06-27",
+          "shoot": "2026-06-27 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785090615037-m9ibbn-0.png",
+          "alt": "Juhoon — KMA 2026 (2026-07-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260726-juhoon-at-kma-2026",
+          "caption": "KMA 2026 · 2026-07-26",
+          "shoot": "2026-07-26 kma-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788059890856-ufq2hw-0.jpg",
+          "alt": "Juhoon — Instagram update (2026-08-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260828-juhoon-instagram-update",
+          "caption": "Instagram update · 2026-08-28",
+          "shoot": "2026-08-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790190299896-2jmlj5-3.jpg",
+          "alt": "Juhoon — Inkigayo Live in Tokyo 2026 (2026-09-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260922-juhoon-at-inkigayo-live-in-tokyo-2026",
+          "caption": "Inkigayo Live in Tokyo 2026 · 2026-09-22",
+          "shoot": "2026-09-22 inkigayo-live-in-tokyo-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794922680370-izygpw-0.jpg",
+          "alt": "Juhoon — ‘GREENGREEN_playextended’ (Vinyl Ver.) Fansign (2026-11-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-juhoon-at-greengreenplayextended-vinyl-ver-fansign",
+          "caption": "‘GREENGREEN_playextended’ (Vinyl Ver.) Fansign · 2026-11-17",
+          "shoot": "2026-11-17 greengreen-playextended-vinyl-ver-fansig"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Juhoon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=CORTIS%20Juhoon"
+        }
+      ]
+    },
+    {
+      "id": "seonghyeon",
+      "stageName": "Seonghyeon",
+      "hangul": "성현",
+      "birthName": "Eom Seong-hyeon (엄성현)",
+      "birthday": "2009-01-13",
+      "birthplace": "Seo-gu, Daejeon, South Korea",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "175",
+      "mbti": "INTP",
+      "symbol": "🦊 Fox",
+      "color": "#8b8d98",
+      "recognitionTips": [
+        "One of the two 2009-born youngest members, a month older than maknae Keonho.",
+        "The longest trainee: about five years, with around a hundred songs he made himself along the way.",
+        "Into skateboarding, cycling and basketball; his favourite snack, the acai bowl, matches the group’s song “ACAI”."
+      ],
+      "facts": [
+        "Has writing credits on every song of the debut EP and helped make the “GO!” choreography.",
+        "Joined BigHit Music in 2021."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/4e/4/250815-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2025-08-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250815-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON",
+          "caption": "Instagram update · 2025-08-15",
+          "shoot": "2025-08-15 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/0/250821-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2025-08-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250821-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON",
+          "caption": "Instagram update · 2025-08-21",
+          "shoot": "2025-08-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/25/3/250824-CORTIS-SEONGHYEON-What-You-Want-at-INKIGAYO-documents-1.jpeg",
+          "alt": "Seonghyeon — 'What You Want' at Inkigayo (2025-08-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250824-CORTIS-SEONGHYEON-What-You-Want-at-INKIGAYO",
+          "caption": "'What You Want' at Inkigayo · 2025-08-24",
+          "shoot": "2025-08-24 what-you-want-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/fe/1/250829-CORTIS-SEONGHYEON-at-Music-Bank-documents-1.jpeg",
+          "alt": "Seonghyeon — Music Bank (2025-08-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250829-CORTIS-SEONGHYEON-at-Music-Bank",
+          "caption": "Music Bank · 2025-08-29",
+          "shoot": "2025-08-29 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/d9/4/250905-CORTIS-SEONGHYEON-at-2025-K-Festa-documents-1.jpeg",
+          "alt": "Seonghyeon — 2025 K-Festa (2025-09-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250905-CORTIS-SEONGHYEON-at-2025-K-Festa",
+          "caption": "2025 K-Festa · 2025-09-05",
+          "shoot": "2025-09-05 2025-k-festa"
+        },
+        {
+          "url": "https://kpopping.com/documents/a5/1/250911-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2025-09-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250911-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON",
+          "caption": "Instagram update · 2025-09-11",
+          "shoot": "2025-09-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/3/250914-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2025-09-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250914-CORTIS-INSTAGRAM-UPDATE-SEONGHYEON",
+          "caption": "Instagram update · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/SEONGHYEON_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "alt": "Seonghyeon — SBS Cultwo Show (2025-09-14)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEONGHYEON_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "caption": "SBS Cultwo Show · 2025-09-14",
+          "shoot": "2025-09-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/bf/0/240916-CORTIS-SEONGHYEON-at-Musicplant-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Seonghyeon — Musicplant Offline Fansign Event (2025-09-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240916-CORTIS-SEONGHYEON-at-Musicplant-Offline-Fansign-Event",
+          "caption": "Musicplant Offline Fansign Event · 2025-09-16",
+          "shoot": "2025-09-16 musicplant-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ee/1/250920-CORTIS-SEONGHYEON-at-Bluedream-Media-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Seonghyeon — Bluedream Media Offline Fansign Event (2025-09-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250920-CORTIS-SEONGHYEON-at-Bluedream-Media-Offline-Fansign-Event",
+          "caption": "Bluedream Media Offline Fansign Event · 2025-09-20",
+          "shoot": "2025-09-20 bluedream-media-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/1/251011-CORTIS-SEONGHYEON-at-Red-Bull-Dance-Your-Style-World-Finals-documents-1.jpeg",
+          "alt": "Seonghyeon — Red Bull Dance Your Style World Finals (2025-10-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251011-CORTIS-SEONGHYEON-at-Red-Bull-Dance-Your-Style-World-Finals",
+          "caption": "Red Bull Dance Your Style World Finals · 2025-10-11",
+          "shoot": "2025-10-11 red-bull-dance-your-style-world-finals"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cortis_Seonghyeon_at_TikTok_Awards_Korea.jpg",
+          "alt": "Seonghyeon — TikTok Awards Korea (2025-10-25)",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_Seonghyeon_at_TikTok_Awards_Korea.jpg",
+          "caption": "TikTok Awards Korea · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/42/4/251026-CORTIS-SEONGHYEON-at-Weverse-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Seonghyeon — Weverse Offline Fansign Event (2025-10-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251026-CORTIS-SEONGHYEON-at-Weverse-Offline-Fansign-Event",
+          "caption": "Weverse Offline Fansign Event · 2025-10-26",
+          "shoot": "2025-10-26 weverse-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/5/251118-Seonghyeon-at-World-Cup-Stadium-in-Seoul-documents-1.jpeg",
+          "alt": "Seonghyeon — World Cup Stadium in Seoul (2025-11-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251118-Seonghyeon-at-World-Cup-Stadium-in-Seoul",
+          "caption": "World Cup Stadium in Seoul · 2025-11-18",
+          "shoot": "2025-11-18 world-cup-stadium-in-seoul"
+        },
+        {
+          "url": "https://kpopping.com/documents/35/5/251128-Seonghyeon-at-MAMA-AWARDS-2025-documents-1.jpeg",
+          "alt": "Seonghyeon — 2025 MAMA Awards (2025-11-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251128-Seonghyeon-at-MAMA-AWARDS",
+          "caption": "2025 MAMA Awards · 2025-11-28",
+          "shoot": "2025-11-28 mama-awards-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/4/251207-Seonghyeon-at-KHH-Airport-documents-1.jpeg",
+          "alt": "Seonghyeon — KHH Airport (2025-12-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-Seonghyeon-at-KHH-Airport",
+          "caption": "KHH Airport · 2025-12-07",
+          "shoot": "2025-12-07 khh-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/3/251220-Cortis-instagram-update-Seonghyeon-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2025-12-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251220-Cortis-instagram-update-Seonghyeon",
+          "caption": "Instagram update · 2025-12-20",
+          "shoot": "2025-12-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/9f/2/251227-CORTIS-Instagram-Update-Seonghyeon-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2025-12-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-CORTIS-Instagram-Update-Seonghyeon",
+          "caption": "Instagram update · 2025-12-27",
+          "shoot": "2025-12-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f0/4/260104-CORTIS-Instagram-Update-Seonghyeon-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2026-01-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260104-CORTIS-Instagram-Update-Seonghyeon",
+          "caption": "Instagram update · 2026-01-04",
+          "shoot": "2026-01-04 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/0/260109-CORTIS-Instagram-Update-Seonghyeon-documents-1.jpeg",
+          "alt": "Seonghyeon — Instagram update (2026-01-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260109-CORTIS-Instagram-Update-Seonghyeon",
+          "caption": "Instagram update · 2026-01-09",
+          "shoot": "2026-01-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772872092250-z3b1eb-0.jpeg",
+          "alt": "Seonghyeon — Busking Hongdae (2026-03-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260307-seonghyeon-at-busking-hongdae",
+          "caption": "Busking Hongdae · 2026-03-07",
+          "shoot": "2026-03-07 busking-hongdae"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777637576625-nc0tkj-0.png",
+          "alt": "Seonghyeon — “REDRED” at MBC Music Core (2026-04-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260425-seonghyeon-redred-at-mbc-music-core",
+          "caption": "“REDRED” at MBC Music Core · 2026-04-25",
+          "shoot": "2026-04-25 redred-at-mbc-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777931316899-4o2d98-0.jpg",
+          "alt": "Seonghyeon — ‘GREENGREEN’ Release Party (2026-05-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260504-seonghyeon-at-greengreen-release-party",
+          "caption": "‘GREENGREEN’ Release Party · 2026-05-04",
+          "shoot": "2026-05-04 greengreen-release-party"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778879063994-ynrcrn-0.jpg",
+          "alt": "Seonghyeon — “TNT” at MBC Music Core On-Site Photos (2026-05-09)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260509-seonghyeon-tnt-at-mbc-music-core-on-site-photos",
+          "caption": "“TNT” at MBC Music Core On-Site Photos · 2026-05-09",
+          "shoot": "2026-05-09 tnt-at-mbc-music-core-on-site-photos"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779301980287-wyshrt-0.jpg",
+          "alt": "Seonghyeon — Korea University Daedongje Festival (2026-05-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260519-seonghyeon-at-korea-university-daedongje-festival",
+          "caption": "Korea University Daedongje Festival · 2026-05-19",
+          "shoot": "2026-05-19 korea-university-daedongje-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780029277909-n8j49d-0.jpg",
+          "alt": "Seonghyeon — Kyunghee University Festival (2026-05-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260528-seonghyeon-at-kyunghee-university-festival",
+          "caption": "Kyunghee University Festival · 2026-05-28",
+          "shoot": "2026-05-28 kyunghee-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045026945-werm7q-0.jpg",
+          "alt": "Seonghyeon — Allobank Festival (2026-06-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260620-seonghyeon-at-allobank-festival",
+          "caption": "Allobank Festival · 2026-06-20",
+          "shoot": "2026-06-20 allobank-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787491292501-i74r45-0.jpg",
+          "alt": "Seonghyeon — PYPD in Seoul Day 2 (2026-08-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260823-seonghyeon-at-pypd-in-seoul-day-2",
+          "caption": "PYPD in Seoul Day 2 · 2026-08-23",
+          "shoot": "2026-08-23 pypd-in-seoul-day-2"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789134917982-3nl2qu-0.jpg",
+          "alt": "Seonghyeon — ICN (2026-09-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260911-seonghyeon-icn",
+          "caption": "ICN Airport · 2026-09-11",
+          "shoot": "2026-09-11 icn"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790190439467-2ii6wq-0.jpg",
+          "alt": "Seonghyeon — Inkigayo Live in Tokyo 2026 (2026-09-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260922-seonghyeon-at-inkigayo-live-in-tokyo-2026",
+          "caption": "Inkigayo Live in Tokyo 2026 · 2026-09-22",
+          "shoot": "2026-09-22 inkigayo-live-in-tokyo-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792935029566-2cg60z-0.webp",
+          "alt": "Seonghyeon — Instagram update (2026-10-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261023-cortis-instagram-update-seonghyeon2",
+          "caption": "Instagram update · 2026-10-23",
+          "shoot": "2026-10-23 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794946000080-5z0kom-0.jpg",
+          "alt": "Seonghyeon — ‘GREENGREEN_playextended’ (Vinyl Ver.) Fansign (2026-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-seonghyeon-at-greengreenplayextended-vinyl-ver-fansign",
+          "caption": "‘GREENGREEN_playextended’ (Vinyl Ver.) Fansign · 2026-11-17",
+          "shoot": "2026-11-17 greengreen-playextended-vinyl-ver-fansig"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Seonghyeon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=CORTIS%20Seonghyeon"
+        }
+      ]
+    },
+    {
+      "id": "keonho",
+      "stageName": "Keonho",
+      "hangul": "건호",
+      "birthName": "An Keon-ho (안건호)",
+      "birthday": "2009-02-14",
+      "birthplace": "Suwon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Maknae"
+      ],
+      "heightCm": "178",
+      "mbti": "INTP",
+      "symbol": "🐶 Puppy",
+      "color": "#f5d90a",
+      "recognitionTips": [
+        "The maknae (youngest), born on Valentine’s Day 2009.",
+        "Second-tallest after Martin (178 cm).",
+        "Has been a special MC on SBS Inkigayo, so he is often the one holding the mic on music shows."
+      ],
+      "facts": [
+        "A former competitive swimmer.",
+        "Has writing credits on “GO!”, “What You Want”, “FaSHioN” and “JoyRide”.",
+        "Has a Chihuahua named Cookie."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/57/1/250817-CORTIS-INSTAGRAM-UPDATE-KEONHO-documents-1.jpeg",
+          "alt": "Keonho — Instagram update (2025-08-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250817-CORTIS-INSTAGRAM-UPDATE-KEONHO",
+          "caption": "Instagram update · 2025-08-17",
+          "shoot": "2025-08-17 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/91/4/250821-CORTIS-INSTAGRAM-UPDATE-KEONHO-documents-1.jpeg",
+          "alt": "Keonho — Instagram update (2025-08-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250821-CORTIS-INSTAGRAM-UPDATE-KEONHO",
+          "caption": "Instagram update · 2025-08-21",
+          "shoot": "2025-08-21 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/1/250825-CORTIS-KEONHO-at-G-Park-Radio-Show-documents-1.jpeg",
+          "alt": "Keonho — G-Park Radio Show (2025-08-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250825-CORTIS-KEONHO-at-G-Park-Radio-Show",
+          "caption": "G-Park Radio Show · 2025-08-25",
+          "shoot": "2025-08-25 g-park-radio-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/44/4/250830-CORTIS-INSTAGRAM-UPDATE-KEONHO-documents-1.jpeg",
+          "alt": "Keonho — Instagram update (2025-08-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250830-CORTIS-INSTAGRAM-UPDATE-KEONHO",
+          "caption": "Instagram update · 2025-08-30",
+          "shoot": "2025-08-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/4/250912-KEONHO-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Keonho — Fansign event (2025-09-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250912-KEONHO-AT-FANSIGN-EVENT",
+          "caption": "Fansign event · 2025-09-12",
+          "shoot": "2025-09-12 fansign-event"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/KEONHO_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "alt": "Keonho — SBS Cultwo Show (2025-09-14)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KEONHO_of_CORTIS_at_Cultwo_Show_in_20250914.png",
+          "caption": "SBS Cultwo Show · 2025-09-14",
+          "shoot": "2025-09-14 sbs-cultwo-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/5/240916-CORTIS-KEONHO-at-Musicplant-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Keonho — Musicplant Offline Fansign Event (2025-09-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240916-CORTIS-KEONHO-at-Musicplant-Offline-Fansign-Event",
+          "caption": "Musicplant Offline Fansign Event · 2025-09-16",
+          "shoot": "2025-09-16 musicplant-offline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/5/250918-CORTIS-INSTAGRAM-UPDATE-KEONHO-documents-1.jpeg",
+          "alt": "Keonho — Instagram update (2025-09-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250918-CORTIS-INSTAGRAM-UPDATE-KEONHO",
+          "caption": "Instagram update · 2025-09-18",
+          "shoot": "2025-09-18 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/0/250921-CORTIS-KEONHO-GO-at-INKIGAYO-documents-1.jpeg",
+          "alt": "Keonho — 'GO!' at Inkigayo (2025-09-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250921-CORTIS-KEONHO-GO-at-INKIGAYO",
+          "caption": "'GO!' at Inkigayo · 2025-09-21",
+          "shoot": "2025-09-21 go-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/b8/4/250927-CORTIS-INSTAGRAM-UPDATE-KEONHO-documents-1.jpeg",
+          "alt": "Keonho — Instagram update (2025-09-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-CORTIS-INSTAGRAM-UPDATE-KEONHO",
+          "caption": "Instagram update · 2025-09-27",
+          "shoot": "2025-09-27 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/1/251001-CORTIS-KEONHO-at-Incheon-Los-Angeles-International-Airport-documents-1.jpeg",
+          "alt": "Keonho — Incheon/Los Angeles International Airport (2025-10-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251001-CORTIS-KEONHO-at-Incheon-Los-Angeles-International-Airport",
+          "caption": "Incheon/Los Angeles International Airport · 2025-10-01",
+          "shoot": "2025-10-01 incheon-los-angeles-international-airpor"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/2/251025-CORTIS-KEONHO-at-Fanplee-Offline-Fansign-Event-documents-1.jpeg",
+          "alt": "Keonho — Fanplee Offline Fansign Event (2025-10-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-CORTIS-KEONHO-at-Fanplee-Offline-Fansign-Event",
+          "caption": "Fanplee Offline Fansign Event · 2025-10-25",
+          "shoot": "2025-10-25 fanplee-offline-fansign-event"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Cortis_Keonho_at_TikTok_Awards_Korea.jpg",
+          "alt": "Keonho — TikTok Awards Korea (2025-10-25)",
+          "credit": "TenAsia",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_Keonho_at_TikTok_Awards_Korea.jpg",
+          "caption": "TikTok Awards Korea · 2025-10-25",
+          "shoot": "2025-10-25 tiktok-awards-korea"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/5/251103-Keonho-at-Music-Expo-Live-2025-in-Tokyo-Dome-documents-1.jpeg",
+          "alt": "Keonho — Music Expo Live 2025 in Tokyo Dome (2025-11-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251103-Keonho-at-Music-Expo-Live-2025-in-Tokyo-Dome",
+          "caption": "Music Expo Live 2025 in Tokyo Dome · 2025-11-03",
+          "shoot": "2025-11-03 music-expo-live-2025-in-tokyo-dome"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/5/251214-Keonho-at-KBS-Music-Bank-Festival-2025-in-Japan-documents-1.jpeg",
+          "alt": "Keonho — KBS Music Bank Festival 2025 in Japan (2025-12-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-Keonho-at-KBS-Music-Bank-Festival-2025-in-Japan",
+          "caption": "KBS Music Bank Festival 2025 in Japan · 2025-12-14",
+          "shoot": "2025-12-14 kbs-music-bank-festival-2025-in-japan"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/0/251223-Cortis-Instagram-update-Keonho-documents-1.jpeg",
+          "alt": "Keonho — Instagram update (2025-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251223-Cortis-Instagram-update-Keonho",
+          "caption": "Instagram update · 2025-12-23",
+          "shoot": "2025-12-23 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/73/1/251231-CORTIS-Keonho-at-the-2025-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Keonho — 2025 MBC Gayo Daejejeon (2025-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-CORTIS-Keonho-at-the-2025-MBC-Gayo-Daejejeon",
+          "caption": "2025 MBC Gayo Daejejeon · 2025-12-31",
+          "shoot": "2025-12-31 the-2025-mbc-gayo-daejejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/0/260107-CORTIS-Keonho-at-Dior-Event-documents-1.jpeg",
+          "alt": "Keonho — Dior Event (2026-01-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260107-CORTIS-Keonho-at-Dior-Event",
+          "caption": "Dior Event · 2026-01-07",
+          "shoot": "2026-01-07 dior-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785738691109-s5nlvc-0.jpg",
+          "alt": "Keonho — Instagram update (2026-01-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260127-cortis-instagram-update-keonho",
+          "caption": "Instagram update · 2026-01-27",
+          "shoot": "2026-01-27 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776306749254-1ojr4p-0.jpg",
+          "alt": "Keonho — GMP Airport (2026-04-16)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260416-keonho-at-gmp-airport",
+          "caption": "GMP Airport · 2026-04-16",
+          "shoot": "2026-04-16 gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777352865049-43mv22-0.jpg",
+          "alt": "Keonho — AirBnB Photowall (2026-04-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260428-keonho-at-airbnb-photowall",
+          "caption": "AirBnB Photowall · 2026-04-28",
+          "shoot": "2026-04-28 airbnb-photowall"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778877305320-nmotr1-0.jpg",
+          "alt": "Keonho — DANFESTA Dankook University Spring Festival (2026-05-13)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260513-keonho-at-danfesta-dankook-university-spring-festival",
+          "caption": "DANFESTA Dankook University Spring Festival · 2026-05-13",
+          "shoot": "2026-05-13 danfesta-dankook-university-spring-festi"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793049769370-q9iic2-0.jpg",
+          "alt": "Keonho — Music Korea Fansign (2026-05-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260522-keonho-at-music-korea-fansign",
+          "caption": "Music Korea Fansign · 2026-05-22",
+          "shoot": "2026-05-22 music-korea-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780029159210-zwrt7w-0.jpg",
+          "alt": "Keonho — Kyunghee University Festival (2026-05-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260528-keonho-at-kyunghee-university-festival",
+          "caption": "Kyunghee University Festival · 2026-05-28",
+          "shoot": "2026-05-28 kyunghee-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787474634279-be2eda-0.jpg",
+          "alt": "Keonho — PYPD in Seoul Day 1 (2026-08-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260822-keonho-at-pypd-in-seoul-day-1",
+          "caption": "PYPD in Seoul Day 1 · 2026-08-22",
+          "shoot": "2026-08-22 pypd-in-seoul-day-1"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789246871902-y8zbfq-2.jpg",
+          "alt": "Keonho — Music Bank World Tour in Barcelona (2026-09-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260912-keonho-at-music-bank-world-tour-in-barcelona",
+          "caption": "Music Bank World Tour in Barcelona · 2026-09-12",
+          "shoot": "2026-09-12 music-bank-world-tour-in-barcelona"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791267151666-xfp1wo-0.jpg",
+          "alt": "Keonho — Instagram update (2026-10-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261006-cortis-instagram-update-keonho",
+          "caption": "Instagram update · 2026-10-06",
+          "shoot": "2026-10-06 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792554134563-oydx02-0.webp",
+          "alt": "Keonho — ACUVUE Korea Instagram update (2026-10-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261020-acuvuekr-instagram-update-with-keonho",
+          "caption": "ACUVUE Korea Instagram update · 2026-10-20",
+          "shoot": "2026-10-20 acuvuekr-instagram-update-with"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Keonho"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=CORTIS%20Keonho"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cortis%2C_August_2026.jpg/1280px-Cortis%2C_August_2026.jpg",
+      "alt": "CORTIS — Torriden photo call, August 2026 (2026-08-18)",
+      "credit": "K-POPIT",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis,_August_2026.jpg",
+      "caption": "Torriden photo call, August 2026 · 2026-08-18",
+      "shoot": "2026-08-18 torriden-photo-call"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Cortis_at_40th_Golden_Disc_Awards%2C_2026.jpg/1280px-Cortis_at_40th_Golden_Disc_Awards%2C_2026.jpg",
+      "alt": "CORTIS — 40th Golden Disc Awards (2026-01-16)",
+      "credit": "Ten Asia",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_at_40th_Golden_Disc_Awards,_2026.jpg",
+      "caption": "40th Golden Disc Awards · 2026-01-16",
+      "shoot": "2026-01-16 golden-disc-awards"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/CORTIS_Dior_PhotoCall_1.jpg/1280px-CORTIS_Dior_PhotoCall_1.jpg",
+      "alt": "CORTIS — Dior photo call (2026-01-07)",
+      "credit": "TV10",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CORTIS_Dior_PhotoCall_1.jpg",
+      "caption": "Dior photo call · 2026-01-07",
+      "shoot": "2026-01-07 dior-photo-call"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Cortis_at_TikTok_Awards_Korea.jpg/1280px-Cortis_at_TikTok_Awards_Korea.jpg",
+      "alt": "CORTIS — TikTok Awards Korea (2025-10-25)",
+      "credit": "TenAsia",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortis_at_TikTok_Awards_Korea.jpg",
+      "caption": "TikTok Awards Korea · 2025-10-25",
+      "shoot": "2025-10-25 tiktok-awards-korea"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/CORTIS_at_Cultwo_Show_in_20250914.png/1280px-CORTIS_at_Cultwo_Show_in_20250914.png",
+      "alt": "CORTIS — SBS Cultwo Show (2025-09-14)",
+      "credit": "SBS Radio 에라오",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png",
+      "caption": "SBS Cultwo Show · 2025-09-14",
+      "shoot": "2025-09-14 sbs-cultwo-show"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/World_Cup_cheering_in_Seoul_%2855329888621%29.jpg/1280px-World_Cup_cheering_in_Seoul_%2855329888621%29.jpg",
+      "alt": "CORTIS — World Cup cheering stage, Gwanghwamun Square (2026-06-12)",
+      "credit": "Republic of Korea from Seoul, Republic of Korea",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Cup_cheering_in_Seoul_(55329888621).jpg",
+      "caption": "World Cup cheering stage, Gwanghwamun Square · 2026-06-12",
+      "shoot": "2026-06-12 world-cup-cheering"
+    }
+  ],
+  "releases": [
+    {
+      "id": "color-outside-the-lines",
+      "title": "COLOR OUTSIDE THE LINES",
+      "type": "EP",
+      "date": "2025-09-08",
+      "titleTracks": [
+        "What You Want",
+        "FaSHioN"
+      ],
+      "circlePeak": 1,
+      "salesKor": 2148582,
+      "certification": "KMCA 2× Million",
+      "note": "Debut EP, preceded by “GO!” (Aug 11) and “What You Want” (Aug 18). #15 on the Billboard 200."
+    },
+    {
+      "id": "greengreen",
+      "title": "GREENGREEN",
+      "type": "EP",
+      "date": "2026-05-04",
+      "titleTracks": [
+        "REDRED"
+      ],
+      "circlePeak": 1,
+      "salesKor": 2885985,
+      "certification": "KMCA 2× Million",
+      "note": "Preceded by “REDRED” (Apr 20). #3 on the Billboard 200 and #2 on Oricon."
+    },
+    {
+      "id": "motion",
+      "title": "MOTION (feat. Juicy J)",
+      "type": "digital single",
+      "date": "2026-07-31",
+      "titleTracks": [
+        "MOTION (feat. Juicy J)"
+      ]
+    },
+    {
+      "id": "greengreen-playextended",
+      "title": "GREENGREEN_playextended",
+      "type": "other",
+      "date": "2026-08-24",
+      "titleTracks": [],
+      "note": "Extended edition of GREENGREEN with two new songs."
+    }
+  ],
+  "songs": [
+    {
+      "title": "GO!",
+      "release": "color-outside-the-lines",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "WXS-o57VJ5w",
+      "spotifyId": "6OWWZtNQORY1McaZmOrwhc",
+      "metrics": {
+        "spotifyStreams": 271573389,
+        "spotifyDaily": 421905,
+        "youtubeViews": 79820508,
+        "circlePeak": 46,
+        "globalPeak": 175
+      },
+      "note": "Pre-debut single, released a week before their official debut."
+    },
+    {
+      "title": "What You Want",
+      "release": "color-outside-the-lines",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "e2OpbOv_JiQ",
+      "spotifyId": "3rAcN3CLeSrkhIZN8PHbwb",
+      "metrics": {
+        "spotifyStreams": 121477775,
+        "spotifyDaily": 225515,
+        "youtubeViews": 35741443,
+        "circlePeak": 104,
+        "globalPeak": "NC"
+      },
+      "note": "Their official debut single."
+    },
+    {
+      "title": "FaSHioN",
+      "release": "color-outside-the-lines",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "42wfEs7oIP8",
+      "spotifyId": "4ecdsGz3Hg6TKPwQ0ZOdJz",
+      "metrics": {
+        "spotifyStreams": 253459027,
+        "spotifyDaily": 432145,
+        "youtubeViews": 119724742,
+        "circlePeak": 94,
+        "globalPeak": "NC"
+      },
+      "note": "Released with the EP; their most-viewed MV."
+    },
+    {
+      "title": "JoyRide",
+      "release": "color-outside-the-lines",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "8QZeXvOjgGE",
+      "spotifyId": "6T17ZI0glfM2IGLdUwtnLK",
+      "metrics": {
+        "spotifyStreams": 122818088,
+        "spotifyDaily": 247286,
+        "youtubeViews": 29734563,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Got its own MV two weeks after the EP."
+    },
+    {
+      "title": "Lullaby",
+      "release": "color-outside-the-lines",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "8ej2YOBsimQ",
+      "spotifyId": "0nyhsAcyDj533QrXa4hUug",
+      "metrics": {
+        "spotifyStreams": 45426549,
+        "spotifyDaily": 87830,
+        "youtubeViews": 8383984,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Got its own MV, directed with the members."
+    },
+    {
+      "title": "REDRED",
+      "release": "greengreen",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "U6BDbXIah-Y",
+      "spotifyId": "34YVCoqIm08nbsxFSPL0Uh",
+      "metrics": {
+        "spotifyStreams": 286698739,
+        "spotifyDaily": 981713,
+        "youtubeViews": 93808737,
+        "circlePeak": 1,
+        "globalPeak": 38
+      },
+      "note": "Released two weeks ahead of the EP; their first #1 on the Circle Digital Chart."
+    },
+    {
+      "title": "TNT",
+      "release": "greengreen",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "kRpaqR5sbf0",
+      "spotifyId": "4VkPbGQ93cQv05Pq1ytaU6",
+      "metrics": {
+        "spotifyStreams": 78638577,
+        "spotifyDaily": 281584,
+        "youtubeViews": 18242197,
+        "circlePeak": 104,
+        "globalPeak": "NC"
+      },
+      "note": "The EP’s opening track; its MV came out on release day."
+    },
+    {
+      "title": "ACAI",
+      "release": "greengreen",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "nCElUD0jvgo",
+      "spotifyId": "5IKJR2os45Ps1ZJyqpevg7",
+      "metrics": {
+        "spotifyStreams": 81475802,
+        "spotifyDaily": 299771,
+        "youtubeViews": 32377528,
+        "circlePeak": 90,
+        "globalPeak": "NC"
+      },
+      "note": "Follow-up MV a week after the EP."
+    },
+    {
+      "title": "YOUNGCREATORCREW",
+      "release": "greengreen",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3uUYkv5dzVORi2Iq3dLDKN",
+      "metrics": {
+        "spotifyStreams": 56704319,
+        "spotifyDaily": 198068,
+        "youtubeViews": null,
+        "circlePeak": 60,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Wassup",
+      "release": "greengreen",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7BxwqzEaOudt6fbdYgvQjh",
+      "metrics": {
+        "spotifyStreams": 36202487,
+        "spotifyDaily": 125033,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Blue Lips",
+      "release": "greengreen",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "hOIY3OhvD94",
+      "spotifyId": "1x5B5Zlhjk0M9pUeXmg7lW",
+      "metrics": {
+        "spotifyStreams": 32015803,
+        "spotifyDaily": 97194,
+        "youtubeViews": 6707176,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "MOTION (feat. Juicy J)",
+      "release": "motion",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "15EbINtnOI4c2jPXXskywy",
+      "metrics": {
+        "spotifyStreams": 34901158,
+        "spotifyDaily": 157237,
+        "youtubeViews": null,
+        "circlePeak": 141,
+        "globalPeak": "NC"
+      },
+      "note": "English-language single with Memphis rapper Juicy J; promoted with a visualizer rather than an MV."
+    },
+    {
+      "title": "MONEYMONEYMONEY",
+      "release": "greengreen-playextended",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0soE3o6dUx6YiSzpUkfyBE",
+      "metrics": {
+        "spotifyStreams": 31585792,
+        "spotifyDaily": 362974,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "New song on the extended GREENGREEN edition (visualizer only)."
+    },
+    {
+      "title": "PACK IT UP",
+      "release": "greengreen-playextended",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3rlGgQmhoUHANSpa6hUsYO",
+      "metrics": {
+        "spotifyStreams": 14513381,
+        "spotifyDaily": 115770,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "New song on the extended GREENGREEN edition (visualizer only)."
+    },
+    {
+      "title": "Mention Me",
+      "year": 2026,
+      "kind": "ost",
+      "youtubeId": "iGGxMGeJzmw",
+      "spotifyId": "3rpA5iIZtlhMOeHUo1GNvq",
+      "metrics": {
+        "spotifyStreams": 40447492,
+        "spotifyDaily": 80177,
+        "youtubeViews": 4799161,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "From the soundtrack of the animated film GOAT; the official video is on Sony Pictures Animation’s channel."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — CORTIS Spotify songs (data dated 2026-11-22)",
+      "url": "https://kworb.net/spotify/artist/1ebt9HnXdyYA6KgLXr1n4P_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts read on 2026-11-29), HYBE LABELS channel",
+      "url": "https://www.youtube.com/@HYBELABELS",
+      "retrieved": "2026-11-29"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — CORTIS videography (cross-check)",
+      "url": "https://imvdb.com/n/cortis",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — Cortis (discography section)",
+      "url": "https://en.wikipedia.org/wiki/Cortis",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — Color Outside the Lines / GreenGreen",
+      "url": "https://en.wikipedia.org/wiki/GreenGreen",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — CORTIS members profile",
+      "url": "https://kprofiles.com/cortis-members-profile/",
+      "retrieved": "2026-11-29"
+    },
+    "group": {
+      "name": "Wikipedia — Cortis",
+      "url": "https://en.wikipedia.org/wiki/Cortis",
+      "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Cortis",
+      "url": "https://commons.wikimedia.org/wiki/Category:Cortis",
+      "retrieved": "2026-11-29"
+    },
+    "photosFan": {
+      "name": "kpopping — CORTIS member galleries",
+      "url": "https://kpopping.com/profiles/group/CORTIS",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "kworb has no CORTIS YouTube page and IMVDb gives no video IDs, so MV IDs came from YouTube search (official HYBE LABELS uploads) and views are exact counts read from each watch page on 2026-11-29. IMVDb’s rounded figures matched.",
+    "Visualizers (MOTION, MONEYMONEYMONEY, PACK IT UP), conceptual performance films and lyric/Topic videos are not counted as MVs. “Mention Me” uses Sony Pictures Animation’s official video.",
+    "Wikipedia has no separate discography article; peaks come from the Cortis article. Its “other charted songs” table has no Billboard Global 200 column; b-sides are recorded as NC on the global chart (no b-side appears in any Global 200 listing), and b-sides shown as “—” for KOR are NC.",
+    "GREENGREEN_playextended is not on Wikipedia yet: its date (2026-08-24) is inferred from the visualizer uploads (midnight KST), and MONEYMONEYMONEY / PACK IT UP chart peaks are unknown (null). Their kind (b-side) is a guess; no title track was confirmed.",
+    "MOTION’s release date (2026-07-31) is inferred from its visualizer upload; Wikipedia lists it as a non-album single.",
+    "Title tracks: Wikipedia lists “What You Want” as COLOR OUTSIDE THE LINES’ lead single with “FaSHioN” released alongside the EP, and “REDRED” as GREENGREEN’s lead single. TNT and ACAI got MVs but are recorded as b-sides.",
+    "Dropped: “What You Want (feat. Teezo Touchdown)”, an English version of the debut single (35.5M Spotify streams).",
+    "Release certifications: Wikipedia’s discography table and album certification table disagree for COLOR OUTSIDE THE LINES (Million vs 2× Million); 2× Million used since Circle sales are above 2,000,000.",
+    "Member heights and MBTIs are self-reported per kprofiles (Martin corrected his height to 190.5 cm in 2026; Martin lists both INFP and ENFP). Positions other than leader/maknae are not officially defined.",
+    "kpopping photo “240916 … Musicplant Offline Fansign” is dated 2025-09-16 here (2024 is before the group existed; title typo)."
+  ]
+}
