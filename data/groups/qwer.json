@@ -1,0 +1,1950 @@
+{
+  "slug": "qwer",
+  "name": "QWER",
+  "hangul": "큐더블유이알",
+  "agency": "Tamago Production / 3Y Corporation",
+  "debut": "2023-10-18",
+  "debutSong": "Discord",
+  "fandom": "Bawige (바위게, “Rift Scuttler”)",
+  "tagline": "The four-piece girl band built on a YouTube series: drummer, bassist, guitarist and singer playing anime-flavoured pop rock that keeps topping Korean charts.",
+  "intro": "QWER started in 2023 as the “QWER Project”, a YouTube series by the creator Kim Gye-ran’s Tamago Production that followed four women with very different backgrounds learning to be a band: a Twitch streamer on drums, another streamer who had just picked up the bass, a TikTok star on guitar and keys, and a former NMB48 idol as the singer. Their name is the Q-W-E-R row of a keyboard, one letter per member. The sound is bright, fast pop rock in the style of anime openings and bands like Yoasobi. “T.B.H” made them a top-5 act in 2024, “My Name is Malguem” went to #2 and won them a music show, and they won MAMA’s Best Band Performance in 2024 and a D Awards daesang in 2025 while touring the world.",
+  "startHere": [
+    {
+      "title": "T.B.H",
+      "why": "The 2024 breakout: their most-streamed song and a platinum #4 hit."
+    },
+    {
+      "title": "My Name is Malguem",
+      "why": "Their highest chart peak (#2) and first music-show win."
+    },
+    {
+      "title": "Discord",
+      "why": "The debut that went viral in Japan and set the anime-opening sound."
+    },
+    {
+      "title": "Dear",
+      "why": "The 2025 title track (“Holding Back Tears”), from their best-selling EP until Ceremony."
+    },
+    {
+      "title": "Goodbye My Sadness",
+      "why": "The highest-charting b-side from Algorithm’s Blossom (#22 on the Circle download chart)."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "chodan",
+      "stageName": "Chodan",
+      "hangul": "쵸단",
+      "birthName": "Hong Ji-hye (홍지혜)",
+      "birthday": "1998-11-01",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Drums",
+        "Sub-vocalist"
+      ],
+      "heightCm": "165",
+      "mbti": "INFP",
+      "symbol": "Q",
+      "recognitionTips": [
+        "The drummer and leader: on stage she is the one at the back behind the kit.",
+        "The “Q” of QWER, and the first member recruited.",
+        "A Twitch streamer before debut, known for an energetic, playful streaming persona."
+      ],
+      "facts": [
+        "Majored in drums at Sungshin Women’s University.",
+        "A sporty one: years of taekwondo and boxing, and a big Manchester United fan.",
+        "Loves metal (Slipknot is her favourite band) and streams League of Legends."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chodan"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Chodan"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=QWER%20Chodan"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/9b/4/231102-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 231102 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231102-CHODAN-Instagram-Update",
+          "caption": "231102 - CHODAN Instagram Update · 2023-11-02",
+          "shoot": "2023-11-02 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/4d/5/231207-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 231207 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231207-CHODAN-Instagram-Update",
+          "caption": "231207 - CHODAN Instagram Update · 2023-12-07",
+          "shoot": "2023-12-07 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/59/4/240305-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 240305 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240305-CHODAN-Instagram-Update",
+          "caption": "240305 - CHODAN Instagram Update · 2024-03-05",
+          "shoot": "2024-03-05 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/e9/1/240312-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 240312 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240312-CHODAN-Instagram-Update",
+          "caption": "240312 - CHODAN Instagram Update · 2024-03-12",
+          "shoot": "2024-03-12 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/0/240613-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 240613 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-CHODAN-Instagram-Update",
+          "caption": "240613 - CHODAN Instagram Update · 2024-06-13",
+          "shoot": "2024-06-13 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/4/240614-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 240614 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240614-CHODAN-Instagram-Update",
+          "caption": "240614 - CHODAN Instagram Update · 2024-06-14",
+          "shoot": "2024-06-14 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/3/240616-CHODAN-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Chodan — 240616 - CHODAN Instagram Story Update",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240616-CHODAN-Instagram-Story-Update",
+          "caption": "240616 - CHODAN Instagram Story Update · 2024-06-16",
+          "shoot": "2024-06-16 instagram-story"
+        },
+        {
+          "url": "https://kpopping.com/documents/42/4/240622-Chodan-at-Vacation-Ceremony-Fanmeeting-documents-1.jpeg",
+          "alt": "Chodan — 240622 Chodan at 'Vacation Ceremony' Fanmeeting",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240622-Chodan-at-Vacation-Ceremony-Fanmeeting",
+          "caption": "240622 Chodan at 'Vacation Ceremony' Fanmeeting · 2024-06-22",
+          "shoot": "2024-06-22 at-vacation-ceremony-fanmeet"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/2/241116-QWER-Chodan-at-1st-Korea-Grand-Music-Awards-2024-documents-1.jpeg",
+          "alt": "Chodan — 241116 QWER Chodan - at 1st Korea Grand Music Awards 2024",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241116-QWER-Chodan-at-1st-Korea-Grand-Music-Awards",
+          "caption": "241116 QWER Chodan - at 1st Korea Grand Music Awards 2024 · 2024-11-16",
+          "shoot": "2024-11-16 at-1st-korea-grand-music-awa"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/1/241122-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 241122 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241122-CHODAN-Instagram-Update",
+          "caption": "241122 - CHODAN Instagram Update · 2024-11-22",
+          "shoot": "2024-11-22 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/5/241130-Qwer-Chodan-at-2024-Melon-Music-Awards-MMA-documents-1.jpeg",
+          "alt": "Chodan — 241130 Qwer Chodan at 2024 Melon Music Awards(MMA)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241130-Qwer-Chodan-at-2024-Melon-Music-Awards-MMA",
+          "caption": "241130 Qwer Chodan at 2024 Melon Music Awards(MMA) · 2024-11-30",
+          "shoot": "2024-11-30 at-2024-melon-music-awards-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/6a/1/241130-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 241130 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241130-CHODAN-Instagram-Update",
+          "caption": "241130 - CHODAN Instagram Update · 2024-11-30",
+          "shoot": "2024-11-30 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/e0/3/CHODAN-x-1993Studio-documents-1.jpeg",
+          "alt": "Chodan — CHODAN x 1993Studio",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/CHODAN-x-1993Studio",
+          "caption": "CHODAN x 1993Studio · 2024-12-27",
+          "shoot": "2024-12-27 chodan-x-1993studio"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/4/241228-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 241228 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-CHODAN-Instagram-Update",
+          "caption": "241228 - CHODAN Instagram Update · 2024-12-28",
+          "shoot": "2024-12-28 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/2/250412-CHODAN-Instagram-Channel-Update-documents-1.jpeg",
+          "alt": "Chodan — 250412 - CHODAN Instagram Channel Update",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250412-CHODAN-Instagram-Channel-Update",
+          "caption": "250412 - CHODAN Instagram Channel Update · 2025-04-12",
+          "shoot": "2025-04-12 instagram-channel"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/4/250510-Chodan-at-KCON-Japan-D2-documents-1.jpeg",
+          "alt": "Chodan — 250510 Chodan at KCON Japan D2",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-Chodan-at-KCON-Japan-D2",
+          "caption": "250510 Chodan at KCON Japan D2 · 2025-05-10",
+          "shoot": "2025-05-10 at-kcon-japan-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/4/250517-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 250517 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250517-CHODAN-Instagram-Update",
+          "caption": "250517 - CHODAN Instagram Update · 2025-05-17",
+          "shoot": "2025-05-17 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/f7/2/250623-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 250623 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250623-CHODAN-Instagram-Update",
+          "caption": "250623 - CHODAN Instagram Update · 2025-06-23",
+          "shoot": "2025-06-23 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773368962560-3h7xx7-0.jpg",
+          "alt": "Chodan — 250719 Chodan at DearMyMuse Fansign Event",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250719-chodan-at-dearmymuse-fansign-event",
+          "caption": "250719 Chodan at DearMyMuse Fansign Event · 2025-07-19",
+          "shoot": "2025-07-19 at-dearmymuse-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/71/2/251211-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 251211 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251211-CHODAN-Instagram-Update",
+          "caption": "251211 - CHODAN Instagram Update · 2025-12-11",
+          "shoot": "2025-12-11 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/4/251229-CHODAN-Instagram-Update-documents-1.jpeg",
+          "alt": "Chodan — 251229 - CHODAN Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251229-CHODAN-Instagram-Update",
+          "caption": "251229 - CHODAN Instagram Update · 2025-12-29",
+          "shoot": "2025-12-29 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/1/260103-Chodan-at-ROCKATION-World-Tour-in-Macau-documents-1.jpeg",
+          "alt": "Chodan — 260103 Chodan at \"ROCKATION\" World Tour in Macau",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260103-Chodan-at-ROCKATION-World-Tour-in-Macau",
+          "caption": "260103 Chodan at \"ROCKATION\" World Tour in Macau · 2026-01-03",
+          "shoot": "2026-01-03 at-rockation-world-tour-in-m"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787592752898-gulscy-0.jpg",
+          "alt": "Chodan — 260502 Chodan at Soundwave Fansign",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-chodan-at-soundwave-fansign",
+          "caption": "260502 Chodan at Soundwave Fansign · 2026-05-02",
+          "shoot": "2026-05-02 at-soundwave-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778237747947-nuafdb-0.jpg",
+          "alt": "Chodan — 260502 Chodan “CEREMONY” at MBC Music Core On-Site Photos",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-chodan-ceremony-at-mbc-music-core-on-site-photos",
+          "caption": "260502 Chodan “CEREMONY” at MBC Music Core On-Site Photos · 2026-05-02",
+          "shoot": "2026-05-02 ceremony-at-mbc-music-core-o"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781516526752-af9tmu-0.jpg",
+          "alt": "Chodan — 260615 Chodan Instagram Update ",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260615-chodan-instagram-update",
+          "caption": "260615 Chodan Instagram Update  · 2026-06-15",
+          "shoot": "2026-06-15 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785061522352-0cp364-0.jpg",
+          "alt": "Chodan — 260726 Chodan Instagram Update ",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260726-chodan-instagram-update",
+          "caption": "260726 Chodan Instagram Update  · 2026-07-26",
+          "shoot": "2026-07-26 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787225199632-h7x94g-0.jpg",
+          "alt": "Chodan — 260820 Chodan Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260820-chodan-instagram-update",
+          "caption": "260820 Chodan Instagram Update · 2026-08-20",
+          "shoot": "2026-08-20 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789427238798-agwney-0.jpg",
+          "alt": "Chodan — 260913 Chodan at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 2",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260913-chodan-at-qwer-2nd-tour-rockation-rocket-launch-in-seoul-day-2",
+          "caption": "260913 Chodan at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 2 · 2026-09-13",
+          "shoot": "2026-09-13 at-2nd-tour-rockation-rocket"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793025976832-bhzyqg-0.jpg",
+          "alt": "Chodan — 261025 Chodan Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261025-chodan-instagram-update",
+          "caption": "261025 Chodan Instagram Update · 2026-10-25",
+          "shoot": "2026-10-25 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787945694401-bct84y-0.jpg",
+          "alt": "Chodan — 260828 Chodan at the 8th Newsis Hallyu Expo",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260828-chodan-at-the-8th-newsis-hallyu-expo",
+          "caption": "260828 Chodan at the 8th Newsis Hallyu Expo · 2026-08-28",
+          "shoot": "2026-08-28 at-the-8th-newsi-hallyu-expo"
+        }
+      ]
+    },
+    {
+      "id": "magenta",
+      "stageName": "Magenta",
+      "hangul": "마젠타",
+      "birthName": "Lee Ah-hee (이아희)",
+      "birthday": "1997-06-02",
+      "birthplace": "Pohang, North Gyeongsang, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Bass"
+      ],
+      "heightCm": "162",
+      "mbti": "INFP",
+      "symbol": "W",
+      "color": "#d6328c",
+      "recognitionTips": [
+        "The bassist, and the oldest member.",
+        "The “W”: her stage name is her favourite colour.",
+        "Was a Twitch streamer and only picked up the bass in July 2023, a few months before debut."
+      ],
+      "facts": [
+        "Members of the duo BOL4 were brought in to help train her.",
+        "A big anime, manga and J-rock fan; Hunter x Hunter is her favourite anime.",
+        "Studied visual and video design; the caring one who orders coffee for everyone."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Magenta_(musician)"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Magenta"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=QWER%20Magenta"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/43/5/240622-Magenta-at-Vacation-Ceremony-Fanmeeting-documents-1.jpeg",
+          "alt": "Magenta — 240622 Magenta at 'Vacation Ceremony' Fanmeeting",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240622-Magenta-at-Vacation-Ceremony-Fanmeeting",
+          "caption": "240622 Magenta at 'Vacation Ceremony' Fanmeeting · 2024-06-22",
+          "shoot": "2024-06-22 at-vacation-ceremony-fanmeet"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/3/241116-QWER-Magenta-at-1st-Korea-Grand-Music-Awards-2024-documents-1.jpeg",
+          "alt": "Magenta — 241116 QWER  Magenta - at 1st Korea Grand Music Awards 2024",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241116-QWER-Magenta-at-1st-Korea-Grand-Music-Awards",
+          "caption": "241116 QWER  Magenta - at 1st Korea Grand Music Awards 2024 · 2024-11-16",
+          "shoot": "2024-11-16 at-1st-korea-grand-music-awa"
+        },
+        {
+          "url": "https://kpopping.com/documents/00/4/241120-MAGENTA-Twitter-Update-documents-1.jpeg",
+          "alt": "Magenta — 241120 - MAGENTA Twitter Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241120-MAGENTA-Twitter-Update",
+          "caption": "241120 - MAGENTA Twitter Update · 2024-11-20",
+          "shoot": "2024-11-20 twitter"
+        },
+        {
+          "url": "https://kpopping.com/documents/7a/4/241130-Qwer-Magenta-at-2024-Melon-Music-Awards-MMA-documents-1.jpeg",
+          "alt": "Magenta — 241130 Qwer Magenta at 2024 Melon Music Awards(MMA)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241130-Qwer-Magenta-at-2024-Melon-Music-Awards-MMA",
+          "caption": "241130 Qwer Magenta at 2024 Melon Music Awards(MMA) · 2024-11-30",
+          "shoot": "2024-11-30 at-2024-melon-music-awards-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/60/4/250222-QWER-MAGENTA-at-D-AWARDS-2025-documents-1.jpeg",
+          "alt": "Magenta — 250222 QWER MAGENTA  - at D AWARDS 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250222-QWER-MAGENTA-at-D-AWARDS",
+          "caption": "250222 QWER MAGENTA  - at D AWARDS 2025 · 2025-02-22",
+          "shoot": "2025-02-22 at-d-award-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/66/3/250416-MAGENTA-Twitter-Update-documents-1.jpeg",
+          "alt": "Magenta — 250416 - MAGENTA Twitter Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250416-MAGENTA-Twitter-Update",
+          "caption": "250416 - MAGENTA Twitter Update · 2025-04-16",
+          "shoot": "2025-04-16 twitter"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/5/250510-Magenta-at-KCON-Japan-D2-documents-1.jpeg",
+          "alt": "Magenta — 250510 Magenta at KCON Japan D2",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-Magenta-at-KCON-Japan-D2",
+          "caption": "250510 Magenta at KCON Japan D2 · 2025-05-10",
+          "shoot": "2025-05-10 at-kcon-japan-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/1/250511-Magenta-at-KCON-Japan-D3-documents-1.jpeg",
+          "alt": "Magenta — 250511 Magenta at KCON Japan D3",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250511-Magenta-at-KCON-Japan-D3",
+          "caption": "250511 Magenta at KCON Japan D3 · 2025-05-11",
+          "shoot": "2025-05-11 at-kcon-japan-d3"
+        },
+        {
+          "url": "https://kpopping.com/documents/d6/1/250628-Magenta-at-Weverse-Shop-Fansign-documents-1.jpeg",
+          "alt": "Magenta — 250628 Magenta at Weverse Shop Fansign",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-Magenta-at-Weverse-Shop-Fansign",
+          "caption": "250628 Magenta at Weverse Shop Fansign · 2025-06-28",
+          "shoot": "2025-06-28 at-weverse-shop-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773369052925-wcks4k-0.jpg",
+          "alt": "Magenta — 250719 Magenta at DearMyMuse Fansign Event",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250719-magenta-at-dearmymuse-fansign-event",
+          "caption": "250719 Magenta at DearMyMuse Fansign Event · 2025-07-19",
+          "shoot": "2025-07-19 at-dearmymuse-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/d5/3/250807-Magenta-at-Boryeong-Mud-Festival-M-Countdown-documents-1.jpeg",
+          "alt": "Magenta — 250807 Magenta at Boryeong Mud Festival M Countdown",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250807-Magenta-at-Boryeong-Mud-Festival-M-Countdown",
+          "caption": "250807 Magenta at Boryeong Mud Festival M Countdown · 2025-08-07",
+          "shoot": "2025-08-07 at-boryeong-mud-festival-m-c"
+        },
+        {
+          "url": "https://kpopping.com/documents/e7/3/251206-Magenta-at-Asia-Artist-Awards-2025-documents-1.jpeg",
+          "alt": "Magenta — 251206 Magenta at Asia Artist Awards 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-Magenta-at-Asia-Artist-Awards",
+          "caption": "251206 Magenta at Asia Artist Awards 2025 · 2025-12-06",
+          "shoot": "2025-12-06 at-asia-artist-award-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/4f/4/251207-MAGENTA-at-ACON-2025-documents-1.jpeg",
+          "alt": "Magenta — 251207 MAGENTA - at ACON 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-MAGENTA-at-ACON",
+          "caption": "251207 MAGENTA - at ACON 2025 · 2025-12-07",
+          "shoot": "2025-12-07 at-acon-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/1/251213-Magenta-at-Our-TinTin-Special-Stage-documents-1.jpeg",
+          "alt": "Magenta — 251213 Magenta at Our TinTin Special Stage",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251213-Magenta-at-Our-TinTin-Special-Stage",
+          "caption": "251213 Magenta at Our TinTin Special Stage · 2025-12-13",
+          "shoot": "2025-12-13 at-our-tintin-special-stage"
+        },
+        {
+          "url": "https://kpopping.com/documents/f3/1/251214-QWER-MAGENTA-Instagram-Update-documents-1.jpeg",
+          "alt": "Magenta — 251214 - QWER MAGENTA Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-QWER-MAGENTA-Instagram-Update",
+          "caption": "251214 - QWER MAGENTA Instagram Update · 2025-12-14",
+          "shoot": "2025-12-14 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/5/251215-QWER-MAGENTA-Instagram-Update-documents-1.jpeg",
+          "alt": "Magenta — 251215 - QWER MAGENTA Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251215-QWER-MAGENTA-Instagram-Update",
+          "caption": "251215 - QWER MAGENTA Instagram Update · 2025-12-15",
+          "shoot": "2025-12-15 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/4/251229-QWER-MAGENTA-Instagram-Update-documents-1.jpeg",
+          "alt": "Magenta — 251229 - QWER MAGENTA Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251229-QWER-MAGENTA-Instagram-Update",
+          "caption": "251229 - QWER MAGENTA Instagram Update · 2025-12-29",
+          "shoot": "2025-12-29 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787577229350-hcaknb-0.jpg",
+          "alt": "Magenta — 260405 Magenta at 64th Jinhae Gunhangje Festival",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260405-magenta-at-64th-jinhae-gunhangje-festival",
+          "caption": "260405 Magenta at 64th Jinhae Gunhangje Festival · 2026-04-05",
+          "shoot": "2026-04-05 at-64th-jinhae-gunhangje-fes"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787577933563-7hrtqr-0.jpg",
+          "alt": "Magenta — 260418 Magenta at JJ 50th Anniversary Fest 2026",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260418-magenta-at-jj-50th-anniversary-fest-2026",
+          "caption": "260418 Magenta at JJ 50th Anniversary Fest 2026 · 2026-04-18",
+          "shoot": "2026-04-18 at-jj-50th-anniversary-fest-"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787578591773-pwrc6l-0.jpg",
+          "alt": "Magenta — 260425 Magenta at 2026 Seoul Hero Rock Festival",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260425-magenta-at-2026-seoul-hero-rock-festival",
+          "caption": "260425 Magenta at 2026 Seoul Hero Rock Festival · 2026-04-25",
+          "shoot": "2026-04-25 at-2026-seoul-hero-rock-fest"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787592976846-nlf1wx-0.jpg",
+          "alt": "Magenta — 260502 Magenta at Soundwave Fansign",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-magenta-at-soundwave-fansign",
+          "caption": "260502 Magenta at Soundwave Fansign · 2026-05-02",
+          "shoot": "2026-05-02 at-soundwave-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778237768094-o2kp0f-0.jpg",
+          "alt": "Magenta — 260502 Magenta “CEREMONY” at MBC Music Core On-Site Photos",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-magenta-ceremony-at-mbc-music-core-on-site-photos",
+          "caption": "260502 Magenta “CEREMONY” at MBC Music Core On-Site Photos · 2026-05-02",
+          "shoot": "2026-05-02 ceremony-at-mbc-music-core-o"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781438110059-8wwlqa-0.jpg",
+          "alt": "Magenta — 260613 Magenta Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-magenta-instagram-update",
+          "caption": "260613 Magenta Instagram Update · 2026-06-13",
+          "shoot": "2026-06-13 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782479988681-84ibo2-0.jpg",
+          "alt": "Magenta — 260626 Magenta Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260626-magenta-instagram-update",
+          "caption": "260626 Magenta Instagram Update · 2026-06-26",
+          "shoot": "2026-06-26 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789426556920-6cjl7f-0.jpg",
+          "alt": "Magenta — 260912 Magenta at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 1",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260912-magenta-at-qwer-2nd-tour-rockation-rocket-launch-in-seoul-day-1",
+          "caption": "260912 Magenta at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 1 · 2026-09-12",
+          "shoot": "2026-09-12 at-2nd-tour-rockation-rocket"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792951962310-fh1dux-0.webp",
+          "alt": "Magenta — 261024 Magenta Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261024-magenta-instagram-update",
+          "caption": "261024 Magenta Instagram Update · 2026-10-24",
+          "shoot": "2026-10-24 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794480519619-rw953m-0.webp",
+          "alt": "Magenta — 261112 Magenta Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261112-magenta-instagram-update",
+          "caption": "261112 Magenta Instagram Update · 2026-11-12",
+          "shoot": "2026-11-12 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/0f/1/261202-Magenta-at-MFM-Airport-documents-1.jpeg",
+          "alt": "Magenta — 261202 Magenta at MFM Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261202-Magenta-at-MFM-Airport",
+          "caption": "261202 Magenta at MFM Airport · 2026-01-02",
+          "shoot": "2026-01-02 at-mfm-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787945704100-1spx9g-0.jpg",
+          "alt": "Magenta — 260828 Magenta at the 8th Newsis Hallyu Expo",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260828-magenta-at-the-8th-newsis-hallyu-expo",
+          "caption": "260828 Magenta at the 8th Newsis Hallyu Expo · 2026-08-28",
+          "shoot": "2026-08-28 at-the-8th-newsi-hallyu-expo"
+        }
+      ]
+    },
+    {
+      "id": "hina",
+      "stageName": "Hina",
+      "hangul": "히나",
+      "birthName": "Jang Na-young (장나영)",
+      "birthday": "2001-01-30",
+      "nationality": "Korean",
+      "positions": [
+        "Guitar",
+        "Keyboard",
+        "Youngest"
+      ],
+      "heightCm": "172.6",
+      "symbol": "E",
+      "recognitionTips": [
+        "The tallest member by a clear margin (about 173 cm) and the youngest.",
+        "The “E”: plays guitar and keyboard.",
+        "A TikTok creator and cosplayer with millions of followers before the band."
+      ],
+      "facts": [
+        "Said to practise the longest of all four members.",
+        "Has a cat named Blue.",
+        "A huge aespa fan; Winter is her favourite member."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Hina_(musician)"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Hina3"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=QWER%20Hina"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786578110419-205fa621d9fc-0.jpg",
+          "alt": "Hina — 220808 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220808-hina-instagram-update",
+          "caption": "220808 Hina Instagram Update · 2022-08-08",
+          "shoot": "2022-08-08 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/8e/3/230818-Hina-Instagram-Update-documents-1.jpeg",
+          "alt": "Hina — 230818 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230818-Hina-Instagram-Update",
+          "caption": "230818 Hina Instagram Update · 2023-08-18",
+          "shoot": "2023-08-18 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/1/231021-Hina-Instagram-Update-documents-1.jpeg",
+          "alt": "Hina — 231021 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231021-Hina-Instagram-Update",
+          "caption": "231021 Hina Instagram Update · 2023-10-21",
+          "shoot": "2023-10-21 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/bb/4/231024-Hina-Instagram-Update-documents-1.jpeg",
+          "alt": "Hina — 231024 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231024-Hina-Instagram-Update",
+          "caption": "231024 Hina Instagram Update · 2023-10-24",
+          "shoot": "2023-10-24 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/4/240622-Hina-at-Vacation-Ceremony-Fanmeeting-documents-1.jpeg",
+          "alt": "Hina — 240622 Hina at 'Vacation Ceremony' Fanmeeting",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240622-Hina-at-Vacation-Ceremony-Fanmeeting",
+          "caption": "240622 Hina at 'Vacation Ceremony' Fanmeeting · 2024-06-22",
+          "shoot": "2024-06-22 at-vacation-ceremony-fanmeet"
+        },
+        {
+          "url": "https://kpopping.com/documents/7f/2/241116-QWER-Hina-at-1st-Korea-Grand-Music-Awards-2024-documents-1.jpeg",
+          "alt": "Hina — 241116 QWER Hina- at 1st Korea Grand Music Awards 2024",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241116-QWER-Hina-at-1st-Korea-Grand-Music-Awards",
+          "caption": "241116 QWER Hina- at 1st Korea Grand Music Awards 2024 · 2024-11-16",
+          "shoot": "2024-11-16 at-1st-korea-grand-music-awa"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/1/241130-Qwer-Hina-at-2024-Melon-Music-Awards-MMA-documents-1.jpeg",
+          "alt": "Hina — 241130 Qwer Hina  at 2024 Melon Music Awards(MMA)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241130-Qwer-Hina-at-2024-Melon-Music-Awards-MMA",
+          "caption": "241130 Qwer Hina  at 2024 Melon Music Awards(MMA) · 2024-11-30",
+          "shoot": "2024-11-30 at-2024-melon-music-awards-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/1/250130-QWER-SNS-Update-HAPPY-HINA-DAY-documents-1.jpeg",
+          "alt": "Hina — 250130 - QWER SNS Update | HAPPY HINA DAY",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250130-QWER-SNS-Update-HAPPY-HINA-DAY",
+          "caption": "250130 - QWER SNS Update | HAPPY HINA DAY · 2025-01-30",
+          "shoot": "2025-01-30 sn-happy-day"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/3/250222-QWER-Hina-at-D-AWARDS-2025-documents-1.jpeg",
+          "alt": "Hina — 250222 QWER Hina - at D AWARDS 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250222-QWER-Hina-at-D-AWARDS",
+          "caption": "250222 QWER Hina - at D AWARDS 2025 · 2025-02-22",
+          "shoot": "2025-02-22 at-d-award-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/1/250510-Hina-at-KCON-Japan-D2-documents-1.jpeg",
+          "alt": "Hina — 250510 Hina at KCON Japan D2",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-Hina-at-KCON-Japan-D2",
+          "caption": "250510 Hina at KCON Japan D2 · 2025-05-10",
+          "shoot": "2025-05-10 at-kcon-japan-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/f8/1/250511-Hina-at-KCON-Japan-D3-documents-1.jpeg",
+          "alt": "Hina — 250511 Hina at KCON Japan D3",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250511-Hina-at-KCON-Japan-D3",
+          "caption": "250511 Hina at KCON Japan D3 · 2025-05-11",
+          "shoot": "2025-05-11 at-kcon-japan-d3"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773369006165-68tvoo-0.jpg",
+          "alt": "Hina — 250719 Hina at DearMyMuse Fansign Event",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250719-hina-at-dearmymuse-fansign-event",
+          "caption": "250719 Hina at DearMyMuse Fansign Event · 2025-07-19",
+          "shoot": "2025-07-19 at-dearmymuse-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/3/250807-Hina-at-Boryeong-Mud-Festival-M-Countdown-documents-1.jpeg",
+          "alt": "Hina — 250807 Hina at Boryeong Mud Festival M Countdown",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250807-Hina-at-Boryeong-Mud-Festival-M-Countdown",
+          "caption": "250807 Hina at Boryeong Mud Festival M Countdown · 2025-08-07",
+          "shoot": "2025-08-07 at-boryeong-mud-festival-m-c"
+        },
+        {
+          "url": "https://kpopping.com/documents/e7/5/251207-Hina-at-ACON-documents-1.jpeg",
+          "alt": "Hina — 251207 Hina at ACON 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-Hina-at-ACON",
+          "caption": "251207 Hina at ACON 2025 · 2025-12-07",
+          "shoot": "2025-12-07 at-acon-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/5/251213-Chodan-at-Our-TinTin-Special-Stage-documents-1.jpeg",
+          "alt": "Hina — 251213 Hina at Our TinTin Special Stage",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251213-Hina-at-Our-TinTin-Special-Stage",
+          "caption": "251213 Hina at Our TinTin Special Stage · 2025-12-13",
+          "shoot": "2025-12-13 at-our-tintin-special-stage"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787592989770-xzyy8i-0.jpg",
+          "alt": "Hina — 260502 Hina at Soundwave Fansign",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-hina-at-soundwave-fansign",
+          "caption": "260502 Hina at Soundwave Fansign · 2026-05-02",
+          "shoot": "2026-05-02 at-soundwave-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778237792298-y4t3el-0.jpg",
+          "alt": "Hina — 260502 Hina “CEREMONY” at MBC Music Core On-Site Photos",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-hina-ceremony-at-mbc-music-core-on-site-photos",
+          "caption": "260502 Hina “CEREMONY” at MBC Music Core On-Site Photos · 2026-05-02",
+          "shoot": "2026-05-02 ceremony-at-mbc-music-core-o"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781492433828-eswft7-0.jpg",
+          "alt": "Hina — 260614 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260614-hina-instagram-update",
+          "caption": "260614 Hina Instagram Update · 2026-06-14",
+          "shoot": "2026-06-14 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788530260435-5mtj67-0.jpg",
+          "alt": "Hina — 260904 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260904-hina-instagram-update",
+          "caption": "260904 Hina Instagram Update · 2026-09-04",
+          "shoot": "2026-09-04 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789045326896-0oma7s-0.jpg",
+          "alt": "Hina — 260910 Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260910-hina-instagram-update",
+          "caption": "260910 Hina Instagram Update · 2026-09-10",
+          "shoot": "2026-09-10 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789427233583-eskmke-0.jpg",
+          "alt": "Hina — 260913 Hina at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 2",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260913-hina-at-qwer-2nd-tour-rockation-rocket-launch-in-seoul-day-2",
+          "caption": "260913 Hina at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 2 · 2026-09-13",
+          "shoot": "2026-09-13 at-2nd-tour-rockation-rocket"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793660934204-47e9ecad152b-0.jpg",
+          "alt": "Hina — 261101 QWER Hina Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261101-qwer-hina-instagram-update",
+          "caption": "261101 QWER Hina Instagram Update · 2026-11-01",
+          "shoot": "2026-11-01 instagram"
+        }
+      ]
+    },
+    {
+      "id": "siyeon",
+      "stageName": "Siyeon",
+      "hangul": "시연",
+      "birthName": "Lee Si-yeon (이시연)",
+      "birthday": "2000-05-16",
+      "nationality": "Korean",
+      "positions": [
+        "Main vocalist",
+        "Guitar"
+      ],
+      "heightCm": "160",
+      "mbti": "ISTP",
+      "symbol": "R",
+      "recognitionTips": [
+        "The lead singer: front and centre at the mic, with a guitar.",
+        "The “R”, and the shortest member.",
+        "A former J-pop idol: spent two years in NMB48 (Team M) in Osaka, so she handles Japanese well."
+      ],
+      "facts": [
+        "Graduated from NMB48 in August 2023 and joined QWER as the fourth and final member.",
+        "At first thought the offer to join was a joke.",
+        "Her role model is Shin Ye-chan of the band LUCY."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Siyeon_(QWER)"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Lee-Siyeon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=QWER%20Siyeon"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/e8/5/241116-QWER-Lee-Siyeon-at-1st-Korea-Grand-Music-Awards-2024-documents-1.jpeg",
+          "alt": "Siyeon — 241116 QWER Lee Siyeon - at 1st Korea Grand Music Awards 2024",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241116-QWER-Lee-Siyeon-at-1st-Korea-Grand-Music-Awards",
+          "caption": "241116 QWER Lee Siyeon - at 1st Korea Grand Music Awards 2024 · 2024-11-16",
+          "shoot": "2024-11-16 at-1st-korea-grand-music-awa"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/4/241130-Qwer-Siyeon-at-2024-Melon-Music-Awards-MMA-documents-1.jpeg",
+          "alt": "Siyeon — 241130 Qwer Siyeon at 2024 Melon Music Awards(MMA)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241130-Qwer-Siyeon-at-2024-Melon-Music-Awards-MMA",
+          "caption": "241130 Qwer Siyeon at 2024 Melon Music Awards(MMA) · 2024-11-30",
+          "shoot": "2024-11-30 at-2024-melon-music-awards-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/7e/1/250222-QWER-Siyeon-at-D-AWARDS-2025-documents-1.jpeg",
+          "alt": "Siyeon — 250222 QWER Siyeon- at D AWARDS 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250222-QWER-Siyeon-at-D-AWARDS",
+          "caption": "250222 QWER Siyeon- at D AWARDS 2025 · 2025-02-22",
+          "shoot": "2025-02-22 at-d-award-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/89/1/250510-Lee-Siyeon-at-KCON-Japan-D2-documents-1.jpeg",
+          "alt": "Siyeon — 250510 Lee Siyeon at KCON Japan D2",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-Lee-Siyeon-at-KCON-Japan-D2",
+          "caption": "250510 Lee Siyeon at KCON Japan D2 · 2025-05-10",
+          "shoot": "2025-05-10 at-kcon-japan-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/0/250511-Lee-Siyeon-at-KCON-Japan-D3-documents-1.jpeg",
+          "alt": "Siyeon — 250511 Lee Siyeon at KCON Japan D3",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250511-Lee-Siyeon-at-KCON-Japan-D3",
+          "caption": "250511 Lee Siyeon at KCON Japan D3 · 2025-05-11",
+          "shoot": "2025-05-11 at-kcon-japan-d3"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/5/LEE-SIYEON-from-QWER-on-twitter-at-250627-documents-1.jpeg",
+          "alt": "Siyeon — LEE SIYEON from QWER on twitter at 250627",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/LEE-SIYEON-from-QWER-on-twitter-at",
+          "caption": "LEE SIYEON from QWER on twitter at 250627 · 2025-06-28",
+          "shoot": "2025-06-28 lee-siyeon-from-qwer-on-twitte"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773369170063-yzb1ik-0.jpg",
+          "alt": "Siyeon — 250719 Lee Siyeon at DearMyMuse Fansign Event",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250719-lee-siyeon-at-dearmymuse-fansign-event",
+          "caption": "250719 Lee Siyeon at DearMyMuse Fansign Event · 2025-07-19",
+          "shoot": "2025-07-19 at-dearmymuse-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/1/250807-Siyeon-at-Boryeong-Mud-Festival-M-Countdown-documents-1.jpeg",
+          "alt": "Siyeon — 250807 Siyeon at Boryeong Mud Festival M Countdown",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250807-Siyeon-at-Boryeong-Mud-Festival-M-Countdown",
+          "caption": "250807 Siyeon at Boryeong Mud Festival M Countdown · 2025-08-07",
+          "shoot": "2025-08-07 at-boryeong-mud-festival-m-c"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/3/251025-Lee-Siyeon-at-TikTok-Awards-2025-Red-Carpet-documents-1.jpeg",
+          "alt": "Siyeon — 251025 Lee Siyeon at TikTok Awards 2025 Red Carpet",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-Lee-Siyeon-at-TikTok-Awards-2025-Red-Carpet",
+          "caption": "251025 Lee Siyeon at TikTok Awards 2025 Red Carpet · 2025-10-25",
+          "shoot": "2025-10-25 at-tiktok-award-2025-red-car"
+        },
+        {
+          "url": "https://kpopping.com/documents/de/4/251204-Lee-Siyeon-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Siyeon — 251204 Lee Siyeon at ICN Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251204-Lee-Siyeon-at-ICN-Airport",
+          "caption": "251204 Lee Siyeon at ICN Airport · 2025-12-04",
+          "shoot": "2025-12-04 at-icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/3/251206-Lee-Siyeon-at-2025-Asia-Artist-Awards-documents-1.jpeg",
+          "alt": "Siyeon — 251206 Lee Siyeon at 2025 Asia Artist Awards",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-Lee-Siyeon-at-2025-Asia-Artist-Awards",
+          "caption": "251206 Lee Siyeon at 2025 Asia Artist Awards · 2025-12-06",
+          "shoot": "2025-12-06 at-2025-asia-artist-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/4/251207-Siyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Siyeon — 251207 Siyeon Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-Siyeon-Instagram-Update",
+          "caption": "251207 Siyeon Instagram Update · 2025-12-07",
+          "shoot": "2025-12-07 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/1/251207-LEE-SIYEON-at-ACON-2025-documents-1.jpeg",
+          "alt": "Siyeon — 251207 LEE SIYEON - at ACON 2025",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-LEE-SIYEON-at-ACON",
+          "caption": "251207 LEE SIYEON - at ACON 2025 · 2025-12-07",
+          "shoot": "2025-12-07 at-acon-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/3/251213-Lee-Siyeon-at-Our-TinTin-Special-Stage-documents-1.jpeg",
+          "alt": "Siyeon — 251213 Lee Siyeon at Our TinTin Special Stage",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251213-Lee-Siyeon-at-Our-TinTin-Special-Stage",
+          "caption": "251213 Lee Siyeon at Our TinTin Special Stage · 2025-12-13",
+          "shoot": "2025-12-13 at-our-tintin-special-stage"
+        },
+        {
+          "url": "https://kpopping.com/documents/9c/0/251218-QWER-Lee-Siyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Siyeon — 251218 QWER Lee Siyeon Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251218-QWER-Lee-Siyeon-Instagram-Update",
+          "caption": "251218 QWER Lee Siyeon Instagram Update · 2025-12-18",
+          "shoot": "2025-12-18 instagram"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/1/260102-Lee-Siyeon-at-MFM-Airport-documents-1.jpeg",
+          "alt": "Siyeon — 260102 Lee Siyeon at MFM Airport",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260102-Lee-Siyeon-at-MFM-Airport",
+          "caption": "260102 Lee Siyeon at MFM Airport · 2026-01-02",
+          "shoot": "2026-01-02 at-mfm-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/2/260103-Lee-Siyeon-at-ROCKATION-World-Tour-in-Macau-documents-1.jpeg",
+          "alt": "Siyeon — 260103 Lee Siyeon at \"ROCKATION\" World Tour in Macau",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260103-Lee-Siyeon-at-ROCKATION-World-Tour-in-Macau",
+          "caption": "260103 Lee Siyeon at \"ROCKATION\" World Tour in Macau · 2026-01-03",
+          "shoot": "2026-01-03 at-rockation-world-tour-in-m"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787578572203-9823sc-0.jpg",
+          "alt": "Siyeon — 260425 Lee Siyeon at 2026 Seoul Hero Rock Festival",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260425-lee-siyeon-at-2026-seoul-hero-rock-festival",
+          "caption": "260425 Lee Siyeon at 2026 Seoul Hero Rock Festival · 2026-04-25",
+          "shoot": "2026-04-25 at-2026-seoul-hero-rock-fest"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787592984099-ojr2x2-0.jpg",
+          "alt": "Siyeon — 260502 Lee Siyeon at Soundwave Fansign",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-lee-siyeon-at-soundwave-fansign",
+          "caption": "260502 Lee Siyeon at Soundwave Fansign · 2026-05-02",
+          "shoot": "2026-05-02 at-soundwave-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778237815339-12qdr4-0.jpg",
+          "alt": "Siyeon — 260502 Lee Siyeon “CEREMONY” at MBC Music Core On-Site Photos",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-lee-siyeon-ceremony-at-mbc-music-core-on-site-photos",
+          "caption": "260502 Lee Siyeon “CEREMONY” at MBC Music Core On-Site Photos · 2026-05-02",
+          "shoot": "2026-05-02 ceremony-at-mbc-music-core-o"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782765352481-bzpktn-0.jpg",
+          "alt": "Siyeon — 260628 Lee Siyeon Twitter Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-lee-siyeon-twitter-update",
+          "caption": "260628 Lee Siyeon Twitter Update · 2026-06-28",
+          "shoot": "2026-06-28 twitter"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782849724501-ydtj3t-0.jpg",
+          "alt": "Siyeon — 260629 Lee Siyeon Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260629-lee-siyeon-instagram-update",
+          "caption": "260629 Lee Siyeon Instagram Update · 2026-06-29",
+          "shoot": "2026-06-29 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782847497076-8mzzec-0.jpg",
+          "alt": "Siyeon — 260630 Lee Siyeon Twitter Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260630-lee-siyeon-twitter-update",
+          "caption": "260630 Lee Siyeon Twitter Update · 2026-06-30",
+          "shoot": "2026-06-30 twitter"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786484235940-8e17c65acf92-0.jpg",
+          "alt": "Siyeon — 260809 Lee Siyeon Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260809-lee-siyeon-instagram-update",
+          "caption": "260809 Lee Siyeon Instagram Update · 2026-08-09",
+          "shoot": "2026-08-09 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787390255538-21okdg-0.jpg",
+          "alt": "Siyeon — 260822 Lee Siyeon Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260822-lee-siyeon-instagram-update",
+          "caption": "260822 Lee Siyeon Instagram Update · 2026-08-22",
+          "shoot": "2026-08-22 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787837050665-rm8ql6-0.jpg",
+          "alt": "Siyeon — 260827 Lee Siyeon at K-WORLD Dream Awards 2026",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-lee-siyeon-at-k-world-dream-awards-2026",
+          "caption": "260827 Lee Siyeon at K-WORLD Dream Awards 2026 · 2026-08-27",
+          "shoot": "2026-08-27 at-k-world-dream-award-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789426499579-dsn4c9-0.jpg",
+          "alt": "Siyeon — 260912 Lee Siyeon at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 1",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260912-lee-siyeon-at-qwer-2nd-tour-rockation-rocket-launch-in-seoul-day-1",
+          "caption": "260912 Lee Siyeon at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 1 · 2026-09-12",
+          "shoot": "2026-09-12 at-2nd-tour-rockation-rocket"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789427110061-bgw1k7-0.jpg",
+          "alt": "Siyeon — 260913 Lee Siyeon at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 2",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260913-lee-siyeon-at-qwer-2nd-tour-rockation-rocket-launch-in-seoul-day-2",
+          "caption": "260913 Lee Siyeon at QWER 2nd Tour <ROCKATION : ROCKET LAUNCH!!> in Seoul Day 2 · 2026-09-13",
+          "shoot": "2026-09-13 at-2nd-tour-rockation-rocket"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791781302349-fbcz6o-0.jpg",
+          "alt": "Siyeon — 261012 Lee Siyeon Instagram Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261012-lee-siyeon-instagram-update",
+          "caption": "261012 Lee Siyeon Instagram Update · 2026-10-12",
+          "shoot": "2026-10-12 instagram"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793031227319-y1u3un-0.jpg",
+          "alt": "Siyeon — 261025 Lee Siyeon Twitter Update",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261025-lee-siyeon-twitter-update",
+          "caption": "261025 Lee Siyeon Twitter Update · 2026-10-25",
+          "shoot": "2026-10-25 twitter"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787945712929-ygru6l-0.jpg",
+          "alt": "Siyeon — 260828 Lee Siyeon at the 8th Newsis Hallyu Expo",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260828-lee-siyeon-at-the-8th-newsis-hallyu-expo",
+          "caption": "260828 Lee Siyeon at the 8th Newsis Hallyu Expo · 2026-08-28",
+          "shoot": "2026-08-28 at-the-8th-newsi-hallyu-expo"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/251025_QWER.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:251025_QWER.jpg",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "alt": "QWER — QWER at the TikTok Awards Korea 2025",
+      "caption": "QWER at the TikTok Awards Korea 2025 · 2025-10-25",
+      "shoot": "2025-10-25 tiktok-awards"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/QWER_Southkorean_band.png/960px-QWER_Southkorean_band.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QWER_Southkorean_band.png",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "alt": "QWER — QWER at the MANITO showcase",
+      "caption": "QWER at the MANITO showcase · 2024-04-01",
+      "shoot": "2024-04-01 manito-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/QWER_%27Harmony_from_Discord%27_Showcase_01.png/960px-QWER_%27Harmony_from_Discord%27_Showcase_01.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QWER_'Harmony_from_Discord'_Showcase_01.png",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "alt": "QWER — QWER at the Harmony from Discord showcase",
+      "caption": "QWER at the Harmony from Discord showcase · 2023-10-18",
+      "shoot": "2023-10-18 debut-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/QWER_in_San_Francisco.jpg/960px-QWER_in_San_Francisco.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QWER_in_San_Francisco.jpg",
+      "credit": "David Lee",
+      "license": "CC BY 4.0",
+      "alt": "QWER — QWER in San Francisco",
+      "caption": "QWER in San Francisco · 2025-11-14",
+      "shoot": "2025-11-14 san-francisco"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/QWER_MEMBER_FANSIGN.jpg/960px-QWER_MEMBER_FANSIGN.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QWER_MEMBER_FANSIGN.jpg",
+      "credit": "Snsd070805",
+      "license": "CC BY-SA 4.0",
+      "alt": "QWER — QWER at a fansign",
+      "caption": "QWER at a fansign · 2025-08-03",
+      "shoot": "2025-08-03 fansign"
+    }
+  ],
+  "releases": [
+    {
+      "id": "harmony-from-discord",
+      "title": "Harmony from Discord",
+      "type": "single album",
+      "date": "2023-10-18",
+      "titleTracks": [
+        "Discord"
+      ],
+      "circlePeak": 8,
+      "salesKor": 25420,
+      "note": "Debut single album."
+    },
+    {
+      "id": "manito",
+      "title": "MANITO",
+      "type": "EP",
+      "date": "2024-04-01",
+      "titleTracks": [
+        "T.B.H"
+      ],
+      "circlePeak": 14,
+      "salesKor": 55577,
+      "note": "First EP; the title track became their first top-5 hit."
+    },
+    {
+      "id": "algorithms-blossom",
+      "title": "Algorithm's Blossom",
+      "type": "EP",
+      "date": "2024-09-23",
+      "titleTracks": [
+        "My Name is Malguem"
+      ],
+      "circlePeak": 10,
+      "salesKor": 64910,
+      "note": "Second EP; gave them their first music-show win."
+    },
+    {
+      "id": "million-noises",
+      "title": "In a Million Noises, I'll Be Your Harmony",
+      "type": "EP",
+      "date": "2025-06-09",
+      "titleTracks": [
+        "Dear"
+      ],
+      "circlePeak": 5,
+      "salesKor": 113551,
+      "note": "Third EP (Korean title 난 네 편이야, 온 세상이 불협일지라도)."
+    },
+    {
+      "id": "youth-promise",
+      "title": "Youth Promise",
+      "type": "digital single",
+      "date": "2025-02-28",
+      "titleTracks": [
+        "Youth Promise"
+      ],
+      "note": "Korean title 청춘서약: a song the four members wrote and composed themselves."
+    },
+    {
+      "id": "beyond-the-discord",
+      "title": "Beyond the Discord",
+      "type": "other",
+      "date": "2025-10-13",
+      "titleTracks": [
+        "Blue Whale"
+      ],
+      "note": "Special LP: their cover of YB’s “Blue Whale” plus five earlier singles."
+    },
+    {
+      "id": "ceremony",
+      "title": "CEREMONY",
+      "type": "EP",
+      "date": "2026-04-27",
+      "titleTracks": [
+        "CEREMONY"
+      ],
+      "circlePeak": 5,
+      "salesKor": 133156,
+      "note": "Fourth EP."
+    },
+    {
+      "id": "show-down",
+      "title": "SHOW DOWN",
+      "type": "digital single",
+      "date": "2026-07-08",
+      "titleTracks": [
+        "SHOW DOWN"
+      ],
+      "note": "First Japanese digital single."
+    },
+    {
+      "id": "to-be-continued",
+      "title": "To Be Continued",
+      "type": "digital single",
+      "date": "2026-07-29",
+      "titleTracks": [
+        "To Be Continued"
+      ],
+      "note": "Japanese-language single; a Korean version followed."
+    },
+    {
+      "id": "dreamer-picaresque",
+      "title": "Dreamer & Picaresque",
+      "type": "single album",
+      "date": "2026-09-21",
+      "titleTracks": [
+        "Dreamer"
+      ],
+      "note": "Special single (Korean titles 소년만화 / 피카레스크); fans voted on the title track."
+    }
+  ],
+  "songs": [
+    {
+      "title": "Harmony of Stars",
+      "release": "harmony-from-discord",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "1b2jcwnf3JwuyWiG3xTPsp",
+      "metrics": {
+        "spotifyStreams": 6303007,
+        "spotifyDaily": 4456,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "The single album’s opener; reached #57 on the Circle download chart."
+    },
+    {
+      "title": "Discord",
+      "release": "harmony-from-discord",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "WGm2HmXeeRI",
+      "spotifyId": "2kTKlEtnGx5z8oi4O06yqC",
+      "metrics": {
+        "spotifyStreams": 13510362,
+        "spotifyDaily": 7967,
+        "youtubeViews": 17907260,
+        "circlePeak": 24,
+        "globalPeak": null
+      },
+      "note": "The debut song: a fast anime-opening-style rock track that went viral in Japan."
+    },
+    {
+      "title": "Secret Diary",
+      "release": "harmony-from-discord",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "495QLv4XTKlMgcfKXmyuwZ",
+      "metrics": {
+        "spotifyStreams": 3255216,
+        "spotifyDaily": 1661,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "T.B.H",
+      "release": "manito",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "ImuWa3SJulY",
+      "spotifyId": "39gaUtq2z4ejJbno7tWHbL",
+      "metrics": {
+        "spotifyStreams": 28100107,
+        "spotifyDaily": 18934,
+        "youtubeViews": 32801987,
+        "circlePeak": 4,
+        "globalPeak": "NC"
+      },
+      "note": "Korean title 고민중독 (“Addicted to Worrying”). Their first big hit (#4 Circle, platinum) and still their most-streamed song."
+    },
+    {
+      "title": "SODA",
+      "release": "manito",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0VfOZBCILsIrkJPzw3WdvA",
+      "metrics": {
+        "spotifyStreams": 3621991,
+        "spotifyDaily": 2375,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Free-Dumb",
+      "release": "manito",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5QWkggSHOjxnutRfWyDpSB",
+      "metrics": {
+        "spotifyStreams": 1535105,
+        "spotifyDaily": 1336,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 자유선언."
+    },
+    {
+      "title": "G9JB",
+      "release": "manito",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3wfx8yT3cr1gfD1HZp026n",
+      "metrics": {
+        "spotifyStreams": 1760925,
+        "spotifyDaily": 1367,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 지구정복 (“Conquer the Earth”)."
+    },
+    {
+      "title": "Ferris Wheel",
+      "release": "manito",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3FoJ70aZmejxNw4rJQSmgo",
+      "metrics": {
+        "spotifyStreams": 2667932,
+        "spotifyDaily": 2280,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 대관람차."
+    },
+    {
+      "title": "Make Our Highlight",
+      "release": "manito",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6K8D5xmpPbk0ql18p9E2GV",
+      "metrics": {
+        "spotifyStreams": 1965168,
+        "spotifyDaily": 1741,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 불꽃놀이 (“Fireworks”)."
+    },
+    {
+      "title": "Manito",
+      "release": "manito",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7oubiaqVBOGd91g7Qlx8jv",
+      "metrics": {
+        "spotifyStreams": 1728258,
+        "spotifyDaily": 849,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 마니또."
+    },
+    {
+      "title": "INTRO",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1fVhacnwF0vfWinKZ7UvGY",
+      "metrics": {
+        "spotifyStreams": 484099,
+        "spotifyDaily": 161,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "FAKE IDOL",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "JFGRPgYeu38",
+      "spotifyId": "4CVqLf78QYikxv7CU189fl",
+      "metrics": {
+        "spotifyStreams": 4706166,
+        "spotifyDaily": 2619,
+        "youtubeViews": 12936997,
+        "circlePeak": 99,
+        "globalPeak": null
+      },
+      "note": "Korean title 가짜 아이돌; released ahead of the EP."
+    },
+    {
+      "title": "My Name is Malguem",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "AlirzLFEHUI",
+      "spotifyId": "1lTBkwEm0wim9RsMXqtqWy",
+      "metrics": {
+        "spotifyStreams": 17237745,
+        "spotifyDaily": 14840,
+        "youtubeViews": 31718118,
+        "circlePeak": 2,
+        "globalPeak": "NC"
+      },
+      "note": "Korean title 내이름 맑음. Their highest-charting song (#2 Circle) and first music-show win."
+    },
+    {
+      "title": "Let’s Love",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0u4W0lOcG2s68uPVxdTBGA",
+      "metrics": {
+        "spotifyStreams": 1485130,
+        "spotifyDaily": 1219,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 사랑하자."
+    },
+    {
+      "title": "run! run! run!",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1y8bXrHTm5BqtO2v9eTqXo",
+      "metrics": {
+        "spotifyStreams": 1263315,
+        "spotifyDaily": 1038,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 달리기."
+    },
+    {
+      "title": "Goodbye My Sadness",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7BoC7eEStVxZSBeLtLSoHv",
+      "metrics": {
+        "spotifyStreams": 2556562,
+        "spotifyDaily": 2398,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 안녕, 나의 슬픔."
+    },
+    {
+      "title": "REBOUND",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3loTXGyiVFwxpA40vL8KCj",
+      "metrics": {
+        "spotifyStreams": 2189020,
+        "spotifyDaily": 2565,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 메아리 (“Echo”)."
+    },
+    {
+      "title": "OUTRO",
+      "release": "algorithms-blossom",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7jfgOg18RWa3xk6BLPYYmU",
+      "metrics": {
+        "spotifyStreams": 425260,
+        "spotifyDaily": 162,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Dear",
+      "release": "million-noises",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "pifz9JH1Re8",
+      "spotifyId": "2ryzy7LSXUDFg5G05znHsL",
+      "metrics": {
+        "spotifyStreams": 8997841,
+        "spotifyDaily": 10211,
+        "youtubeViews": 24007903,
+        "circlePeak": 16,
+        "globalPeak": null
+      },
+      "note": "Korean title 눈물참기 (“Holding Back Tears”)."
+    },
+    {
+      "title": "Be Happy",
+      "release": "million-noises",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2Npv05ajDEnZ1umAlSEE06",
+      "metrics": {
+        "spotifyStreams": 1714851,
+        "spotifyDaily": 2360,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 행복해져라."
+    },
+    {
+      "title": "#QWER",
+      "release": "million-noises",
+      "year": 2025,
+      "kind": "b-side",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 검색어는 QWER."
+    },
+    {
+      "title": "OVERDRIVE",
+      "release": "million-noises",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2wVjE1zphtVqitk7LKelKq",
+      "metrics": {
+        "spotifyStreams": 1304784,
+        "spotifyDaily": 1508,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "D-Day",
+      "release": "million-noises",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4G5iKn17PpZa9O8pcIpGfI",
+      "metrics": {
+        "spotifyStreams": 1279214,
+        "spotifyDaily": 1505,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Yours Sincerely",
+      "release": "million-noises",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "5qwR0wO4SgTyg70ob5Gb3I",
+      "metrics": {
+        "spotifyStreams": 1020899,
+        "spotifyDaily": 1216,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Blue Whale",
+      "release": "beyond-the-discord",
+      "year": 2025,
+      "kind": "single",
+      "spotifyId": "3YfmmJkPj0IH58IP1FN8Z0",
+      "metrics": {
+        "spotifyStreams": 1387251,
+        "spotifyDaily": 2193,
+        "youtubeViews": null,
+        "circlePeak": 152,
+        "globalPeak": null
+      },
+      "note": "Korean title 흰수염고래: a cover of YB’s 2011 rock ballad."
+    },
+    {
+      "title": "CEREMONY",
+      "release": "ceremony",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "A8d2Gx91zwk",
+      "spotifyId": "7CoEOvI85tbkhdgJRd8XfC",
+      "metrics": {
+        "spotifyStreams": 2170761,
+        "spotifyDaily": 5741,
+        "youtubeViews": 6827031,
+        "circlePeak": 118,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "BAD HABIT",
+      "release": "ceremony",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "5xQAruUxSH7IAqXUdFbslh",
+      "metrics": {
+        "spotifyStreams": 871432,
+        "spotifyDaily": 2679,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "BANI BANI",
+      "release": "ceremony",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3AqAzRNJL6smOAhfaL9UNG",
+      "metrics": {
+        "spotifyStreams": 728272,
+        "spotifyDaily": 1964,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 바니바니."
+    },
+    {
+      "title": "Our Voyage",
+      "release": "ceremony",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7Mgm9v9eYxrKZKR5S0AV5W",
+      "metrics": {
+        "spotifyStreams": 902981,
+        "spotifyDaily": 3045,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "PIONEER",
+      "release": "ceremony",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6cOK002CYxltpyrUaxu12V",
+      "metrics": {
+        "spotifyStreams": 557004,
+        "spotifyDaily": 1548,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "SHOW DOWN",
+      "release": "show-down",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "TcMV9YeT9Sw",
+      "spotifyId": "2s7MtuY6fRXvGPJUgDaNIa",
+      "metrics": {
+        "spotifyStreams": 629789,
+        "spotifyDaily": 3665,
+        "youtubeViews": 9829267,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Their first Japanese single, the opening theme of the TV anime 盗掘王."
+    },
+    {
+      "title": "To Be Continued",
+      "release": "to-be-continued",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "51wHM2Xc0m8BtD3OTifjxZ",
+      "metrics": {
+        "spotifyStreams": 355664,
+        "spotifyDaily": 2174,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese-language song; the ending theme of the same anime as SHOW DOWN."
+    },
+    {
+      "title": "Dreamer",
+      "release": "dreamer-picaresque",
+      "year": 2026,
+      "kind": "title",
+      "spotifyId": "6YzvWpNuH9s3pwj2obESJn",
+      "metrics": {
+        "spotifyStreams": 701347,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 소년만화 (“Shōnen Manga”), picked by fan vote; promoted with an orchestral live clip."
+    },
+    {
+      "title": "Picaresque",
+      "release": "dreamer-picaresque",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3rDeAVs3ZJP8F5g7JACfAn",
+      "metrics": {
+        "spotifyStreams": 288653,
+        "spotifyDaily": null,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 피카레스크."
+    },
+    {
+      "title": "Youth Promise",
+      "release": "youth-promise",
+      "year": 2025,
+      "kind": "single",
+      "spotifyId": "6S9gXG6Qi9KJkQEdAtcXd6",
+      "metrics": {
+        "spotifyStreams": 1942554,
+        "spotifyDaily": 2437,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Korean title 청춘서약. Written and composed by all four members."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — QWER Spotify songs (data dated 2026-10-28)",
+      "url": "https://kworb.net/spotify/artist/0XufO9nLOKNN0w0qNrDrZy_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — QWER (discography, awards)",
+      "url": "https://en.wikipedia.org/wiki/QWER",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — QWER discography tables",
+      "url": "https://en.wikipedia.org/wiki/QWER",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — QWER members profile",
+      "url": "https://kprofiles.com/qwer-members-profile/",
+      "retrieved": "2026-11-29"
+    },
+    "releases2026": {
+      "name": "Sports Kyunghyang — special single and tour (2026-09)",
+      "url": "https://sports.khan.co.kr/en/article/202609172350007",
+      "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:QWER (group photos)",
+      "url": "https://commons.wikimedia.org/wiki/Category:QWER",
+      "retrieved": "2026-11-29"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/QWER",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts from each official MV on the QWER channel)",
+      "url": "https://www.youtube.com/@QWER_Band_official",
+      "retrieved": "2026-11-29"
+    },
+    "toBeContinued": {
+      "name": "lyricsraag — To Be Continued (release date)",
+      "url": "https://lyricsraag.com/to-be-continued-qwer-translation/",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "The kworb Spotify page was last updated 2026-10-28, so totals are a month old; Dreamer and Picaresque show no daily figure.",
+    "Wikipedia’s Korean singles table gives KOR (Circle Digital), Billboard Korea Songs and Billboard Global Excl. US only; Global 200 peaks are not listed, so globalPeak is NC only for T.B.H and My Name is Malguem (which charted Excl. US at #117 and #111) and null elsewhere.",
+    "Wikipedia’s second singles table appears to be Circle Download chart peaks (header garbled), not Circle Digital, so b-sides have circlePeak null; the download peaks are kept in notes where mentioned.",
+    "Discord (TAK Remix), Discord (Inst.), Discord (Japanese Ver.) and To Be Continued (KR Ver.) were dropped as alternate versions.",
+    "SHOW DOWN’s date is from kprofiles; To Be Continued’s from a lyrics site; Dreamer & Picaresque type is recorded as single album (it is a “special single”). Dreamer’s English title comes from the Weverse notice; Korean press call it “Shonen Manga”.",
+    "Hina’s MBTI is unclear on kprofiles (ESTP/ISTP), so it is left out. Member symbols are each member’s letter in QWER; only Magenta has a representative colour (her name).",
+    "Special clips (Harmony of Stars, Blue Whale, Dreamer), the Youth Promise video and anime credit videos are not counted as MVs, so those songs have no YouTube views. MV view counts were read from YouTube on 2026-11-29.",
+    "Member galleries are kpopping posts (one image per post), curated from contact sheets; Hina’s pre-debut cosplay posts were mostly left out because the wigs and costumes don’t help recognise her now. One Magenta airport post is titled and dated 2026-12-02, which is in the future; it is the same MFM Airport trip as Siyeon’s 260102 post, so 2026-01-02 is used.",
+    "Youth Promise’s release date is the upload date of its official video on the QWER channel (2025-02-28), whose credits list all four members as writers."
+  ]
+}
