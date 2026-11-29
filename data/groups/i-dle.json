@@ -1,0 +1,4022 @@
+{
+  "slug": "i-dle",
+  "name": "i-dle",
+  "hangul": "아이들",
+  "agency": "Cube Entertainment",
+  "debut": "2018-05-02",
+  "debutSong": "LATATA",
+  "fandom": "Neverland",
+  "tagline": "Cube’s self-produced girl group: leader Soyeon writes most of their hits, and they own a run of chart-toppers from “TOMBOY” to “Queencard”.",
+  "intro": "i-dle (known as (G)I-DLE until May 2025) debuted with “LATATA” in May 2018 and stood out because leader Soyeon writes and produces most of their songs. The Mnet show Queendom made them stars in 2019, and “LION” became a sleeper hit. After Soojin left in 2021 they continued as five, and 2022’s “TOMBOY” and “Nxde” both went to #1, followed by “Queencard” (2023) and the viral b-side “Fate” (2024). Their style is bold, attitude-heavy pop with a lot of concept changes. Miyeon and Soyeon are also two of the voices of K/DA, the League of Legends group behind “POP/STARS”. The members are Miyeon, Minnie, Soyeon, Yuqi and Shuhua.",
+  "startHere": [
+    {
+      "title": "Queencard",
+      "why": "Their most-streamed song and a #1 hit: a playful, catchy self-love anthem."
+    },
+    {
+      "title": "TOMBOY",
+      "why": "Their first #1 and the song that defined the five-member era: punk-rock attitude, huge chorus."
+    },
+    {
+      "title": "Nxde",
+      "why": "A #1 that samples “Habanera” from Carmen and plays with how idols are seen."
+    },
+    {
+      "title": "LION",
+      "why": "The Queendom stage that made them famous; a fan favourite ever since."
+    },
+    {
+      "title": "Fate",
+      "why": "A b-side that climbed to #1 on word of mouth months after release."
+    }
+  ],
+  "formerMembers": [
+    {
+      "name": "Soojin",
+      "left": "2021-08-14",
+      "note": "Main dancer; left after a hiatus that began in March 2021."
+    }
+  ],
+  "members": [
+    {
+      "id": "miyeon",
+      "stageName": "Miyeon",
+      "hangul": "미연",
+      "birthName": "Cho Mi-yeon (조미연)",
+      "birthday": "1997-01-31",
+      "birthplace": "Incheon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "heightCm": "161",
+      "mbti": "ENTP",
+      "symbol": "🐰 Rabbit",
+      "color": "#a3a8b4",
+      "recognitionTips": [
+        "The oldest member and one of the two main vocalists (with Minnie): she usually takes the high, clear vocal parts.",
+        "Sings Ahri’s parts in K/DA, so her voice is the one you hear on “POP/STARS” alongside Soyeon’s rap."
+      ],
+      "facts": [
+        "Trained at YG Entertainment before joining Cube.",
+        "Plays violin and piano.",
+        "Released her first solo EP “MY” in April 2022, led by “Drive”."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Miyeon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=i-dle%20Miyeon"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cho_Mi-yeon_at_%27Latata%27_Showcase_Photo_Time_on_May_2%2C_2018.png",
+          "alt": "Miyeon — Cho Mi-yeon at 'Latata' Showcase Photo Time on May 2, 2018 (2018-05-02)",
+          "credit": "뉴스인스타",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cho_Mi-yeon_at_%27Latata%27_Showcase_Photo_Time_on_May_2,_2018.png",
+          "caption": "Cho Mi-yeon at 'Latata' Showcase Photo Time on May 2, 2018 · 2018-05-02",
+          "shoot": "2018-05-02 cho-mi-yeon-at-latata-showcase"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2855%29.jpg",
+          "alt": "Miyeon — 6월 2일 (여자)아이들 팬사인회 (55) (2018-06-02)",
+          "credit": "사진&여행 (生活의發見)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6%EC%9B%94_2%EC%9D%BC_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_(55).jpg",
+          "caption": "6월 2일 (여자)아이들 팬사인회 (55) · 2018-06-02",
+          "shoot": "2018-06-02 6-2"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/190123_%EB%AF%B8%EC%97%B0_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%28G%29I-DLE_%EA%B0%80%EC%98%A8%EC%B0%A8%ED%8A%B8_%EB%AE%A4%EC%A7%81_%EC%96%B4%EC%9B%8C%EB%93%9C_01.png",
+          "alt": "Miyeon — 190123 미연 (여자)아이들 (G)I-DLE 가온차트 뮤직 어워드 01 (2019-01-23)",
+          "credit": "Newsen",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:190123_%EB%AF%B8%EC%97%B0_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_(G)I-DLE_%EA%B0%80%EC%98%A8%EC%B0%A8%ED%8A%B8_%EB%AE%A4%EC%A7%81_%EC%96%B4%EC%9B%8C%EB%93%9C_01.png",
+          "caption": "190123 미연 (여자)아이들 (G)I-DLE 가온차트 뮤직 어워드 01 · 2019-01-23",
+          "shoot": "2019-01-23 190123-g-i-dle"
+        },
+        {
+          "url": "https://kpopping.com/documents/a1/4/190308-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2019-03-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190308-G-I-DLE-Miyeon",
+          "caption": "Photo · 2019-03-08",
+          "shoot": "2019-03-08 photo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/190411_Miyeon_Soojin_at_Botkier%27s_launch_event_01.png",
+          "alt": "Miyeon — 190411 Miyeon Soojin at Botkier's launch event 01 (2019-04-11)",
+          "credit": "News In Star",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:190411_Miyeon_Soojin_at_Botkier%27s_launch_event_01.png",
+          "caption": "190411 Miyeon Soojin at Botkier's launch event 01 · 2019-04-11",
+          "shoot": "2019-04-11 190411-miyeon-soojin-at-botkier-s"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/1/190522-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2019-05-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190522-G-I-DLE-Miyeon",
+          "caption": "Photo · 2019-05-22",
+          "shoot": "2019-05-22 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/13/2/190523-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2019-05-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190523-G-I-DLE-Miyeon",
+          "caption": "Photo · 2019-05-23",
+          "shoot": "2019-05-23 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/4/190706-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2019-07-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190706-G-I-DLE-Miyeon",
+          "caption": "Photo · 2019-07-06",
+          "shoot": "2019-07-06 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/bc/4/190714-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2019-07-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190714-G-I-DLE-Miyeon",
+          "caption": "Photo · 2019-07-14",
+          "shoot": "2019-07-14 photo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cho_Mi-yeon_of_%28G%29I-dle_in_2019_01.png",
+          "alt": "Miyeon — Cho Mi-yeon of (G)I-dle in 2019 01 (2019-07-18)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cho_Mi-yeon_of_(G)I-dle_in_2019_01.png",
+          "caption": "Cho Mi-yeon of (G)I-dle in 2019 01 · 2019-07-18",
+          "shoot": "2019-07-18 cho-mi-yeon-of-g-i"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/2/190730-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2019-07-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190730-G-I-DLE-Miyeon",
+          "caption": "Photo · 2019-07-30",
+          "shoot": "2019-07-30 photo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%28G%29I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_12.jpg/960px-%28G%29I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_12.jpg",
+          "alt": "Miyeon — (G)I-DLE 2020 台南好Young耶誕跨年城 12 (2019-12-21)",
+          "credit": "sasaki_0217",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_12.jpg",
+          "caption": "(G)I-DLE 2020 台南好Young耶誕跨年城 12 · 2019-12-21",
+          "shoot": "2019-12-21 g-i-dle-2020-young"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Cho_Mi-yeon_at_Gaon_music_chart_in_2020_02.png",
+          "alt": "Miyeon — Cho Mi-yeon at Gaon music chart in 2020 02 (2020-01-09)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cho_Mi-yeon_at_Gaon_music_chart_in_2020_02.png",
+          "caption": "Cho Mi-yeon at Gaon music chart in 2020 02 · 2020-01-09",
+          "shoot": "2020-01-09 cho-mi-yeon-at-gaon-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cho_Mi-yeon_at_SBS_Radio_on_August%2C6_2020_01.png",
+          "alt": "Miyeon — Cho Mi-yeon at SBS Radio on August,6 2020 01 (2020-08-06)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cho_Mi-yeon_at_SBS_Radio_on_August,6_2020_01.png",
+          "caption": "Cho Mi-yeon at SBS Radio on August,6 2020 01 · 2020-08-06",
+          "shoot": "2020-08-06 cho-mi-yeon-at-sbs-radio"
+        },
+        {
+          "url": "https://kpopping.com/documents/5c/3/210318-G-I-DLE-Twitter-Update-Miyeon-documents-1.webp",
+          "alt": "Miyeon — Twitter Update (2021-03-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210318-G-I-DLE-Twitter-Update-Miyeon",
+          "caption": "Twitter Update · 2021-03-18",
+          "shoot": "2021-03-18 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793209632539-nfbwm6-0.png",
+          "alt": "Miyeon — NPOP Twitter Update - at NOW. Show with Billlie (2021-11-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211116-npop-twitter-update-miyeon-at-now-show-with-billlie",
+          "caption": "NPOP Twitter Update - at NOW. Show with Billlie · 2021-11-16",
+          "shoot": "2021-11-16 npop-twitter-update-at-now"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/5/211214-G-I-DLE-Miyeon-SNS-Update-documents-1.jpeg",
+          "alt": "Miyeon — SNS Update (2021-12-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211214-G-I-DLE-Miyeon-SNS-Update",
+          "caption": "SNS Update · 2021-12-14",
+          "shoot": "2021-12-14 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c6/4/211222-G-I-DLE-Miyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Miyeon — Instagram Update (2021-12-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211222-G-I-DLE-Miyeon-Instagram-Update",
+          "caption": "Instagram Update · 2021-12-22",
+          "shoot": "2021-12-22 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/4/220505-Miyeon-Drive-at-M-Countdown-documents-1.jpeg",
+          "alt": "Miyeon — 'Drive' at M Countdown (2022-05-05)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220505-Miyeon-Drive-at-M-Countdown",
+          "caption": "'Drive' at M Countdown · 2022-05-05",
+          "shoot": "2022-05-05 drive-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/69/5/220508-G-I-DLE-Miyeon-Drive-at-Inkigayo-documents-1.jpeg",
+          "alt": "Miyeon — ‘Drive’ at Inkigayo (2022-05-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220508-G-I-DLE-Miyeon-Drive-at-Inkigayo",
+          "caption": "‘Drive’ at Inkigayo · 2022-05-08",
+          "shoot": "2022-05-08 drive-at-inkigayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/240722_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_San_Francisco_29.jpg/960px-240722_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_San_Francisco_29.jpg",
+          "alt": "Miyeon — 240722 (G)I-DLE (여자)아이들 at Just Me ( )I-dle World Tour in San Francisco 29 (2022-07-24)",
+          "credit": "Waddlingtwice",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240722_(G)I-DLE_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_(_)I-dle_World_Tour_in_San_Francisco_29.jpg",
+          "caption": "240722 (G)I-DLE (여자)아이들 at Just Me ( )I-dle World Tour in San Francisco 29 · 2022-07-24",
+          "shoot": "2022-07-24 240722-g-i-dle-at-just"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/1/221028-G-I-DLE-Miyeon-documents-1.jpeg",
+          "alt": "Miyeon — Photo (2022-10-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221028-G-I-DLE-Miyeon",
+          "caption": "Photo · 2022-10-28",
+          "shoot": "2022-10-28 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/4/221225-G-I-DLE-Miyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Miyeon — Instagram Update (2022-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221225-G-I-DLE-Miyeon-Instagram-Update",
+          "caption": "Instagram Update · 2022-12-25",
+          "shoot": "2022-12-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/6d/2/221229-G-I-DLE-Miyeon-Nam-Yoonsu-M-Countdown-MC-documents-1.jpeg",
+          "alt": "Miyeon — & Nam Yoonsu - M Countdown MC (2022-12-29)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221229-G-I-DLE-Miyeon-Nam-Yoonsu-M-Countdown-MC",
+          "caption": "& Nam Yoonsu - M Countdown MC · 2022-12-29",
+          "shoot": "2022-12-29 nam-yoonsu-m-countdown-mc"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/230317_Cho_Mi-yeon_%28%EC%A1%B0%EB%AF%B8%EC%97%B0%29.jpg/960px-230317_Cho_Mi-yeon_%28%EC%A1%B0%EB%AF%B8%EC%97%B0%29.jpg",
+          "alt": "Miyeon — 230317 Cho Mi-yeon (조미연) (2023-03-17)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:230317_Cho_Mi-yeon_(%EC%A1%B0%EB%AF%B8%EC%97%B0).jpg",
+          "caption": "230317 Cho Mi-yeon (조미연) · 2023-03-17",
+          "shoot": "2023-03-17 230317-cho-mi-yeon"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Miyeon_%26_Yuqi_at_an_airport_2023_%283%29.png/960px-Miyeon_%26_Yuqi_at_an_airport_2023_%283%29.png",
+          "alt": "Miyeon — Miyeon & Yuqi at an airport 2023 (3) (2023-03-17)",
+          "credit": "tenasia10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyeon_%26_Yuqi_at_an_airport_2023_(3).png",
+          "caption": "Miyeon & Yuqi at an airport 2023 (3) · 2023-03-17",
+          "shoot": "2023-03-17 miyeon-yuqi-at-an-airport-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/96/2/230323-Miyeon-Joohoney-M-Countdown-MC-s-documents-1.jpeg",
+          "alt": "Miyeon — & Joohoney - M Countdown MC's (2023-03-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230323-Miyeon-Joohoney-M-Countdown-MC-s",
+          "caption": "& Joohoney - M Countdown MC's · 2023-03-23",
+          "shoot": "2023-03-23 joohoney-m-countdown-mc-s"
+        },
+        {
+          "url": "https://kpopping.com/documents/51/5/230413-G-I-DLE-Miyeon-SNS-Update-documents-1.jpeg",
+          "alt": "Miyeon — SNS Update (2023-04-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230413-G-I-DLE-Miyeon-SNS-Update",
+          "caption": "SNS Update · 2023-04-13",
+          "shoot": "2023-04-13 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/2/230426-G-I-DLE-Miyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Miyeon — Instagram Update (2023-04-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230426-G-I-DLE-Miyeon-Instagram-Update",
+          "caption": "Instagram Update · 2023-04-26",
+          "shoot": "2023-04-26 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/20230802_Cho_Miyeon_05.png",
+          "alt": "Miyeon — 20230802 Cho Miyeon 05 (2023-07-21)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230802_Cho_Miyeon_05.png",
+          "caption": "20230802 Cho Miyeon 05 · 2023-07-21",
+          "shoot": "2023-07-21 20230802-cho-miyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/12/4/230806-G-I-DLE-Miyeon-I-am-FREE-TY-World-Tour-at-Los-Angeles-documents-1.jpeg",
+          "alt": "Miyeon — 'I am FREE-TY' World Tour at Los Angeles (2023-08-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230806-G-I-DLE-Miyeon-I-am-FREE-TY-World-Tour-at-Los-Angeles",
+          "caption": "'I am FREE-TY' World Tour at Los Angeles · 2023-08-06",
+          "shoot": "2023-08-06 i-am-free-ty-world"
+        },
+        {
+          "url": "https://kpopping.com/documents/2c/0/231201-MIYEON-M-Countdown-Last-Broadcast-Behind-Photos-documents-1.jpeg",
+          "alt": "Miyeon — M Countdown Last Broadcast - Behind Photos (2023-12-01)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231201-MIYEON-M-Countdown-Last-Broadcast-Behind-Photos",
+          "caption": "M Countdown Last Broadcast - Behind Photos · 2023-12-01",
+          "shoot": "2023-12-01 m-countdown-last-broadcast-behind"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/2/231231-G-I-DLE-Twitter-Update-with-MIYEON-documents-1.jpeg",
+          "alt": "Miyeon — Twitter Update with (2023-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231231-G-I-DLE-Twitter-Update-with-MIYEON",
+          "caption": "Twitter Update with · 2023-12-31",
+          "shoot": "2023-12-31 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/fc/2/240612-G-I-DLE-Miyeon-ICN-Airport-documents-1.jpeg",
+          "alt": "Miyeon — ICN Airport (2024-06-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240612-G-I-DLE-Miyeon-ICN-Airport",
+          "caption": "ICN Airport · 2024-06-12",
+          "shoot": "2024-06-12 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/62/4/240629-MIYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Miyeon — Instagram Update (2024-06-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240629-MIYEON-Instagram-Update",
+          "caption": "Instagram Update · 2024-06-29",
+          "shoot": "2024-06-29 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%28G%29-idle%27s_Miyeon_%EC%A1%B0%EB%AF%B8%EC%97%B0_at_the_The_3rd_Blue_Dragon_Series_Awards_03.jpg",
+          "alt": "Miyeon — (G)-idle's Miyeon 조미연 at the The 3rd Blue Dragon Series Awards 03 (2024-07-19)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)-idle%27s_Miyeon_%EC%A1%B0%EB%AF%B8%EC%97%B0_at_the_The_3rd_Blue_Dragon_Series_Awards_03.jpg",
+          "caption": "(G)-idle's Miyeon 조미연 at the The 3rd Blue Dragon Series Awards 03 · 2024-07-19",
+          "shoot": "2024-07-19 g-idle-s-miyeon-at-the"
+        },
+        {
+          "url": "https://kpopping.com/documents/24/5/241012-MIYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Miyeon — Instagram Update (2024-10-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241012-MIYEON-Instagram-Update",
+          "caption": "Instagram Update · 2024-10-12",
+          "shoot": "2024-10-12 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/56/4/241014-MIYEON-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Miyeon — Instagram Story Update (2024-10-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241014-MIYEON-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2024-10-14",
+          "shoot": "2024-10-14 instagram-story-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Miyeon_for_Marie_Claire_Korea_2024_in_leather_dress.png/960px-Miyeon_for_Marie_Claire_Korea_2024_in_leather_dress.png",
+          "alt": "Miyeon — Miyeon for Marie Claire Korea 2024 in leather dress (2024-12-06)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyeon_for_Marie_Claire_Korea_2024_in_leather_dress.png",
+          "caption": "Miyeon for Marie Claire Korea 2024 in leather dress · 2024-12-06",
+          "shoot": "2024-12-06 miyeon-for-marie-claire-korea-2024"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Miyeon_2024_Marie_Claire_Korea.png",
+          "alt": "Miyeon — Miyeon 2024 Marie Claire Korea (2024-12-06)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyeon_2024_Marie_Claire_Korea.png",
+          "caption": "Miyeon 2024 Marie Claire Korea · 2024-12-06",
+          "shoot": "2024-12-06 miyeon-2024-marie-claire-korea"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787012672672-zrv41s-0.jpg",
+          "alt": "Miyeon — INSTAGRAM UPDATE (2025-06-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250605-miyeon-instagram-update",
+          "caption": "INSTAGRAM UPDATE · 2025-06-05",
+          "shoot": "2025-06-05 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/4/250630-MIYEON-at-Gimpo-Airport-documents-1.jpeg",
+          "alt": "Miyeon — at Gimpo Airport (2025-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-MIYEON-at-Gimpo-Airport",
+          "caption": "at Gimpo Airport · 2025-06-30",
+          "shoot": "2025-06-30 at-gimpo-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787010184035-o9i0jy-0.jpg",
+          "alt": "Miyeon — INSTAGRAM UPDATE (2025-10-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251004-miyeon-instagram-update-i-dle",
+          "caption": "INSTAGRAM UPDATE · 2025-10-04",
+          "shoot": "2025-10-04 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/78/1/251229-MIYEON-Berriz-Update-documents-1.jpeg",
+          "alt": "Miyeon — Berriz Update (2025-12-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251229-MIYEON-Berriz-Update",
+          "caption": "Berriz Update · 2025-12-29",
+          "shoot": "2025-12-29 berriz-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787005020090-9sfys2-0.jpg",
+          "alt": "Miyeon — INSTAGRAM UPDATE (2026-01-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260118-miyeon-instagram-update",
+          "caption": "INSTAGRAM UPDATE · 2026-01-18",
+          "shoot": "2026-01-18 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Miyeon_at_Incheon_Airport_on_25022026_%281%29.png/960px-Miyeon_at_Incheon_Airport_on_25022026_%281%29.png",
+          "alt": "Miyeon — Miyeon at Incheon Airport on 25022026 (1) (2026-02-25)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyeon_at_Incheon_Airport_on_25022026_(1).png",
+          "caption": "Miyeon at Incheon Airport on 25022026 (1) · 2026-02-25",
+          "shoot": "2026-02-25 miyeon-at-incheon-airport-on-25022026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774379992303-xsc6zp-0.jpg",
+          "alt": "Miyeon — at World Tour \"Syncopation\" in Bangkok (2026-03-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260321-miyeon-at-i-dle-world-tour-syncopation-in-bangkok",
+          "caption": "at World Tour \"Syncopation\" in Bangkok · 2026-03-21",
+          "shoot": "2026-03-21 at-world-tour-syncopation-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795185871282-f7h2ms-0.jpg",
+          "alt": "Miyeon — at VITADAY Korea Official Launch Pop-up Event (2026-11-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261119-miyeon-at-vitaday-korea-official-launch-pop-up-event",
+          "caption": "at VITADAY Korea Official Launch Pop-up Event · 2026-11-19",
+          "shoot": "2026-11-19 at-vitaday-korea-official-launch"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795421700259-63ymc4-0.jpg",
+          "alt": "Miyeon — Instagram Update (2026-11-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-miyeon-instagram-update",
+          "caption": "Instagram Update · 2026-11-23",
+          "shoot": "2026-11-23 instagram-update"
+        }
+      ]
+    },
+    {
+      "id": "minnie",
+      "stageName": "Minnie",
+      "hangul": "민니",
+      "birthName": "Nicha Yontararak (ณิชา ยนตรรักษ์)",
+      "birthday": "1997-10-23",
+      "birthplace": "Bangkok, Thailand",
+      "nationality": "Thai",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "heightCm": "167",
+      "mbti": "INFJ",
+      "symbol": "🐭 Mouse",
+      "color": "#3b82d6",
+      "recognitionTips": [
+        "The tallest member (167 cm) and the Thai member; speaks Thai, Korean and English.",
+        "Main vocalist with a lower, husky tone; she often sings the emotional bridge.",
+        "Her Thai-language intro on Queendom became one of the group’s most-shared moments."
+      ],
+      "facts": [
+        "Co-wrote “i’M THE TREND” with Yuqi.",
+        "Featured on Anne-Marie’s 2023 single “Expectations”.",
+        "Studied vocals at G-Vocal school in Bangkok before moving to Korea."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Minnie"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=i-dle%20Minnie"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/060426_Minnie_departing_from_Incheon_International_Airpot_02.png/960px-060426_Minnie_departing_from_Incheon_International_Airpot_02.png",
+          "alt": "Minnie — 060426 Minnie departing from Incheon International Airpot 02",
+          "credit": "TV10 / Ten Asia",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:060426_Minnie_departing_from_Incheon_International_Airpot_02.png",
+          "caption": "060426 Minnie departing from Incheon International Airpot 02",
+          "shoot": "06/04/2026 060426-minnie-departing-from-incheon-international"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%284%29.jpg",
+          "alt": "Minnie — 6월 2일 (여자)아이들 팬사인회 (4) (2018-06-02)",
+          "credit": "사진&여행 (生活의發見)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6%EC%9B%94_2%EC%9D%BC_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_(4).jpg",
+          "caption": "6월 2일 (여자)아이들 팬사인회 (4) · 2018-06-02",
+          "shoot": "2018-06-02 6-2"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/0226_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%EB%AF%BC%EB%8B%88_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0%2C_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "alt": "Minnie — 0226 (여자)아이들 민니 포커스&세로캠, 2nd 미니앨범 'I made' 쇼케이스 포토타임 (2019-02-26)",
+          "credit": "News in Star",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0226_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%EB%AF%BC%EB%8B%88_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0,_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "caption": "0226 (여자)아이들 민니 포커스&세로캠, 2nd 미니앨범 'I made' 쇼케이스 포토타임 · 2019-02-26",
+          "shoot": "2019-02-26 0226-2nd-i-made"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/191008_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_01.png/960px-191008_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_01.png",
+          "alt": "Minnie — 191008 (G)I-DLE (여자)아이들 01 (2019-10-08)",
+          "credit": "KATV1",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:191008_(G)I-DLE_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_01.png",
+          "caption": "191008 (G)I-DLE (여자)아이들 01 · 2019-10-08",
+          "shoot": "2019-10-08 191008-g-i-dle"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Minnie_in_MCK_on_January%2C13_2020_01.png/960px-Minnie_in_MCK_on_January%2C13_2020_01.png",
+          "alt": "Minnie — Minnie in MCK on January,13 2020 01 (2020-01-13)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minnie_in_MCK_on_January,13_2020_01.png",
+          "caption": "Minnie in MCK on January,13 2020 01 · 2020-01-13",
+          "shoot": "2020-01-13 minnie-in-mck-on-january-13"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Minnie_of_%28G%29I-dle_in_2020_01.png/960px-Minnie_of_%28G%29I-dle_in_2020_01.png",
+          "alt": "Minnie — Minnie of (G)I-dle in 2020 01 (2020-08-14)",
+          "credit": "사진기자머길",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minnie_of_(G)I-dle_in_2020_01.png",
+          "caption": "Minnie of (G)I-dle in 2020 01 · 2020-08-14",
+          "shoot": "2020-08-14 minnie-of-g-i-dle-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/2/200814-G-I-DLE-Minnie-documents-1.jpeg",
+          "alt": "Minnie — Photo (2020-08-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200814-G-I-DLE-Minnie",
+          "caption": "Photo · 2020-08-14",
+          "shoot": "2020-08-14 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/b0/1/G_I_DLE-Elo3ePSU8AAIj1S-20201031-01-49.webp",
+          "alt": "Minnie — SNS Update (2020-10-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201031-g-i-dle-sns-update-minnie",
+          "caption": "SNS Update · 2020-10-31",
+          "shoot": "2020-10-31 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b4/1/132149481_395077325079178_2879538661576464002_n.webp",
+          "alt": "Minnie — Instagram Update (2020-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201224-g-i-dle-minnie-instagram-update",
+          "caption": "Instagram Update · 2020-12-24",
+          "shoot": "2020-12-24 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b0/4/Es-pvFbUYAQ6mDX.webp",
+          "alt": "Minnie — SNS Update (2021-01-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210130-g-i-dle-sns-update-minnie",
+          "caption": "SNS Update · 2021-01-30",
+          "shoot": "2021-01-30 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2d/4/G-I-DLE-s-Minnie-for-L-OFFICIEL-Thailand-Magazine-June-2021-Issue-documents-1.jpeg",
+          "alt": "Minnie — for L'OFFICIEL Thailand Magazine June 2021 Issue (2021-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/g-i-dle-s-minnie-for-l-officiel-thailand-magazine-",
+          "caption": "for L'OFFICIEL Thailand Magazine June 2021 Issue · 2021-06",
+          "shoot": "2021-06 for-l-officiel-thailand-magazine"
+        },
+        {
+          "url": "https://kpopping.com/documents/06/1/210618-Minnie-Twitter-Update-G-I-DLE-documents-1.jpeg",
+          "alt": "Minnie — Twitter Update (2021-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210618-minnie-twitter-update-g-i-dle",
+          "caption": "Twitter Update · 2021-06-18",
+          "shoot": "2021-06-18 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/0/210620-Minnie-Instagram-Update-G-I-DLE-documents-1.jpeg",
+          "alt": "Minnie — Instagram Update (2021-06-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210620-minnie-instagram-update-g-i-dle",
+          "caption": "Instagram Update · 2021-06-20",
+          "shoot": "2021-06-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/5/G-I-DLE-Minnie-for-LEGEND-October-2021-issue-documents-1.jpeg",
+          "alt": "Minnie — for #LEGEND | October 2021 issue (2021-10-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/G-I-DLE-Minnie-for-LEGEND-October-2021-issue",
+          "caption": "for #LEGEND | October 2021 issue · 2021-10-08",
+          "shoot": "2021-10-08 for-legend-october-2021-issue"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/1/220403-G-I-DLE-Minnie-TOMBOY-at-Inkigayo-documents-1.jpeg",
+          "alt": "Minnie — 'TOMBOY' at Inkigayo (2022-04-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220403-G-I-DLE-Minnie-TOMBOY-at-Inkigayo",
+          "caption": "'TOMBOY' at Inkigayo · 2022-04-03",
+          "shoot": "2022-04-03 tomboy-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/1/220517-G-I-DLE-Minnie-documents-1.jpeg",
+          "alt": "Minnie — Photo (2022-05-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220517-G-I-DLE-Minnie",
+          "caption": "Photo · 2022-05-17",
+          "shoot": "2022-05-17 photo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/220618_Minnie_during_the_encore_at_Just_Me_%28_%29I-dle_World_Tour_in_Seoul_%282%29.jpg/960px-220618_Minnie_during_the_encore_at_Just_Me_%28_%29I-dle_World_Tour_in_Seoul_%282%29.jpg",
+          "alt": "Minnie — 220618 Minnie during the encore at Just Me ( )I-dle World Tour in Seoul (2) (2022-06-18)",
+          "credit": "Yellowheart98",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:220618_Minnie_during_the_encore_at_Just_Me_(_)I-dle_World_Tour_in_Seoul_(2).jpg",
+          "caption": "220618 Minnie during the encore at Just Me ( )I-dle World Tour in Seoul (2) · 2022-06-18",
+          "shoot": "2022-06-18 220618-minnie-during-the-encore-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/4/220719-G-I-DLE-Minnie-Just-Me-I-dle-World-Tour-in-Seoul-Day-3-documents-1.jpeg",
+          "alt": "Minnie — 'Just Me ( ) World Tour in Seoul Day 3 (2022-06-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220619-G-I-DLE-Minnie-Just-Me-I-dle-World-Tour-in-Seoul-Day",
+          "caption": "'Just Me ( ) World Tour in Seoul Day 3 · 2022-06-19",
+          "shoot": "2022-06-19 just-me-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/dd/0/220718-G-I-DLE-Minnie-Just-Me-I-dle-World-Tour-in-Seoul-Day-2-documents-1.jpeg",
+          "alt": "Minnie — 'Just Me ( ) World Tour in Seoul Day 2 (2022-07-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220718-G-I-DLE-Minnie-Just-Me-I-dle-World-Tour-in-Seoul-Day",
+          "caption": "'Just Me ( ) World Tour in Seoul Day 2 · 2022-07-18",
+          "shoot": "2022-07-18 just-me-world-tour-in"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/240722_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_San_Francisco_16.jpg/960px-240722_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_San_Francisco_16.jpg",
+          "alt": "Minnie — 240722 (G)I-DLE (여자)아이들 at Just Me ( )I-dle World Tour in San Francisco 16 (2022-07-24)",
+          "credit": "Waddlingtwice",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240722_(G)I-DLE_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_(_)I-dle_World_Tour_in_San_Francisco_16.jpg",
+          "caption": "240722 (G)I-DLE (여자)아이들 at Just Me ( )I-dle World Tour in San Francisco 16 · 2022-07-24",
+          "shoot": "2022-07-24 240722-g-i-dle-at-just"
+        },
+        {
+          "url": "https://kpopping.com/documents/ba/4/221020-G-I-DLE-Minnie-Nxde-at-M-Countdown-documents-1.jpeg",
+          "alt": "Minnie — 'Nxde' at M Countdown (2022-10-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221020-G-I-DLE-Minnie-Nxde-at-M-Countdown",
+          "caption": "'Nxde' at M Countdown · 2022-10-20",
+          "shoot": "2022-10-20 nxde-at-m-countdown"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Minnie_%28G%29I-dle_2022.jpg",
+          "alt": "Minnie — Minnie (G)I-dle 2022 (2022-10-28)",
+          "credit": "mang2goon",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minnie_(G)I-dle_2022.jpg",
+          "caption": "Minnie (G)I-dle 2022 · 2022-10-28",
+          "shoot": "2022-10-28 minnie-g-i-dle"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/3/230511-G-I-DLE-Twitter-Update-Minnie-documents-1.jpeg",
+          "alt": "Minnie — Twitter Update (2023-05-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230511-G-I-DLE-Twitter-Update-Minnie",
+          "caption": "Twitter Update · 2023-05-11",
+          "shoot": "2023-05-11 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/4/230518-MINNIE-G-I-DLE-I-FEEL-Promotion-Photoshoot-by-Dispatch-documents-1.jpeg",
+          "alt": "Minnie — 'Queencard' MV Photoshoot by Dispatch (2023-05-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230518-G-I-DLE-Minnie-Queencard-MV-Photoshoot-by-Dispatch",
+          "caption": "'Queencard' MV Photoshoot by Dispatch · 2023-05-18",
+          "shoot": "2023-05-18 queencard-mv-photoshoot-by-dispatch"
+        },
+        {
+          "url": "https://kpopping.com/documents/e6/5/230519-G-I-DLE-Minnie-Queencard-at-Music-Bank-documents-1.jpeg",
+          "alt": "Minnie — ‘Queencard’ at Music Bank (2023-05-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230519-G-I-DLE-Minnie-Queencard-at-Music-Bank",
+          "caption": "‘Queencard’ at Music Bank · 2023-05-19",
+          "shoot": "2023-05-19 queencard-at-music-bank"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%28G%29I-DLE%27s_Minnie_on_June_2023_%28cropped%29.jpg/960px-%28G%29I-DLE%27s_Minnie_on_June_2023_%28cropped%29.jpg",
+          "alt": "Minnie — (G)I-DLE's Minnie on June 2023 (cropped) (2023-06-30)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE%27s_Minnie_on_June_2023_(cropped).jpg",
+          "caption": "(G)I-DLE's Minnie on June 2023 (cropped) · 2023-06-30",
+          "shoot": "2023-06-30 g-i-dle-s-minnie-on"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/20230911_%28G%29I-dle_Amsterdam_concert_031_Minnie.jpg",
+          "alt": "Minnie — 20230911 (G)I-dle Amsterdam concert 031 Minnie (2023-09-11)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230911_(G)I-dle_Amsterdam_concert_031_Minnie.jpg",
+          "caption": "20230911 (G)I-dle Amsterdam concert 031 Minnie · 2023-09-11",
+          "shoot": "2023-09-11 20230911-g-i-dle-amsterdam-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/42/3/231107-this-is-jjay-Instagram-Update-with-MINNE-n-SORN-documents-1.jpeg",
+          "alt": "Minnie — this-is-jjay Instagram Update with MINNE n SORN (2023-11-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231107-this-is-jjay-Instagram-Update-with-MINNE-n-SORN",
+          "caption": "this-is-jjay Instagram Update with MINNE n SORN · 2023-11-07",
+          "shoot": "2023-11-07 this-is-jjay-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/3/231229-MnetMAMA-Twitter-Update-with-MINNIE-2023-MAMA-Special-Behind-Cuts-documents-1.jpeg",
+          "alt": "Minnie — MnetMAMA Twitter Update with - 2023 MAMA Special Behind Cuts (2023-12-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231229-MnetMAMA-Twitter-Update-with-MINNIE-2023-MAMA-Special-Behind-Cuts",
+          "caption": "MnetMAMA Twitter Update with - 2023 MAMA Special Behind Cuts · 2023-12-29",
+          "shoot": "2023-12-29 mnetmama-twitter-update-with-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/4/231231-G-I-DLE-Minnie-2023-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Minnie — 2023 MBC Gayo Daejejeon (2023-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231231-G-I-DLE-Minnie-2023-MBC-Gayo-Daejejeon",
+          "caption": "2023 MBC Gayo Daejejeon · 2023-12-31",
+          "shoot": "2023-12-31 2023-mbc-gayo-daejejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/69/4/240321-G-I-DLE-Minnie-Fate-at-M-Countdown-documents-1.jpeg",
+          "alt": "Minnie — 'Fate' at M Countdown (2024-03-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240321-G-I-DLE-Minnie-Fate-at-M-Countdown",
+          "caption": "'Fate' at M Countdown · 2024-03-21",
+          "shoot": "2024-03-21 fate-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/9a/5/240324-G-I-DLE-Minnie-Fate-at-Inkigayo-documents-1.jpeg",
+          "alt": "Minnie — ‘Fate’ at Inkigayo (2024-03-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240324-G-I-DLE-Minnie-Fate-at-Inkigayo",
+          "caption": "‘Fate’ at Inkigayo · 2024-03-24",
+          "shoot": "2024-03-24 fate-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/13/5/240329-Sithang-Sookdamrong-Instagram-Update-with-MINNIE-documents-1.jpeg",
+          "alt": "Minnie — Sithang Sookdamrong Instagram Update with (2024-03-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240329-Sithang-Sookdamrong-Instagram-Update-with-MINNIE",
+          "caption": "Sithang Sookdamrong Instagram Update with · 2024-03-29",
+          "shoot": "2024-03-29 sithang-sookdamrong-instagram-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/5/241219-MINNIE-Instagram-Update-documents-1.jpeg",
+          "alt": "Minnie — Instagram Update (2024-12-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241219-MINNIE-Instagram-Update",
+          "caption": "Instagram Update · 2024-12-19",
+          "shoot": "2024-12-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/5c/2/241221-G-I-DLE-Minnie-2024-SBS-Drama-Awards-documents-1.jpeg",
+          "alt": "Minnie — 2024 SBS Drama Awards (2024-12-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241221-G-I-DLE-Minnie-2024-SBS-Drama-Awards",
+          "caption": "2024 SBS Drama Awards · 2024-12-21",
+          "shoot": "2024-12-21 2024-sbs-drama-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/f1/2/241222-G-I-DLE-Minnie-at-Everline-Fansign-event-documents-1.jpeg",
+          "alt": "Minnie — at Everline Fansign event (2024-12-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241222-G-I-DLE-Minnie-at-Everline-Fansign-event",
+          "caption": "at Everline Fansign event · 2024-12-22",
+          "shoot": "2024-12-22 at-everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/8f/4/250106-G-I-DLE-Twitter-Update-with-MINNIE-documents-1.jpeg",
+          "alt": "Minnie — 'Blind Eyes Red' - Concept Photos (2025-01-06)",
+          "credit": "kpopping (teaser)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/MINNIE-Blind-Eyes-Red-Concept-Photos",
+          "caption": "'Blind Eyes Red' - Concept Photos · 2025-01-06",
+          "shoot": "2025-01-06 blind-eyes-red-concept-photos"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/20250309_%28G%29I-dle_Minnie_Airport_Departure.jpg",
+          "alt": "Minnie — 20250309 (G)I-dle Minnie Airport Departure (2025-03-09)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250309_(G)I-dle_Minnie_Airport_Departure.jpg",
+          "caption": "20250309 (G)I-dle Minnie Airport Departure · 2025-03-09",
+          "shoot": "2025-03-09 20250309-g-i-dle-minnie-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/5/250623-MINNIE-at-The1-Day-Event-in-Bangkok-documents-1.jpeg",
+          "alt": "Minnie — at The1 Day Event in Bangkok (2025-06-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250623-MINNIE-at-The1-Day-Event-in-Bangkok",
+          "caption": "at The1 Day Event in Bangkok · 2025-06-23",
+          "shoot": "2025-06-23 at-the1-day-event-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/c8/1/250625-MINNIE-Instagram-Update-documents-1.jpeg",
+          "alt": "Minnie — Instagram Update (2025-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250625-MINNIE-Instagram-Update",
+          "caption": "Instagram Update · 2025-06-25",
+          "shoot": "2025-06-25 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/MINNIE_%28%EB%AF%BC%EB%8B%88%29_-_2025.07.11_-_P2.jpg/960px-MINNIE_%28%EB%AF%BC%EB%8B%88%29_-_2025.07.11_-_P2.jpg",
+          "alt": "Minnie — MINNIE (민니) - 2025.07.11 - P2 (2025-07-11)",
+          "credit": "티비텐 (TV10)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MINNIE_(%EB%AF%BC%EB%8B%88)_-_2025.07.11_-_P2.jpg",
+          "caption": "MINNIE (민니) - 2025.07.11 - P2 · 2025-07-11",
+          "shoot": "2025-07-11 minnie-2025-07-11-p"
+        },
+        {
+          "url": "https://kpopping.com/documents/c0/5/251012-MINNIE-Instagram-Update-with-BAMBAM-documents-1.jpeg",
+          "alt": "Minnie — Instagram Update with BAMBAM (2025-10-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251012-MINNIE-Instagram-Update-with-BAMBAM",
+          "caption": "Instagram Update with BAMBAM · 2025-10-12",
+          "shoot": "2025-10-12 instagram-update-with-bambam"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/0/251019-Minnie-at-i-dle-1st-Japan-Tour-in-Kobe-D2-documents-1.jpeg",
+          "alt": "Minnie — at 1st Japan Tour in Kobe D2 (2025-10-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251019-Minnie-at-i-dle-1st-Japan-Tour-in-Kobe-D2",
+          "caption": "at 1st Japan Tour in Kobe D2 · 2025-10-19",
+          "shoot": "2025-10-19 at-1st-japan-tour-in"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/05062026_I-DLE_MINNIE_Airport_Departure_3.jpg",
+          "alt": "Minnie — 05062026 I-DLE MINNIE Airport Departure 3 (2026-06-05)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:05062026_I-DLE_MINNIE_Airport_Departure_3.jpg",
+          "caption": "05062026 I-DLE MINNIE Airport Departure 3 · 2026-06-05",
+          "shoot": "2026-06-05 05062026-i-dle-minnie-airport-departure"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Minnie_at_Owndays_popup_in_Plaza_Singapura_03_-_RSKY_-_20260611.jpg/960px-Minnie_at_Owndays_popup_in_Plaza_Singapura_03_-_RSKY_-_20260611.jpg",
+          "alt": "Minnie — Minnie at Owndays popup in Plaza Singapura 03 - RSKY - 20260611 (2026-06-11)",
+          "credit": "Robert Sim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minnie_at_Owndays_popup_in_Plaza_Singapura_03_-_RSKY_-_20260611.jpg",
+          "caption": "Minnie at Owndays popup in Plaza Singapura 03 - RSKY - 20260611 · 2026-06-11",
+          "shoot": "2026-06-11 minnie-at-owndays-popup-in-plaza"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782752366369-95gvaw-0.jpg",
+          "alt": "Minnie — at HKG Airport (2026-06-29)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260629-minnie-at-hkg-airport",
+          "caption": "at HKG Airport · 2026-06-29",
+          "shoot": "2026-06-29 at-hkg-airport"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/30072026_I-DLE_MINNIE_Airport_Departure_1.jpg",
+          "alt": "Minnie — 30072026 I-DLE MINNIE Airport Departure 1 (2026-07-30)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:30072026_I-DLE_MINNIE_Airport_Departure_1.jpg",
+          "caption": "30072026 I-DLE MINNIE Airport Departure 1 · 2026-07-30",
+          "shoot": "2026-07-30 30072026-i-dle-minnie-airport-departure"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793630584887-k2xlqp-0.jpg",
+          "alt": "Minnie — for COSMOPOLITAN KOREA × Wilson Korea (Digital Edition) 2026 November Issue (2026-11-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/minnie-for-cosmopolitan-korea-wilson-korea-digital-edition-2026-november-issue",
+          "caption": "for COSMOPOLITAN KOREA × Wilson Korea (Digital Edition) 2026 November Issue · 2026-11-02",
+          "shoot": "2026-11-02 for-cosmopolitan-korea-wilson-korea"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795876368704-cvw2vu-0.jpg",
+          "alt": "Minnie — Instagram Update (2026-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-minnie-instagram-update",
+          "caption": "Instagram Update · 2026-11-28",
+          "shoot": "2026-11-28 instagram-update"
+        }
+      ]
+    },
+    {
+      "id": "soyeon",
+      "stageName": "Soyeon",
+      "hangul": "소연",
+      "birthName": "Jeon So-yeon (전소연)",
+      "birthday": "1998-08-26",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Main Rapper",
+        "Producer"
+      ],
+      "heightCm": "157",
+      "mbti": "INTJ",
+      "symbol": "🦁 Lion",
+      "color": "#f06ea9",
+      "recognitionTips": [
+        "The leader and main rapper: the fast, confident rap verses are hers.",
+        "The shortest member (157 cm), usually centre stage with the most aggressive styling.",
+        "Writes and produces most of the group’s title tracks, so she is the one interviewers ask about the music."
+      ],
+      "facts": [
+        "Was on Produce 101 (2016) and finished third on the rap competition Unpretty Rapstar 3.",
+        "Wrote and produced “HANN”, “LATATA”, “TOMBOY”, “Nxde” and “Queencard”, and wrote CLC’s “No”.",
+        "Raps for Akali in K/DA.",
+        "Released her solo debut “Jelly” in 2017."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jeon_So-yeon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=i-dle%20Soyeon"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/2016_%EC%A0%84%EC%86%8C%EC%97%B0.png",
+          "alt": "Soyeon — 2016 전소연 (2016-10-06)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_%EC%A0%84%EC%86%8C%EC%97%B0.png",
+          "caption": "2016 전소연 · 2016-10-06",
+          "shoot": "2016-10-06 2016"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2854%29.jpg",
+          "alt": "Soyeon — 6월 2일 (여자)아이들 팬사인회 (54) (2018-06-02)",
+          "credit": "사진&여행 (生活의發見)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6%EC%9B%94_2%EC%9D%BC_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_(54).jpg",
+          "caption": "6월 2일 (여자)아이들 팬사인회 (54) · 2018-06-02",
+          "shoot": "2018-06-02 6-2"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2832%29_%28cropped%29.jpg",
+          "alt": "Soyeon — 6월 2일 (여자)아이들 팬사인회 (32) (cropped) (2018-06-02)",
+          "credit": "사진&여행 (生活의發見)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6%EC%9B%94_2%EC%9D%BC_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_(32)_(cropped).jpg",
+          "caption": "6월 2일 (여자)아이들 팬사인회 (32) (cropped) · 2018-06-02",
+          "shoot": "2018-06-02 6-2-32-cropped"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/0226_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0%2C_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png/960px-0226_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0%2C_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "alt": "Soyeon — 0226 (여자)아이들 소연 포커스&세로캠, 2nd 미니앨범 'I made' 쇼케이스 포토타임 (2019-02-26)",
+          "credit": "News in Star",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0226_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0,_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "caption": "0226 (여자)아이들 소연 포커스&세로캠, 2nd 미니앨범 'I made' 쇼케이스 포토타임 · 2019-02-26",
+          "shoot": "2019-02-26 0226-2nd-i-made"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Jeon_So-yeon_at_a_showcase_on_June_26%2C_2019.png",
+          "alt": "Soyeon — Jeon So-yeon at a showcase on June 26, 2019 (2019-07-26)",
+          "credit": "PlayIN",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeon_So-yeon_at_a_showcase_on_June_26,_2019.png",
+          "caption": "Jeon So-yeon at a showcase on June 26, 2019 · 2019-07-26",
+          "shoot": "2019-07-26 jeon-so-yeon-at-a-showcase"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jeon_So-yeon_of_%28G%29I-DLE_in_2020_02.png/960px-Jeon_So-yeon_of_%28G%29I-DLE_in_2020_02.png",
+          "alt": "Soyeon — Jeon So-yeon of (G)I-DLE in 2020 02 (2020-08-14)",
+          "credit": "사진기자머길",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeon_So-yeon_of_(G)I-DLE_in_2020_02.png",
+          "caption": "Jeon So-yeon of (G)I-DLE in 2020 02 · 2020-08-14",
+          "shoot": "2020-08-14 jeon-so-yeon-of-g-i"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/210113_%28G%29I-dle_Soyeon_%26_Yuqi_in_2021_%281%29.png",
+          "alt": "Soyeon — 210113 (G)I-dle Soyeon & Yuqi in 2021 (1) (2021-01-13)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:210113_(G)I-dle_Soyeon_%26_Yuqi_in_2021_(1).png",
+          "caption": "210113 (G)I-dle Soyeon & Yuqi in 2021 (1) · 2021-01-13",
+          "shoot": "2021-01-13 210113-g-i-dle-soyeon-yuqi"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Soyeon_for_Marie_Claire_Korea_in_July_2021.png/960px-Soyeon_for_Marie_Claire_Korea_in_July_2021.png",
+          "alt": "Soyeon — Soyeon for Marie Claire Korea in July 2021 (2021-07-28)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soyeon_for_Marie_Claire_Korea_in_July_2021.png",
+          "caption": "Soyeon for Marie Claire Korea in July 2021 · 2021-07-28",
+          "shoot": "2021-07-28 soyeon-for-marie-claire-korea-in"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jeon_Soyeon_2021_3.jpg/960px-Jeon_Soyeon_2021_3.jpg",
+          "alt": "Soyeon — Jeon Soyeon 2021 3 (2021-07-28)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeon_Soyeon_2021_3.jpg",
+          "caption": "Jeon Soyeon 2021 3 · 2021-07-28",
+          "shoot": "2021-07-28 jeon-soyeon-2021"
+        },
+        {
+          "url": "https://kpopping.com/documents/37/5/210805-Root-Instagram-Update-with-Soyeon-documents-1.jpeg",
+          "alt": "Soyeon — Root Instagram Update with (2021-08-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210805-Root-Instagram-Update-with-Soyeon",
+          "caption": "Root Instagram Update with · 2021-08-05",
+          "shoot": "2021-08-05 root-instagram-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/5/220513-G-I-DLE-Soyeon-at-Incheon-International-Airport-for-KPOP-Flex-in-Germany-documents-1.jpeg",
+          "alt": "Soyeon — at Incheon International Airport for KPOP Flex in Germany (2022-05-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220513-G-I-DLE-Soyeon-at-Incheon-International-Airport-for-KPOP-Flex-in-Germany",
+          "caption": "at Incheon International Airport for KPOP Flex in Germany · 2022-05-13",
+          "shoot": "2022-05-13 at-incheon-international-airport-for"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/5/220607-G-I-DLE-Soyeon-Adidas-x-Gucci-Pop-up-Store-Event-documents-1.jpeg",
+          "alt": "Soyeon — Adidas x Gucci Pop-up Store Event (2022-06-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220607-G-I-DLE-Soyeon-Adidas-x-Gucci-Pop-up-Store-Event",
+          "caption": "Adidas x Gucci Pop-up Store Event · 2022-06-07",
+          "shoot": "2022-06-07 adidas-x-gucci-pop-up"
+        },
+        {
+          "url": "https://kpopping.com/documents/53/5/220616-G-I-DLE-Soyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2022-06-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220616-G-I-DLE-Soyeon-Instagram-Update",
+          "caption": "Instagram Update · 2022-06-16",
+          "shoot": "2022-06-16 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/1/220626-G-I-DLE-Soyeon-Instagram-Update-2022-Waterbomb-Festival-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update - 2022 Waterbomb Festival (2022-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220626-G-I-DLE-Soyeon-Instagram-Update-2022-Waterbomb-Festival",
+          "caption": "Instagram Update - 2022 Waterbomb Festival · 2022-06-26",
+          "shoot": "2022-06-26 instagram-update-2022-waterbomb-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/f0/0/221020-G-I-DLE-Soyeon-Nxde-at-M-Countdown-documents-1.jpeg",
+          "alt": "Soyeon — 'Nxde' at M Countdown (2022-10-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221020-G-I-DLE-Soyeon-Nxde-at-M-Countdown",
+          "caption": "'Nxde' at M Countdown · 2022-10-20",
+          "shoot": "2022-10-20 nxde-at-m-countdown"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Soyeon_2022.jpg",
+          "alt": "Soyeon — Soyeon 2022 (2022-10-28)",
+          "credit": "mang2goon",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soyeon_2022.jpg",
+          "caption": "Soyeon 2022 · 2022-10-28",
+          "shoot": "2022-10-28 soyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/8f/4/221222-SOYEON-WOOYOUNGMI-Pop-Up-Store-Event-documents-1.jpeg",
+          "alt": "Soyeon — WOOYOUNGMI Pop-Up Store Event (2022-12-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221222-SOYEON-WOOYOUNGMI-Pop-Up-Store-Event",
+          "caption": "WOOYOUNGMI Pop-Up Store Event · 2022-12-22",
+          "shoot": "2022-12-22 wooyoungmi-pop-up-store-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/bb/4/221224-G-I-DLE-Soyeon-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Soyeon — SBS Gayo Daejeon (2022-12-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221224-G-I-DLE-Soyeon-SBS-Gayo-Daejeon",
+          "caption": "SBS Gayo Daejeon · 2022-12-24",
+          "shoot": "2022-12-24 sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/3/221231-G-I-DLE-Soyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2022-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221231-G-I-DLE-Soyeon-Instagram-Update",
+          "caption": "Instagram Update · 2022-12-31",
+          "shoot": "2022-12-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/fb/4/230108-G-I-DLE-SOYEON-Visionary-Awards-2023-documents-1.jpeg",
+          "alt": "Soyeon — Visionary Awards 2023 (2023-01-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230108-G-I-DLE-SOYEON-Visionary-Awards",
+          "caption": "Visionary Awards 2023 · 2023-01-08",
+          "shoot": "2023-01-08 visionary-awards-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/b2/4/230112-G-I-DLE-Soyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2023-01-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230112-G-I-DLE-Soyeon-Instagram-Update",
+          "caption": "Instagram Update · 2023-01-12",
+          "shoot": "2023-01-12 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/3/230114-G-I-DLE-Soyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2023-01-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230114-G-I-DLE-Soyeon-Instagram-Update",
+          "caption": "Instagram Update · 2023-01-14",
+          "shoot": "2023-01-14 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Shuhua_%26_Soyeon_at_airport_2023_%282%29.png",
+          "alt": "Soyeon — Shuhua & Soyeon at airport 2023 (2) (2023-03-17)",
+          "credit": "tenasia10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuhua_%26_Soyeon_at_airport_2023_(2).png",
+          "caption": "Shuhua & Soyeon at airport 2023 (2) · 2023-03-17",
+          "shoot": "2023-03-17 shuhua-soyeon-at-airport-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/5/230519-G-I-DLE-Soyeon-Queencard-at-Music-Bank-documents-1.jpeg",
+          "alt": "Soyeon — ‘Queencard’ at Music Bank (2023-05-19)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230519-G-I-DLE-Soyeon-Queencard-at-Music-Bank",
+          "caption": "‘Queencard’ at Music Bank · 2023-05-19",
+          "shoot": "2023-05-19 queencard-at-music-bank"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%28G%29I-DLE%27s_Soyeon_on_June_2023.jpg/960px-%28G%29I-DLE%27s_Soyeon_on_June_2023.jpg",
+          "alt": "Soyeon — (G)I-DLE's Soyeon on June 2023 (2023-06-30)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE%27s_Soyeon_on_June_2023.jpg",
+          "caption": "(G)I-DLE's Soyeon on June 2023 · 2023-06-30",
+          "shoot": "2023-06-30 g-i-dle-s-soyeon-on"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20230911_%28G%29I-dle_Amsterdam_concert_033_Soyeon.jpg/960px-20230911_%28G%29I-dle_Amsterdam_concert_033_Soyeon.jpg",
+          "alt": "Soyeon — 20230911 (G)I-dle Amsterdam concert 033 Soyeon (2023-09-11)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230911_(G)I-dle_Amsterdam_concert_033_Soyeon.jpg",
+          "caption": "20230911 (G)I-dle Amsterdam concert 033 Soyeon · 2023-09-11",
+          "shoot": "2023-09-11 20230911-g-i-dle-amsterdam-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/b8/2/231222-KCON-Memory-Box-G-I-DLE-Soyeon-documents-1.jpeg",
+          "alt": "Soyeon — KCON Memory Box (2023-12-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231222-KCON-Memory-Box-G-I-DLE-Soyeon",
+          "caption": "KCON Memory Box · 2023-12-22",
+          "shoot": "2023-12-22 kcon-memory-box"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/1/231225-SOYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2023-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231225-SOYEON-Instagram-Update",
+          "caption": "Instagram Update · 2023-12-25",
+          "shoot": "2023-12-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/52/4/231231-G-I-DLE-Soyeon-2023-MBC-Gayo-Daejejeon-documents-1.jpeg",
+          "alt": "Soyeon — 2023 MBC Gayo Daejejeon (2023-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231231-G-I-DLE-Soyeon-2023-MBC-Gayo-Daejejeon",
+          "caption": "2023 MBC Gayo Daejejeon · 2023-12-31",
+          "shoot": "2023-12-31 2023-mbc-gayo-daejejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/4/240131-G-I-DLE-Soyeon-2-MV-Filming-Photos-by-Dispatch-documents-1.jpeg",
+          "alt": "Soyeon — ‘2’ MV Filming Photos by Dispatch (2024-01-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240131-G-I-DLE-Soyeon-2-MV-Filming-Photos-by-Dispatch",
+          "caption": "‘2’ MV Filming Photos by Dispatch · 2024-01-31",
+          "shoot": "2024-01-31 2-mv-filming-photos-by"
+        },
+        {
+          "url": "https://kpopping.com/documents/95/2/240203-CUBE-Naver-Post-G-I-DLE-Soyeon-2nd-Full-Album-2-Jacket-Shoot-Behind-documents-1.jpeg",
+          "alt": "Soyeon — CUBE Naver Post - 2nd Full Album '2' Jacket Shoot Behind (2024-02-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240203-CUBE-Naver-Post-G-I-DLE-Soyeon-2nd-Full-Album-2-Jacket-Shoot-Behind",
+          "caption": "CUBE Naver Post - 2nd Full Album '2' Jacket Shoot Behind · 2024-02-03",
+          "shoot": "2024-02-03 cube-naver-post-2nd-full"
+        },
+        {
+          "url": "https://kpopping.com/documents/7e/3/240204-SOYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2024-02-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240204-SOYEON-Instagram-Update",
+          "caption": "Instagram Update · 2024-02-04",
+          "shoot": "2024-02-04 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%28G%29I-DLE_Airport_Departure_2024_Soyeon_2.png",
+          "alt": "Soyeon — (G)I-DLE Airport Departure 2024 Soyeon 2 (2024-08-30)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE_Airport_Departure_2024_Soyeon_2.png",
+          "caption": "(G)I-DLE Airport Departure 2024 Soyeon 2 · 2024-08-30",
+          "shoot": "2024-08-30 g-i-dle-airport-departure-2024"
+        },
+        {
+          "url": "https://kpopping.com/documents/bf/1/241218-G-I-DLE-Twitter-Update-with-SOYEON-Yong-Tarot-documents-1.jpeg",
+          "alt": "Soyeon — Twitter Update with - Yong Tarot (2024-12-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241218-G-I-DLE-Twitter-Update-with-SOYEON-Yong-Tarot",
+          "caption": "Twitter Update with - Yong Tarot · 2024-12-18",
+          "shoot": "2024-12-18 twitter-update-with-yong-tarot"
+        },
+        {
+          "url": "https://kpopping.com/documents/b5/4/241222-G-I-DLE-Soyeon-at-Everline-Fansign-event-documents-1.jpeg",
+          "alt": "Soyeon — at Everline Fansign event (2024-12-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241222-G-I-DLE-Soyeon-at-Everline-Fansign-event",
+          "caption": "at Everline Fansign event · 2024-12-22",
+          "shoot": "2024-12-22 at-everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/2/241231-G-I-DLE-Soyeon-at-MBC-Gayo-Daejejeon-2024-documents-1.jpeg",
+          "alt": "Soyeon — at MBC Gayo Daejejeon 2024 (2024-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241231-G-I-DLE-Soyeon-at-MBC-Gayo-Daejejeon",
+          "caption": "at MBC Gayo Daejejeon 2024 · 2024-12-31",
+          "shoot": "2024-12-31 at-mbc-gayo-daejejeon-2024"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%284K%29_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0%EC%9D%98_%EB%B0%98%EC%A7%9D%EC%9D%B4%EB%8A%94_%EC%88%9C%EA%B0%84...%EC%A3%BC%EC%96%BC%EB%A6%AC_%EC%97%AC%EC%8B%A0_%EA%B0%95%EB%A6%BC_I_SOYEON_PhotoCall_02.png/960px-%284K%29_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0%EC%9D%98_%EB%B0%98%EC%A7%9D%EC%9D%B4%EB%8A%94_%EC%88%9C%EA%B0%84...%EC%A3%BC%EC%96%BC%EB%A6%AC_%EC%97%AC%EC%8B%A0_%EA%B0%95%EB%A6%BC_I_SOYEON_PhotoCall_02.png",
+          "alt": "Soyeon — (4K) (여자)아이들 소연의 반짝이는 순간...주얼리 여신 강림 I SOYEON PhotoCall 02 (2025-02-24)",
+          "credit": "https://www.youtube.com/@_TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(4K)_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0%EC%9D%98_%EB%B0%98%EC%A7%9D%EC%9D%B4%EB%8A%94_%EC%88%9C%EA%B0%84...%EC%A3%BC%EC%96%BC%EB%A6%AC_%EC%97%AC%EC%8B%A0_%EA%B0%95%EB%A6%BC_I_SOYEON_PhotoCall_02.png",
+          "caption": "(4K) (여자)아이들 소연의 반짝이는 순간...주얼리 여신 강림 I SOYEON PhotoCall 02 · 2025-02-24",
+          "shoot": "2025-02-24 4k-i-soyeon-photocall"
+        },
+        {
+          "url": "https://kpopping.com/documents/d3/4/250610-SOYEON-at-Fansign-Event-documents-1.jpeg",
+          "alt": "Soyeon — at Fansign Event (2025-06-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250610-SOYEON-at-Fansign-Event",
+          "caption": "at Fansign Event · 2025-06-10",
+          "shoot": "2025-06-10 at-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/b8/2/250627-Hope-Song-s-Noon-Radio-Instagram-Update-with-SOYEON-documents-1.jpeg",
+          "alt": "Soyeon — Hope Song's Noon Radio Instagram Update with (2025-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250627-Hope-Song-s-Noon-Radio-Instagram-Update-with-SOYEON",
+          "caption": "Hope Song's Noon Radio Instagram Update with · 2025-06-27",
+          "shoot": "2025-06-27 hope-song-s-noon-radio"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/4/250630-SOYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2025-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-SOYEON-Instagram-Update",
+          "caption": "Instagram Update · 2025-06-30",
+          "shoot": "2025-06-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/9f/4/250715-SOYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2025-07-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250715-SOYEON-Instagram-Update",
+          "caption": "Instagram Update · 2025-07-15",
+          "shoot": "2025-07-15 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/72/4/250716-Soyeon-at-Fansign-Event-documents-1.jpeg",
+          "alt": "Soyeon — at Fansign Event (2025-07-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250716-Soyeon-at-Fansign-Event",
+          "caption": "at Fansign Event · 2025-07-16",
+          "shoot": "2025-07-16 at-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/3/250720-SOYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Soyeon — Instagram Update (2025-07-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250720-SOYEON-Instagram-Update",
+          "caption": "Instagram Update · 2025-07-20",
+          "shoot": "2025-07-20 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781801563577-k4ro5a-0.jpg",
+          "alt": "Soyeon — Instagram Update (2026-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260618-soyeon-instagram-update",
+          "caption": "Instagram Update · 2026-06-18",
+          "shoot": "2026-06-18 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782432557662-niedpl-0.jpg",
+          "alt": "Soyeon — at ICN Airport (2026-06-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260626-soyeon-at-icn-airport",
+          "caption": "at ICN Airport · 2026-06-26",
+          "shoot": "2026-06-26 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782657092284-7ohzk3-0.jpg",
+          "alt": "Soyeon — at 2026 World Tour 'Syncopation' in Hong Kong Day 1 (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-soyeon-at-2026-i-dle-world-tour-syncopation-in-hong-kong-day-1",
+          "caption": "at 2026 World Tour 'Syncopation' in Hong Kong Day 1 · 2026-06-27",
+          "shoot": "2026-06-27 at-2026-world-tour-syncopation"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/06072026_SOYEON_I-DLE_SHOWCASE_1.png/960px-06072026_SOYEON_I-DLE_SHOWCASE_1.png",
+          "alt": "Soyeon — 06072026 SOYEON I-DLE SHOWCASE 1 (2026-07-06)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:06072026_SOYEON_I-DLE_SHOWCASE_1.png",
+          "caption": "06072026 SOYEON I-DLE SHOWCASE 1 · 2026-07-06",
+          "shoot": "2026-07-06 06072026-soyeon-i-dle-showcase"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789130683702-wdppoq-0.jpg",
+          "alt": "Soyeon — 'I'm Qutting (Narr.Kian84)' M/V Filming Behind-the-Scenes (2026-09-11)",
+          "credit": "kpopping (official)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260911-soyeon-im-qutting-narrkian84-mv-filming-behind-the-scenes",
+          "caption": "'I'm Qutting (Narr.Kian84)' M/V Filming Behind-the-Scenes · 2026-09-11",
+          "shoot": "2026-09-11 i-m-qutting-narr-kian84"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791622215356-tf21ge-0.jpg",
+          "alt": "Soyeon — at Gimpo International Airport (2026-10-10)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261010-soyeon-at-gimpo-international-airport",
+          "caption": "at Gimpo International Airport · 2026-10-10",
+          "shoot": "2026-10-10 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795950394269-iawy5f-0.jpg",
+          "alt": "Soyeon — Instagram Update (2026-11-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261129-soyeon-instagram-update",
+          "caption": "Instagram Update · 2026-11-29",
+          "shoot": "2026-11-29 instagram-update"
+        }
+      ]
+    },
+    {
+      "id": "yuqi",
+      "stageName": "Yuqi",
+      "hangul": "우기",
+      "birthName": "Song Yuqi (宋雨琦)",
+      "birthday": "1999-09-23",
+      "birthplace": "Beijing, China",
+      "nationality": "Chinese",
+      "positions": [
+        "Main Dancer",
+        "Sub-Vocalist",
+        "Sub-Rapper"
+      ],
+      "heightCm": "163",
+      "mbti": "ENFJ",
+      "symbol": "🦒 Giraffe",
+      "color": "#3fa66b",
+      "recognitionTips": [
+        "The main dancer and the loudest personality in the group: big laugh, lots of energy.",
+        "Has a distinctive deep, raspy singing voice that stands out from the others.",
+        "Chinese member; a regular on the Chinese version of Running Man."
+      ],
+      "facts": [
+        "Co-wrote “i’M THE TREND” and the Chinese version of “HWAA”.",
+        "Released the single album “A Page” in 2021 and the mini album “YUQ1” in 2024.",
+        "Plays the guzheng."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Song_Yuqi"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=i-dle%20Yuqi"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/230608_Song_Yuqi_Airport_Departure.png",
+          "alt": "Yuqi — 230608 Song Yuqi Airport Departure",
+          "credit": "TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:230608_Song_Yuqi_Airport_Departure.png",
+          "caption": "230608 Song Yuqi Airport Departure",
+          "shoot": "06/08/2023 230608-song-yuqi-airport-departure"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/180604_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%88%98%EC%A7%84_%284%29.jpg/960px-180604_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%88%98%EC%A7%84_%284%29.jpg",
+          "alt": "Yuqi — 180604 뮤직뱅크 출근길 수진 (4) (2018-06-01)",
+          "credit": "wekid",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180604_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%88%98%EC%A7%84_(4).jpg",
+          "caption": "180604 뮤직뱅크 출근길 수진 (4) · 2018-06-01",
+          "shoot": "2018-06-01 180604"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Yuqi_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%28G%29I-dle_10%2BStar_Summer_01.png",
+          "alt": "Yuqi — Yuqi (여자)아이들 (G)I-dle 10+Star Summer 01 (2018-07-12)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuqi_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_(G)I-dle_10%2BStar_Summer_01.png",
+          "caption": "Yuqi (여자)아이들 (G)I-dle 10+Star Summer 01 · 2018-07-12",
+          "shoot": "2018-07-12 yuqi-g-i-dle-10-star"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/0226_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%EC%9A%B0%EA%B8%B0_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0%2C_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "alt": "Yuqi — 0226 (여자)아이들 우기 포커스&세로캠, 2nd 미니앨범 'I made' 쇼케이스 포토타임 (2019-02-26)",
+          "credit": "News in Star",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0226_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%EC%9A%B0%EA%B8%B0_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0,_2nd_%EB%AF%B8%EB%8B%88%EC%95%A8%EB%B2%94_%27I_made%27_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "caption": "0226 (여자)아이들 우기 포커스&세로캠, 2nd 미니앨범 'I made' 쇼케이스 포토타임 · 2019-02-26",
+          "shoot": "2019-02-26 0226-2nd-i-made"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Song_Yuqi_at_The_Fact_Music_Awards_on_April_24%2C_2019_03.png/960px-Song_Yuqi_at_The_Fact_Music_Awards_on_April_24%2C_2019_03.png",
+          "alt": "Yuqi — Song Yuqi at The Fact Music Awards on April 24, 2019 03 (2019-04-24)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Yuqi_at_The_Fact_Music_Awards_on_April_24,_2019_03.png",
+          "caption": "Song Yuqi at The Fact Music Awards on April 24, 2019 03 · 2019-04-24",
+          "shoot": "2019-04-24 song-yuqi-at-the-fact-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Yuqi_at_KBS_MUSICBANK_on_June%2C19_2019_02.png",
+          "alt": "Yuqi — Yuqi at KBS MUSICBANK on June,19 2019 02 (2019-06-27)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuqi_at_KBS_MUSICBANK_on_June,19_2019_02.png",
+          "caption": "Yuqi at KBS MUSICBANK on June,19 2019 02 · 2019-06-27",
+          "shoot": "2019-06-27 yuqi-at-kbs-musicbank-on-june"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Yuqi_at_KBS_MUSICBANK_on_July%2C18_2019_03.png/960px-Yuqi_at_KBS_MUSICBANK_on_July%2C18_2019_03.png",
+          "alt": "Yuqi — Yuqi at KBS MUSICBANK on July,18 2019 03 (2019-07-18)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuqi_at_KBS_MUSICBANK_on_July,18_2019_03.png",
+          "caption": "Yuqi at KBS MUSICBANK on July,18 2019 03 · 2019-07-18",
+          "shoot": "2019-07-18 yuqi-at-kbs-musicbank-on-july"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/191008_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_02.png/960px-191008_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_02.png",
+          "alt": "Yuqi — 191008 (G)I-DLE (여자)아이들 02 (2019-10-08)",
+          "credit": "KATV1",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:191008_(G)I-DLE_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_02.png",
+          "caption": "191008 (G)I-DLE (여자)아이들 02 · 2019-10-08",
+          "shoot": "2019-10-08 191008-g-i-dle"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Yuqi_at_9th_Gaon_chart_music_awards_on_January%2C8_2020_01.png",
+          "alt": "Yuqi — Yuqi at 9th Gaon chart music awards on January,8 2020 01 (2020-01-08)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuqi_at_9th_Gaon_chart_music_awards_on_January,8_2020_01.png",
+          "caption": "Yuqi at 9th Gaon chart music awards on January,8 2020 01 · 2020-01-08",
+          "shoot": "2020-01-08 yuqi-at-9th-gaon-chart-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Yuqi_in_2020_at_SBS_Radio_%282%29.png",
+          "alt": "Yuqi — Yuqi in 2020 at SBS Radio (2) (2020-08-15)",
+          "credit": "SBS Radio 에라오",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuqi_in_2020_at_SBS_Radio_(2).png",
+          "caption": "Yuqi in 2020 at SBS Radio (2) · 2020-08-15",
+          "shoot": "2020-08-15 yuqi-in-2020-at-sbs-radio"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/210113_%28G%29I-dle_Song_Yuqi_in_2021_%281%29_%28Cropped%29.png",
+          "alt": "Yuqi — 210113 (G)I-dle Song Yuqi in 2021 (1) (Cropped) (2021-01-13)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:210113_(G)I-dle_Song_Yuqi_in_2021_(1)_(Cropped).png",
+          "caption": "210113 (G)I-dle Song Yuqi in 2021 (1) (Cropped) · 2021-01-13",
+          "shoot": "2021-01-13 210113-g-i-dle-song-yuqi"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/5/210529-G-I-DLE-Yuqi-Xiaohongshu-update-documents-1.jpeg",
+          "alt": "Yuqi — Xiaohongshu update (2021-05-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210529-G-I-DLE-Yuqi-Xiaohongshu-update",
+          "caption": "Xiaohongshu update · 2021-05-29",
+          "shoot": "2021-05-29 xiaohongshu-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/9f/1/211224-T-Entertainment-Weibo-Update-with-YUQI-documents-1.jpeg",
+          "alt": "Yuqi — T.Entertainment Weibo Update with (2021-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211224-T-Entertainment-Weibo-Update-with-YUQI",
+          "caption": "T.Entertainment Weibo Update with · 2021-12-24",
+          "shoot": "2021-12-24 t-entertainment-weibo-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/24/3/220603-G-I-DLE-Yuqi-Apple-Music-Fansign-documents-1.jpeg",
+          "alt": "Yuqi — Apple Music Fansign (2022-06-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220603-G-I-DLE-Yuqi-Apple-Music-Fansign",
+          "caption": "Apple Music Fansign · 2022-06-03",
+          "shoot": "2022-06-03 apple-music-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/5/G-I-DLE-Yuqi-for-ELLE-Korea-Magazine-July-2022-Issue-documents-1.jpeg",
+          "alt": "Yuqi — for ELLE Korea Magazine July 2022 Issue (2022-06-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/G-I-DLE-Yuqi-for-ELLE-Korea-Magazine-July-2022-Issue",
+          "caption": "for ELLE Korea Magazine July 2022 Issue · 2022-06-22",
+          "shoot": "2022-06-22 for-elle-korea-magazine-july"
+        },
+        {
+          "url": "https://kpopping.com/documents/51/0/220626-G-I-DLE-Yuqi-Instagram-Update-documents-1.jpeg",
+          "alt": "Yuqi — Instagram Update - 2022 Waterbomb Festival (2022-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220626-G-I-DLE-Yuqi-Instagram-Update-2022-Waterbomb-Festival",
+          "caption": "Instagram Update - 2022 Waterbomb Festival · 2022-06-26",
+          "shoot": "2022-06-26 instagram-update-2022-waterbomb-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/ae/4/220629-G-I-DLE-YUQI-Instagram-Update-documents-1.jpeg",
+          "alt": "Yuqi — (G) Instagram Update (2022-06-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220629-G-I-DLE-YUQI-Instagram-Update",
+          "caption": "(G) Instagram Update · 2022-06-29",
+          "shoot": "2022-06-29 g-instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/240722_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_San_Francisco_29.jpg/960px-240722_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_San_Francisco_29.jpg",
+          "alt": "Yuqi — 240722 (G)I-DLE (여자)아이들 at Just Me ( )I-dle World Tour in San Francisco 29 (2022-07-24)",
+          "credit": "Waddlingtwice",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:240722_(G)I-DLE_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_(_)I-dle_World_Tour_in_San_Francisco_29.jpg",
+          "caption": "240722 (G)I-DLE (여자)아이들 at Just Me ( )I-dle World Tour in San Francisco 29 · 2022-07-24",
+          "shoot": "2022-07-24 240722-g-i-dle-at-just"
+        },
+        {
+          "url": "https://kpopping.com/documents/a6/1/221005-G-I-DLE-Yuqi-documents-1.jpeg",
+          "alt": "Yuqi — Photo (2022-10-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221005-G-I-DLE-Yuqi",
+          "caption": "Photo · 2022-10-05",
+          "shoot": "2022-10-05 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/1/221023-G-I-DLE-Yuqi-Nxde-at-INKIGAYO-documents-1.jpeg",
+          "alt": "Yuqi — 'Nxde' at INKIGAYO (2022-10-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221023-G-I-DLE-Yuqi-Nxde-at-INKIGAYO",
+          "caption": "'Nxde' at INKIGAYO · 2022-10-23",
+          "shoot": "2022-10-23 nxde-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/da/1/221026-G-I-DLE-Yuqi-Instagram-Update-documents-1(1).jpeg",
+          "alt": "Yuqi — Instagram Update (2022-10-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221026-G-I-DLE-Yuqi-Instagram-Update",
+          "caption": "Instagram Update · 2022-10-26",
+          "shoot": "2022-10-26 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/3/221027-G-I-DLE-Yuqi-Instagram-Update-documents-1(1).jpeg",
+          "alt": "Yuqi — Instagram Update (2022-10-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221027-G-I-DLE-Yuqi-Instagram-Update2",
+          "caption": "Instagram Update · 2022-10-27",
+          "shoot": "2022-10-27 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Song_Yuqi_in_2023.png",
+          "alt": "Yuqi — Song Yuqi in 2023 (2023-03-17)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Yuqi_in_2023.png",
+          "caption": "Song Yuqi in 2023 · 2023-03-17",
+          "shoot": "2023-03-17 song-yuqi-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/2d/5/230426-YUQI-at-Incheon-Airport-documents-1.jpeg",
+          "alt": "Yuqi — at Incheon Airport (2023-04-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230426-YUQI-at-Incheon-Airport",
+          "caption": "at Incheon Airport · 2023-04-26",
+          "shoot": "2023-04-26 at-incheon-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/2/230601-G-I-DLE-Yuqi-Queencard-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Yuqi — 'Queencard' at M COUNTDOWN (2023-06-01)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230601-G-I-DLE-Yuqi-Queencard-at-M-COUNTDOWN",
+          "caption": "'Queencard' at M COUNTDOWN · 2023-06-01",
+          "shoot": "2023-06-01 queencard-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/18/5/230629-G-I-DLE-Yuqi-Instagram-Update-documents-1.jpeg",
+          "alt": "Yuqi — Instagram Update (2023-06-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230629-G-I-DLE-Yuqi-Instagram-Update",
+          "caption": "Instagram Update · 2023-06-29",
+          "shoot": "2023-06-29 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%28G%29I-DLE%27s_Yuqi_on_June_2023_03.jpg/960px-%28G%29I-DLE%27s_Yuqi_on_June_2023_03.jpg",
+          "alt": "Yuqi — (G)I-DLE's Yuqi on June 2023 03 (2023-06-30)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE%27s_Yuqi_on_June_2023_03.jpg",
+          "caption": "(G)I-DLE's Yuqi on June 2023 03 · 2023-06-30",
+          "shoot": "2023-06-30 g-i-dle-s-yuqi-on"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/3/230806-G-I-DLE-Yuqi-I-am-FREE-TY-World-Tour-at-Los-Angeles-documents-1.jpeg",
+          "alt": "Yuqi — 'I am FREE-TY' World Tour at Los Angeles (2023-08-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230806-G-I-DLE-Yuqi-I-am-FREE-TY-World-Tour-at-Los-Angeles",
+          "caption": "'I am FREE-TY' World Tour at Los Angeles · 2023-08-06",
+          "shoot": "2023-08-06 i-am-free-ty-world"
+        },
+        {
+          "url": "https://kpopping.com/documents/ca/1/230821-Yuqi-at-KCON-LA-documents-1.jpeg",
+          "alt": "Yuqi — at KCON LA (2023-08-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230821-Yuqi-at-KCON-LA",
+          "caption": "at KCON LA · 2023-08-21",
+          "shoot": "2023-08-21 at-kcon-la"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/20230911_%28G%29I-dle_Amsterdam_concert_020_Yuqi.jpg/960px-20230911_%28G%29I-dle_Amsterdam_concert_020_Yuqi.jpg",
+          "alt": "Yuqi — 20230911 (G)I-dle Amsterdam concert 020 Yuqi (2023-09-11)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230911_(G)I-dle_Amsterdam_concert_020_Yuqi.jpg",
+          "caption": "20230911 (G)I-dle Amsterdam concert 020 Yuqi · 2023-09-11",
+          "shoot": "2023-09-11 20230911-g-i-dle-amsterdam-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/19/3/231028-YUQI-Instagram-Update-documents-1.jpeg",
+          "alt": "Yuqi — Instagram Update (2023-10-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231028-YUQI-Instagram-Update",
+          "caption": "Instagram Update · 2023-10-28",
+          "shoot": "2023-10-28 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4a/1/240502-Yuqi-FREAK-at-M-Countdown-documents-1.jpeg",
+          "alt": "Yuqi — 'FREAK' at M Countdown (2024-05-02)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240502-Yuqi-FREAK-at-M-Countdown",
+          "caption": "'FREAK' at M Countdown · 2024-05-02",
+          "shoot": "2024-05-02 freak-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/5/240619-YUQI-Weibo-Update-documents-1(1).jpeg",
+          "alt": "Yuqi — Weibo Update (2024-06-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240619-YUQI-Weibo-Update",
+          "caption": "Weibo Update · 2024-06-19",
+          "shoot": "2024-06-19 weibo-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7b/5/240630-G-I-DLE-Yuqi-Music-Bank-in-Japan-documents-1.jpeg",
+          "alt": "Yuqi — Music Core in Japan (2024-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-G-I-DLE-Yuqi-Music-Core-in-Japan",
+          "caption": "Music Core in Japan · 2024-06-30",
+          "shoot": "2024-06-30 music-core-in-japan"
+        },
+        {
+          "url": "https://kpopping.com/documents/17/5/240711-G-I-DLE-Yuqi-Klaxon-at-M-Countdown-documents-1.jpeg",
+          "alt": "Yuqi — 'Klaxon' at M Countdown (2024-07-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240711-G-I-DLE-Yuqi-Klaxon-at-M-Countdown",
+          "caption": "'Klaxon' at M Countdown · 2024-07-11",
+          "shoot": "2024-07-11 klaxon-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/3/241222-G-I-DLE-Yuqi-at-Everline-Fansign-event-documents-1.jpeg",
+          "alt": "Yuqi — at Everline Fansign event (2024-12-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241222-G-I-DLE-Yuqi-at-Everline-Fansign-event",
+          "caption": "at Everline Fansign event · 2024-12-22",
+          "shoot": "2024-12-22 at-everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/d7/4/241231-YUQI-Weibo-Update-Happy-New-Year-documents-1.jpeg",
+          "alt": "Yuqi — Weibo Update - Happy New Year (2024-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241231-YUQI-Weibo-Update-Happy-New-Year",
+          "caption": "Weibo Update - Happy New Year · 2024-12-31",
+          "shoot": "2024-12-31 weibo-update-happy-new-year"
+        },
+        {
+          "url": "https://kpopping.com/documents/27/3/YUQI-x-OPPO-Reno14-Series-documents-1.jpeg",
+          "alt": "Yuqi — x OPPO - 'Reno14 Series' (2025-05-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/YUQI-x-OPPO-Reno14-Series",
+          "caption": "x OPPO - 'Reno14 Series' · 2025-05-08",
+          "shoot": "2025-05-08 x-oppo-reno14-series"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/4/250509-YUQI-Instagram-Update-documents-1.jpeg",
+          "alt": "Yuqi — Instagram Update (2025-05-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250509-YUQI-Instagram-Update",
+          "caption": "Instagram Update · 2025-05-09",
+          "shoot": "2025-05-09 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/0/250512-YUQI-at-channel-fullmoon-livestream-documents-1.jpeg",
+          "alt": "Yuqi — after channel fullmoon livestream (2025-05-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250512-YUQI-after-channel-fullmoon-livestream",
+          "caption": "after channel fullmoon livestream · 2025-05-12",
+          "shoot": "2025-05-12 after-channel-fullmoon-livestream"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/3/YUQI-1st-Single-Motivation-Concept-Photos-documents-1.jpeg",
+          "alt": "Yuqi — 1st Single 'Motivation' - Concept Photos (2025-09-03)",
+          "credit": "kpopping (teaser)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/YUQI-1st-Single-Motivation-Concept-Photos",
+          "caption": "1st Single 'Motivation' - Concept Photos · 2025-09-03",
+          "shoot": "2025-09-03 1st-single-motivation-concept-photos"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/5/251108-i-dle-Twitter-Update-with-YUQI-documents-1.jpeg",
+          "alt": "Yuqi — Twitter Update with (2025-11-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251108-i-dle-Twitter-Update-with-YUQI",
+          "caption": "Twitter Update with · 2025-11-08",
+          "shoot": "2025-11-08 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/b0/5/251111-Yuqi-at-Keep-Running-documents-1.jpeg",
+          "alt": "Yuqi — at “Keep Running” (2025-11-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251111-Yuqi-at-Keep-Running",
+          "caption": "at “Keep Running” · 2025-11-11",
+          "shoot": "2025-11-11 at-keep-running"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781804971114-q915p9-0.jpg",
+          "alt": "Yuqi — SNS Update (2026-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260618-yuqi-sns-update",
+          "caption": "SNS Update · 2026-06-18",
+          "shoot": "2026-06-18 sns-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782657180195-c4bxic-0.jpg",
+          "alt": "Yuqi — at 2026 World Tour 'Syncopation' in Hong Kong Day 1 (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-yuqi-at-2026-i-dle-world-tour-syncopation-in-hong-kong-day-1",
+          "caption": "at 2026 World Tour 'Syncopation' in Hong Kong Day 1 · 2026-06-27",
+          "shoot": "2026-06-27 at-2026-world-tour-syncopation"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782648999918-yt2zfx-0.jpg",
+          "alt": "Yuqi — at 2026 World Tour 'Syncopation' in Hong Kong Day 2 (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-yuqi-at-2026-i-dle-world-tour-syncopation-in-hong-kong-day-2",
+          "caption": "at 2026 World Tour 'Syncopation' in Hong Kong Day 2 · 2026-06-28",
+          "shoot": "2026-06-28 at-2026-world-tour-syncopation"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/06072026_YUQI_I-DLE_SHOWCASE_1.png/960px-06072026_YUQI_I-DLE_SHOWCASE_1.png",
+          "alt": "Yuqi — 06072026 YUQI I-DLE SHOWCASE 1 (2026-07-06)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:06072026_YUQI_I-DLE_SHOWCASE_1.png",
+          "caption": "06072026 YUQI I-DLE SHOWCASE 1 · 2026-07-06",
+          "shoot": "2026-07-06 06072026-yuqi-i-dle-showcase"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791262038875-z7lcyh-0.png",
+          "alt": "Yuqi — '27' Concept Teasers (2026-10-08)",
+          "credit": "kpopping (teaser)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/yuqi-27-concept-teasers",
+          "caption": "'27' Concept Teasers · 2026-10-08",
+          "shoot": "2026-10-08 27-concept-teasers"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794847129655-rdux4t-0.jpg",
+          "alt": "Yuqi — at OPPO Reno 17 Launch Event (2026-11-16)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261116-yuqi-at-oppo-reno-17-launch-event",
+          "caption": "at OPPO Reno 17 Launch Event · 2026-11-16",
+          "shoot": "2026-11-16 at-oppo-reno-17-launch"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794941557438-z9da7s-0.jpg",
+          "alt": "Yuqi — Instagram Update (2026-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-i-dle-instagram-update-yuqi",
+          "caption": "Instagram Update · 2026-11-17",
+          "shoot": "2026-11-17 instagram-update"
+        }
+      ]
+    },
+    {
+      "id": "shuhua",
+      "stageName": "Shuhua",
+      "hangul": "슈화",
+      "birthName": "Yeh Shuhua (葉舒華)",
+      "birthday": "2000-01-06",
+      "birthplace": "Taipei, Taiwan",
+      "nationality": "Taiwanese",
+      "positions": [
+        "Sub-Vocalist",
+        "Visual",
+        "Maknae"
+      ],
+      "heightCm": "161",
+      "mbti": "INFP",
+      "symbol": "🐺 Wolf",
+      "color": "#f2c230",
+      "recognitionTips": [
+        "The maknae (youngest) and the Taiwanese member.",
+        "Has fewer lines than the others and a soft, breathy vocal tone.",
+        "Known for blunt, quirky comments on variety shows and V-lives."
+      ],
+      "facts": [
+        "Was scouted for Cube in Taiwan in 2016.",
+        "Starred with Yoo Seon-ho in 10cm’s “PET” music video.",
+        "In 2026 the members named her the group’s only official visual."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Yeh_Shuhua"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=i-dle%20Shuhua"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Shuhua_on_the_way_to_Music_Bank_at_May_11%2C_2018.jpg",
+          "alt": "Shuhua — Shuhua on the way to Music Bank at May 11, 2018 (2018-05-11)",
+          "credit": "SHAQ Photo",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuhua_on_the_way_to_Music_Bank_at_May_11,_2018.jpg",
+          "caption": "Shuhua on the way to Music Bank at May 11, 2018 · 2018-05-11",
+          "shoot": "2018-05-11 shuhua-on-the-way-to-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2843%29.jpg",
+          "alt": "Shuhua — 6월 2일 (여자)아이들 팬사인회 (43) (2018-06-02)",
+          "credit": "사진&여행 (生活의發見)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6%EC%9B%94_2%EC%9D%BC_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_(43).jpg",
+          "caption": "6월 2일 (여자)아이들 팬사인회 (43) · 2018-06-02",
+          "shoot": "2018-06-02 6-2"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/0226_%EC%97%AC%EC%9E%90%EC%95%84%EC%9D%B4%EB%93%A4_%EC%8A%88%ED%99%94_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "alt": "Shuhua — 0226 여자아이들 슈화 포커스&세로캠 포토타임 (2019-03-26)",
+          "credit": "News in Star",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0226_%EC%97%AC%EC%9E%90%EC%95%84%EC%9D%B4%EB%93%A4_%EC%8A%88%ED%99%94_%ED%8F%AC%EC%BB%A4%EC%8A%A4%26%EC%84%B8%EB%A1%9C%EC%BA%A0_%ED%8F%AC%ED%86%A0%ED%83%80%EC%9E%84.png",
+          "caption": "0226 여자아이들 슈화 포커스&세로캠 포토타임 · 2019-03-26",
+          "shoot": "2019-03-26 0226"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/4/190522-G-I-DLE-Shuhua-documents-1.jpeg",
+          "alt": "Shuhua — Photo (2019-05-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190522-G-I-DLE-Shuhua",
+          "caption": "Photo · 2019-05-22",
+          "shoot": "2019-05-22 photo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%28G%29I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_15.jpg/960px-%28G%29I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_15.jpg",
+          "alt": "Shuhua — (G)I-DLE 2020 台南好Young耶誕跨年城 15 (2019-12-21)",
+          "credit": "sasaki_0217",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_15.jpg",
+          "caption": "(G)I-DLE 2020 台南好Young耶誕跨年城 15 · 2019-12-21",
+          "shoot": "2019-12-21 g-i-dle-2020-young"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png/960px-Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png",
+          "alt": "Shuhua — Yeh Shuhua at Gaon music chart in 2020 01 (2020-01-09)",
+          "credit": "NewsInstar",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png",
+          "caption": "Yeh Shuhua at Gaon music chart in 2020 01 · 2020-01-09",
+          "shoot": "2020-01-09 yeh-shuhua-at-gaon-music-chart"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Yeh_Shuhua_of_%28G%29I-DLE_in_2020_03.png/960px-Yeh_Shuhua_of_%28G%29I-DLE_in_2020_03.png",
+          "alt": "Shuhua — Yeh Shuhua of (G)I-DLE in 2020 03 (2020-08-14)",
+          "credit": "사진기자머길",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yeh_Shuhua_of_(G)I-DLE_in_2020_03.png",
+          "caption": "Yeh Shuhua of (G)I-DLE in 2020 03 · 2020-08-14",
+          "shoot": "2020-08-14 yeh-shuhua-of-g-i-dle"
+        },
+        {
+          "url": "https://kpopping.com/documents/1b/3/200814-G-I-DLE-Shuhua-documents-1.jpeg",
+          "alt": "Shuhua — Photo (2020-08-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200814-G-I-DLE-Shuhua",
+          "caption": "Photo · 2020-08-14",
+          "shoot": "2020-08-14 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/0/220403-G-I-DLE-Shuhua-TOMBOY-at-Inkigayo-documents-1.jpeg",
+          "alt": "Shuhua — 'TOMBOY' at Inkigayo (2022-04-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220403-G-I-DLE-Shuhua-TOMBOY-at-Inkigayo",
+          "caption": "'TOMBOY' at Inkigayo · 2022-04-03",
+          "shoot": "2022-04-03 tomboy-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/fa/1/220517-G-I-DLE-Shuhua-documents-1.jpeg",
+          "alt": "Shuhua — Photo (2022-05-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220517-G-I-DLE-Shuhua",
+          "caption": "Photo · 2022-05-17",
+          "shoot": "2022-05-17 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/1/220526-G-I-DLE-Shuhua-documents-1.jpeg",
+          "alt": "Shuhua — KyungHee University Festival (2022-05-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220526-G-I-DLE-Shuhua-KyungHee-University-Festival",
+          "caption": "KyungHee University Festival · 2022-05-26",
+          "shoot": "2022-05-26 kyunghee-university-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/7a/4/220717-G-I-DLE-Shuhua-Just-Me-I-dle-World-Tour-in-Seoul-Day-1-documents-1.jpeg",
+          "alt": "Shuhua — 'Just Me ( ) World Tour in Seoul Day 1 (2022-07-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220717-G-I-DLE-Shuhua-Just-Me-I-dle-World-Tour-in-Seoul-Day",
+          "caption": "'Just Me ( ) World Tour in Seoul Day 1 · 2022-07-17",
+          "shoot": "2022-07-17 just-me-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/2/220718-G-I-DLE-Shuhua-Just-Me-I-dle-World-Tour-in-Seoul-Day-2-documents-1.jpeg",
+          "alt": "Shuhua — 'Just Me ( ) World Tour in Seoul Day 2 (2022-07-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220718-G-I-DLE-Shuhua-Just-Me-I-dle-World-Tour-in-Seoul-Day",
+          "caption": "'Just Me ( ) World Tour in Seoul Day 2 · 2022-07-18",
+          "shoot": "2022-07-18 just-me-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/1/221020-G-I-DLE-Shuhua-Nxde-at-M-Countdown-documents-1.jpeg",
+          "alt": "Shuhua — 'Nxde' at M Countdown (2022-10-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221020-G-I-DLE-Shuhua-Nxde-at-M-Countdown",
+          "caption": "'Nxde' at M Countdown · 2022-10-20",
+          "shoot": "2022-10-20 nxde-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/3/221027-G-I-DLE-Shuhua-documents-1.jpeg",
+          "alt": "Shuhua — Photo (2022-10-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221027-G-I-DLE-Shuhua",
+          "caption": "Photo · 2022-10-27",
+          "shoot": "2022-10-27 photo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/SHUHUA_-_Seoul_University_Concert_2022.jpg",
+          "alt": "Shuhua — SHUHUA - Seoul University Concert 2022 (2022-10-28)",
+          "credit": "mang2goon",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SHUHUA_-_Seoul_University_Concert_2022.jpg",
+          "caption": "SHUHUA - Seoul University Concert 2022 · 2022-10-28",
+          "shoot": "2022-10-28 shuhua-seoul-university-concert"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Shuhua_at_an_airport_2023_%282%29.jpg/960px-Shuhua_at_an_airport_2023_%282%29.jpg",
+          "alt": "Shuhua — Shuhua at an airport 2023 (2) (2023-03-17)",
+          "credit": "tenasia10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuhua_at_an_airport_2023_(2).jpg",
+          "caption": "Shuhua at an airport 2023 (2) · 2023-03-17",
+          "shoot": "2023-03-17 shuhua-at-an-airport-2023"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Shuhua_at_an_airport_2023.png",
+          "alt": "Shuhua — Shuhua at an airport 2023 (2023-03-17)",
+          "credit": "tenasia10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuhua_at_an_airport_2023.png",
+          "caption": "Shuhua at an airport 2023 · 2023-03-17",
+          "shoot": "2023-03-17 shuhua-at-an-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/9c/1/230601-G-I-DLE-Shuhua-Queencard-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Shuhua — 'Queencard' at M COUNTDOWN (2023-06-01)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230601-G-I-DLE-Shuhua-Queencard-at-M-COUNTDOWN",
+          "caption": "'Queencard' at M COUNTDOWN · 2023-06-01",
+          "shoot": "2023-06-01 queencard-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/1/230627-G-I-DLE-Shuhua-I-am-FREE-TY-World-Tour-Photos-by-Dispatch-documents-1.jpeg",
+          "alt": "Shuhua — 'I am FREE-TY' World Tour Photos by Dispatch (2023-06-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230627-G-I-DLE-Shuhua-I-am-FREE-TY-World-Tour-Photos-by-Dispatch",
+          "caption": "'I am FREE-TY' World Tour Photos by Dispatch · 2023-06-27",
+          "shoot": "2023-06-27 i-am-free-ty-world"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/4/230629-G-I-DLE-Twitter-Update-with-Shuhua-documents-1.jpeg",
+          "alt": "Shuhua — Twitter Update with (2023-06-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230629-G-I-DLE-Twitter-Update-with-Shuhua",
+          "caption": "Twitter Update with · 2023-06-29",
+          "shoot": "2023-06-29 twitter-update-with"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%28G%29I-DLE%27s_Shuhua_on_June_2023_03.jpg/960px-%28G%29I-DLE%27s_Shuhua_on_June_2023_03.jpg",
+          "alt": "Shuhua — (G)I-DLE's Shuhua on June 2023 03 (2023-06-30)",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE%27s_Shuhua_on_June_2023_03.jpg",
+          "caption": "(G)I-DLE's Shuhua on June 2023 03 · 2023-06-30",
+          "shoot": "2023-06-30 g-i-dle-s-shuhua-on"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Shuhua_230630_%28cropped%29.png",
+          "alt": "Shuhua — Shuhua 230630 (cropped) (2023-06-30)",
+          "credit": "TVTEN",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuhua_230630_(cropped).png",
+          "caption": "Shuhua 230630 (cropped) · 2023-06-30",
+          "shoot": "2023-06-30 shuhua-230630-cropped"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/1/230630-G-I-DLE-Shuhua-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Shuhua — at Incheon International Airport (2023-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230630-G-I-DLE-Shuhua-at-Incheon-International-Airport",
+          "caption": "at Incheon International Airport · 2023-06-30",
+          "shoot": "2023-06-30 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/81/4/230729-Colorgram-Twitter-Update-with-SHUHUA-documents-1.jpeg",
+          "alt": "Shuhua — Colorgram Twitter Update with (2023-07-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230729-Colorgram-Twitter-Update-with-SHUHUA",
+          "caption": "Colorgram Twitter Update with · 2023-07-29",
+          "shoot": "2023-07-29 colorgram-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/86/1/230731-G-IDLE-Shuhua-at-Seoul-World-Cup-Stadium-documents-1.jpeg",
+          "alt": "Shuhua — (G)-IDLE at Seoul World Cup Stadium (2023-07-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230731-G-IDLE-Shuhua-at-Seoul-World-Cup-Stadium",
+          "caption": "(G)-IDLE at Seoul World Cup Stadium · 2023-07-31",
+          "shoot": "2023-07-31 g-idle-at-seoul-world"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/1/230803-G-I-DLE-Twitter-Update-with-SHUHUA-documents-1.jpeg",
+          "alt": "Shuhua — Twitter Update with (2023-08-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230803-G-I-DLE-Twitter-Update-with-SHUHUA",
+          "caption": "Twitter Update with · 2023-08-03",
+          "shoot": "2023-08-03 twitter-update-with"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/20230911_%28G%29I-dle_Amsterdam_concert_081_Shuhua.jpg",
+          "alt": "Shuhua — 20230911 (G)I-dle Amsterdam concert 081 Shuhua (2023-09-11)",
+          "credit": "Robbie Klinkenberg",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230911_(G)I-dle_Amsterdam_concert_081_Shuhua.jpg",
+          "caption": "20230911 (G)I-dle Amsterdam concert 081 Shuhua · 2023-09-11",
+          "shoot": "2023-09-11 20230911-g-i-dle-amsterdam-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/2/240623-SHUHUA-Instagram-Update-documents-1.jpeg",
+          "alt": "Shuhua — Instagram Update (2024-06-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240623-SHUHUA-Instagram-Update",
+          "caption": "Instagram Update · 2024-06-23",
+          "shoot": "2024-06-23 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a6/4/240629-G-I-DLE-Shuhua-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Shuhua — at Gimpo International Airport (2024-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240629-G-I-DLE-Shuhua-at-Gimpo-International-Airport",
+          "caption": "at Gimpo International Airport · 2024-06-29",
+          "shoot": "2024-06-29 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/9e/1/240630-G-I-DLE-Shuhua-Music-Bank-in-Japan-documents-1.jpeg",
+          "alt": "Shuhua — Music Core in Japan (2024-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-G-I-DLE-Shuhua-Music-Core-in-Japan",
+          "caption": "Music Core in Japan · 2024-06-30",
+          "shoot": "2024-06-30 music-core-in-japan"
+        },
+        {
+          "url": "https://kpopping.com/documents/72/1/241026-G-I-DLE-Shuhua-2024-World-Tour-i-Dol-in-Macau-Day-1-documents-1.jpeg",
+          "alt": "Shuhua — 2024 World Tour [i-Dol] in Macau Day 1 (2024-10-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241026-G-I-DLE-Shuhua-2024-World-Tour-i-Dol-in-Macau-Day",
+          "caption": "2024 World Tour [i-Dol] in Macau Day 1 · 2024-10-26",
+          "shoot": "2024-10-26 2024-world-tour-i-dol"
+        },
+        {
+          "url": "https://kpopping.com/documents/d7/1/241224-SHUHUA-Instagram-Update-documents-1.jpeg",
+          "alt": "Shuhua — Instagram Update (2024-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241224-SHUHUA-Instagram-Update",
+          "caption": "Instagram Update · 2024-12-24",
+          "shoot": "2024-12-24 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/71/1/241231-G-I-DLE-Shuhua-at-MBC-Gayo-Daejejeon-2024-documents-1.jpeg",
+          "alt": "Shuhua — at MBC Gayo Daejejeon 2024 (2024-12-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241231-G-I-DLE-Shuhua-at-MBC-Gayo-Daejejeon",
+          "caption": "at MBC Gayo Daejejeon 2024 · 2024-12-31",
+          "shoot": "2024-12-31 at-mbc-gayo-daejejeon-2024"
+        },
+        {
+          "url": "https://kpopping.com/documents/89/2/SHUHUA-for-Allure-Korea-March-2025-Issue-documents-2.jpeg",
+          "alt": "Shuhua — for Allure Korea - March 2025 Issue (2025-02-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/SHUHUA-for-Allure-Korea-March-2025-Issue",
+          "caption": "for Allure Korea - March 2025 Issue · 2025-02-14",
+          "shoot": "2025-02-14 for-allure-korea-march-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/4/250316-G-I-DLE-Twitter-Update-with-SHUHUA-documents-1.jpeg",
+          "alt": "Shuhua — Twitter Update with - 2 Days & 1 Night (2025-03-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250316-G-I-DLE-Twitter-Update-with-SHUHUA-2-Days-1-Night",
+          "caption": "Twitter Update with - 2 Days & 1 Night · 2025-03-16",
+          "shoot": "2025-03-16 twitter-update-with-2-days"
+        },
+        {
+          "url": "https://kpopping.com/documents/c2/0/250320-SHUHUA-Instagram-Update-documents-1.jpeg",
+          "alt": "Shuhua — Instagram Update (2025-03-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250320-SHUHUA-Instagram-Update",
+          "caption": "Instagram Update · 2025-03-20",
+          "shoot": "2025-03-20 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/20250921_%EC%95%84%EC%9D%B4%EB%93%A4_%EC%8A%88%ED%99%94%2C_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_I-DLE_SHUHUA_Airport_Departure_%28cropped%29.png/960px-20250921_%EC%95%84%EC%9D%B4%EB%93%A4_%EC%8A%88%ED%99%94%2C_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_I-DLE_SHUHUA_Airport_Departure_%28cropped%29.png",
+          "alt": "Shuhua — 20250921 아이들 슈화, 인천공항 출국 I-DLE SHUHUA Airport Departure (cropped) (2025-09-21)",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250921_%EC%95%84%EC%9D%B4%EB%93%A4_%EC%8A%88%ED%99%94,_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_I-DLE_SHUHUA_Airport_Departure_(cropped).png",
+          "caption": "20250921 아이들 슈화, 인천공항 출국 I-DLE SHUHUA Airport Departure (cropped) · 2025-09-21",
+          "shoot": "2025-09-21 20250921-i-dle-shuhua-airport-departure"
+        },
+        {
+          "url": "https://kpopping.com/documents/2b/2/251224-SHUHUA-Instagram-Update-documents-1.jpeg",
+          "alt": "Shuhua — Instagram Update (2025-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251224-SHUHUA-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-24",
+          "shoot": "2025-12-24 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/de/3/SHUHUA-for-ELLEMEN-Fresh-China-January-2026-Issue-documents-1.jpeg",
+          "alt": "Shuhua — for ELLEMEN Fresh China - January 2026 Issue (2025-12-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/SHUHUA-for-ELLEMEN-Fresh-China-January-2026-Issue",
+          "caption": "for ELLEMEN Fresh China - January 2026 Issue · 2025-12-26",
+          "shoot": "2025-12-26 for-ellemen-fresh-china-january"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/5/251227-SHUHUA-Instagram-Update-documents-1.jpeg",
+          "alt": "Shuhua — Instagram Update (2025-12-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-SHUHUA-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-27",
+          "shoot": "2025-12-27 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783633962447-r4bquu-0.jpg",
+          "alt": "Shuhua — Instagram Update (2026-01-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260124-shuhua-instagram-update",
+          "caption": "Instagram Update · 2026-01-24",
+          "shoot": "2026-01-24 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778861220776-2lhznv-8.jpg",
+          "alt": "Shuhua — for Vogue Taiwan Digital Edition (May 2026) (2026-05-15)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/shuhua-for-vogue-taiwan-digital-edition-may-2026",
+          "caption": "for Vogue Taiwan Digital Edition (May 2026) · 2026-05-15",
+          "shoot": "2026-05-15 for-vogue-taiwan-digital-edition"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782657159576-ttgrs3-0.jpg",
+          "alt": "Shuhua — at 2026 World Tour 'Syncopation' in Hong Kong Day 1 (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-shuhua-at-2026-i-dle-world-tour-syncopation-in-hong-kong-day-1",
+          "caption": "at 2026 World Tour 'Syncopation' in Hong Kong Day 1 · 2026-06-27",
+          "shoot": "2026-06-27 at-2026-world-tour-syncopation"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789645612790-emqmca-0.jpg",
+          "alt": "Shuhua — for Cosmopolitan HONG KONG Digital Edition (September 2026) (2026-09-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/shuhua-for-cosmopolitan-hong-kong-digital-edition-september-2026",
+          "caption": "for Cosmopolitan HONG KONG Digital Edition (September 2026) · 2026-09-16",
+          "shoot": "2026-09-16 for-cosmopolitan-hong-kong-digital"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Shuhua_Yeh_portrait_at_TIFF_2026.jpg/960px-Shuhua_Yeh_portrait_at_TIFF_2026.jpg",
+          "alt": "Shuhua — Shuhua Yeh portrait at TIFF 2026 (2026-09-17)",
+          "credit": "K6ka",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuhua_Yeh_portrait_at_TIFF_2026.jpg",
+          "caption": "Shuhua Yeh portrait at TIFF 2026 · 2026-09-17",
+          "shoot": "2026-09-17 shuhua-yeh-portrait-at-tiff"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fans_of_Shuhua_at_TIFF_2026_%283%29.jpg/960px-Fans_of_Shuhua_at_TIFF_2026_%283%29.jpg",
+          "alt": "Shuhua — Fans of Shuhua at TIFF 2026 (3) (2026-09-17)",
+          "credit": "K6ka",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fans_of_Shuhua_at_TIFF_2026_(3).jpg",
+          "caption": "Fans of Shuhua at TIFF 2026 (3) · 2026-09-17",
+          "shoot": "2026-09-17 fans-of-shuhua-at-tiff-2026"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/07102026_Shuhua_Marie_Claire_Asia_Star_Awards_3.png/960px-07102026_Shuhua_Marie_Claire_Asia_Star_Awards_3.png",
+          "alt": "Shuhua — 07102026 Shuhua Marie Claire Asia Star Awards 3 (2026-10-07)",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:07102026_Shuhua_Marie_Claire_Asia_Star_Awards_3.png",
+          "caption": "07102026 Shuhua Marie Claire Asia Star Awards 3 · 2026-10-07",
+          "shoot": "2026-10-07 07102026-shuhua-marie-claire-asia-star"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794155001833-63g0qi-0.jpg",
+          "alt": "Shuhua — Instagram Update (2026-11-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261109-shuhua-instagram-update",
+          "caption": "Instagram Update · 2026-11-09",
+          "shoot": "2026-11-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795022728558-z1hk74-0.jpg",
+          "alt": "Shuhua — at the Qeelin 2026 Fine Jewellery Event (2026-11-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261118-shuhua-at-the-qeelin-2026-fine-jewellery-event",
+          "caption": "at the Qeelin 2026 Fine Jewellery Event · 2026-11-18",
+          "shoot": "2026-11-18 at-the-qeelin-2026-fine"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/06072026_I-DLE_SHOWCASE_1.png/960px-06072026_I-DLE_SHOWCASE_1.png",
+      "alt": "i-dle — 06072026 I-DLE SHOWCASE 1",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:06072026_I-DLE_SHOWCASE_1.png",
+      "caption": "06072026 I-DLE SHOWCASE 1 · 2026-07-06",
+      "shoot": "2026-07-06 06072026-i-dle-showcase"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg/960px-20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg",
+      "alt": "i-dle — 20241130 (G)I-dle MMA 2024 Red Carpet",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241130_(G)I-dle_MMA_2024_Red_Carpet.jpg",
+      "caption": "20241130 (G)I-dle MMA 2024 Red Carpet · 2024-11-30",
+      "shoot": "2024-11-30 20241130-g-i-dle-mma-2024"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/I-dle_at_Love_Your_W_on_October_15%2C_2025.png/960px-I-dle_at_Love_Your_W_on_October_15%2C_2025.png",
+      "alt": "i-dle — I-dle at Love Your W on October 15, 2025",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I-dle_at_Love_Your_W_on_October_15,_2025.png",
+      "caption": "I-dle at Love Your W on October 15, 2025 · 2025-10-15",
+      "shoot": "2025-10-15 i-dle-at-love-your-w"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4%2C_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_%28G%29I-DLE_Airport_Departure_2023.png/960px-%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4%2C_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_%28G%29I-DLE_Airport_Departure_2023.png",
+      "alt": "i-dle — (여자)아이들, 인천공항 출국 (G)I-DLE Airport Departure 2023",
+      "credit": "tenasia10",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4,_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_(G)I-DLE_Airport_Departure_2023.png",
+      "caption": "(여자)아이들, 인천공항 출국 (G)I-DLE Airport Departure 2023 · 2023-03-17",
+      "shoot": "2023-03-17 g-i-dle-airport-departure"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%28G%29I-DLE_at_Gaon_Music_Awards_red_carpet_on_January_8%2C_2020.png/960px-%28G%29I-DLE_at_Gaon_Music_Awards_red_carpet_on_January_8%2C_2020.png",
+      "alt": "i-dle — (G)I-DLE at Gaon Music Awards red carpet on January 8, 2020",
+      "credit": "NINE STARS",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE_at_Gaon_Music_Awards_red_carpet_on_January_8,_2020.png",
+      "caption": "(G)I-DLE at Gaon Music Awards red carpet on January 8, 2020 · 2020-01-08",
+      "shoot": "2020-01-08 g-i-dle-at-gaon-music"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%28G%29I-DLE_at_%27Latata%27_Showcase_Photo_Time_on_May_2%2C_2018_%282%29.png/960px-%28G%29I-DLE_at_%27Latata%27_Showcase_Photo_Time_on_May_2%2C_2018_%282%29.png",
+      "alt": "i-dle — (G)I-DLE at 'Latata' Showcase Photo Time on May 2, 2018 (2)",
+      "credit": "뉴스인스타",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(G)I-DLE_at_%27Latata%27_Showcase_Photo_Time_on_May_2,_2018_(2).png",
+      "caption": "(G)I-DLE at 'Latata' Showcase Photo Time on May 2, 2018 (2) · 2018-05-02",
+      "shoot": "2018-05-02 g-i-dle-at-latata-showcase"
+    }
+  ],
+  "releases": [
+    {
+      "id": "i-am",
+      "title": "I Am",
+      "type": "EP",
+      "date": "2018-05-02",
+      "titleTracks": [
+        "LATATA"
+      ],
+      "circlePeak": 6,
+      "salesKor": 58826,
+      "note": "Debut EP."
+    },
+    {
+      "id": "hann",
+      "title": "HANN (Alone)",
+      "type": "digital single",
+      "date": "2018-08",
+      "titleTracks": [
+        "HANN (Alone)"
+      ]
+    },
+    {
+      "id": "i-made",
+      "title": "I Made",
+      "type": "EP",
+      "date": "2019-02-26",
+      "titleTracks": [
+        "Senorita"
+      ],
+      "circlePeak": 2,
+      "salesKor": 56282
+    },
+    {
+      "id": "uh-oh",
+      "title": "Uh-Oh",
+      "type": "digital single",
+      "date": "2019-06",
+      "titleTracks": [
+        "Uh-Oh"
+      ]
+    },
+    {
+      "id": "latata-jp",
+      "title": "LATATA (Japanese EP)",
+      "type": "japanese album",
+      "date": "2019-07-29",
+      "titleTracks": [
+        "LATATA (Japanese ver.)"
+      ],
+      "note": "Japanese debut EP; #5 on Oricon."
+    },
+    {
+      "id": "i-trust",
+      "title": "I Trust",
+      "type": "EP",
+      "date": "2020-04-06",
+      "titleTracks": [
+        "Oh my god"
+      ],
+      "circlePeak": 1,
+      "salesKor": 175891,
+      "note": "First #1 album in Korea. Includes the 2019 Queendom single “LION”."
+    },
+    {
+      "id": "dumdi-dumdi",
+      "title": "DUMDi DUMDi",
+      "type": "single album",
+      "date": "2020-08-03",
+      "titleTracks": [
+        "DUMDi DUMDi"
+      ],
+      "circlePeak": 2,
+      "salesKor": 128209
+    },
+    {
+      "id": "omg-jp",
+      "title": "Oh my god (Japanese EP)",
+      "type": "japanese album",
+      "date": "2020-08-26",
+      "titleTracks": [
+        "Oh my god (Japanese ver.)"
+      ],
+      "note": "#23 on Oricon."
+    },
+    {
+      "id": "i-burn",
+      "title": "I Burn",
+      "type": "EP",
+      "date": "2021-01-11",
+      "titleTracks": [
+        "HWAA"
+      ],
+      "circlePeak": 3,
+      "salesKor": 252952,
+      "certification": "KMCA Platinum"
+    },
+    {
+      "id": "i-never-die",
+      "title": "I Never Die",
+      "type": "studio album",
+      "date": "2022-03-14",
+      "titleTracks": [
+        "TOMBOY"
+      ],
+      "circlePeak": 2,
+      "salesKor": 323898,
+      "certification": "KMCA Platinum",
+      "note": "First studio album and first release as five members."
+    },
+    {
+      "id": "i-love",
+      "title": "I Love",
+      "type": "EP",
+      "date": "2022-10-17",
+      "titleTracks": [
+        "Nxde"
+      ],
+      "circlePeak": 1,
+      "salesKor": 873358,
+      "certification": "KMCA 3× Platinum"
+    },
+    {
+      "id": "i-feel",
+      "title": "I Feel",
+      "type": "EP",
+      "date": "2023-05-15",
+      "titleTracks": [
+        "Queencard"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1519632,
+      "certification": "KMCA Million"
+    },
+    {
+      "id": "heat",
+      "title": "HEAT",
+      "type": "EP",
+      "date": "2023-10-05",
+      "titleTracks": [
+        "I Want That"
+      ],
+      "circlePeak": 2,
+      "salesKor": 169782,
+      "note": "English-language EP with 88rising."
+    },
+    {
+      "id": "two",
+      "title": "2",
+      "type": "studio album",
+      "date": "2024-01-29",
+      "titleTracks": [
+        "Super Lady"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1687293,
+      "certification": "KMCA Million",
+      "note": "Second studio album; “Wife” was released a week earlier."
+    },
+    {
+      "id": "i-sway",
+      "title": "I Sway",
+      "type": "EP",
+      "date": "2024-07-08",
+      "titleTracks": [
+        "Klaxon"
+      ],
+      "circlePeak": 2,
+      "salesKor": 1005979,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "we-are-i-dle",
+      "title": "We Are i-dle",
+      "type": "other",
+      "date": "2025-05-02",
+      "titleTracks": [],
+      "circlePeak": 4,
+      "salesKor": 36555,
+      "note": "Seventh-anniversary compilation released with the rename from (G)I-DLE to i-dle."
+    },
+    {
+      "id": "we-are",
+      "title": "We Are",
+      "type": "EP",
+      "date": "2025-05-19",
+      "titleTracks": [
+        "Good Thing"
+      ],
+      "circlePeak": 2,
+      "salesKor": 1090662,
+      "certification": "KMCA 3× Platinum"
+    },
+    {
+      "id": "i-dle-jp",
+      "title": "i-dle (Japanese EP)",
+      "type": "japanese album",
+      "date": "2025-10-03",
+      "titleTracks": [],
+      "note": "#3 on Oricon."
+    },
+    {
+      "id": "we-made",
+      "title": "We Made",
+      "type": "EP",
+      "date": "2026-07-06",
+      "titleTracks": [
+        "Gimme Dat Love"
+      ],
+      "circlePeak": 2,
+      "salesKor": 556307
+    }
+  ],
+  "songs": [
+    {
+      "title": "LATATA",
+      "release": "i-am",
+      "year": 2018,
+      "kind": "title",
+      "youtubeId": "p4RIhcY7V3c",
+      "spotifyId": "2ezKXygNO30pXyDQXkm6oD",
+      "metrics": {
+        "spotifyStreams": 166006558,
+        "spotifyDaily": 21310,
+        "youtubeViews": 39301295,
+        "circlePeak": 12,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "$$$",
+      "release": "i-am",
+      "year": 2018,
+      "kind": "b-side",
+      "spotifyId": "68yUIRmUq0cZN19DnbgKSX",
+      "metrics": {
+        "spotifyStreams": 17567480,
+        "spotifyDaily": 1081,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "MAZE",
+      "release": "i-am",
+      "year": 2018,
+      "kind": "b-side",
+      "spotifyId": "5xptVEzEqCXv0oIJmyDYOJ",
+      "metrics": {
+        "spotifyStreams": 14819146,
+        "spotifyDaily": 1167,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "DON'T TEXT ME",
+      "release": "i-am",
+      "year": 2018,
+      "kind": "b-side",
+      "spotifyId": "10gS1lJELCHguaUnrowonh",
+      "metrics": {
+        "spotifyStreams": 7150596,
+        "spotifyDaily": 620,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "What’s in your house?",
+      "release": "i-am",
+      "year": 2018,
+      "kind": "b-side",
+      "spotifyId": "2bSwPOwFskjLWMb09Ppqoo",
+      "metrics": {
+        "spotifyStreams": 7786124,
+        "spotifyDaily": 1002,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Hear me",
+      "release": "i-am",
+      "year": 2018,
+      "kind": "b-side",
+      "spotifyId": "2kgjb8aqV3202cAN7jUaNR",
+      "metrics": {
+        "spotifyStreams": 6409554,
+        "spotifyDaily": 612,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "HANN (Alone)",
+      "release": "hann",
+      "year": 2018,
+      "kind": "title",
+      "youtubeId": "OKNXn2qCEws",
+      "spotifyId": "4cmIe4P7LWSt8w1an9S7Sm",
+      "metrics": {
+        "spotifyStreams": 123777435,
+        "spotifyDaily": 14561,
+        "youtubeViews": 171146930,
+        "circlePeak": 8,
+        "globalPeak": "NC"
+      },
+      "note": "Spotify figure is the 2025 five-member “i-dle ver.” re-recording; the original is no longer listed."
+    },
+    {
+      "title": "Senorita",
+      "release": "i-made",
+      "year": 2019,
+      "kind": "title",
+      "youtubeId": "2cevbhEqQF4",
+      "spotifyId": "4wluxHGO1Q3YSbV9oFDkxz",
+      "metrics": {
+        "spotifyStreams": 100170393,
+        "spotifyDaily": 12315,
+        "youtubeViews": 87342898,
+        "circlePeak": 19,
+        "globalPeak": "NC"
+      },
+      "note": "Spotify figure is the 2025 five-member “i-dle ver.” re-recording; the original is no longer listed."
+    },
+    {
+      "title": "What's Your Name",
+      "release": "i-made",
+      "year": 2019,
+      "kind": "b-side",
+      "spotifyId": "0CFyI2NLMuz35P2yUxHFGX",
+      "metrics": {
+        "spotifyStreams": 7218251,
+        "spotifyDaily": 638,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Put It Straight",
+      "release": "i-made",
+      "year": 2019,
+      "kind": "b-side",
+      "spotifyId": "2G0wbwTsTN0HJeQp3BDc4D",
+      "metrics": {
+        "spotifyStreams": 10349414,
+        "spotifyDaily": 1005,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Give Me Your",
+      "release": "i-made",
+      "year": 2019,
+      "kind": "b-side",
+      "spotifyId": "39wNZpYE66vs3FlqMyhMYA",
+      "metrics": {
+        "spotifyStreams": 6697460,
+        "spotifyDaily": 733,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Blow Your Mind",
+      "release": "i-made",
+      "year": 2019,
+      "kind": "b-side",
+      "spotifyId": "5QIWUtgYCSrulzyixMLgbM",
+      "metrics": {
+        "spotifyStreams": 8304378,
+        "spotifyDaily": 709,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Put It Straight (Nightmare Version)",
+      "year": 2019,
+      "kind": "single",
+      "spotifyId": "3VqP1DVYFoS6sLhPbEtifi",
+      "metrics": {
+        "spotifyStreams": 12812764,
+        "spotifyDaily": 1312,
+        "youtubeViews": null,
+        "circlePeak": 199,
+        "globalPeak": null
+      },
+      "note": "Queendom performance single."
+    },
+    {
+      "title": "Uh-Oh",
+      "release": "uh-oh",
+      "year": 2019,
+      "kind": "title",
+      "youtubeId": "I66oFXdf0KU",
+      "spotifyId": "1DBbI5ic4pABTrmFy1xBqf",
+      "metrics": {
+        "spotifyStreams": 92815224,
+        "spotifyDaily": 9192,
+        "youtubeViews": 82296616,
+        "circlePeak": 31,
+        "globalPeak": "NC"
+      },
+      "note": "Spotify figure is the 2025 five-member “i-dle ver.” re-recording; the original is no longer listed."
+    },
+    {
+      "title": "LION",
+      "release": "i-trust",
+      "year": 2019,
+      "kind": "pre-release",
+      "youtubeId": "6oanIo_2Z4Q",
+      "spotifyId": "40OyiVO9NtBg9R2Gpwxs3u",
+      "metrics": {
+        "spotifyStreams": 125338525,
+        "spotifyDaily": 20966,
+        "youtubeViews": 155929255,
+        "circlePeak": 19,
+        "globalPeak": null
+      },
+      "note": "Queendom final-round single (Oct 2019), later on I Trust."
+    },
+    {
+      "title": "Oh my god",
+      "release": "i-trust",
+      "year": 2020,
+      "kind": "title",
+      "youtubeId": "om3n2ni8luE",
+      "spotifyId": "2DmRXiyn03tOqKgEJXlaiJ",
+      "metrics": {
+        "spotifyStreams": 181266922,
+        "spotifyDaily": 28449,
+        "youtubeViews": 241446879,
+        "circlePeak": 15,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Luv U",
+      "release": "i-trust",
+      "year": 2020,
+      "kind": "b-side",
+      "spotifyId": "2Mvdcda3pVMDASD7oZWPr4",
+      "metrics": {
+        "spotifyStreams": 13021790,
+        "spotifyDaily": 1148,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Maybe",
+      "release": "i-trust",
+      "year": 2020,
+      "kind": "b-side",
+      "spotifyId": "1nEjpWJlqcOsf2ZaRQ3XdW",
+      "metrics": {
+        "spotifyStreams": 11238920,
+        "spotifyDaily": 1076,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "i’M THE TREND",
+      "release": "dumdi-dumdi",
+      "year": 2020,
+      "kind": "pre-release",
+      "spotifyId": "4mVi2BgmHKgZ03sLT4XS2K",
+      "metrics": {
+        "spotifyStreams": 18219367,
+        "spotifyDaily": 2493,
+        "youtubeViews": null,
+        "circlePeak": 96,
+        "globalPeak": null
+      },
+      "note": "Fan song released in July 2020. Spotify figure is the 2025 “i-dle ver.” re-recording."
+    },
+    {
+      "title": "DUMDi DUMDi",
+      "release": "dumdi-dumdi",
+      "year": 2020,
+      "kind": "title",
+      "youtubeId": "HPQ5mqovXHo",
+      "spotifyId": "2fJ70dRX7J4jiVxKUQQp7C",
+      "metrics": {
+        "spotifyStreams": 64558761,
+        "spotifyDaily": 7830,
+        "youtubeViews": 96362803,
+        "circlePeak": 8,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "HANN (Alone in winter)",
+      "release": "i-burn",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "2qYdsdgdeMLFzpLcMQWG2W",
+      "metrics": {
+        "spotifyStreams": 13788200,
+        "spotifyDaily": 2449,
+        "youtubeViews": null,
+        "circlePeak": 106,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "HWAA",
+      "release": "i-burn",
+      "year": 2021,
+      "kind": "title",
+      "youtubeId": "z3szNvgQxHo",
+      "spotifyId": "5FiXhM80sP4yg6tEnHkZZn",
+      "metrics": {
+        "spotifyStreams": 112826173,
+        "spotifyDaily": 18761,
+        "youtubeViews": 141613429,
+        "circlePeak": 4,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "MOON",
+      "release": "i-burn",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "3uOeutrLztSX6lU0b0et3B",
+      "metrics": {
+        "spotifyStreams": 17624808,
+        "spotifyDaily": 2935,
+        "youtubeViews": null,
+        "circlePeak": 102,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Where is love",
+      "release": "i-burn",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "7iQCl9TotVdT5WVibKcd7I",
+      "metrics": {
+        "spotifyStreams": 7577380,
+        "spotifyDaily": 889,
+        "youtubeViews": null,
+        "circlePeak": 127,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "LOST",
+      "release": "i-burn",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "2hONcl7rn6TCopbykEoyXH",
+      "metrics": {
+        "spotifyStreams": 11091718,
+        "spotifyDaily": 1716,
+        "youtubeViews": null,
+        "circlePeak": 123,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "DAHLIA",
+      "release": "i-burn",
+      "year": 2021,
+      "kind": "b-side",
+      "spotifyId": "2CxgY4VvTNA0bG2nVtmgPg",
+      "metrics": {
+        "spotifyStreams": 24589338,
+        "spotifyDaily": 5123,
+        "youtubeViews": null,
+        "circlePeak": 114,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Last Dance",
+      "year": 2021,
+      "kind": "single",
+      "youtubeId": "U6DG3TBcV6s",
+      "spotifyId": "7EI7PpLESJmbAnaK4zCmFm",
+      "metrics": {
+        "spotifyStreams": 10869484,
+        "spotifyDaily": 1125,
+        "youtubeViews": 2579468,
+        "circlePeak": 142,
+        "globalPeak": null
+      },
+      "note": "Promotional single for the UNIVERSE app."
+    },
+    {
+      "title": "TOMBOY",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "Jh4QFaPmdss",
+      "spotifyId": "0IGUXY4JbK18bu9oD4mPIm",
+      "metrics": {
+        "spotifyStreams": 390103365,
+        "spotifyDaily": 74329,
+        "youtubeViews": 407495590,
+        "circlePeak": 1,
+        "globalPeak": 58
+      }
+    },
+    {
+      "title": "Never Stop Me",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "0ckILmtBH2r5UFOtTf2cN0",
+      "metrics": {
+        "spotifyStreams": 22217567,
+        "spotifyDaily": 2884,
+        "youtubeViews": null,
+        "circlePeak": 119,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "VILLAIN DIES",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "6adPuBjUw3Zh6wK27d8Rgv",
+      "metrics": {
+        "spotifyStreams": 24241388,
+        "spotifyDaily": 3516,
+        "youtubeViews": null,
+        "circlePeak": 154,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "ALREADY",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "1hQtfLmNABXQMSjjYRXqAX",
+      "metrics": {
+        "spotifyStreams": 12868000,
+        "spotifyDaily": 1783,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "POLAROID",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "1XCoTc12Trl56sgCPP4R8M",
+      "metrics": {
+        "spotifyStreams": 11219649,
+        "spotifyDaily": 1526,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "ESCAPE",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "4O7tVdjaOQARI1rS6E6CCx",
+      "metrics": {
+        "spotifyStreams": 18175999,
+        "spotifyDaily": 4055,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "LIAR",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "4NrmxVJURTgzMH0QKyYy1a",
+      "metrics": {
+        "spotifyStreams": 12425874,
+        "spotifyDaily": 1864,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "MY BAG",
+      "release": "i-never-die",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "1t8sqIScEIP0B4bQzBuI2P",
+      "metrics": {
+        "spotifyStreams": 173622892,
+        "spotifyDaily": 18757,
+        "youtubeViews": null,
+        "circlePeak": 22,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Nxde",
+      "release": "i-love",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "fCO7f0SmrDc",
+      "spotifyId": "4KlnxocXqz1VgnoIZGtcZb",
+      "metrics": {
+        "spotifyStreams": 347632878,
+        "spotifyDaily": 106091,
+        "youtubeViews": 417354725,
+        "circlePeak": 1,
+        "globalPeak": 50
+      }
+    },
+    {
+      "title": "LOVE",
+      "release": "i-love",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "7c4DEqraEDP60eFhYqhuhv",
+      "metrics": {
+        "spotifyStreams": 10920220,
+        "spotifyDaily": 1470,
+        "youtubeViews": null,
+        "circlePeak": 77,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Change",
+      "release": "i-love",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "5TeM5gA7Nf3OIhbJVxxEVH",
+      "metrics": {
+        "spotifyStreams": 19901729,
+        "spotifyDaily": 3929,
+        "youtubeViews": null,
+        "circlePeak": 97,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Reset",
+      "release": "i-love",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "1jjxzw4txrA9pF8an1R3EG",
+      "metrics": {
+        "spotifyStreams": 7768431,
+        "spotifyDaily": 1174,
+        "youtubeViews": null,
+        "circlePeak": 129,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Sculpture",
+      "release": "i-love",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "0PA1Vyu2eC945Fz263bfkv",
+      "metrics": {
+        "spotifyStreams": 7390702,
+        "spotifyDaily": 1185,
+        "youtubeViews": null,
+        "circlePeak": 144,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "DARK (X-file)",
+      "release": "i-love",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "0pSpejYX3RRBbh33vRTujx",
+      "metrics": {
+        "spotifyStreams": 11079229,
+        "spotifyDaily": 1685,
+        "youtubeViews": null,
+        "circlePeak": 147,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Queencard",
+      "release": "i-feel",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "7HDeem-JaSY",
+      "spotifyId": "4iJupxOvSvcn2Hd9PYYCcV",
+      "metrics": {
+        "spotifyStreams": 454284828,
+        "spotifyDaily": 143213,
+        "youtubeViews": 464614233,
+        "circlePeak": 1,
+        "globalPeak": 21
+      }
+    },
+    {
+      "title": "Allergy",
+      "release": "i-feel",
+      "year": 2023,
+      "kind": "b-side",
+      "youtubeId": "XZaBkbvteBc",
+      "spotifyId": "162rt3gi1iw89zBWc2QHen",
+      "metrics": {
+        "spotifyStreams": 78798706,
+        "spotifyDaily": 18149,
+        "youtubeViews": 114940684,
+        "circlePeak": 18,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Lucid",
+      "release": "i-feel",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "316LLDkezM094h2mA236Sl",
+      "metrics": {
+        "spotifyStreams": 17166309,
+        "spotifyDaily": 2980,
+        "youtubeViews": null,
+        "circlePeak": 160,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "All Night",
+      "release": "i-feel",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "42gUvGi4ESOlBh4Wm17opO",
+      "metrics": {
+        "spotifyStreams": 13729466,
+        "spotifyDaily": 2259,
+        "youtubeViews": null,
+        "circlePeak": 184,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Paradise",
+      "release": "i-feel",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "029ZbrxOmPLbXXLW042vqu",
+      "metrics": {
+        "spotifyStreams": 16865810,
+        "spotifyDaily": 3874,
+        "youtubeViews": null,
+        "circlePeak": 173,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Peter Pan",
+      "release": "i-feel",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3JE9LFmxgh5auVfXVM3oN7",
+      "metrics": {
+        "spotifyStreams": 8768341,
+        "spotifyDaily": 1609,
+        "youtubeViews": null,
+        "circlePeak": 195,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "I DO",
+      "release": "heat",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "pCh3Kp6qxo8",
+      "spotifyId": "23z04slx9PgvUYCOKkd27X",
+      "metrics": {
+        "spotifyStreams": 74577905,
+        "spotifyDaily": 13228,
+        "youtubeViews": 28929848,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "English single."
+    },
+    {
+      "title": "I Want That",
+      "release": "heat",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "Iewisp9KYRw",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 41378663,
+        "circlePeak": 195,
+        "globalPeak": null
+      },
+      "note": "English single."
+    },
+    {
+      "title": "Super Lady",
+      "release": "two",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "6f3RzjXPQwA",
+      "spotifyId": "5j0MDOR1ZE8NFhw3rZ4iuO",
+      "metrics": {
+        "spotifyStreams": 125875491,
+        "spotifyDaily": 35571,
+        "youtubeViews": 144091206,
+        "circlePeak": 10,
+        "globalPeak": 114
+      }
+    },
+    {
+      "title": "Revenge",
+      "release": "two",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5aPCLIAqR7Y9LQkATY0YAy",
+      "metrics": {
+        "spotifyStreams": 13827554,
+        "spotifyDaily": 3717,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Doll",
+      "release": "two",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6IjqRWypLR0DtNRW8XKxol",
+      "metrics": {
+        "spotifyStreams": 12971694,
+        "spotifyDaily": 3801,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Vision",
+      "release": "two",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5rKFiNCcbdKL0h0T3w36JV",
+      "metrics": {
+        "spotifyStreams": 8784171,
+        "spotifyDaily": 1868,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "7Days",
+      "release": "two",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3gUjunrb4bgP78a4MhOKco",
+      "metrics": {
+        "spotifyStreams": 9309427,
+        "spotifyDaily": 2483,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Fate",
+      "release": "two",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "53mp2U7EJukBx4wDjlGNAE",
+      "metrics": {
+        "spotifyStreams": 83701231,
+        "spotifyDaily": 25517,
+        "youtubeViews": null,
+        "circlePeak": 1,
+        "globalPeak": 95
+      },
+      "note": "A b-side that went viral and reached #1 on the Circle Digital Chart."
+    },
+    {
+      "title": "Rollie",
+      "release": "two",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "18cTwBDAmiqjLTxhx7j1JO",
+      "metrics": {
+        "spotifyStreams": 10927177,
+        "spotifyDaily": 2363,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Wife",
+      "release": "two",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "baaNwRAhHBo",
+      "spotifyId": "6A3qaA2UuQ6mTKpNYU3xtN",
+      "metrics": {
+        "spotifyStreams": 111272632,
+        "spotifyDaily": 20608,
+        "youtubeViews": 100984738,
+        "circlePeak": 11,
+        "globalPeak": 92
+      }
+    },
+    {
+      "title": "Klaxon",
+      "release": "i-sway",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "rTKqSmX9XhQ",
+      "spotifyId": "294hRgOqnGW2BemqP8D35X",
+      "metrics": {
+        "spotifyStreams": 65890254,
+        "spotifyDaily": 15741,
+        "youtubeViews": 81245741,
+        "circlePeak": 3,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Last Forever",
+      "release": "i-sway",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1jQmZ2rSe2jA5i6HfE5JG9",
+      "metrics": {
+        "spotifyStreams": 8655800,
+        "spotifyDaily": 3050,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Bloom",
+      "release": "i-sway",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6VMWKUfMM8l0Toddh1Lqto",
+      "metrics": {
+        "spotifyStreams": 6760244,
+        "spotifyDaily": 2158,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Neverland",
+      "release": "i-sway",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7xWEF7qpFsMzv9pS7Tnoor",
+      "metrics": {
+        "spotifyStreams": 5339260,
+        "spotifyDaily": 1895,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Good Thing",
+      "release": "we-are",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "hAONx6nuEgI",
+      "spotifyId": "3GFeuIIJQDgCpVHjsLkEgw",
+      "metrics": {
+        "spotifyStreams": 41147725,
+        "spotifyDaily": 26098,
+        "youtubeViews": 79845513,
+        "circlePeak": 76,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Girlfriend",
+      "release": "we-are",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4lTBWM1WIJtz5EnoxREQW9",
+      "metrics": {
+        "spotifyStreams": 8345126,
+        "spotifyDaily": 4839,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Love Tease",
+      "release": "we-are",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0Lz53m0DTV8jtAE1AwsykW",
+      "metrics": {
+        "spotifyStreams": 4805072,
+        "spotifyDaily": 3365,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Chain",
+      "release": "we-are",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1b9HkbBLJoE9vExqtz3UAH",
+      "metrics": {
+        "spotifyStreams": 3844961,
+        "spotifyDaily": 2555,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Unstoppable",
+      "release": "we-are",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4U7mYvJFlsGgdDFo9yDZbQ",
+      "metrics": {
+        "spotifyStreams": 2807453,
+        "spotifyDaily": 1597,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "If You Want",
+      "release": "we-are",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1gia9sRA5BLaT9IQpjUcl3",
+      "metrics": {
+        "spotifyStreams": 2360319,
+        "spotifyDaily": 1382,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Where Do We Go (どうしよっかな)",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "DcxiggTs_q4",
+      "spotifyId": "1JCKwBr7XDfh1tvzAtd4hw",
+      "metrics": {
+        "spotifyStreams": 3098953,
+        "spotifyDaily": 2534,
+        "youtubeViews": 26477587,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese single."
+    },
+    {
+      "title": "Invincible",
+      "release": "i-dle-jp",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "p4fGeXcJTsU",
+      "spotifyId": "7q6tBaS0UD6jaklmFd37Hp",
+      "metrics": {
+        "spotifyStreams": 2102305,
+        "spotifyDaily": 2922,
+        "youtubeViews": 793341,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Also the Beyblade X season 3 opening."
+    },
+    {
+      "title": "Farewell to the World (愛せなかった世界へ永遠にじゃあね)",
+      "release": "i-dle-jp",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4139qF0rqc2A5wOuScvcLz",
+      "metrics": {
+        "spotifyStreams": 996985,
+        "spotifyDaily": 989,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Mono (feat. skaiwater)",
+      "release": "we-made",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "DYgE3SGPEqk",
+      "spotifyId": "3VxmXJ4FdtbWI27p3Gx4Wh",
+      "metrics": {
+        "spotifyStreams": 32323391,
+        "spotifyDaily": 39005,
+        "youtubeViews": 32331556,
+        "circlePeak": 95,
+        "globalPeak": null
+      },
+      "note": "English single released in January 2026."
+    },
+    {
+      "title": "Crow",
+      "release": "we-made",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "bUMLC9lCgHo",
+      "spotifyId": "65pQCf5tMSFEZO9JSfRUe1",
+      "metrics": {
+        "spotifyStreams": 8116140,
+        "spotifyDaily": 13859,
+        "youtubeViews": 14389512,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Gimme Dat Love",
+      "release": "we-made",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "FFjDEkZg-54",
+      "spotifyId": "1wE6dqzjRFAxAV0rCnEpa5",
+      "metrics": {
+        "spotifyStreams": 9652158,
+        "spotifyDaily": 19864,
+        "youtubeViews": 14094050,
+        "circlePeak": 91,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Morning",
+      "release": "we-made",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1sEM7Ls5SjKjgrNqWS5uYi",
+      "metrics": {
+        "spotifyStreams": 2271940,
+        "spotifyDaily": 4822,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Love Is Pain",
+      "release": "we-made",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1FZq5YrtspPEgwlqZ33xgA",
+      "metrics": {
+        "spotifyStreams": 1394587,
+        "spotifyDaily": 2742,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "HIDE AND SEEK",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "0b4CYurHJcazTtxNpE2OBG",
+      "metrics": {
+        "spotifyStreams": 5891258,
+        "spotifyDaily": 11040,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese single."
+    },
+    {
+      "title": "POP/STARS",
+      "year": 2018,
+      "kind": "collab",
+      "credited": "K/DA: Madison Beer, Miyeon, Soyeon & Jaira Burns",
+      "spotifyId": "5sbooPcNgIE22DwO0VNGUJ",
+      "metrics": {
+        "spotifyStreams": 439891934,
+        "spotifyDaily": 129538,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "League of Legends virtual group K/DA."
+    },
+    {
+      "title": "THE BADDEST",
+      "year": 2020,
+      "kind": "collab",
+      "credited": "K/DA: Miyeon, Soyeon, Bea Miller & Wolftyla",
+      "spotifyId": "2V4Fx72svQRxrFvNT1eq5f",
+      "metrics": {
+        "spotifyStreams": 246177207,
+        "spotifyDaily": 88572,
+        "youtubeViews": null,
+        "circlePeak": 178,
+        "globalPeak": null
+      },
+      "note": "K/DA, from the EP All Out."
+    },
+    {
+      "title": "MORE",
+      "year": 2020,
+      "kind": "collab",
+      "credited": "K/DA: Madison Beer, Miyeon, Soyeon, Jaira Burns & Lexie Liu",
+      "spotifyId": "65pHtEdxGt4e3Fv1ncPi6V",
+      "metrics": {
+        "spotifyStreams": 302007420,
+        "spotifyDaily": 113979,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "K/DA, from the EP All Out."
+    },
+    {
+      "title": "Expectations",
+      "year": 2023,
+      "kind": "collab",
+      "credited": "Anne-Marie & Minnie",
+      "spotifyId": "3szFx3SyWFpRbehaPxpyqq",
+      "metrics": {
+        "spotifyStreams": 15316062,
+        "spotifyDaily": 2176,
+        "youtubeViews": null,
+        "circlePeak": 55,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "This Time Around",
+      "year": 2024,
+      "kind": "collab",
+      "credited": "Jennifer Lopez feat. (G)I-DLE",
+      "spotifyId": "30n30ec51A8XNUcuT4g6w2",
+      "metrics": {
+        "spotifyStreams": 3679754,
+        "spotifyDaily": 826,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Run! (Relay)",
+      "year": 2018,
+      "kind": "ost",
+      "spotifyId": "310Qb2mSocNLguFicxzRnD",
+      "metrics": {
+        "spotifyStreams": 5607657,
+        "spotifyDaily": 259,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Running Man: Pululu’s Counterattack OST."
+    },
+    {
+      "title": "Help Me",
+      "year": 2019,
+      "kind": "ost",
+      "spotifyId": "7lZqVyqbMtx4O1lrJCvRH0",
+      "metrics": {
+        "spotifyStreams": 16067351,
+        "spotifyDaily": 1811,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Her Private Life OST."
+    },
+    {
+      "title": "ARISE",
+      "year": 2025,
+      "kind": "ost",
+      "spotifyId": "3Bl1ObVZ4NFzzWoXsCjKCC",
+      "metrics": {
+        "spotifyStreams": 1791277,
+        "spotifyDaily": 1389,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Solo Leveling: Arise OST."
+    },
+    {
+      "title": "Abracadabra",
+      "year": 2024,
+      "kind": "other",
+      "spotifyId": "3OL3ZJ6YEJpTTxFENVK3L8",
+      "metrics": {
+        "spotifyStreams": 4242549,
+        "spotifyDaily": 1745,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Brown Eyed Girls cover from The Seasons: Red Carpet with Lee Hyo Ri."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — i-dle Spotify songs (page updated 2026-11-16)",
+      "url": "https://kworb.net/spotify/artist/2AfmfGFbe0A0WsTYm0SDTx_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts read from each official MV; i-dle, 88rising, GENIE MUSIC and Warner Music Japan channels)",
+      "url": "https://www.youtube.com/@G_I_DLE",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — I-dle discography",
+      "url": "https://en.wikipedia.org/wiki/I-dle_discography",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — i-dle album articles (I Am through We Made; We Are has no article)",
+      "url": "https://en.wikipedia.org/wiki/We_Made",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — i-dle members profile",
+      "url": "https://kprofiles.com/idle-members-profile/",
+      "retrieved": "2026-11-29"
+    },
+    "group": {
+      "name": "Wikipedia — I-dle",
+      "url": "https://en.wikipedia.org/wiki/I-dle",
+      "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:(G)I-dle",
+      "url": "https://commons.wikimedia.org/wiki/Category:(G)I-dle",
+      "retrieved": "2026-11-29"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/i-dle",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "kworb has no per-artist YouTube page for i-dle and it is not on IMVDb in usable form, so MV views were read from each official video's YouTube watch page on 2026-11-29 (exact counts).",
+    "Songs without an official MV get null views: “Fate” (only a live clip), “MY BAG” (choreography video), “i’M THE TREND” (special clip), “Put It Straight (Nightmare Version)” (Queendom stage), “HIDE AND SEEK” (anime lyric video). “Invincible” uses Warner Music Japan's animation MV. The LATATA MV count (39M) is the current official upload and looks low for a 2018 debut; it may be a re-upload.",
+    "Spotify no longer lists the original “HANN (Alone)”, “Senorita”, “Uh-Oh” and “i’M THE TREND”; their figures are the 2025 five-member “i-dle ver.” re-recordings, so older streams are missing and these songs rank lower than their history suggests.",
+    "Alternate-language versions, remixes, instrumentals and other i-dle ver. re-recordings (LION, HWAA, Oh my god, DUMDi DUMDi) were dropped; the originals are kept.",
+    "Spotify rows marked as features whose credits could not be confirmed (“Fire!”, “FIRESTARTER”, “Know My Name”, “NEVER GOING BACK”, “DON'T DIE”) and the unexplained “Tung-Tung - Empty” and “Glow Up” were left out. “I Want That” and the rest of HEAT (except I DO) are not on kworb's list, so their Spotify figures are unknown.",
+    "Wikipedia has no article for the 2025 EP We Are; its track list (Good Thing, Girlfriend, Love Tease, Chain, Unstoppable, If You Want) is inferred from the discography's “other charted songs” table and Spotify. “Good Thing” is assumed to be its title track.",
+    "Chart peaks: “—” in Wikipedia tables recorded as NC; songs absent from every table are null. The English singles table has no Billboard Global column, so I DO, I Want That and Mono have globalPeak null. MY BAG's row had only five values in the extraction; its KOR 22 was kept and globalPeak left null.",
+    "HANN (Alone) and Uh-Oh release dates are recorded to the month only (2018-08, 2019-06); the discography table gave no day.",
+    "Member heights, MBTIs and representative animals/colours are self-reported/fan-compiled (kprofiles). Miyeon's representative colour is black; a light grey is used so it shows on the dark theme.",
+    "kpopping galleries for these members only reach back to about 2019–2022 via the API; earlier eras come from Wikimedia Commons. Some kpopping dates came from the title prefix; one magazine shoot (Minnie, L'OFFICIEL Thailand June 2021) had a wrong upload date and was corrected."
+  ]
+}
