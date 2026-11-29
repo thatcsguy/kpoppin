@@ -1,0 +1,3256 @@
+{
+  "slug": "le-sserafim",
+  "name": "LE SSERAFIM",
+  "hangul": "르세라핌",
+  "agency": "Source Music (HYBE)",
+  "debut": "2022-05-02",
+  "debutSong": "FEARLESS",
+  "fandom": "FEARNOT (피어나)",
+  "tagline": "HYBE’s fearless, hard-working girl group: confident performance-heavy songs, two IZ*ONE alumni, a former ballerina and a string of million-selling albums.",
+  "intro": "LE SSERAFIM debuted in May 2022 with “FEARLESS”; the name is an anagram of “I’m fearless”. “ANTIFRAGILE” (2022) made them stars and their first million-seller, and “UNFORGIVEN” (2023) gave them their first #1 album in Korea. The English single “Perfect Night” spent six weeks at #1 on the Circle Digital Chart, “EASY” was their first Billboard Hot 100 entry, and they played Coachella in 2024. “SPAGHETTI” with BTS’s j-hope (2025) became their highest global chart hit. Their sound mixes punchy dance-pop with lyrics about ambition and not caring what critics say. The members are Kim Chaewon, Sakura, Huh Yunjin, Kazuha and Hong Eunchae.",
+  "startHere": [
+    {
+      "title": "ANTIFRAGILE",
+      "why": "Their breakout hit and most-streamed song, with their most-viewed MV."
+    },
+    {
+      "title": "Perfect Night",
+      "why": "A breezy English pop single and their first #1 on Korea’s Circle Digital Chart."
+    },
+    {
+      "title": "CRAZY",
+      "why": "A house-music club track that became a huge global streaming hit in 2024."
+    },
+    {
+      "title": "SPAGHETTI (feat. j-hope of BTS)",
+      "why": "The 2025 hit with BTS’s j-hope: #6 on the Billboard Global 200, their best ever."
+    },
+    {
+      "title": "UNFORGIVEN (feat. Nile Rodgers)",
+      "why": "The western-themed title track of their first album, featuring Nile Rodgers on guitar."
+    }
+  ],
+  "formerMembers": [
+    {
+      "name": "Kim Garam",
+      "left": "2022-07-20",
+      "note": "Went on hiatus two weeks after debut amid pre-debut school bullying allegations; her contract was terminated in July 2022."
+    }
+  ],
+  "members": [
+    {
+      "id": "chaewon",
+      "stageName": "Kim Chaewon",
+      "hangul": "김채원",
+      "birthName": "Kim Chae-won (김채원)",
+      "birthday": "2000-08-01",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Vocalist",
+        "Dancer"
+      ],
+      "heightCm": "164",
+      "mbti": "ESTP",
+      "symbol": "🐯 Tiger",
+      "color": "#9aa3b0",
+      "recognitionTips": [
+        "The leader: she leads greetings and does most of the talking in speeches.",
+        "One of the two shortest members with Sakura (about 163–164 cm), so she stands out next to the three taller members.",
+        "Former IZ*ONE member, like Sakura; often sings the soft, sweet-toned lines."
+      ],
+      "facts": [
+        "Placed 10th on Produce 48 (2018) and debuted in IZ*ONE; joined Source Music in 2021 after IZ*ONE disbanded.",
+        "Her mother is theatre actress Lee Ran-hee.",
+        "Featured on TXT Taehyun’s song “butterflies”.",
+        "Took a month-long break in May–June 2026 to recover from a neck injury."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771350664119-fget3n-14.webp",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - Music Bank Mini Fanmeeting (2022-05-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220506-le-sserafim-chaewon-music-bank-mini-fanmeeting",
+          "caption": "LE SSERAFIM Chaewon - Music Bank Mini Fanmeeting · 2022-05-06",
+          "shoot": "2022-05-06 music-bank-mini-fanmeeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/4/220603-LE-SSERAFIM-Chaewon-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon (2022-06-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220603-LE-SSERAFIM-Chaewon",
+          "caption": "LE SSERAFIM Chaewon · 2022-06-03",
+          "shoot": "2022-06-03 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/3/220512-LE-SSERAFIM-s-Chaewon-Fearless-at-M-Countdown-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM's Chaewon - 'Fearless' at M Countdown (2022-05-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220512-LE-SSERAFIM-s-Chaewon-Fearless-at-M-Countdown",
+          "caption": "LE SSERAFIM's Chaewon - 'Fearless' at M Countdown · 2022-05-12",
+          "shoot": "2022-05-12 fearless-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/1/220428-LE-SSERAFIM-s-Chaewon-on-the-Way-to-Knowing-Brothers-filming-by-Dispatch-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - \"Knowing Brothers\" filming by Dispatch (2022-04-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220428-LE-SSERAFIM-s-Chaewon-on-the-Way-to-Knowing-Brothers-filming-by-Dispatch",
+          "caption": "LE SSERAFIM Chaewon - \"Knowing Brothers\" filming by Dispatch · 2022-04-28",
+          "shoot": "2022-04-28 knowing-brothers-filming-by-dispatch"
+        },
+        {
+          "url": "https://kpopping.com/documents/aa/2/221110-LE-SSERAFIM-Chaewon-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - Yes24 Fansign Event (2022-11-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221110-LE-SSERAFIM-Chaewon-Yes24-Fansign-Event",
+          "caption": "LE SSERAFIM Chaewon - Yes24 Fansign Event · 2022-11-10",
+          "shoot": "2022-11-10 yes24-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/91/1/221220-LE-SSERAFIM-Chaewon-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon Instagram Update (2022-12-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221220-LE-SSERAFIM-Chaewon-Instagram-Update",
+          "caption": "LE SSERAFIM Chaewon Instagram Update · 2022-12-20",
+          "shoot": "2022-12-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/3/221212-LE-SSERAFIM-Chaewon-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon at Incheon International Airport (2022-12-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221212-LE-SSERAFIM-Chaewon-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Chaewon at Incheon International Airport · 2022-12-12",
+          "shoot": "2022-12-12 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/2/221013-LE-SSERAFIM-Twitter-Update-Chaewon-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Twitter Update - Chaewon (2022-10-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221013-LE-SSERAFIM-Twitter-Update-Chaewon",
+          "caption": "LE SSERAFIM Twitter Update - Chaewon · 2022-10-13",
+          "shoot": "2022-10-13 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/3/221017-LE-SSERAFIM-Chaewon-ANTIFRAGILE-Showcase-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon 'ANTIFRAGILE' Showcase (2022-10-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221017-LE-SSERAFIM-Chaewon-ANTIFRAGILE-Showcase",
+          "caption": "LE SSERAFIM Chaewon 'ANTIFRAGILE' Showcase · 2022-10-17",
+          "shoot": "2022-10-17 antifragile-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/2b/4/230505-LE-SSERAFIM-Chaewon-No-Return-Into-the-unknown-at-Music-Bank-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - 'No-Return (Into the unknown)' at Music Bank (2023-05-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230505-LE-SSERAFIM-Chaewon-No-Return-Into-the-unknown-at-Music-Bank",
+          "caption": "LE SSERAFIM Chaewon - 'No-Return (Into the unknown)' at Music Bank · 2023-05-05",
+          "shoot": "2023-05-05 no-return-into-the-unknown-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/2/230518-LE-SSERAFIM-Chaewon-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - LE SSERAFIM Chaewon Instagram Update (2023-05-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230518-LE-SSERAFIM-Chaewon-Instagram-Update",
+          "caption": "- LE SSERAFIM Chaewon Instagram Update · 2023-05-18",
+          "shoot": "2023-05-18 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/5/230511-LE-SSERAFIM-Chaewon-UNFORGIVIN-Encore-Stage-at-M-Countdown-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon 'UNFORGIVIN' + Encore Stage at M Countdown (2023-05-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230511-LE-SSERAFIM-Chaewon-UNFORGIVIN-Encore-Stage-at-M-Countdown",
+          "caption": "LE SSERAFIM Chaewon 'UNFORGIVIN' + Encore Stage at M Countdown · 2023-05-11",
+          "shoot": "2023-05-11 unforgivin-encore-stage-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/1/230521-LE-SSERAFIM-Chaewon-UNFORGIVEN-feat-Nile-Rodgers-at-Inkigayo-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - 'UNFORGIVEN (feat. Nile Rodgers)' at Inkigayo (2023-05-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230521-LE-SSERAFIM-Chaewon-UNFORGIVEN-feat-Nile-Rodgers-at-Inkigayo",
+          "caption": "LE SSERAFIM Chaewon - 'UNFORGIVEN (feat. Nile Rodgers)' at Inkigayo · 2023-05-21",
+          "shoot": "2023-05-21 unforgiven-feat-nile-rodgers-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/5/231225-LE-SSERAFIM-Chaewon-SBS-Gayo-Daejeon-2023-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - SBS Gayo Daejeon 2023 (2023-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231225-LE-SSERAFIM-Chaewon-SBS-Gayo-Daejeon",
+          "caption": "LE SSERAFIM Chaewon - SBS Gayo Daejeon 2023 · 2023-12-25",
+          "shoot": "2023-12-25 sbs-gayo-daejeon-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/8f/1/231222-CHAEWON-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON Instagram Update (2023-12-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231222-CHAEWON-Instagram-Update",
+          "caption": "- CHAEWON Instagram Update · 2023-12-22",
+          "shoot": "2023-12-22 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/40/4/231001-LE-SSERAFIM-Chaewon-Flame-Rises-Tour-in-Hong-Kong-Day-2-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - 'Flame Rises' Tour in Hong Kong Day 2 (2023-10-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231001-LE-SSERAFIM-Chaewon-Flame-Rises-Tour-in-Hong-Kong-Day",
+          "caption": "LE SSERAFIM Chaewon - 'Flame Rises' Tour in Hong Kong Day 2 · 2023-10-01",
+          "shoot": "2023-10-01 flame-rises-tour-in-hong-kong-day-2"
+        },
+        {
+          "url": "https://kpopping.com/documents/05/1/231126-LE-SSERAFIM-Chaewon-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon at Incheon International Airport (2023-11-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231126-LE-SSERAFIM-Chaewon-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Chaewon at Incheon International Airport · 2023-11-26",
+          "shoot": "2023-11-26 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/0/231109-CHAEWON-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON Instagram Update (2023-11-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231109-CHAEWON-Instagram-Update",
+          "caption": "- CHAEWON Instagram Update · 2023-11-09",
+          "shoot": "2023-11-09 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/2/240512-LE-SSERAFIM-Chaewon-2nd-Fanmeeting-Fernada-in-Seoul-Day-2-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - 2nd Fanmeeting 'Fernada' in Seoul Day 2 (2024-05-12)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240512-LE-SSERAFIM-Chaewon-2nd-Fanmeeting-Fernada-in-Seoul-Day",
+          "caption": "LE SSERAFIM Chaewon - 2nd Fanmeeting 'Fernada' in Seoul Day 2 · 2024-05-12",
+          "shoot": "2024-05-12 2nd-fanmeeting-fernada-in-seoul-day-2"
+        },
+        {
+          "url": "https://kpopping.com/documents/f9/1/240307-LE-SSERAFIM-Chaewon-EASY-and-Smart-at-M-Countdown-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - 'EASY' and 'Smart' at M Countdown (2024-03-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240307-LE-SSERAFIM-Chaewon-EASY-and-Smart-at-M-Countdown",
+          "caption": "LE SSERAFIM Chaewon - 'EASY' and 'Smart' at M Countdown · 2024-03-07",
+          "shoot": "2024-03-07 easy-and-smart-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/1f/3/240401-CHAEWON-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON Instagram Update (2024-04-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240401-CHAEWON-Instagram-Update",
+          "caption": "- CHAEWON Instagram Update · 2024-04-01",
+          "shoot": "2024-04-01 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/86/4/240310-LE-SSERAFIM-Chaewon-Smart-at-Inkigayo-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - ‘Smart’ at Inkigayo (2024-03-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240310-LE-SSERAFIM-Chaewon-Smart-at-Inkigayo",
+          "caption": "LE SSERAFIM Chaewon - ‘Smart’ at Inkigayo · 2024-03-10",
+          "shoot": "2024-03-10 smart-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/fe/3/241230-CHAEWON-at-66th-Shining-Japan-Record-Awards-documents-1.jpeg",
+          "alt": "Kim Chaewon — CHAEWON at \"66th Shining! Japan Record Awards\" (2024-12-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241230-CHAEWON-at-66th-Shining-Japan-Record-Awards",
+          "caption": "CHAEWON at \"66th Shining! Japan Record Awards\" · 2024-12-30",
+          "shoot": "2024-12-30 at-66th-shining-japan-record-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/bd/4/241201-CHAEWON-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON Instagram Update (2024-12-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241201-CHAEWON-Instagram-Update",
+          "caption": "- CHAEWON Instagram Update · 2024-12-01",
+          "shoot": "2024-12-01 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/4/240912-LE-SSERAFIM-Chaewon-CRAZY-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - 'CRAZY' at M COUNTDOWN (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-LE-SSERAFIM-Chaewon-CRAZY-at-M-COUNTDOWN",
+          "caption": "LE SSERAFIM Chaewon - 'CRAZY' at M COUNTDOWN · 2024-09-12",
+          "shoot": "2024-09-12 crazy-at-m-countdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780145687512-f0lxkz-0.jpg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - Music Core Mini Fanmeeting (2024-09-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240914-LE-SSERAFIM-Chaewon-Music-Core-Mini-Fanmeeting",
+          "caption": "LE SSERAFIM Chaewon - Music Core Mini Fanmeeting · 2024-09-14",
+          "shoot": "2024-09-14 music-core-mini-fanmeeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/c6/0/241013-LE-SSERAFIM-Chaewon-Golden-Wave-in-Tokyo-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM Chaewon - Golden Wave in Tokyo (2024-10-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241013-LE-SSERAFIM-Chaewon-Golden-Wave-in-Tokyo",
+          "caption": "LE SSERAFIM Chaewon - Golden Wave in Tokyo · 2024-10-13",
+          "shoot": "2024-10-13 golden-wave-in-tokyo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/1/250630-CHAEWON-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON Instagram Update (2025-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-CHAEWON-Instagram-Update",
+          "caption": "- CHAEWON Instagram Update · 2025-06-30",
+          "shoot": "2025-06-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f4/4/250601-LE-SSERAFIM-CHAEWON-AT-2025-WEVERSE-CON-FESTIVAL-documents-1.jpeg",
+          "alt": "Kim Chaewon — LE SSERAFIM CHAEWON AT 2025 WEVERSE CON FESTIVAL (2025-06-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250601-LE-SSERAFIM-CHAEWON-AT-2025-WEVERSE-CON-FESTIVAL",
+          "caption": "LE SSERAFIM CHAEWON AT 2025 WEVERSE CON FESTIVAL · 2025-06-01",
+          "shoot": "2025-06-01 at-2025-weverse-con-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/4/250612-CHAEWON-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-SAITAMA-documents-1(1).jpeg",
+          "alt": "Kim Chaewon — CHAEWON at 'EASY CRAZY HOT' Tour in Saitama D1 (2025-06-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250612-chaewon-at-easy-crazy-hot-tour-in-saitama-d1",
+          "caption": "CHAEWON at 'EASY CRAZY HOT' Tour in Saitama D1 · 2025-06-12",
+          "shoot": "2025-06-12 at-easy-crazy-hot-tour-in-saitama-d1"
+        },
+        {
+          "url": "https://kpopping.com/documents/e8/2/250406-CHAEWON-Instagram-Update-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON Instagram Update (2025-04-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250406-CHAEWON-Instagram-Update",
+          "caption": "- CHAEWON Instagram Update · 2025-04-06",
+          "shoot": "2025-04-06 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f8/0/250427-CHAEWON-AT-MINI-FANMEETING-documents-1.jpeg",
+          "alt": "Kim Chaewon — CHAEWON AT MINI FANMEETING (2025-04-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250427-CHAEWON-AT-MINI-FANMEETING",
+          "caption": "CHAEWON AT MINI FANMEETING · 2025-04-27",
+          "shoot": "2025-04-27 at-mini-fanmeeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/e9/4/CHAEWON-x-Swarovski-for-Marie-Claire-Korea-September-2025-Issue-documents-1(1).jpeg",
+          "alt": "Kim Chaewon — CHAEWON x Swarovski for Marie Claire Korea - September 2025 Issue (2025-09-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/CHAEWON-x-Swarovski-for-Marie-Claire-Korea-September-2025-Issue",
+          "caption": "CHAEWON x Swarovski for Marie Claire Korea - September 2025 Issue · 2025-09-03",
+          "shoot": "2025-09-03 x-swarovski-for-marie-claire-korea-septe"
+        },
+        {
+          "url": "https://kpopping.com/documents/5c/3/251109-Kim-Chaewon-SPAGHETTI-at-SBS-Inkigayo-On-Site-Photos-documents-1.jpeg",
+          "alt": "Kim Chaewon — Kim Chaewon “SPAGHETTI” at SBS Inkigayo On-Site Photos (2025-11-09)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251109-Kim-Chaewon-SPAGHETTI-at-SBS-Inkigayo-On-Site-Photos",
+          "caption": "Kim Chaewon “SPAGHETTI” at SBS Inkigayo On-Site Photos · 2025-11-09",
+          "shoot": "2025-11-09 spaghetti-at-sbs-inkigayo-on-site-photos"
+        },
+        {
+          "url": "https://kpopping.com/documents/34/4/251003-CHAEWON-Confession-orig-Park-Hye-Kyung-Special-Photos-documents-1.jpeg",
+          "alt": "Kim Chaewon — - CHAEWON 'Confession (orig. Park Hye Kyung)' - Special Photos (2025-10-03)",
+          "credit": "kpopping (official)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251003-CHAEWON-Confession-orig-Park-Hye-Kyung-Special-Photos",
+          "caption": "- CHAEWON 'Confession (orig. Park Hye Kyung)' - Special Photos · 2025-10-03",
+          "shoot": "2025-10-03 confession-orig-park-hye-kyung-special-p"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788395573282-eozcrh-26.jpg",
+          "alt": "Kim Chaewon — CHAEWON at 'EASY CRAZY HOT' Tour Encore in Seoul (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-chaewon-at-easy-crazy-hot-tour-encore-in-seoul",
+          "caption": "CHAEWON at 'EASY CRAZY HOT' Tour Encore in Seoul · 2026-01-31",
+          "shoot": "2026-01-31 at-easy-crazy-hot-tour-encore-in-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781337553588-3jirdr-0.jpg",
+          "alt": "Kim Chaewon — Kim Chaewon Instagram Update (2026-06-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-kim-chaewon-instagram-update",
+          "caption": "Kim Chaewon Instagram Update · 2026-06-13",
+          "shoot": "2026-06-13 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778189394671-v5i4tc-0.png",
+          "alt": "Kim Chaewon — Kim Chaewon “CELEBRATION” at MBC Music Core On-Site Photos (2026-05-02)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-kim-chaewon-celebration-at-mbc-music-core-on-site-photos",
+          "caption": "Kim Chaewon “CELEBRATION” at MBC Music Core On-Site Photos · 2026-05-02",
+          "shoot": "2026-05-02 celebration-at-mbc-music-core-on-site-ph"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777340421777-gtq4af-0.jpg",
+          "alt": "Kim Chaewon — Chaewon x Swarovski for Harper's Bazaar Korea May 2026 Digital Issue (2026-04-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/chaewon-x-swarovski-for-harpers-bazaar-korea-may-2026-digital-issue",
+          "caption": "Chaewon x Swarovski for Harper's Bazaar Korea May 2026 Digital Issue · 2026-04-27",
+          "shoot": "2026-04-27 x-swarovski-for-harper-s-bazaar-korea-ma"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795794900360-yu9riz-0.jpg",
+          "alt": "Kim Chaewon — Chaewon at HouseOfKpop Singapore Fansign (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-chaewon-at-houseofkpop-singapore-fansign",
+          "caption": "Chaewon at HouseOfKpop Singapore Fansign · 2026-11-27",
+          "shoot": "2026-11-27 at-houseofkpop-singapore-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794818633465-0vgomu-0.jpg",
+          "alt": "Kim Chaewon — Kim Chaewon Instagram Update (2026-11-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261116-kim-chaewon-instagram-update",
+          "caption": "Kim Chaewon Instagram Update · 2026-11-16",
+          "shoot": "2026-11-16 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045822023-kbm628-0.jpg",
+          "alt": "Kim Chaewon — Kim Chaewon at 'Made my Night' - in Inkigayo (2026-09-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260920-kim-chaewon-at-made-my-night-in-inkigayo",
+          "caption": "Kim Chaewon at 'Made my Night' - in Inkigayo · 2026-09-20",
+          "shoot": "2026-09-20 at-made-my-night-in-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791951298465-mj2l67-0.jpg",
+          "alt": "Kim Chaewon — Kim Chaewon for Matin Kim MAGAZINE No. 05 Issue Winter 2026 Collection \"The New Wind\" (2026-10-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/kim-chaewon-for-matin-kim-magazine-no-05-issue-winter-2026-collection-the-new-wind",
+          "caption": "Kim Chaewon for Matin Kim MAGAZINE No. 05 Issue Winter 2026 Collection \"The New Wind\" · 2026-10-14",
+          "shoot": "2026-10-14 for-matin-kim-magazine-no-05-issue-winte"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787854994038-8p4544-0.jpg",
+          "alt": "Kim Chaewon — Chaewon at K-World Dream Awards 2026 (2026-08-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-chaewon-at-k-world-dream-awards-2026",
+          "caption": "Chaewon at K-World Dream Awards 2026 · 2026-08-27",
+          "shoot": "2026-08-27 at-k-world-dream-awards-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777325509469-15mr1o-0.jpg",
+          "alt": "Kim Chaewon — Kim Chaewon at SBS Inkigayo \"INKIGAYO ON THE GO\" (2026-04-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260426-kim-chaewon-at-sbs-inkigayo-inkigayo-on-the-go",
+          "caption": "Kim Chaewon at SBS Inkigayo \"INKIGAYO ON THE GO\" · 2026-04-26",
+          "shoot": "2026-04-26 at-sbs-inkigayo-inkigayo-on-the-go"
+        }
+      ]
+    },
+    {
+      "id": "sakura",
+      "stageName": "Sakura",
+      "hangul": "사쿠라",
+      "birthName": "Miyawaki Sakura (宮脇咲良)",
+      "birthday": "1998-03-19",
+      "birthplace": "Kagoshima, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Vocalist",
+        "Rapper",
+        "Dancer"
+      ],
+      "heightCm": "163",
+      "mbti": "INTP",
+      "symbol": "🐱 Cat",
+      "color": "#f28cb4",
+      "recognitionTips": [
+        "The oldest member and one of the two Japanese members (with Kazuha); usually the one speaking Japanese in content.",
+        "Shortest member, about the same height as Chaewon.",
+        "A veteran idol: was in HKT48 for ten years and in IZ*ONE before LE SSERAFIM."
+      ],
+      "facts": [
+        "Joined the Japanese idol group HKT48 in 2011 and graduated in June 2021.",
+        "Finished 2nd on Produce 48 (2018) and was in IZ*ONE until 2021.",
+        "Started out as a child actress in Japan.",
+        "Her childhood dream was to become a doctor; she has a pet cat."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771350990584-vlts8g-0.webp",
+          "alt": "Sakura — LE SSERAFIM Sakura - Music Bank Mini Fanmeet (2022-05-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220506-le-sserafim-sakura-music-bank-mini-fanmeet",
+          "caption": "LE SSERAFIM Sakura - Music Bank Mini Fanmeet · 2022-05-06",
+          "shoot": "2022-05-06 music-bank-mini-fanmeet"
+        },
+        {
+          "url": "https://kpopping.com/documents/fb/0/220617-LE-SSERAFIM-Sakura-FEARLESS-Promotion-Photoshoot-by-Dispatch-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura - 'FEARLESS' Promotion Photoshoot by Dispatch (2022-06-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220617-LE-SSERAFIM-Sakura-FEARLESS-Promotion-Photoshoot-by-Dispatch",
+          "caption": "LE SSERAFIM Sakura - 'FEARLESS' Promotion Photoshoot by Dispatch · 2022-06-17",
+          "shoot": "2022-06-17 fearless-promotion-photoshoot-by-dispatc"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/3/220531-LE-SSERAFIM-Twitter-Update-Sakura-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Twitter Update - Sakura (2022-05-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220531-LE-SSERAFIM-Twitter-Update-Sakura",
+          "caption": "LE SSERAFIM Twitter Update - Sakura · 2022-05-31",
+          "shoot": "2022-05-31 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/0/220512-LE-SSERAFIM-s-Sakura-Fearless-at-M-Countdown-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM's Sakura - 'Fearless' at M Countdown (2022-05-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220512-LE-SSERAFIM-s-Sakura-Fearless-at-M-Countdown",
+          "caption": "LE SSERAFIM's Sakura - 'Fearless' at M Countdown · 2022-05-12",
+          "shoot": "2022-05-12 fearless-at-m-countdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771349223265-agjps6-0.webp",
+          "alt": "Sakura — LE SSERAFIM Sakura - \"Knowing Brothers\" filming by Dispatch (2022-04-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220428-le-sserafim-sakura-knowing-brothers-filming-by-dispatch",
+          "caption": "LE SSERAFIM Sakura - \"Knowing Brothers\" filming by Dispatch · 2022-04-28",
+          "shoot": "2022-04-28 knowing-brothers-filming-by-dispatch"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/5/221023-LE-SSERAFIM-Sakura-ANTIFRAGILE-at-INKIGAYO-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura - 'ANTIFRAGILE' at Inkigayo (2022-10-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221023-LE-SSERAFIM-Sakura-ANTIFRAGILE-at-Inkigayo",
+          "caption": "LE SSERAFIM Sakura - 'ANTIFRAGILE' at Inkigayo · 2022-10-23",
+          "shoot": "2022-10-23 antifragile-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/da/2/220925-LE-SSERAFIM-Sakura-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura Instagram Update (2022-09-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220925-LE-SSERAFIM-Sakura-Instagram-Update",
+          "caption": "LE SSERAFIM Sakura Instagram Update · 2022-09-25",
+          "shoot": "2022-09-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/1/230505-LE-SSERAFIM-Sakura-No-Return-Into-the-unknown-at-Music-Bank-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura - 'No-Return (Into the unknown)' at Music Bank (2023-05-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230505-LE-SSERAFIM-Sakura-No-Return-Into-the-unknown-at-Music-Bank",
+          "caption": "LE SSERAFIM Sakura - 'No-Return (Into the unknown)' at Music Bank · 2023-05-05",
+          "shoot": "2023-05-05 no-return-into-the-unknown-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/bf/1/230531-LE-SSERAFIM-Sakura-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - LE SSERAFIM Sakura Instagram Update (2023-05-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230531-LE-SSERAFIM-Sakura-Instagram-Update",
+          "caption": "- LE SSERAFIM Sakura Instagram Update · 2023-05-31",
+          "shoot": "2023-05-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b1/1/230518-LE-SSERAFIM-Sakura-UNFORGIVEN-at-M-Countdown-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura 'UNFORGIVEN' at M Countdown (2023-05-18)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230518-LE-SSERAFIM-Sakura-UNFORGIVEN-at-M-Countdown",
+          "caption": "LE SSERAFIM Sakura 'UNFORGIVEN' at M Countdown · 2023-05-18",
+          "shoot": "2023-05-18 unforgiven-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/1/230519-Sakura-Music-Korea-Fansign-documents-1.jpeg",
+          "alt": "Sakura — Sakura - Music Korea Fansign (2023-05-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230519-Sakura-Music-Korea-Fansign",
+          "caption": "Sakura - Music Korea Fansign · 2023-05-19",
+          "shoot": "2023-05-19 music-korea-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/3c/1/230413-LE-SSERAFIM-Sakura-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura Instagram Update (2023-04-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230413-LE-SSERAFIM-Sakura-Instagram-Update",
+          "caption": "LE SSERAFIM Sakura Instagram Update · 2023-04-13",
+          "shoot": "2023-04-13 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/0/231231-LE-SSERAFIM-Twitter-Update-with-SAKURA-documents-1.jpeg",
+          "alt": "Sakura — - LE SSERAFIM Twitter Update with SAKURA (2023-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231231-LE-SSERAFIM-Twitter-Update-with-SAKURA",
+          "caption": "- LE SSERAFIM Twitter Update with SAKURA · 2023-12-31",
+          "shoot": "2023-12-31 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/d6/1/231213-LE-SSERAFIM-Sakura-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura at Incheon International Airport (2023-12-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231213-LE-SSERAFIM-Sakura-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Sakura at Incheon International Airport · 2023-12-13",
+          "shoot": "2023-12-13 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/43/5/230928-LE-SSERAFIM-Sakura-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura at Incheon International Airport (2023-09-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230928-LE-SSERAFIM-Sakura-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Sakura at Incheon International Airport · 2023-09-28",
+          "shoot": "2023-09-28 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/75/1/230826-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2023-08-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230826-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2023-08-26",
+          "shoot": "2023-08-26 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/4/240628-LE-SSERAFIM-Sakura-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura at Gimpo International Airport (2024-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240628-LE-SSERAFIM-Sakura-at-Gimpo-International-Airport",
+          "caption": "LE SSERAFIM Sakura at Gimpo International Airport · 2024-06-28",
+          "shoot": "2024-06-28 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/2/240602-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2024-06-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240602-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2024-06-02",
+          "shoot": "2024-06-02 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/5/240307-LE-SSERAFIM-Sakura-EASY-and-Smart-at-M-Countdown-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura - 'EASY' and 'Smart' at M Countdown (2024-03-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240307-LE-SSERAFIM-Sakura-EASY-and-Smart-at-M-Countdown",
+          "caption": "LE SSERAFIM Sakura - 'EASY' and 'Smart' at M Countdown · 2024-03-07",
+          "shoot": "2024-03-07 easy-and-smart-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/4/240317-SAKURA-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Story Update (2024-03-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240317-SAKURA-Instagram-Story-Update",
+          "caption": "- SAKURA Instagram Story Update · 2024-03-17",
+          "shoot": "2024-03-17 instagram-story-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b3/5/240314-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2024-03-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240314-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2024-03-14",
+          "shoot": "2024-03-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/9e/1/241230-SAKURA-at-66th-Shining-Japan-Record-Awards-documents-1.jpeg",
+          "alt": "Sakura — SAKURA at \"66th Shining! Japan Record Awards\" (2024-12-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241230-SAKURA-at-66th-Shining-Japan-Record-Awards",
+          "caption": "SAKURA at \"66th Shining! Japan Record Awards\" · 2024-12-30",
+          "shoot": "2024-12-30 at-66th-shining-japan-record-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/2b/5/241120-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2024-11-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241120-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2024-11-20",
+          "shoot": "2024-11-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/21/2/240912-LE-SSERAFIM-Sakura-CRAZY-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Sakura — LE SSERAFIM Sakura - 'CRAZY' at M COUNTDOWN (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-LE-SSERAFIM-Sakura-CRAZY-at-M-COUNTDOWN",
+          "caption": "LE SSERAFIM Sakura - 'CRAZY' at M COUNTDOWN · 2024-09-12",
+          "shoot": "2024-09-12 crazy-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/53/2/SAKURA-for-MOLAK-Dream-Gray-Uniform-Black-documents-1.jpeg",
+          "alt": "Sakura — SAKURA for MOLAK \"Dream Gray\" & \"Uniform Black\" (2024-10-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/SAKURA-for-MOLAK-Dream-Gray-Uniform-Black",
+          "caption": "SAKURA for MOLAK \"Dream Gray\" & \"Uniform Black\" · 2024-10-30",
+          "shoot": "2024-10-30 for-molak-dream-gray-uniform-black"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/2/240819-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2024-08-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240819-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2024-08-19",
+          "shoot": "2024-08-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/3/250624-Le-Sserafim-SAKURA-at-4th-Japanese-single-DIFFERENT-Showcase-Event-documents-1.jpeg",
+          "alt": "Sakura — Le Sserafim SAKURA - at 4th Japanese single \"DIFFERENT\" Showcase Event (2025-06-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250624-Le-Sserafim-SAKURA-at-4th-Japanese-single-DIFFERENT-Showcase-Event",
+          "caption": "Le Sserafim SAKURA - at 4th Japanese single \"DIFFERENT\" Showcase Event · 2025-06-24",
+          "shoot": "2025-06-24 at-4th-japanese-single-different-showcas"
+        },
+        {
+          "url": "https://kpopping.com/documents/f9/4/250611-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2025-06-11",
+          "shoot": "2025-06-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/1c/0/250612-SAKURA-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-SAITAMA-documents-1(1).jpeg",
+          "alt": "Sakura — SAKURA at 2025 LE SSERAFIM Tour 'EASY CRAZY HOT' in SAITAMA (2025-06-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250612-SAKURA-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-SAITAMA",
+          "caption": "SAKURA at 2025 LE SSERAFIM Tour 'EASY CRAZY HOT' in SAITAMA · 2025-06-12",
+          "shoot": "2025-06-12 at-2025-tour-easy-crazy-hot-in-saitama"
+        },
+        {
+          "url": "https://kpopping.com/documents/42/5/250502-SAKURA-AT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Sakura — SAKURA AT FANSIGN EVENT (2025-05-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250502-SAKURA-AT-FANSIGN-EVENT",
+          "caption": "SAKURA AT FANSIGN EVENT · 2025-05-02",
+          "shoot": "2025-05-02 at-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/19/0/250331-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2025-03-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250331-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2025-03-31",
+          "shoot": "2025-03-31 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b1/3/251225-Sakura-at-SBS-Gayo-Daejeon-2025-documents-1.jpeg",
+          "alt": "Sakura — Sakura at SBS Gayo Daejeon 2025 (2025-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-Sakura-at-SBS-Gayo-Daejeon",
+          "caption": "Sakura at SBS Gayo Daejeon 2025 · 2025-12-25",
+          "shoot": "2025-12-25 at-sbs-gayo-daejeon-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/4/251113-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2025-11-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251113-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2025-11-13",
+          "shoot": "2025-11-13 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/19/0/250917-Sakura-at-EASY-CRAZY-HOT-Tour-in-Seattle-documents-1.jpeg",
+          "alt": "Sakura — Sakura at \"EASY CRAZY HOT\" Tour in Seattle (2025-09-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250917-Sakura-at-EASY-CRAZY-HOT-Tour-in-Seattle",
+          "caption": "Sakura at \"EASY CRAZY HOT\" Tour in Seattle · 2025-09-17",
+          "shoot": "2025-09-17 at-easy-crazy-hot-tour-in-seattle"
+        },
+        {
+          "url": "https://kpopping.com/documents/7e/1/251107-Sakura-at-Kbs-Music-Bank-documents-1.jpeg",
+          "alt": "Sakura — Sakura at Kbs Music Bank (2025-11-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251107-Sakura-at-Kbs-Music-Bank",
+          "caption": "Sakura at Kbs Music Bank · 2025-11-07",
+          "shoot": "2025-11-07 at-kbs-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/4/251021-SAKURA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sakura — - SAKURA Instagram Update (2025-10-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251021-SAKURA-Instagram-Update",
+          "caption": "- SAKURA Instagram Update · 2025-10-21",
+          "shoot": "2025-10-21 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788395204802-ttalr7-0.jpg",
+          "alt": "Sakura — LE SSERAFIM Sakura at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-le-sserafim-sakura-at-le-sserafim-tour-easy-crazy-hot-encore-in-seoul",
+          "caption": "LE SSERAFIM Sakura at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL · 2026-01-31",
+          "shoot": "2026-01-31 at-tour-easy-crazy-hot-encore-in-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780127897277-duslwy-0.png",
+          "alt": "Sakura — SAKURA - 'Boompala' - at Music Core (2026-05-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260523-sakura-boompala-at-music-core",
+          "caption": "SAKURA - 'Boompala' - at Music Core · 2026-05-23",
+          "shoot": "2026-05-23 boompala-at-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773138202562-0q2lsc-0.jpg",
+          "alt": "Sakura — Sakura x Gelato Pique “CHERRY BLOSSOM COLLECTION” (2026-03-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/sakura-x-gelato-pique-cherry-blossom-collection",
+          "caption": "Sakura x Gelato Pique “CHERRY BLOSSOM COLLECTION” · 2026-03-10",
+          "shoot": "2026-03-10 x-gelato-pique-cherry-blossom-collection"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779909670704-7r35fx-3.jpg",
+          "alt": "Sakura — SAKURA at Kyunghee University Festival (2026-05-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260527-sakura-at-kyunghee-university-festival",
+          "caption": "SAKURA at Kyunghee University Festival · 2026-05-27",
+          "shoot": "2026-05-27 at-kyunghee-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795838051918-7jc5m6-0.jpg",
+          "alt": "Sakura — Sakura Instagram Update (2026-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-sakura-instagram-update",
+          "caption": "Sakura Instagram Update · 2026-11-28",
+          "shoot": "2026-11-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795023766224-w0vtwv-0.jpg",
+          "alt": "Sakura — Sakura at Gimpo International Airport (2026-11-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261118-sakura-at-gimpo-international-airport",
+          "caption": "Sakura at Gimpo International Airport · 2026-11-18",
+          "shoot": "2026-11-18 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045686443-kzd3i1-0.jpg",
+          "alt": "Sakura — SAKURA - 'Made my Night' - at Inkigayo (2026-09-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260920-sakura-made-my-night-at-inkigayo",
+          "caption": "SAKURA - 'Made my Night' - at Inkigayo · 2026-09-20",
+          "shoot": "2026-09-20 made-my-night-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790173608992-q7vqhy-0.jpg",
+          "alt": "Sakura — Sakura Instagram Update (2026-09-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260923-sakura-instagram-update",
+          "caption": "Sakura Instagram Update · 2026-09-23",
+          "shoot": "2026-09-23 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791933456935-xlh6wb-0.jpg",
+          "alt": "Sakura — SAKURA x DAMIANI on ELLE Japan (2026-09-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/sakura-x-damiani-on-elle-japan",
+          "caption": "SAKURA x DAMIANI on ELLE Japan · 2026-09-29",
+          "shoot": "2026-09-29 x-damiani-on-elle-japan"
+        }
+      ]
+    },
+    {
+      "id": "yunjin",
+      "stageName": "Huh Yunjin",
+      "hangul": "허윤진",
+      "birthName": "Huh Yun-jin (허윤진)",
+      "birthday": "2001-10-08",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean-American",
+      "positions": [
+        "Vocalist",
+        "Rapper"
+      ],
+      "heightCm": "172",
+      "mbti": "ENFJ",
+      "symbol": "🐍 Snake",
+      "color": "#3fa66b",
+      "recognitionTips": [
+        "The tallest member (about 172 cm).",
+        "Grew up in the US, so she is the fluent English speaker in interviews and English-language content.",
+        "Sings many of the powerful high notes; trained in opera from middle school."
+      ],
+      "facts": [
+        "Was a Pledis trainee on Produce 48 (eliminated at 26th) and earlier trained at SM Entertainment.",
+        "Co-writes LE SSERAFIM songs, including “Blue Flame”, “Impurities” and “FEARNOT”, and has released solo songs.",
+        "Plays ukulele, piano and guitar.",
+        "Fans nickname her “Jen”; her English name is Jennifer."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/5a/5/220514-LE-SSERAFIM-Yunjin-Fansign-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - Fansign (2022-05-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220514-LE-SSERAFIM-Yunjin-Fansign",
+          "caption": "LE SSERAFIM Yunjin - Fansign · 2022-05-14",
+          "shoot": "2022-05-14 fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/1/220531-LE-SSERAFIM-Twitter-Update-Yunjin-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Twitter Update - Yunjin (2022-05-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220531-LE-SSERAFIM-Twitter-Update-Yunjin",
+          "caption": "LE SSERAFIM Twitter Update - Yunjin · 2022-05-31",
+          "shoot": "2022-05-31 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/4/220604-LE-SSERAFIM-Yunjin-FEARLESS-Promotion-Photoshoot-by-Dispatch-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin 'FEARLESS' Promotion Photoshoot by Dispatch (2022-06-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220604-LE-SSERAFIM-Yunjin-FEARLESS-Promotion-Photoshoot-by-Dispatch",
+          "caption": "LE SSERAFIM Yunjin 'FEARLESS' Promotion Photoshoot by Dispatch · 2022-06-04",
+          "shoot": "2022-06-04 fearless-promotion-photoshoot-by-dispatc"
+        },
+        {
+          "url": "https://kpopping.com/documents/7b/5/221227-LE-SSERAFIM-Yunjin-GMP-Airport-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - GMP Airport (2022-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221227-LE-SSERAFIM-Yunjin-GMP-Airport",
+          "caption": "LE SSERAFIM Yunjin - GMP Airport · 2022-12-27",
+          "shoot": "2022-12-27 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/e2/3/221217-LE-SSERAFIM-Twitter-Update-Yunjin-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Twitter Update - Yunjin (2022-12-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221217-LE-SSERAFIM-Twitter-Update-Yunjin",
+          "caption": "LE SSERAFIM Twitter Update - Yunjin · 2022-12-17",
+          "shoot": "2022-12-17 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/6a/2/221026-LE-SSERAFIM-Yunjin-ANTIFRAGILE-at-Show-Champion-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin 'ANTIFRAGILE' at Show Champion (2022-10-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221026-LE-SSERAFIM-Yunjin-ANTIFRAGILE-at-Show-Champion",
+          "caption": "LE SSERAFIM Yunjin 'ANTIFRAGILE' at Show Champion · 2022-10-26",
+          "shoot": "2022-10-26 antifragile-at-show-champion"
+        },
+        {
+          "url": "https://kpopping.com/documents/e5/1/221009-LE-SSERAFIM-Yunjin-Instagram-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin Instagram Update (2022-10-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221009-LE-SSERAFIM-Yunjin-Instagram-Update",
+          "caption": "LE SSERAFIM Yunjin Instagram Update · 2022-10-09",
+          "shoot": "2022-10-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781896083716-hxxke8-0.jpg",
+          "alt": "Huh Yunjin — Yunjin Instagram Update (2023-03-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230323-yunjin-instagram-update",
+          "caption": "Yunjin Instagram Update · 2023-03-23",
+          "shoot": "2023-03-23 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/5/230518-LE-SSERAFIM-Yunjin-UNFORGIVEN-at-M-Countdown-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin 'UNFORGIVEN' at M Countdown (2023-05-18)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230518-LE-SSERAFIM-Yunjin-UNFORGIVEN-at-M-Countdown",
+          "caption": "LE SSERAFIM Yunjin 'UNFORGIVEN' at M Countdown · 2023-05-18",
+          "shoot": "2023-05-18 unforgiven-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/2d/4/230609-LE-SSERAFIM-Huh-Yunjin-Instagram-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — - LE SSERAFIM Huh Yunjin Instagram Update (2023-06-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230609-LE-SSERAFIM-Huh-Yunjin-Instagram-Update",
+          "caption": "- LE SSERAFIM Huh Yunjin Instagram Update · 2023-06-09",
+          "shoot": "2023-06-09 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/3/230513-LE-SSERAFIM-Yunjin-GMP-Airport-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - GMP Airport (2023-05-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230513-LE-SSERAFIM-Yunjin-GMP-Airport",
+          "caption": "LE SSERAFIM Yunjin - GMP Airport · 2023-05-13",
+          "shoot": "2023-05-13 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/1/231231-LE-SSERAFIM-Twitter-Update-with-HUH-YUNJIN-documents-1.jpeg",
+          "alt": "Huh Yunjin — - LE SSERAFIM Twitter Update with HUH YUNJIN (2023-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231231-LE-SSERAFIM-Twitter-Update-with-HUH-YUNJIN",
+          "caption": "- LE SSERAFIM Twitter Update with HUH YUNJIN · 2023-12-31",
+          "shoot": "2023-12-31 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/0/231213-LE-SSERAFIM-Yunjin-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin at Incheon International Airport (2023-12-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231213-LE-SSERAFIM-Yunjin-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Yunjin at Incheon International Airport · 2023-12-13",
+          "shoot": "2023-12-13 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/4/231115-LE-SSERAFIM-Twitter-Update-HUH-YUNJIN-documents-1.jpeg",
+          "alt": "Huh Yunjin — - LE SSERAFIM Twitter Update - HUH YUNJIN (2023-11-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231115-LE-SSERAFIM-Twitter-Update-HUH-YUNJIN",
+          "caption": "- LE SSERAFIM Twitter Update - HUH YUNJIN · 2023-11-15",
+          "shoot": "2023-11-15 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2b/0/230928-LE-SSERAFIM-Yunjin-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin at Incheon International Airport (2023-09-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230928-LE-SSERAFIM-Yunjin-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Yunjin at Incheon International Airport · 2023-09-28",
+          "shoot": "2023-09-28 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/a1/3/230902-HUH-YUNJIN-Instagram-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — - HUH YUNJIN Instagram Update (2023-09-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230902-HUH-YUNJIN-Instagram-Update",
+          "caption": "- HUH YUNJIN Instagram Update · 2023-09-02",
+          "shoot": "2023-09-02 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f9/1/240630-HUH-YUNJIN-Instagram-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — - HUH YUNJIN Instagram Update (2024-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-HUH-YUNJIN-Instagram-Update",
+          "caption": "- HUH YUNJIN Instagram Update · 2024-06-30",
+          "shoot": "2024-06-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/0/240307-LE-SSERAFIM-Yunjin-EASY-and-Smart-at-M-Countdown-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - 'EASY' and 'Smart' at M Countdown (2024-03-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240307-LE-SSERAFIM-Yunjin-EASY-and-Smart-at-M-Countdown",
+          "caption": "LE SSERAFIM Yunjin - 'EASY' and 'Smart' at M Countdown · 2024-03-07",
+          "shoot": "2024-03-07 easy-and-smart-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/70/4/240313-LE-SSERAFIM-Twitter-Update-with-HUH-YUNJIN-The-Kelly-Clarkson-Show-documents-1.jpeg",
+          "alt": "Huh Yunjin — - LE SSERAFIM Twitter Update with HUH YUNJIN - The Kelly Clarkson Show (2024-03-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240313-LE-SSERAFIM-Twitter-Update-with-HUH-YUNJIN-The-Kelly-Clarkson-Show",
+          "caption": "- LE SSERAFIM Twitter Update with HUH YUNJIN - The Kelly Clarkson Show · 2024-03-13",
+          "shoot": "2024-03-13 twitter-update-with-the-kelly-clarkson-s"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/2/240310-LE-SSERAFIM-Yunjin-Smart-at-Inkigayo-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - ‘Smart’ at Inkigayo (2024-03-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240310-LE-SSERAFIM-Yunjin-Smart-at-Inkigayo",
+          "caption": "LE SSERAFIM Yunjin - ‘Smart’ at Inkigayo · 2024-03-10",
+          "shoot": "2024-03-10 smart-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/fb/3/241226-LE-SSERAFIM-Yunjin-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin at Incheon International Airport (2024-12-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-LE-SSERAFIM-Yunjin-at-Incheon-International-Airport",
+          "caption": "LE SSERAFIM Yunjin at Incheon International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/da/5/241106-HUH-YUNJIN-Instagram-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — - HUH YUNJIN Instagram Update (2024-11-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241106-HUH-YUNJIN-Instagram-Update",
+          "caption": "- HUH YUNJIN Instagram Update · 2024-11-06",
+          "shoot": "2024-11-06 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/bb/1/240912-LE-SSERAFIM-Yunjin-CRAZY-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - 'CRAZY' at M COUNTDOWN (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-LE-SSERAFIM-Yunjin-CRAZY-at-M-COUNTDOWN",
+          "caption": "LE SSERAFIM Yunjin - 'CRAZY' at M COUNTDOWN · 2024-09-12",
+          "shoot": "2024-09-12 crazy-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/1/HUH-YUNJIN-From-the-Start-Special-Photos-documents-1.jpeg",
+          "alt": "Huh Yunjin — HUH YUNJIN 'From the Start' - Special Photos (2024-10-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/HUH-YUNJIN-From-the-Start-Special-Photos",
+          "caption": "HUH YUNJIN 'From the Start' - Special Photos · 2024-10-10",
+          "shoot": "2024-10-10 from-the-start-special-photos"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/4/250624-LE-SSERAFIM-Twitter-Update-with-HUH-YUNJIN-documents-1.jpeg",
+          "alt": "Huh Yunjin — - LE SSERAFIM Twitter Update with HUH YUNJIN (2025-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250624-LE-SSERAFIM-Twitter-Update-with-HUH-YUNJIN",
+          "caption": "- LE SSERAFIM Twitter Update with HUH YUNJIN · 2025-06-24",
+          "shoot": "2025-06-24 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/23/5/250612-YUNJIN-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-SAITAMA-documents-3.jpeg",
+          "alt": "Huh Yunjin — YUNJIN at 2025 LE SSERAFIM Tour 'EASY CRAZY HOT' in SAITAMA (2025-06-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250612-YUNJIN-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-SAITAMA",
+          "caption": "YUNJIN at 2025 LE SSERAFIM Tour 'EASY CRAZY HOT' in SAITAMA · 2025-06-12",
+          "shoot": "2025-06-12 at-2025-tour-easy-crazy-hot-in-saitama"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/4/250409-HUH-YUNJIN-Instagram-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — - HUH YUNJIN Instagram Update (2025-04-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250409-HUH-YUNJIN-Instagram-Update",
+          "caption": "- HUH YUNJIN Instagram Update · 2025-04-09",
+          "shoot": "2025-04-09 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2e/1/250314-LE-SSERAFIM-Yunjin-HOT-at-Music-Bank-documents-1.jpeg",
+          "alt": "Huh Yunjin — LE SSERAFIM Yunjin - 'HOT' at Music Bank (2025-03-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250314-LE-SSERAFIM-Yunjin-HOT-at-Music-Bank",
+          "caption": "LE SSERAFIM Yunjin - 'HOT' at Music Bank · 2025-03-14",
+          "shoot": "2025-03-14 hot-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/5a/0/251130-Huh-Yunjin-at-MUSICPLANT-Fansign-Event-documents-1.jpeg",
+          "alt": "Huh Yunjin — Huh Yunjin at MUSICPLANT Fansign Event (2025-11-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251130-Huh-Yunjin-at-MUSICPLANT-Fansign-Event",
+          "caption": "Huh Yunjin at MUSICPLANT Fansign Event · 2025-11-30",
+          "shoot": "2025-11-30 at-musicplant-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/0f/3/250917-Huh-Yunjin-at-EASY-CRAZY-HOT-Tour-in-Seattle-documents-1(1).jpeg",
+          "alt": "Huh Yunjin — Huh Yunjin at \"EASY CRAZY HOT\" Tour in Seattle (2025-09-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250917-Huh-Yunjin-at-EASY-CRAZY-HOT-Tour-in-Seattle",
+          "caption": "Huh Yunjin at \"EASY CRAZY HOT\" Tour in Seattle · 2025-09-17",
+          "shoot": "2025-09-17 at-easy-crazy-hot-tour-in-seattle"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/3/251025-HUH-YUNJIN-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Huh Yunjin — - HUH YUNJIN Instagram Update (2025-10-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-HUH-YUNJIN-Instagram-Update",
+          "caption": "- HUH YUNJIN Instagram Update · 2025-10-25",
+          "shoot": "2025-10-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/5/251013-Huh-Yunjin-at-ZOZOFES-documents-1.jpeg",
+          "alt": "Huh Yunjin — Huh Yunjin at ZOZOFES (2025-10-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251013-Huh-Yunjin-at-ZOZOFES",
+          "caption": "Huh Yunjin at ZOZOFES · 2025-10-13",
+          "shoot": "2025-10-13 at-zozofes"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788396085150-4kanhh-0.jpg",
+          "alt": "Huh Yunjin — LE SSERAFIM Huh Yunjin at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-le-sserafim-huh-yunjin-at-le-sserafim-tour-easy-crazy-hot-encore-in-seoul",
+          "caption": "LE SSERAFIM Huh Yunjin at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL · 2026-01-31",
+          "shoot": "2026-01-31 at-tour-easy-crazy-hot-encore-in-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780127892501-hlm261-0.png",
+          "alt": "Huh Yunjin — YUNJIN - 'Boompala' - at Music Core (2026-05-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260523-yunjin-boompala-at-music-core",
+          "caption": "YUNJIN - 'Boompala' - at Music Core · 2026-05-23",
+          "shoot": "2026-05-23 boompala-at-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772846023034-tzw1vz-0.jpeg",
+          "alt": "Huh Yunjin — Huh Yunjin x STAND OIL “So Breezy” (2026-03-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/huh-yunjin-x-stand-oil-so-breezy",
+          "caption": "Huh Yunjin x STAND OIL “So Breezy” · 2026-03-07",
+          "shoot": "2026-03-07 x-stand-oil-so-breezy"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779739021242-0n3tkz-0.png",
+          "alt": "Huh Yunjin — Huh Yunjin at Ktown4u Fansign (2026-05-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260525-huh-yunjin-at-ktown4u-fansign",
+          "caption": "Huh Yunjin at Ktown4u Fansign · 2026-05-25",
+          "shoot": "2026-05-25 at-ktown4u-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795794818046-844rjk-0.jpg",
+          "alt": "Huh Yunjin — Huh Yunjin at HouseOfKpop Singapore Fansign (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-huh-yunjin-at-houseofkpop-singapore-fansign",
+          "caption": "Huh Yunjin at HouseOfKpop Singapore Fansign · 2026-11-27",
+          "shoot": "2026-11-27 at-houseofkpop-singapore-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795333566054-6s2ndl-0.jpg",
+          "alt": "Huh Yunjin — Huh Yunjin Instagram Update with LE SSERAFIM (2026-11-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-huh-yunjin-instagram-update-with-le-sserafim",
+          "caption": "Huh Yunjin Instagram Update with LE SSERAFIM · 2026-11-22",
+          "shoot": "2026-11-22 instagram-update-with"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045635557-vee717-0.jpg",
+          "alt": "Huh Yunjin — YUNJIN - 'Made my Night' - at Inkigayo (2026-09-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260920-yunjin-made-my-night-at-inkigayo",
+          "caption": "YUNJIN - 'Made my Night' - at Inkigayo · 2026-09-20",
+          "shoot": "2026-09-20 made-my-night-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788425468818-6kfn0y-0.jpg",
+          "alt": "Huh Yunjin — HUH YUNJIN’s listening essay <HMM Cover Photo> (2026-09-03)",
+          "credit": "kpopping (teaser)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/huh-yunjins-listening-essay-hmm-cover-photo",
+          "caption": "HUH YUNJIN’s listening essay <HMM Cover Photo> · 2026-09-03",
+          "shoot": "2026-09-03 s-listening-essay-hmm-cover-photo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785839656275-iy2m65-0.jpg",
+          "alt": "Huh Yunjin — Gelatopique Instagram Update with Huh Yunjin (2026-08-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260804-gelatopique-instagram-update-with-huh-yunjin",
+          "caption": "Gelatopique Instagram Update with Huh Yunjin · 2026-08-04",
+          "shoot": "2026-08-04 gelatopique-instagram-update-with"
+        }
+      ]
+    },
+    {
+      "id": "kazuha",
+      "stageName": "Kazuha",
+      "hangul": "카즈하",
+      "birthName": "Nakamura Kazuha (中村一葉)",
+      "birthday": "2003-08-09",
+      "birthplace": "Kochi, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Sub-Vocalist",
+        "Rapper",
+        "Dancer"
+      ],
+      "heightCm": "170",
+      "mbti": "INFJ",
+      "symbol": "🦢 Swan",
+      "color": "#4a7fd6",
+      "recognitionTips": [
+        "The former ballerina: watch for the most graceful, flexible movements and long lines in the choreography.",
+        "Second-tallest member (about 170 cm) and the younger of the two Japanese members.",
+        "Fans call her “LE SSERAFIM’s swan”; she is often seen stretching."
+      ],
+      "facts": [
+        "Trained at ballet schools including the Dutch National Ballet Academy and lived in Amsterdam in 2020–2021.",
+        "Was scouted by HYBE’s Bang Si-hyuk and trained only about three months before debut, the shortest in the group.",
+        "Won junior ballet competitions in Japan and abroad.",
+        "Is an only child."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771351179428-0e7q0c-0.webp",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - Music Bank Mini Fanmeet (2022-05-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220506-le-sserafim-kazuha-music-bank-mini-fanmeet",
+          "caption": "LE SSERAFIM Kazuha - Music Bank Mini Fanmeet · 2022-05-06",
+          "shoot": "2022-05-06 music-bank-mini-fanmeet"
+        },
+        {
+          "url": "https://kpopping.com/documents/b5/5/220603-LE-SSERAFIM-Twitter-Update-Kazuha-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Twitter Update - Kazuha (2022-06-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220603-LE-SSERAFIM-Twitter-Update-Kazuha",
+          "caption": "LE SSERAFIM Twitter Update - Kazuha · 2022-06-03",
+          "shoot": "2022-06-03 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/4/220512-LE-SSERAFIM-s-Kazuha-Fearless-at-M-Countdown-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM's Kazuha - 'Fearless' at M Countdown (2022-05-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220512-LE-SSERAFIM-s-Kazuha-Fearless-at-M-Countdown",
+          "caption": "LE SSERAFIM's Kazuha - 'Fearless' at M Countdown · 2022-05-12",
+          "shoot": "2022-05-12 fearless-at-m-countdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771349395763-865wrp-0.webp",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - \"Knowing Brothers\" filming by Dispatch (2022-04-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220428-le-sserafim-kazuha-knowing-brothers-filming-by-dispatch",
+          "caption": "LE SSERAFIM Kazuha - \"Knowing Brothers\" filming by Dispatch · 2022-04-28",
+          "shoot": "2022-04-28 knowing-brothers-filming-by-dispatch"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/4/221110-Le-Sserafim-Kazuha-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - Fansign Event (2022-11-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221110-LE-SSERAFIM-Kazuha-Fansign-Event",
+          "caption": "LE SSERAFIM Kazuha - Fansign Event · 2022-11-10",
+          "shoot": "2022-11-10 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/db/3/221213-LE-SSERAFIM-Kazuha-Asia-Artist-Awards-2022-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - Asia Artist Awards 2022 (2022-12-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221213-LE-SSERAFIM-Kazuha-Asia-Artist-Awards",
+          "caption": "LE SSERAFIM Kazuha - Asia Artist Awards 2022 · 2022-12-13",
+          "shoot": "2022-12-13 asia-artist-awards-2022"
+        },
+        {
+          "url": "https://kpopping.com/documents/23/1/221023-LE-SSERAFIM-Twitter-Update-Kazuha-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Twitter Update - Kazuha (2022-10-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221023-LE-SSERAFIM-Twitter-Update-Kazuha",
+          "caption": "LE SSERAFIM Twitter Update - Kazuha · 2022-10-23",
+          "shoot": "2022-10-23 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/17/4/221025-LE-SSERAFIM-Kazuha-ANTIFRAGILE-at-THE-SHOW-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'ANTIFRAGILE' at THE SHOW (2022-10-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221025-LE-SSERAFIM-Kazuha-ANTIFRAGILE-at-THE-SHOW",
+          "caption": "LE SSERAFIM Kazuha - 'ANTIFRAGILE' at THE SHOW · 2022-10-25",
+          "shoot": "2022-10-25 antifragile-at-the-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/fd/4/230505-LE-SSERAFIM-Kazuha-No-Return-Into-the-unknown-at-Music-Bank-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'No-Return (Into the unknown)' at Music Bank (2023-05-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230505-LE-SSERAFIM-Kazuha-No-Return-Into-the-unknown-at-Music-Bank",
+          "caption": "LE SSERAFIM Kazuha - 'No-Return (Into the unknown)' at Music Bank · 2023-05-05",
+          "shoot": "2023-05-05 no-return-into-the-unknown-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/a1/4/230530-LE-SSERAFIM-Kazuha-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - LE SSERAFIM Kazuha Instagram Update (2023-05-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230530-LE-SSERAFIM-Kazuha-Instagram-Update",
+          "caption": "- LE SSERAFIM Kazuha Instagram Update · 2023-05-30",
+          "shoot": "2023-05-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/03/0/230521-LE-SSERAFIM-Kazuha-UNFORGIVEN-feat-Nile-Rodgers-at-Inkigayo-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'UNFORGIVEN (feat. Nile Rodgers)' at Inkigayo (2023-05-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230521-LE-SSERAFIM-Kazuha-UNFORGIVEN-feat-Nile-Rodgers-at-Inkigayo",
+          "caption": "LE SSERAFIM Kazuha - 'UNFORGIVEN (feat. Nile Rodgers)' at Inkigayo · 2023-05-21",
+          "shoot": "2023-05-21 unforgiven-feat-nile-rodgers-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/0/230413-LE-SSERAFIM-Kazuha-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha Instagram Update (2023-04-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230413-LE-SSERAFIM-Kazuha-Instagram-Update",
+          "caption": "LE SSERAFIM Kazuha Instagram Update · 2023-04-13",
+          "shoot": "2023-04-13 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/aa/4/231223-LE-SSERAFIM-Kazuha-BEAT-AX-Music-Festival-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - BEAT AX Music Festival (2023-12-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231223-LE-SSERAFIM-Kazuha-BEAT-AX-Music-Festival",
+          "caption": "LE SSERAFIM Kazuha - BEAT AX Music Festival · 2023-12-23",
+          "shoot": "2023-12-23 beat-ax-music-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/23/4/231222-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2023-12-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231222-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2023-12-22",
+          "shoot": "2023-12-22 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7f/2/231003-LE-SSERAFIM-Kazuha-Flame-Rises-Tour-in-Jakarta-documents-3.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'Flame Rises' Tour in Jakarta (2023-10-03)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231003-LE-SSERAFIM-Kazuha-Flame-Rises-Tour-in-Jakarta",
+          "caption": "LE SSERAFIM Kazuha - 'Flame Rises' Tour in Jakarta · 2023-10-03",
+          "shoot": "2023-10-03 flame-rises-tour-in-jakarta"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/3/231129-LE-SSERAFIM-Kazuha-MAMA-Awards-2023-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - MAMA Awards 2023 (2023-11-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231129-LE-SSERAFIM-Kazuha-MAMA-Awards",
+          "caption": "LE SSERAFIM Kazuha - MAMA Awards 2023 · 2023-11-29",
+          "shoot": "2023-11-29 mama-awards-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/d7/0/240630-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2024-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2024-06-30",
+          "shoot": "2024-06-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/3c/4/240511-LE-SSERAFIM-Kazuha-2nd-Fanmeeting-Fernada-in-Seoul-Day-1-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 2nd Fanmeeting 'Fernada' in Seoul Day 1 (2024-05-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240511-LE-SSERAFIM-Kazuha-2nd-Fanmeeting-Fernada-in-Seoul-Day",
+          "caption": "LE SSERAFIM Kazuha - 2nd Fanmeeting 'Fernada' in Seoul Day 1 · 2024-05-11",
+          "shoot": "2024-05-11 2nd-fanmeeting-fernada-in-seoul-day-1"
+        },
+        {
+          "url": "https://kpopping.com/documents/29/3/240307-LE-SSERAFIM-Kazuha-EASY-and-Smart-at-M-Countdown-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'EASY' and 'Smart' at M Countdown (2024-03-07)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240307-LE-SSERAFIM-Kazuha-EASY-and-Smart-at-M-Countdown",
+          "caption": "LE SSERAFIM Kazuha - 'EASY' and 'Smart' at M Countdown · 2024-03-07",
+          "shoot": "2024-03-07 easy-and-smart-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/31/1/240320-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2024-03-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240320-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2024-03-20",
+          "shoot": "2024-03-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/8e/2/240313-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA SNS Update (2024-03-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240313-KAZUHA-SNS-Update",
+          "caption": "- KAZUHA SNS Update · 2024-03-13",
+          "shoot": "2024-03-13 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/2/241230-KAZUHA-at-66th-Shining-Japan-Record-Awards-documents-1.jpeg",
+          "alt": "Kazuha — KAZUHA at \"66th Shining! Japan Record Awards\" (2024-12-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241230-KAZUHA-at-66th-Shining-Japan-Record-Awards",
+          "caption": "KAZUHA at \"66th Shining! Japan Record Awards\" · 2024-12-30",
+          "shoot": "2024-12-30 at-66th-shining-japan-record-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/c4/1/241202-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — KAZUHA Instagram Update (2024-12-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241202-KAZUHA-Instagram-Update",
+          "caption": "KAZUHA Instagram Update · 2024-12-02",
+          "shoot": "2024-12-02 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e7/1/240912-LE-SSERAFIM-Kazuha-CRAZY-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'CRAZY' at M COUNTDOWN (2024-09-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240912-LE-SSERAFIM-Kazuha-CRAZY-at-M-COUNTDOWN",
+          "caption": "LE SSERAFIM Kazuha - 'CRAZY' at M COUNTDOWN · 2024-09-12",
+          "shoot": "2024-09-12 crazy-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/9d/1/241013-LE-SSERAFIM-Kazuha-Golden-Wave-in-Tokyo-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - Golden Wave in Tokyo (2024-10-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241013-LE-SSERAFIM-Kazuha-Golden-Wave-in-Tokyo",
+          "caption": "LE SSERAFIM Kazuha - Golden Wave in Tokyo · 2024-10-13",
+          "shoot": "2024-10-13 golden-wave-in-tokyo"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/4/240902-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2024-09-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240902-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2024-09-02",
+          "shoot": "2024-09-02 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b9/2/250624-Le-Sserafim-KAZUHA-at-4th-Japanese-single-DIFFERENT-Showcase-Event-documents-1.jpeg",
+          "alt": "Kazuha — Le Sserafim KAZUHA - at 4th Japanese single \"DIFFERENT\" Showcase Event (2025-06-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250624-Le-Sserafim-KAZUHA-at-4th-Japanese-single-DIFFERENT-Showcase-Event",
+          "caption": "Le Sserafim KAZUHA - at 4th Japanese single \"DIFFERENT\" Showcase Event · 2025-06-24",
+          "shoot": "2025-06-24 at-4th-japanese-single-different-showcas"
+        },
+        {
+          "url": "https://kpopping.com/documents/ff/5/250602-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2025-06-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250602-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2025-06-02",
+          "shoot": "2025-06-02 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/6c/4/250507-KAZUHA-at-LE-SSERAFIM-2025-Tour-EASY-CRAZY-HOT-in-NAGOYA-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA at LE SSERAFIM 2025 Tour 'EASY CRAZY HOT' in NAGOYA (2025-05-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250507-KAZUHA-at-LE-SSERAFIM-2025-Tour-EASY-CRAZY-HOT-in-NAGOYA",
+          "caption": "- KAZUHA at LE SSERAFIM 2025 Tour 'EASY CRAZY HOT' in NAGOYA · 2025-05-07",
+          "shoot": "2025-05-07 at-2025-tour-easy-crazy-hot-in-nagoya"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/3/250314-LE-SSERAFIM-Kazuha-HOT-at-Music-Bank-documents-1.jpeg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha - 'HOT' at Music Bank (2025-03-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250314-LE-SSERAFIM-Kazuha-HOT-at-Music-Bank",
+          "caption": "LE SSERAFIM Kazuha - 'HOT' at Music Bank · 2025-03-14",
+          "shoot": "2025-03-14 hot-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/4/251224-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2025-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251224-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2025-12-24",
+          "shoot": "2025-12-24 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/3/251109-Kazuha-at-Inkigayo-Mini-Fanmeeting-documents-1.jpeg",
+          "alt": "Kazuha — Kazuha at INKIGAYO Mini Fanmeeting (2025-11-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251109-Kazuha-at-INKIGAYO-Mini-Fanmeeting",
+          "caption": "Kazuha at INKIGAYO Mini Fanmeeting · 2025-11-09",
+          "shoot": "2025-11-09 at-inkigayo-mini-fanmeeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/5/251101-Kazuha-SPAGHETTI-at-MBC-Show-Music-Core-documents-1.jpeg",
+          "alt": "Kazuha — Kazuha “SPAGHETTI” at MBC Show! Music Core (2025-11-01)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251101-Kazuha-SPAGHETTI-at-MBC-Show-Music-Core",
+          "caption": "Kazuha “SPAGHETTI” at MBC Show! Music Core · 2025-11-01",
+          "shoot": "2025-11-01 spaghetti-at-mbc-show-music-core"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/1/251014-KAZUHA-Instagram-Update-documents-1.jpeg",
+          "alt": "Kazuha — - KAZUHA Instagram Update (2025-10-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251014-KAZUHA-Instagram-Update",
+          "caption": "- KAZUHA Instagram Update · 2025-10-14",
+          "shoot": "2025-10-14 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788396048400-lwcbmp-0.jpg",
+          "alt": "Kazuha — LE SSERAFIM Kazuha at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-le-sserafim-kazuha-at-le-sserafim-tour-easy-crazy-hot-encore-in-seoul",
+          "caption": "LE SSERAFIM Kazuha at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL · 2026-01-31",
+          "shoot": "2026-01-31 at-tour-easy-crazy-hot-encore-in-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781685436083-sqd6vd-0.jpg",
+          "alt": "Kazuha — Kazuha Instagram Update (2026-06-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260617-kazuha-instagram-update",
+          "caption": "Kazuha Instagram Update · 2026-06-17",
+          "shoot": "2026-06-17 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780127906177-hf7ngw-0.png",
+          "alt": "Kazuha — KAZUHA - 'Boompala' - at Music Core (2026-05-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260523-kazuha-boompala-at-music-core",
+          "caption": "KAZUHA - 'Boompala' - at Music Core · 2026-05-23",
+          "shoot": "2026-05-23 boompala-at-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778383769392-ugag34-1.png",
+          "alt": "Kazuha — Kazuha x Lululemon for Marie Claire Korea 2026 May Digital Cover (2026-05-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/kazuha-x-lululemon-for-marie-claire-korea-2026-may-digital-cover",
+          "caption": "Kazuha x Lululemon for Marie Claire Korea 2026 May Digital Cover · 2026-05-09",
+          "shoot": "2026-05-09 x-lululemon-for-marie-claire-korea-2026-"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795857676161-v4yz81-0.jpg",
+          "alt": "Kazuha — Kazuha Instagram Update (2026-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-kazuha-instagram-update",
+          "caption": "Kazuha Instagram Update · 2026-11-28",
+          "shoot": "2026-11-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795829443452-inu0d2-0.jpg",
+          "alt": "Kazuha — KAZUHA for Numéro TOKYO Magazine Cover 2027 (2026-11-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/kazuha-for-numero-tokyo-magazine-cover-2027",
+          "caption": "KAZUHA for Numéro TOKYO Magazine Cover 2027 · 2026-11-25",
+          "shoot": "2026-11-25 for-num-ro-tokyo-magazine-cover-2027"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794395638310-zaqj9i-0.jpg",
+          "alt": "Kazuha — Kazuha at 'PUREFLOW' Tour in Macao D1 (2026-11-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261107-kazuha-at-pureflow-tour-in-macao-d1",
+          "caption": "Kazuha at 'PUREFLOW' Tour in Macao D1 · 2026-11-07",
+          "shoot": "2026-11-07 at-pureflow-tour-in-macao-d1"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045769534-8cu8vs-0.jpg",
+          "alt": "Kazuha — KAZUHA - 'Made my Night' - at Inkigayo (2026-09-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260920-kazuha-made-my-night-at-inkigayo",
+          "caption": "KAZUHA - 'Made my Night' - at Inkigayo · 2026-09-20",
+          "shoot": "2026-09-20 made-my-night-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/24/1/251225-Kazuha-at-SBS-Gayo-Daejeon-2025-documents-1.jpeg",
+          "alt": "Kazuha — Kazuha at SBS Gayo Daejeon 2025 (2025-12-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-Kazuha-at-SBS-Gayo-Daejeon",
+          "caption": "Kazuha at SBS Gayo Daejeon 2025 · 2025-12-25",
+          "shoot": "2025-12-25 at-sbs-gayo-daejeon-2025"
+        }
+      ]
+    },
+    {
+      "id": "eunchae",
+      "stageName": "Hong Eunchae",
+      "hangul": "홍은채",
+      "birthName": "Hong Eun-chae (홍은채)",
+      "birthday": "2006-11-10",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Lead Dancer",
+        "Maknae"
+      ],
+      "heightCm": "169",
+      "mbti": "ISTJ",
+      "symbol": "🐈 Cat",
+      "color": "#d94a4a",
+      "recognitionTips": [
+        "The maknae (youngest, born 2006); the others often tease and fuss over her.",
+        "Tall (169 cm) despite being the youngest, close to Kazuha’s height.",
+        "Has been a Music Bank MC since 2023, so you will see her hosting on KBS."
+      ],
+      "facts": [
+        "Studied dance for two years before joining Source Music in 2021.",
+        "Decided to become an idol after watching a SEVENTEEN performance.",
+        "Reportedly learned the “FEARLESS” choreography in about two hours.",
+        "English name: Eve Hong."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771351242336-1b94i0-0.webp",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - Music Bank Mini Fanmeet (2022-05-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220506-le-sserafim-eunchae-music-bank-mini-fanmeet",
+          "caption": "LE SSERAFIM Eunchae - Music Bank Mini Fanmeet · 2022-05-06",
+          "shoot": "2022-05-06 music-bank-mini-fanmeet"
+        },
+        {
+          "url": "https://kpopping.com/documents/61/1/220602-LE-SSERAFIM-Eunchae-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - Aladin Fansign Event (2022-06-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220602-LE-SSERAFIM-Eunchae-Aladin-Fansign-Event",
+          "caption": "LE SSERAFIM Eunchae - Aladin Fansign Event · 2022-06-02",
+          "shoot": "2022-06-02 aladin-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/0/220527-LE-SSERAFIM-Twitter-Update-Eunchae-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Twitter Update - Eunchae (2022-05-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220527-LE-SSERAFIM-Twitter-Update-Eunchae",
+          "caption": "LE SSERAFIM Twitter Update - Eunchae · 2022-05-27",
+          "shoot": "2022-05-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/0/220512-LE-SSERAFIM-s-Eunchae-Fearless-at-M-Countdown-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM's Eunchae - 'Fearless' at M Countdown (2022-05-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220512-LE-SSERAFIM-s-Eunchae-Fearless-at-M-Countdown",
+          "caption": "LE SSERAFIM's Eunchae - 'Fearless' at M Countdown · 2022-05-12",
+          "shoot": "2022-05-12 fearless-at-m-countdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771350059187-65yqb9-0.webp",
+          "alt": "Hong Eunchae — LE SSERAFIM's Eunchae at 'Fearless' Debut Media Showcase (2022-05-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220502-le-sserafims-eunchae-at-fearless-debut-media-showcase",
+          "caption": "LE SSERAFIM's Eunchae at 'Fearless' Debut Media Showcase · 2022-05-02",
+          "shoot": "2022-05-02 at-fearless-debut-media-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/4/221129-LE-SSERAFIM-Twitter-Update-Eunchae-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Twitter Update - Eunchae (2022-11-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221129-LE-SSERAFIM-Twitter-Update-Eunchae",
+          "caption": "LE SSERAFIM Twitter Update - Eunchae · 2022-11-29",
+          "shoot": "2022-11-29 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/0/221017-LE-SSERAFIM-Twitter-Update-Hong-Eunchae-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Twitter Update - Hong Eunchae (2022-10-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221017-LE-SSERAFIM-Twitter-Update-Hong-Eunchae",
+          "caption": "LE SSERAFIM Twitter Update - Hong Eunchae · 2022-10-17",
+          "shoot": "2022-10-17 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/1/221025-LE-SSERAFIM-Eunchae-ANTIFRAGILE-at-THE-SHOW-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - 'ANTIFRAGILE' at THE SHOW (2022-10-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221025-LE-SSERAFIM-Eunchae-ANTIFRAGILE-at-THE-SHOW",
+          "caption": "LE SSERAFIM Eunchae - 'ANTIFRAGILE' at THE SHOW · 2022-10-25",
+          "shoot": "2022-10-25 antifragile-at-the-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/6e/4/230530-Eunchae-Eve-Psyche-And-The-Bluebeardswife-at-M-Countdown-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae \"Eve, Psyche, And The Bluebeardswife\" at M Countdown (2023-05-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230525-LE-SSERAFIM-Eunchae-Eve-Psyche-And-The-Bluebeardswife-at-M-Countdown",
+          "caption": "LE SSERAFIM Eunchae \"Eve, Psyche, And The Bluebeardswife\" at M Countdown · 2023-05-25",
+          "shoot": "2023-05-25 eve-psyche-and-the-bluebeardswife-at-m-c"
+        },
+        {
+          "url": "https://kpopping.com/documents/2e/0/230514-LE-SSERAFIM-Eunchae-Instagram-Update-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae Instagram Update (2023-05-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230514-LE-SSERAFIM-Eunchae-Instagram-Update",
+          "caption": "LE SSERAFIM Eunchae Instagram Update · 2023-05-14",
+          "shoot": "2023-05-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c4/3/SSERAFIM-Eunchae-UNFORGIVEN-at-Inkigayo-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - ‘UNFORGIVEN’ at Show Champion (2023-05-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230510-LE-SSERAFIM-Eunchae-UNFORGIVEN-at-Show-Champion",
+          "caption": "LE SSERAFIM Eunchae - ‘UNFORGIVEN’ at Show Champion · 2023-05-10",
+          "shoot": "2023-05-10 unforgiven-at-show-champion"
+        },
+        {
+          "url": "https://kpopping.com/documents/2f/4/231124-Eunchae-Music-Bank-Commute-documents-1.jpeg",
+          "alt": "Hong Eunchae — Eunchae Music Bank Commute (2023-11-24)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231124-Eunchae-Music-Bank-Commute",
+          "caption": "Eunchae Music Bank Commute · 2023-11-24",
+          "shoot": "2023-11-24 music-bank-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/11/2/231029-LE-SSERAFIM-Eunchae-Perfect-Nignt-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - 'Perfect Night' at SBS Inkigayo (2023-10-29)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231029-LE-SSERAFIM-Eunchae-Perfect-Night-at-SBS-Inkigayo",
+          "caption": "LE SSERAFIM Eunchae - 'Perfect Night' at SBS Inkigayo · 2023-10-29",
+          "shoot": "2023-10-29 perfect-night-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/3/231201-LE-SSERAFIM-Eunchae-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae at Gimpo International Airport (2023-12-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231201-LE-SSERAFIM-Eunchae-at-Gimpo-International-Airport",
+          "caption": "LE SSERAFIM Eunchae at Gimpo International Airport · 2023-12-01",
+          "shoot": "2023-12-01 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/3/231013-LE-SSERAFIM-Twitter-Update-with-EUNCHAE-documents-1.jpeg",
+          "alt": "Hong Eunchae — - LE SSERAFIM Twitter Update with EUNCHAE (2023-10-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231013-LE-SSERAFIM-Twitter-Update-with-EUNCHAE",
+          "caption": "- LE SSERAFIM Twitter Update with EUNCHAE · 2023-10-13",
+          "shoot": "2023-10-13 twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/2/240219-LE-SSERAFIM-Eunchae-EASY-Album-Showcase-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - 'EASY' Album Showcase (2024-02-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240219-LE-SSERAFIM-Eunchae-EASY-Album-Showcase",
+          "caption": "LE SSERAFIM Eunchae - 'EASY' Album Showcase · 2024-02-19",
+          "shoot": "2024-02-19 easy-album-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/68/4/240310-LE-SSERAFIM-Eunchae-Smart-at-Inkigayo-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - ‘Smart’ at Inkigayo (2024-03-10)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240310-LE-SSERAFIM-Eunchae-Smart-at-Inkigayo",
+          "caption": "LE SSERAFIM Eunchae - ‘Smart’ at Inkigayo · 2024-03-10",
+          "shoot": "2024-03-10 smart-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ee/3/240315-LE-SSERAFIM-Twitter-Update-with-EUNCHAE-Music-Bank-documents-1.jpeg",
+          "alt": "Hong Eunchae — - LE SSERAFIM Twitter Update with EUNCHAE - Music Bank (2024-03-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240315-LE-SSERAFIM-Twitter-Update-with-EUNCHAE-Music-Bank",
+          "caption": "- LE SSERAFIM Twitter Update with EUNCHAE - Music Bank · 2024-03-15",
+          "shoot": "2024-03-15 twitter-update-with-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/5e/1/241219-EUNCHAE-at-2024-Music-Bank-Global-Festival-in-Japan-documents-1.jpeg",
+          "alt": "Hong Eunchae — EUNCHAE at 2024 Music Bank Global Festival in Japan (2024-12-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241219-EUNCHAE-at-2024-Music-Bank-Global-Festival-in-Japan",
+          "caption": "EUNCHAE at 2024 Music Bank Global Festival in Japan · 2024-12-19",
+          "shoot": "2024-12-19 at-2024-music-bank-global-festival-in-ja"
+        },
+        {
+          "url": "https://kpopping.com/documents/ad/1/241111-EUNCHAE-Instagram-Update-documents-1.jpeg",
+          "alt": "Hong Eunchae — - EUNCHAE Instagram Update (2024-11-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241111-EUNCHAE-Instagram-Update",
+          "caption": "- EUNCHAE Instagram Update · 2024-11-11",
+          "shoot": "2024-11-11 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e6/2/240830-LE-SSERAFIM-Eunchae-CRAZY-at-Music-Bank-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - 'CRAZY' at Music Bank (2024-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240830-LE-SSERAFIM-Eunchae-CRAZY-at-Music-Bank",
+          "caption": "LE SSERAFIM Eunchae - 'CRAZY' at Music Bank · 2024-08-30",
+          "shoot": "2024-08-30 crazy-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/2/241019-LE-SSERAFIM-Eunchae-Music-Plant-Fansign-Event-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - Music Plant Fansign Event (2024-10-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241019-LE-SSERAFIM-Eunchae-Music-Plant-Fansign-Event",
+          "caption": "LE SSERAFIM Eunchae - Music Plant Fansign Event · 2024-10-19",
+          "shoot": "2024-10-19 music-plant-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/f7/4/250630-EUNCHAE-Instagram-Update-documents-1.jpeg",
+          "alt": "Hong Eunchae — - EUNCHAE Instagram Update (2025-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-EUNCHAE-Instagram-Update",
+          "caption": "- EUNCHAE Instagram Update · 2025-06-30",
+          "shoot": "2025-06-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/dd/3/250618-EUNCHAE-at-Mrs-GREEN-APPLE-presents-CEREMONY-Event-documents-1.jpeg",
+          "alt": "Hong Eunchae — EUNCHAE - at 'Mrs. GREEN APPLE presents CEREMONY' Event (2025-06-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250618-EUNCHAE-at-Mrs-GREEN-APPLE-presents-CEREMONY-Event",
+          "caption": "EUNCHAE - at 'Mrs. GREEN APPLE presents CEREMONY' Event · 2025-06-18",
+          "shoot": "2025-06-18 at-mrs-green-apple-presents-ceremony-eve"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/3/250615-EUNCHAE-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-Saitama-Day-3-documents-1(1).jpeg",
+          "alt": "Hong Eunchae — EUNCHAE - at 2025 LE SSERAFIM Tour 'EASY CRAZY HOT' in Saitama Day 3 (2025-06-15)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250615-EUNCHAE-at-2025-LE-SSERAFIM-Tour-EASY-CRAZY-HOT-in-Saitama-Day",
+          "caption": "EUNCHAE - at 2025 LE SSERAFIM Tour 'EASY CRAZY HOT' in Saitama Day 3 · 2025-06-15",
+          "shoot": "2025-06-15 at-2025-tour-easy-crazy-hot-in-saitama-d"
+        },
+        {
+          "url": "https://kpopping.com/documents/14/4/250314-LE-SSERAFIM-Eunchae-HOT-at-Music-Bank-documents-1.jpeg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae - 'HOT' at Music Bank (2025-03-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250314-LE-SSERAFIM-Eunchae-HOT-at-Music-Bank",
+          "caption": "LE SSERAFIM Eunchae - 'HOT' at Music Bank · 2025-03-14",
+          "shoot": "2025-03-14 hot-at-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/1/250422-HONG-EUNCHAE-Instagram-Update-documents-1.jpeg",
+          "alt": "Hong Eunchae — - HONG EUNCHAE Instagram Update (2025-04-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250422-HONG-EUNCHAE-Instagram-Update",
+          "caption": "- HONG EUNCHAE Instagram Update · 2025-04-22",
+          "shoot": "2025-04-22 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/1/251230-HONG-EUNCHAE-Instagram-Update-documents-1.jpeg",
+          "alt": "Hong Eunchae — - HONG EUNCHAE Instagram Update (2025-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251230-HONG-EUNCHAE-Instagram-Update",
+          "caption": "- HONG EUNCHAE Instagram Update · 2025-12-30",
+          "shoot": "2025-12-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/3/251205-Hong-Eunchae-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Hong Eunchae — Hong Eunchae at ICN Airport (2025-12-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251205-Hong-Eunchae-at-ICN-Airport",
+          "caption": "Hong Eunchae at ICN Airport · 2025-12-05",
+          "shoot": "2025-12-05 at-icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/4c/3/250921-Hong-Eunchae-at-EASY-CRAZY-HOT-Tour-in-Los-Angeles-documents-1.jpeg",
+          "alt": "Hong Eunchae — Hong Eunchae at \"EASY CRAZY HOT\" Tour in Los Angeles (2025-09-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250921-Hong-Eunchae-at-EASY-CRAZY-HOT-Tour-in-Los-Angeles",
+          "caption": "Hong Eunchae at \"EASY CRAZY HOT\" Tour in Los Angeles · 2025-09-21",
+          "shoot": "2025-09-21 at-easy-crazy-hot-tour-in-los-angeles"
+        },
+        {
+          "url": "https://kpopping.com/documents/67/4/251109-Hong-Eunchae-SPAGHETTI-at-SBS-Inkigayo-On-Site-Photos-documents-1.jpeg",
+          "alt": "Hong Eunchae — Hong Eunchae “SPAGHETTI” at SBS Inkigayo On-Site Photos (2025-11-09)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251109-Hong-Eunchae-SPAGHETTI-at-SBS-Inkigayo-On-Site-Photos",
+          "caption": "Hong Eunchae “SPAGHETTI” at SBS Inkigayo On-Site Photos · 2025-11-09",
+          "shoot": "2025-11-09 spaghetti-at-sbs-inkigayo-on-site-photos"
+        },
+        {
+          "url": "https://kpopping.com/documents/f7/1/251031-EUNCHAE-Instagram-Update-documents-1.jpeg",
+          "alt": "Hong Eunchae — - EUNCHAE Instagram Update (2025-10-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251031-EUNCHAE-Instagram-Update",
+          "caption": "- EUNCHAE Instagram Update · 2025-10-31",
+          "shoot": "2025-10-31 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788396027315-yivxev-0.jpg",
+          "alt": "Hong Eunchae — LE SSERAFIM Eunchae at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-le-sserafim-eunchae-at-le-sserafim-tour-easy-crazy-hot-encore-in-seoul",
+          "caption": "LE SSERAFIM Eunchae at LE SSERAFIM TOUR \"EASY CRAZY HOT\" ENCORE IN SEOUL · 2026-01-31",
+          "shoot": "2026-01-31 at-tour-easy-crazy-hot-encore-in-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782473938470-a7hsjf-0.jpg",
+          "alt": "Hong Eunchae — Eunchae Instagram Update (2026-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260626-eunchae-instagram-update",
+          "caption": "Eunchae Instagram Update · 2026-06-26",
+          "shoot": "2026-06-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1780127916902-0dccqm-0.png",
+          "alt": "Hong Eunchae — EUNCHAE - 'Boompala' - at Music Core (2026-05-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260523-eunchae-boompala-at-music-core",
+          "caption": "EUNCHAE - 'Boompala' - at Music Core · 2026-05-23",
+          "shoot": "2026-05-23 boompala-at-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779739642844-3b2asy-0.png",
+          "alt": "Hong Eunchae — Hong Eunchae at Ktown4u Fansign (2026-05-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260525-hong-eunchae-at-ktown4u-fansign",
+          "caption": "Hong Eunchae at Ktown4u Fansign · 2026-05-25",
+          "shoot": "2026-05-25 at-ktown4u-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795838011352-mlxiyi-0.jpg",
+          "alt": "Hong Eunchae — Eunchae Instagram Update (2026-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-eunchae-instagram-update",
+          "caption": "Eunchae Instagram Update · 2026-11-28",
+          "shoot": "2026-11-28 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795024177861-0q6kcg-0.jpg",
+          "alt": "Hong Eunchae — Hong Eunchae at Gimpo International Airport (2026-11-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261118-hong-eunchae-at-gimpo-international-airport",
+          "caption": "Hong Eunchae at Gimpo International Airport · 2026-11-18",
+          "shoot": "2026-11-18 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793045575814-08oad1-0.jpg",
+          "alt": "Hong Eunchae — EUNCHAE - 'Made my Night' - at Inkigayo (2026-09-20)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260920-eunchae-made-my-night-at-inkigayo",
+          "caption": "EUNCHAE - 'Made my Night' - at Inkigayo · 2026-09-20",
+          "shoot": "2026-09-20 made-my-night-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792004009459-3iip6l-0.jpg",
+          "alt": "Hong Eunchae — Hong Eunchae for gelatopique - Heart Collection (2026-09-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/hong-eunchae-for-gelatopique-heart-collection",
+          "caption": "Hong Eunchae for gelatopique - Heart Collection · 2026-09-30",
+          "shoot": "2026-09-30 for-gelatopique-heart-collection"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791862310296-z02piq-0.jpg",
+          "alt": "Hong Eunchae — Eunchae Instagram Update (2026-10-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261003-eunchae-instagram-update",
+          "caption": "Eunchae Instagram Update · 2026-10-03",
+          "shoot": "2026-10-03 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ae/4/HONG-EUNCHAE-x-VASILISA-Fragrance-2026-Campaign-documents-1.jpeg",
+          "alt": "Hong Eunchae — HONG EUNCHAE x VASILISA Fragrance - 2026 Campaign (2026-01-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/HONG-EUNCHAE-x-VASILISA-Fragrance-2026-Campaign",
+          "caption": "HONG EUNCHAE x VASILISA Fragrance - 2026 Campaign · 2026-01-07",
+          "shoot": "2026-01-07 x-vasilisa-fragrance-2026-campaign"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795269009411-i1sip8-0.jpg",
+      "alt": "LE SSERAFIM — MAMAAWARDS X Update with LE SSERAFIM (2026-11-21)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261121-mamaawards-x-update-with-le-sserafim",
+      "caption": "MAMAAWARDS X Update with LE SSERAFIM · 2026-11-21",
+      "shoot": "2026-11-21 mamaawards-x-update-with"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794066888976-w6ckss-0.jpg",
+      "alt": "LE SSERAFIM — LE SSERAFIM Twitter Update - 'PUREFLOW' IN Macau (2026-11-07)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261107-le-sserafim-twitter-update-pureflow-in-macau",
+      "caption": "LE SSERAFIM Twitter Update - 'PUREFLOW' IN Macau · 2026-11-07",
+      "shoot": "2026-11-07 twitter-update-pureflow-in-macau"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788387647545-r2sqqv-0.jpg",
+      "alt": "LE SSERAFIM — LE SSERAFIM Twitter Update - The 40th Golden Disc Awards (2026-01-10)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260110-le-sserafim-twitter-update-the-40th-golden-disc-awards",
+      "caption": "LE SSERAFIM Twitter Update - The 40th Golden Disc Awards · 2026-01-10",
+      "shoot": "2026-01-10 twitter-update-the-40th-golden-disc-awar"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788357714886-9sk8vj-0.jpg",
+      "alt": "LE SSERAFIM — LE SSERAFIM JP Twitter Update (2026-09-02)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260902-le-sserafim-jp-twitter-update",
+      "caption": "LE SSERAFIM JP Twitter Update · 2026-09-02",
+      "shoot": "2026-09-02 jp-twitter-update"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786384582071-4082ad1e77ad-0.jpg",
+      "alt": "LE SSERAFIM — @NONSTOP_FUJITV TWITTER UPDATE WITH LE SSERAFIM (2026-08-10)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260810-nonstopfujitv-twitter-update-with-le-sserafim",
+      "caption": "@NONSTOP_FUJITV TWITTER UPDATE WITH LE SSERAFIM · 2026-08-10",
+      "shoot": "2026-08-10 nonstop-fujitv-twitter-update-with"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789036000843-yj140i-0.jpg",
+      "alt": "LE SSERAFIM — LE SSERAFIM Twitter Update <‘SUMMER SONIC 2026’ Photo Sketch> (2026-09-10)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260910-le-sserafim-twitter-update-summer-sonic-2026-photo-sketch",
+      "caption": "LE SSERAFIM Twitter Update <‘SUMMER SONIC 2026’ Photo Sketch> · 2026-09-10",
+      "shoot": "2026-09-10 twitter-update-summer-sonic-2026-photo-s"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795573477465-d2vlyk-0.jpg",
+      "alt": "LE SSERAFIM — LE SSERAFIM ‘iHeartRadio’ Photo Sketch (2026-11-24)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/le-sserafim-iheartradio-photo-sketch",
+      "caption": "LE SSERAFIM ‘iHeartRadio’ Photo Sketch · 2026-11-24",
+      "shoot": "2026-11-24 iheartradio-photo-sketch"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793086738433-ym33qu-0.jpg",
+      "alt": "LE SSERAFIM — LE SSERAFIM TOUR ‘PUREFLOW’ IN UNITED STATES with FEARNOT (2026-10-23)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261023-le-sserafim-tour-pureflow-in-united-states-with-fearnot",
+      "caption": "LE SSERAFIM TOUR ‘PUREFLOW’ IN UNITED STATES with FEARNOT · 2026-10-23",
+      "shoot": "2026-10-23 tour-pureflow-in-united-states-with-fear"
+    }
+  ],
+  "releases": [
+    {
+      "id": "fearless",
+      "title": "FEARLESS",
+      "type": "EP",
+      "date": "2022-05-02",
+      "titleTracks": [
+        "FEARLESS"
+      ],
+      "circlePeak": 2,
+      "salesKor": 570995,
+      "certification": "KMCA 2× Platinum",
+      "note": "Debut EP."
+    },
+    {
+      "id": "antifragile",
+      "title": "ANTIFRAGILE",
+      "type": "EP",
+      "date": "2022-10-17",
+      "titleTracks": [
+        "ANTIFRAGILE"
+      ],
+      "circlePeak": 2,
+      "salesKor": 1233769,
+      "certification": "KMCA Million",
+      "note": "Their first million-seller; #14 on the US Billboard 200."
+    },
+    {
+      "id": "fearless-jp",
+      "title": "FEARLESS (Japanese single)",
+      "type": "other",
+      "date": "2023-01-25",
+      "titleTracks": [
+        "FEARLESS (Japanese ver.)"
+      ],
+      "note": "Debut Japanese single; #1 on Oricon, RIAJ 2× Platinum. “Choices” was the theme of the drama 3000 Yen."
+    },
+    {
+      "id": "unforgiven",
+      "title": "UNFORGIVEN",
+      "type": "studio album",
+      "date": "2023-05-01",
+      "titleTracks": [
+        "UNFORGIVEN (feat. Nile Rodgers)"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1571548,
+      "certification": "KMCA Million",
+      "note": "First studio album; also collects re-recorded versions of the first two EPs. “Eve, Psyche & The Bluebeard’s wife” became a second single."
+    },
+    {
+      "id": "perfect-night",
+      "title": "Perfect Night",
+      "type": "digital single",
+      "date": "2023-10-27",
+      "titleTracks": [
+        "Perfect Night"
+      ],
+      "note": "English single made with Overwatch 2; their first #1 on the Circle Digital Chart (six weeks)."
+    },
+    {
+      "id": "easy",
+      "title": "EASY",
+      "type": "EP",
+      "date": "2024-02-19",
+      "titleTracks": [
+        "EASY"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1185248,
+      "certification": "KMCA Million",
+      "note": "“EASY” was their first Billboard Hot 100 entry; “Smart” followed as a second single."
+    },
+    {
+      "id": "crazy",
+      "title": "CRAZY",
+      "type": "EP",
+      "date": "2024-08-30",
+      "titleTracks": [
+        "CRAZY"
+      ],
+      "circlePeak": 2,
+      "salesKor": 825191,
+      "certification": "KMCA 3× Platinum"
+    },
+    {
+      "id": "hot",
+      "title": "HOT",
+      "type": "EP",
+      "date": "2025-03-14",
+      "titleTracks": [
+        "HOT"
+      ],
+      "circlePeak": 1,
+      "salesKor": 735492,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "different",
+      "title": "DIFFERENT (Japanese single)",
+      "type": "other",
+      "date": "2025-06-24",
+      "titleTracks": [
+        "DIFFERENT"
+      ],
+      "note": "Fourth Japanese single; #2 on Oricon, RIAJ Gold."
+    },
+    {
+      "id": "spaghetti",
+      "title": "SPAGHETTI",
+      "type": "single album",
+      "date": "2025-10-24",
+      "titleTracks": [
+        "SPAGHETTI"
+      ],
+      "circlePeak": 3,
+      "salesKor": 627899,
+      "certification": "KMCA 2× Platinum",
+      "note": "First single album; the title track features j-hope of BTS and reached #6 on the Billboard Global 200, their best global peak."
+    },
+    {
+      "id": "pureflow-pt1",
+      "title": "PUREFLOW pt.1",
+      "type": "studio album",
+      "date": "2026-05-22",
+      "titleTracks": [
+        "BOOMPALA"
+      ],
+      "circlePeak": 1,
+      "salesKor": 676801,
+      "certification": "KMCA 2× Platinum",
+      "note": "Second studio album; “CELEBRATION” was pre-released in April 2026."
+    },
+    {
+      "id": "iconic-by-mistake",
+      "title": "ICONIC BY MISTAKE",
+      "type": "digital single",
+      "date": "2026-06-12",
+      "titleTracks": [
+        "ICONIC BY MISTAKE"
+      ],
+      "note": "Joint English single with HYBE labelmates ILLIT and KATSEYE."
+    },
+    {
+      "id": "made-my-night",
+      "title": "Made My Night",
+      "type": "single album",
+      "date": "2026-09-11",
+      "titleTracks": [
+        "Made My Night"
+      ],
+      "note": "Second single album."
+    }
+  ],
+  "songs": [
+    {
+      "title": "The World Is My Oyster",
+      "release": "fearless",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "4Rrv9oNClBhzKRfKwdkg99",
+      "metrics": {
+        "spotifyStreams": 14689242,
+        "spotifyDaily": 1719,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "FEARLESS",
+      "release": "fearless",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "4vbDFu0PUew",
+      "spotifyId": "296nXCOv97WJNRWzIBQnoj",
+      "metrics": {
+        "spotifyStreams": 335253353,
+        "spotifyDaily": 88139,
+        "youtubeViews": 226478129,
+        "circlePeak": 9,
+        "globalPeak": 69
+      }
+    },
+    {
+      "title": "Blue Flame",
+      "release": "fearless",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "37YoRLUu1qId0ewavgvnkG",
+      "metrics": {
+        "spotifyStreams": 130799199,
+        "spotifyDaily": 50407,
+        "youtubeViews": null,
+        "circlePeak": 193,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "The Great Mermaid",
+      "release": "fearless",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "5XO1SOADQxkdqGLFxX8rLN",
+      "metrics": {
+        "spotifyStreams": 46118483,
+        "spotifyDaily": 8958,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Sour Grapes",
+      "release": "fearless",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "6wBpO4Xc4YgShnENGSFA1M",
+      "metrics": {
+        "spotifyStreams": 256081969,
+        "spotifyDaily": 57881,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "The Hydra",
+      "release": "antifragile",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "72RWX5lMa27RQG5DzbGaoj",
+      "metrics": {
+        "spotifyStreams": 30831948,
+        "spotifyDaily": 4438,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "ANTIFRAGILE",
+      "release": "antifragile",
+      "year": 2022,
+      "kind": "title",
+      "youtubeId": "pyf8cbqyfPs",
+      "spotifyId": "0bMoNdAnxNR0OuQbGDovrr",
+      "metrics": {
+        "spotifyStreams": 765477137,
+        "spotifyDaily": 263537,
+        "youtubeViews": 289039168,
+        "circlePeak": 2,
+        "globalPeak": 38
+      }
+    },
+    {
+      "title": "Impurities",
+      "release": "antifragile",
+      "year": 2022,
+      "kind": "b-side",
+      "youtubeId": "Ccz123Jlflc",
+      "spotifyId": "7mYwDmbbp8UPLlnRjTJ54X",
+      "metrics": {
+        "spotifyStreams": 162465651,
+        "spotifyDaily": 41862,
+        "youtubeViews": 41500233,
+        "circlePeak": 140,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "No Celestial",
+      "release": "antifragile",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "21ApmVGIzIAIDSBdHu6SVt",
+      "metrics": {
+        "spotifyStreams": 65897008,
+        "spotifyDaily": 15342,
+        "youtubeViews": null,
+        "circlePeak": 149,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Good Parts (when the quality is bad but I am)",
+      "release": "antifragile",
+      "year": 2022,
+      "kind": "b-side",
+      "spotifyId": "1sZBzYhrQG40zcSuKkI93c",
+      "metrics": {
+        "spotifyStreams": 123249613,
+        "spotifyDaily": 26955,
+        "youtubeViews": null,
+        "circlePeak": 154,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Choices",
+      "release": "fearless-jp",
+      "year": 2023,
+      "kind": "ost",
+      "spotifyId": "60ggb7NB66ztsfLsIqfbtn",
+      "metrics": {
+        "spotifyStreams": 21469735,
+        "spotifyDaily": 4277,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Theme song of the Japanese drama 3000 Yen."
+    },
+    {
+      "title": "Burn the Bridge",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "3NJ5Ksj7LNbvfNgEtl3o6Z",
+      "metrics": {
+        "spotifyStreams": 14231572,
+        "spotifyDaily": 3173,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "UNFORGIVEN (feat. Nile Rodgers)",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "UBURTj20HXI",
+      "spotifyId": "51vRumtqbkNW9wrKfESwfu",
+      "metrics": {
+        "spotifyStreams": 328733247,
+        "spotifyDaily": 73398,
+        "youtubeViews": 154180942,
+        "circlePeak": 2,
+        "globalPeak": 23
+      }
+    },
+    {
+      "title": "No-Return (Into the unknown)",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "6DSGb5CmwHX4pvclq8HUU1",
+      "metrics": {
+        "spotifyStreams": 41654354,
+        "spotifyDaily": 11251,
+        "youtubeViews": null,
+        "circlePeak": 98,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Eve, Psyche & The Bluebeard's wife",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "title",
+      "youtubeId": "dZs_cLHfnNA",
+      "spotifyId": "4QhnNyKDsAkXPwHkSnuc89",
+      "metrics": {
+        "spotifyStreams": 321707709,
+        "spotifyDaily": 100536,
+        "youtubeViews": 144676610,
+        "circlePeak": 2,
+        "globalPeak": 66
+      }
+    },
+    {
+      "title": "FEARNOT (Between you, me and the lamppost)",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "0sNfFxw3pJkVmRsgY781vM",
+      "metrics": {
+        "spotifyStreams": 26447830,
+        "spotifyDaily": 8100,
+        "youtubeViews": null,
+        "circlePeak": 130,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Flash Forward",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "74cpuIw43kA8xPgbQEPdss",
+      "metrics": {
+        "spotifyStreams": 32239220,
+        "spotifyDaily": 9803,
+        "youtubeViews": null,
+        "circlePeak": 148,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Fire in the belly",
+      "release": "unforgiven",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "05RlBHEZg1RmL9DnPgv9Qq",
+      "metrics": {
+        "spotifyStreams": 43490683,
+        "spotifyDaily": 16964,
+        "youtubeViews": null,
+        "circlePeak": 167,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Jewelry (Prod. imase)",
+      "year": 2023,
+      "kind": "b-side",
+      "spotifyId": "27Ktms54Maeges2VYdsnec",
+      "metrics": {
+        "spotifyStreams": 27568435,
+        "spotifyDaily": 5731,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Japanese b-side on the Japanese “UNFORGIVEN” single."
+    },
+    {
+      "title": "Perfect Night",
+      "release": "perfect-night",
+      "year": 2023,
+      "kind": "single",
+      "youtubeId": "hLvWy2b857I",
+      "spotifyId": "74X2u8JMVooG2QbjRxXwR8",
+      "metrics": {
+        "spotifyStreams": 562033825,
+        "spotifyDaily": 204254,
+        "youtubeViews": 154225356,
+        "circlePeak": 1,
+        "globalPeak": 18
+      }
+    },
+    {
+      "title": "Good Bones",
+      "release": "easy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "4UXmlYr1AbcsWsIbrUz2DC",
+      "metrics": {
+        "spotifyStreams": 12771219,
+        "spotifyDaily": 3120,
+        "youtubeViews": null,
+        "circlePeak": 127,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "EASY",
+      "release": "easy",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "bNKXxwOQYB8",
+      "spotifyId": "2O4Bb2WCkjlTPO827OnBMI",
+      "metrics": {
+        "spotifyStreams": 365646555,
+        "spotifyDaily": 75742,
+        "youtubeViews": 123664416,
+        "circlePeak": 3,
+        "globalPeak": 13
+      }
+    },
+    {
+      "title": "Swan Song",
+      "release": "easy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "2GquhrcHbl2zOnF5javAFp",
+      "metrics": {
+        "spotifyStreams": 66825281,
+        "spotifyDaily": 22250,
+        "youtubeViews": null,
+        "circlePeak": 78,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Smart",
+      "release": "easy",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "KNexS61fjus",
+      "spotifyId": "4lR8sYGMGZPvthF2yUfo7T",
+      "metrics": {
+        "spotifyStreams": 464405695,
+        "spotifyDaily": 173167,
+        "youtubeViews": 206487775,
+        "circlePeak": 8,
+        "globalPeak": 39
+      }
+    },
+    {
+      "title": "We got so much",
+      "release": "easy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5fCKBIJ7BwaCpxxwZCbS5X",
+      "metrics": {
+        "spotifyStreams": 28170501,
+        "spotifyDaily": 8671,
+        "youtubeViews": null,
+        "circlePeak": 113,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Guardian",
+      "year": 2023,
+      "kind": "ost",
+      "spotifyId": "1hXpqrmqmlYMfpF23fb8mK",
+      "metrics": {
+        "spotifyStreams": 8234903,
+        "spotifyDaily": 1857,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Theme for the game Bastion."
+    },
+    {
+      "title": "Dresscode (Prod. imase)",
+      "year": 2024,
+      "kind": "ost",
+      "spotifyId": "3o0Nlc7DVVC39pfv4nTi9Y",
+      "metrics": {
+        "spotifyStreams": 6970384,
+        "spotifyDaily": 2739,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Japanese drama OST (Sexy Tanaka-san)."
+    },
+    {
+      "title": "Chasing Lightning",
+      "release": "crazy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5hfKDfqthxHt6xsgCjimuO",
+      "metrics": {
+        "spotifyStreams": 11603359,
+        "spotifyDaily": 4241,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "CRAZY",
+      "release": "crazy",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "n6B5gQXlB-0",
+      "spotifyId": "4gxEY3Mh5FZZDAJAKPNrCS",
+      "metrics": {
+        "spotifyStreams": 529746833,
+        "spotifyDaily": 290584,
+        "youtubeViews": 243081593,
+        "circlePeak": 22,
+        "globalPeak": 17
+      }
+    },
+    {
+      "title": "Pierrot",
+      "release": "crazy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "411fZBnpfU4eIDIZmDKswx",
+      "metrics": {
+        "spotifyStreams": 60661665,
+        "spotifyDaily": 23355,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "1-800-hot-n-fun",
+      "release": "crazy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7vjfnsnDXZGK4PSq54ISjc",
+      "metrics": {
+        "spotifyStreams": 134296152,
+        "spotifyDaily": 61123,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Crazier",
+      "release": "crazy",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "3druZC9WrM7UUv82PX0SfA",
+      "metrics": {
+        "spotifyStreams": 20936958,
+        "spotifyDaily": 8513,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Star Signs",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7kA3kBKehViV54RtFet6Bl",
+      "metrics": {
+        "spotifyStreams": 18152469,
+        "spotifyDaily": 8481,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Japanese b-side on the Japanese “CRAZY” single."
+    },
+    {
+      "title": "Born Fire",
+      "release": "hot",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2FktPXK8yLMFyx6ZTQtRSm",
+      "metrics": {
+        "spotifyStreams": 10604018,
+        "spotifyDaily": 3531,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "HOT",
+      "release": "hot",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "r9AEGPB6qIU",
+      "spotifyId": "406IpEtZPvbxApWTGM3twY",
+      "metrics": {
+        "spotifyStreams": 207578346,
+        "spotifyDaily": 154058,
+        "youtubeViews": 84733705,
+        "circlePeak": 9,
+        "globalPeak": 45
+      }
+    },
+    {
+      "title": "Come Over",
+      "release": "hot",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "z_uqieM8VGM",
+      "spotifyId": "1tI8Ubt5VEMWDoGL08pomF",
+      "metrics": {
+        "spotifyStreams": 90339263,
+        "spotifyDaily": 44029,
+        "youtubeViews": 17526387,
+        "circlePeak": 94,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Ash",
+      "release": "hot",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "5o4U0weUIAXolji4sEAnjI",
+      "metrics": {
+        "spotifyStreams": 50284948,
+        "spotifyDaily": 27847,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "So Cynical (Badum)",
+      "release": "hot",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1Hw8WhXlRjfUFDMykf92gA",
+      "metrics": {
+        "spotifyStreams": 33462892,
+        "spotifyDaily": 18670,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Kawaii (Prod. Gen Hoshino)",
+      "year": 2025,
+      "kind": "ost",
+      "youtubeId": "DY4ckIx94xw",
+      "spotifyId": "0M47xHUyYQvhSnso8GFHSA",
+      "metrics": {
+        "spotifyStreams": 15107788,
+        "spotifyDaily": 8477,
+        "youtubeViews": 13541259,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Japanese song for My Melody & Kuromi."
+    },
+    {
+      "title": "DIFFERENT",
+      "release": "different",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "HFZUAXhdnHk",
+      "spotifyId": "0c6PVOqHNDuhH6uNfA13IX",
+      "metrics": {
+        "spotifyStreams": 55518575,
+        "spotifyDaily": 38754,
+        "youtubeViews": 28092602,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Original Japanese single."
+    },
+    {
+      "title": "The Noise (with YOASOBI)",
+      "year": 2025,
+      "kind": "collab",
+      "credited": "LE SSERAFIM & YOASOBI",
+      "spotifyId": "1uB20TujpjHQZpFRxsbnI7",
+      "metrics": {
+        "spotifyStreams": 4311245,
+        "spotifyDaily": 4633,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "SPAGHETTI (feat. j-hope of BTS)",
+      "release": "spaghetti",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "TvVtYaqCni8",
+      "spotifyId": "2N9miXnewVmUrgl6JSK1FI",
+      "metrics": {
+        "spotifyStreams": 326100822,
+        "spotifyDaily": 275764,
+        "youtubeViews": 152232590,
+        "circlePeak": 5,
+        "globalPeak": 6
+      }
+    },
+    {
+      "title": "Pearlies (My oyster is the world)",
+      "release": "spaghetti",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2CfVDYfw0B4WUHaWxyjsU3",
+      "metrics": {
+        "spotifyStreams": 26323918,
+        "spotifyDaily": 20191,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Pureflow",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0mgbaZyS4BCJjJ3EeG0TXm",
+      "metrics": {
+        "spotifyStreams": 3629598,
+        "spotifyDaily": 8761,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "BOOMPALA",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "V1Lr-_AxeR8",
+      "spotifyId": "41d2WjuL0ikRKVjxmL7ZFz",
+      "metrics": {
+        "spotifyStreams": 109856323,
+        "spotifyDaily": 280701,
+        "youtubeViews": 32554742,
+        "circlePeak": 18,
+        "globalPeak": 98
+      }
+    },
+    {
+      "title": "CELEBRATION",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "pre-release",
+      "youtubeId": "a2grcJdfXmY",
+      "spotifyId": "3OKvpTlnhvj8u6fbV53kqC",
+      "metrics": {
+        "spotifyStreams": 62413181,
+        "spotifyDaily": 117415,
+        "youtubeViews": 20392404,
+        "circlePeak": 103,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Creatures",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0HsgIz531mkdxly35wKcwj",
+      "metrics": {
+        "spotifyStreams": 7821457,
+        "spotifyDaily": 19648,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "iffy iffy",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "27UQUnxpR2e8zrrMUVcbc9",
+      "metrics": {
+        "spotifyStreams": 16888470,
+        "spotifyDaily": 45357,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Need Your Company",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "5JDDrQN4rzCOo6UniZEwq0",
+      "metrics": {
+        "spotifyStreams": 8981688,
+        "spotifyDaily": 24618,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Sonder",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6dPtt7EhUj8YQQ0IFVCQRm",
+      "metrics": {
+        "spotifyStreams": 8667854,
+        "spotifyDaily": 21436,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Saki (feat. Aliyah's Interlude)",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "7r2SJUMWUwghdXczQDSYST",
+      "metrics": {
+        "spotifyStreams": 9785021,
+        "spotifyDaily": 38926,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Irony",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "49CeyCugXaZV05J82ejVQh",
+      "metrics": {
+        "spotifyStreams": 9909662,
+        "spotifyDaily": 30361,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Trust Exercise",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3GY9Xp0U5rb7qYQVRSQqwh",
+      "metrics": {
+        "spotifyStreams": 8895333,
+        "spotifyDaily": 22578,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Liminal Space",
+      "release": "pureflow-pt1",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "5oVTzymB1OsLk3qsEHndYQ",
+      "metrics": {
+        "spotifyStreams": 2841970,
+        "spotifyDaily": 6628,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "ICONIC BY MISTAKE",
+      "release": "iconic-by-mistake",
+      "year": 2026,
+      "kind": "single",
+      "credited": "LE SSERAFIM, ILLIT & KATSEYE",
+      "youtubeId": "27C4pfRsf9g",
+      "spotifyId": "6fl4Gu0lJm5hc8FM5JzCZD",
+      "metrics": {
+        "spotifyStreams": 254254484,
+        "spotifyDaily": 739480,
+        "youtubeViews": 215058225,
+        "circlePeak": 123,
+        "globalPeak": 23
+      }
+    },
+    {
+      "title": "Made My Night",
+      "release": "made-my-night",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "Y1Lah0BM0KQ",
+      "spotifyId": "5MOIAV008posdOGmxiJBsi",
+      "metrics": {
+        "spotifyStreams": 29941636,
+        "spotifyDaily": 239916,
+        "youtubeViews": 19158866,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "AEIOU",
+      "release": "made-my-night",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6Ygy2plo12TdF66rUjaMML",
+      "metrics": {
+        "spotifyStreams": 6527969,
+        "spotifyDaily": 50809,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "butterflies (TAEHYUN feat. Kim Chaewon)",
+      "year": 2025,
+      "kind": "collab",
+      "credited": "TAEHYUN of TXT feat. Kim Chaewon",
+      "spotifyId": "0VdikQbDdOqxdWQyYsLmne",
+      "metrics": {
+        "spotifyStreams": 30789387,
+        "spotifyDaily": 17492,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — LE SSERAFIM Spotify songs (data dated 2026-11-25)",
+      "url": "https://kworb.net/spotify/artist/4SpbR6yFEvexJuaBpgAU5p_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "youtubeAlt": {
+      "name": "IMVDb — LE SSERAFIM videography",
+      "url": "https://imvdb.com/n/le-sserafim",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — Le Sserafim discography",
+      "url": "https://en.wikipedia.org/wiki/Le_Sserafim_discography",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — LE SSERAFIM album articles (Fearless, Antifragile, Unforgiven, Easy, Crazy, Hot, Pureflow Pt. 1)",
+      "url": "https://en.wikipedia.org/wiki/Pureflow_Pt._1",
+      "retrieved": "2026-11-29"
+    },
+    "madeMyNight": {
+      "name": "kpopofficial — Made My Night single album; Sports Kyunghyang chart reports",
+      "url": "https://kpopofficial.com/album/le-sserafim-made-my-night/",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — LE SSERAFIM members profile",
+      "url": "https://kprofiles.com/le-sserafim-members-profile/",
+      "retrieved": "2026-11-29"
+    },
+    "group": {
+      "name": "Wikipedia — Le Sserafim",
+      "url": "https://en.wikipedia.org/wiki/Le_Sserafim",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts read from each official MV on HYBE LABELS)",
+      "url": "https://www.youtube.com/@HYBELABELS",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "MV views are exact counts read from each official MV’s YouTube page (HYBE LABELS) on 2026-11-29; IDs from IMVDb. Performance films, choreography versions, the BOOMPALA “Official Film” remix video and Japanese/English-version MVs are not counted. “Impurities” has its own official MV and is counted.",
+    "Wikipedia’s “other charted songs” table has no Billboard Global 200 column, so b-sides are recorded as NC on the global chart; b-sides not in any table are recorded NC on Circle too, matching how ATEEZ/Stray Kids b-sides were handled.",
+    "Made My Night (Sept 2026) is not yet in Wikipedia’s discography tables, so its Circle peak, Billboard Global peak and Circle album sales are unknown (null). It reached #14 on Billboard Bubbling Under Hot 100 and #1 on the Oricon daily single chart (Sports Kyunghyang).",
+    "Re-recorded “2023 Ver.” tracks on UNFORGIVEN, Japanese/English versions, member versions, remixes, sped-up/slowed versions and instrumentals were dropped. The Japanese single “DIFFERENT” is an original Japanese song and is kept.",
+    "Japanese b-sides “Jewelry” and “Star Signs” and the OST songs have no release entry (Japanese single track lists and release dates weren’t available); placed by year only.",
+    "SPAGHETTI’s Spotify total is the main track (the kworb title has no feature credit); the separate member version is not counted.",
+    "Heights and MBTI are self-reported (kprofiles); Yunjin listed as 172.3 cm and Kazuha 169.9 cm, rounded.",
+    "Release sales are Circle (KOR) figures from Wikipedia’s discography page."
+  ]
+}
