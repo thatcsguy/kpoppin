@@ -1,0 +1,2798 @@
+{
+  "slug": "hearts2hearts",
+  "name": "Hearts2Hearts",
+  "hangul": "하츠투하츠",
+  "agency": "SM Entertainment",
+  "debut": "2025-02-24",
+  "debutSong": "The Chase",
+  "fandom": "S2U (하츄)",
+  "tagline": "SM’s eight-member girl group (aespa’s and Red Velvet’s label-mates): bright, catchy pop, a viral #1 with “RUDE!”, and a sweep of rookie awards.",
+  "intro": "Hearts2Hearts (the “S2” is a heart emoticon) is SM Entertainment’s first new girl group since aespa, announced in 2023 and delayed three times before the eight members were finally revealed at SM Town Live in January 2025. Carmen, the Indonesian main vocalist, leader Jiwoo, Yuha, Stella, Juun, A-na, Ian and the very young maknae Ye-on debuted in February 2025 with “The Chase” and took home Best New Artist at both MAMA and the Melon Music Awards that year. Their sound is light, melodic pop; the summer single “STYLE” grew them steadily, and in 2026 “RUDE!”, with its viral spoken interlude, became their first #1 in Korea. They debuted in Japan in August 2026.",
+  "startHere": [
+    {
+      "title": "RUDE!",
+      "why": "The breakout: #1 in Korea, their most-streamed song by far and their most-viewed MV."
+    },
+    {
+      "title": "STYLE",
+      "why": "The breezy summer single that made them a streaming staple; their second-most-viewed MV."
+    },
+    {
+      "title": "The Chase",
+      "why": "The debut song, with a dreamy, mysterious concept that set up the group."
+    },
+    {
+      "title": "FOCUS",
+      "why": "Title track of the first EP and a sleeker, more grown-up side of them."
+    },
+    {
+      "title": "Lemon Tang",
+      "why": "The 2026 summer title track from their best-selling album."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "carmen",
+      "stageName": "Carmen",
+      "hangul": "카르멘",
+      "birthName": "Nyoman Ayu Carmenita",
+      "birthday": "2006-03-28",
+      "birthplace": "Denpasar, Bali, Indonesia",
+      "nationality": "Indonesian",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "heightCm": "168",
+      "mbti": "ENFJ",
+      "symbol": "🌴",
+      "color": "#0e9f8e",
+      "recognitionTips": [
+        "The only member who isn't Korean: she's Indonesian, from Bali.",
+        "Main vocalist, so the big sustained notes in the choruses are usually hers.",
+        "The oldest member (born March 2006)."
+      ],
+      "facts": [
+        "Speaks Indonesian, Korean and English; her mother is the Indonesian singer Ayu Handayani.",
+        "Auditioned for SM over Zoom and says she sang around 100 songs along the way.",
+        "Plays piano, guitar, drums and violin, and likes showing off finger tricks.",
+        "Names BoA, Taeyeon and Ariana Grande as role models."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793336115365-tnag4l-0.jpg",
+          "alt": "Carmen — The Chase Debut Showcase (2025-02-24)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250224-Hearts2Hearts-Carmen-1st-Single-Album-The-Chase-Debut-Showcase",
+          "caption": "The Chase Debut Showcase · 2025-02-24",
+          "shoot": "2025-02-24 1st-single-album-the-chase"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793366129393-27r5xf-0.jpg",
+          "alt": "Carmen — Music Bank (2025-02-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250228-CARMEN-AT-MUSIC-BANK",
+          "caption": "Music Bank · 2025-02-28",
+          "shoot": "2025-02-28 music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/d6/0/250301-CARMEN-AT-MINI-FANMEETING-documents-1.jpeg",
+          "alt": "Carmen — Mini Fanmeeting (2025-03-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250301-CARMEN-AT-MINI-FANMEETING",
+          "caption": "Mini Fanmeeting · 2025-03-01",
+          "shoot": "2025-03-01 mini-fanmeeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793374351814-nvwk8o-0.jpg",
+          "alt": "Carmen — AM Fansign (2025-03-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250302-CARMEN-AT-AM-FANSIGN",
+          "caption": "AM Fansign · 2025-03-02",
+          "shoot": "2025-03-02 am-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/5d/0/250322-CARMEN-AT-MUSIC-ART-FANSIGN-documents-1.jpeg",
+          "alt": "Carmen — Music Art Fansign (2025-03-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250322-CARMEN-AT-MUSIC-ART-FANSIGN",
+          "caption": "Music Art Fansign · 2025-03-22",
+          "shoot": "2025-03-22 music-art-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787625228944-ovs4iz-0.jpg",
+          "alt": "Carmen — GMP→SHA Airport (2025-04-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250406-carmen-at-gmpsha-airport",
+          "caption": "GMP→SHA Airport · 2025-04-06",
+          "shoot": "2025-04-06 gmpsha-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787677616178-0jjv06-0.jpg",
+          "alt": "Carmen — GMP Airport (2025-05-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250502-carmen-at-gmp-airport",
+          "caption": "GMP Airport · 2025-05-02",
+          "shoot": "2025-05-02 gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787682039536-rhw4dl-0.jpg",
+          "alt": "Carmen — SMTOWN Live in Mexico (2025-05-09)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250509-carmen-at-smtown-live-in-mexico",
+          "caption": "SMTOWN Live in Mexico · 2025-05-09",
+          "shoot": "2025-05-09 smtown-live-in-mexico"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Carmen_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Carmen — Musinsa Beauty Festa pop-up (2025-05-19)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmen_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-19",
+          "shoot": "2025-05-19 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786999991824-sm910e-0.jpg",
+          "alt": "Carmen — SMTOWN Live in Fukuoka (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-carmen-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-01-31",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709350575-j6xsf1-0.jpg",
+          "alt": "Carmen — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-carmen-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787773190218-3bfeaw-0.jpg",
+          "alt": "Carmen — HEARTS2HOUSE Fanmeeting in Seoul D2 (2026-02-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260222-carmen-at-hearts2house-fanmeeting-in-seoul-d2",
+          "caption": "HEARTS2HOUSE Fanmeeting in Seoul D2 · 2026-02-22",
+          "shoot": "2026-02-22 hearts2house-fanmeeting-in-seoul-d2"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788671227576-0zswvg-0.jpg",
+          "alt": "Carmen — Instagram update (2026-02-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260226-hearts2hearts-instagram-update-carmen",
+          "caption": "Instagram update · 2026-02-26",
+          "shoot": "2026-02-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773654518468-mx7wcd-0.png",
+          "alt": "Carmen — RUDE! at MBC Show Champion (2026-03-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260314-carmen-rude-at-mbc-show-champion",
+          "caption": "RUDE! at MBC Show Champion · 2026-03-14",
+          "shoot": "2026-03-14 rude-at-mbc-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778678350304-sg916h-0.jpg",
+          "alt": "Carmen — Instagram update (2026-05-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260513-hearts2hearts-instagram-update-carmen",
+          "caption": "Instagram update · 2026-05-13",
+          "shoot": "2026-05-13 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782710633159-0b5agy-0.jpg",
+          "alt": "Carmen — Instagram update (2026-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-hearts2hearts-instagram-update-carmen",
+          "caption": "Instagram update · 2026-06-27",
+          "shoot": "2026-06-27 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783043408836-54isff-0.jpg",
+          "alt": "Carmen — Lemon Tang at SBS Inkigayo (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-carmen-lemon-tang-at-sbs-inkigayo-on-site-photos",
+          "caption": "Lemon Tang at SBS Inkigayo · 2026-06-28",
+          "shoot": "2026-06-28 lemon-tang-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784149068122-iqgo2a-0.jpg",
+          "alt": "Carmen — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-carmen-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552471536-6hndgc-0.jpg",
+          "alt": "Carmen — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-carmen-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791294745125-xdifvu-0.jpg",
+          "alt": "Carmen — Twitter update (2026-10-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261006-hearts2hearts-twitter-update-carmen",
+          "caption": "Twitter update · 2026-10-06",
+          "shoot": "2026-10-06 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795200943559-zrru0j-0.jpg",
+          "alt": "Carmen — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-carmen-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795367079107-gke8a2-0.jpg",
+          "alt": "Carmen — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-carmen-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795452077099-cpyuay-0.jpg",
+          "alt": "Carmen — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-carmen-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795799216613-ptxfsr-0.jpg",
+          "alt": "Carmen — GMP→KIX Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-carmen-at-gmp-kix-airports",
+          "caption": "GMP→KIX Airport · 2026-11-27",
+          "shoot": "2026-11-27 gmp-kix-airports"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842272400-23nrmq-0.jpg",
+          "alt": "Carmen — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-carmen-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042278082-tgb0r0-0.png",
+          "alt": "Carmen — Show! Music Core Lemon Tang (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-carmen-at-show-music-core-lemon-tang",
+          "caption": "Show! Music Core Lemon Tang · 2026-06-27",
+          "shoot": "2026-06-27 show-music-core-lemon-tang"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3ANyoman%20Ayu%20Carmenita"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Carmen"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Carmen"
+        }
+      ]
+    },
+    {
+      "id": "jiwoo",
+      "stageName": "Jiwoo",
+      "hangul": "지우",
+      "birthName": "Choi Ji-woo (최지우)",
+      "birthday": "2006-09-07",
+      "birthplace": "Gangdong-gu, Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader",
+        "Dancer",
+        "Rapper",
+        "Vocalist",
+        "Visual"
+      ],
+      "heightCm": "168–169",
+      "mbti": "INFJ",
+      "symbol": "🍓",
+      "color": "#e0457b",
+      "recognitionTips": [
+        "The leader: she speaks first for the group and leads the greeting.",
+        "Six or seven years of ballet show in her lines; one of the taller members at about 168 cm.",
+        "Often wears glasses off-stage."
+      ],
+      "facts": [
+        "Was scouted in sixth grade at a convenience store and trained for about six years.",
+        "Can juggle, and is the group's unofficial photographer.",
+        "Her baptismal name is Stella, the same as her bandmate's stage name."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793344865159-ior24y-0.jpg",
+          "alt": "Jiwoo — M Countdown (2025-02-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250227-jiwoo-at-mcoundown",
+          "caption": "M Countdown · 2025-02-27",
+          "shoot": "2025-02-27 mcoundown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787670175117-fvcryq-0.jpg",
+          "alt": "Jiwoo — ICN Airport (2025-04-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250426-jiwoo-at-icn-airport",
+          "caption": "ICN Airport · 2025-04-26",
+          "shoot": "2025-04-26 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787679142444-lzny8k-0.jpg",
+          "alt": "Jiwoo — GMP Airport (2025-05-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250504-jiwoo-at-gmp-airport",
+          "caption": "GMP Airport · 2025-05-04",
+          "shoot": "2025-05-04 gmp-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/5/250510-JIWOO-at-KIIS-FM-Wango-Tango-documents-1.jpeg",
+          "alt": "Jiwoo — KIIS FM Wango Tango (2025-05-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-JIWOO-at-KIIS-FM-Wango-Tango",
+          "caption": "KIIS FM Wango Tango · 2025-05-10",
+          "shoot": "2025-05-10 kiis-fm-wango-tango"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Jiwoo_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Jiwoo — Musinsa Beauty Festa pop-up (2025-05-19)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiwoo_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-19",
+          "shoot": "2025-05-19 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787686407761-jywtvn-1.jpg",
+          "alt": "Jiwoo — KMStation Fansign in Hangzhou (2025-06-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250608-jiwoo-at-kmstation-fansign-in-hangzhou",
+          "caption": "KMStation Fansign in Hangzhou · 2025-06-08",
+          "shoot": "2025-06-08 kmstation-fansign-in-hangzhou"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794952729445-kclqbm-0.png",
+          "alt": "Jiwoo — STYLE at Show! Music Core (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-jiwoo-at-style-at-show-music-core-on-site-photos",
+          "caption": "STYLE at Show! Music Core · 2025-06-21",
+          "shoot": "2025-06-21 style-at-show-music-core"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787701683563-bhlmag-0.jpg",
+          "alt": "Jiwoo — ICN Airport (2025-07-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250704-jiwoo-at-icn-airport",
+          "caption": "ICN Airport · 2025-07-04",
+          "shoot": "2025-07-04 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/20/4/250727-JIWOO-at-2025-SBS-Gayo-Daejeon-Summer-D2-documents-2.jpeg",
+          "alt": "Jiwoo — 2025 SBS Gayo Daejeon Summer D2 (2025-07-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250727-jiwoo-at-2025-sbs-gayo-daejeon-summer-d2",
+          "caption": "2025 SBS Gayo Daejeon Summer D2 · 2025-07-27",
+          "shoot": "2025-07-27 2025-sbs-gayo-daejeon-summer"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/2/250917-Jiwoo-at-KHU-Hanyang-University-documents-1.jpeg",
+          "alt": "Jiwoo — KHU Hanyang University (2025-09-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250917-Jiwoo-at-KHU-Hanyang-University",
+          "caption": "KHU Hanyang University · 2025-09-17",
+          "shoot": "2025-09-17 khu-hanyang-university"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20250926_Hearts2Hearts_Jiwoo%EC%A7%80%EC%9A%B0_(cropped).png/1280px-20250926_Hearts2Hearts_Jiwoo%EC%A7%80%EC%9A%B0_(cropped).png",
+          "alt": "Jiwoo — Marie Claire Korea shoot (2025-09-26)",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250926_Hearts2Hearts_Jiwoo%EC%A7%80%EC%9A%B0_(cropped).png",
+          "caption": "Marie Claire Korea shoot · 2025-09-26",
+          "shoot": "2025-09-26 marie-claire-korea-shoot"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/5/251220-Jiwoo-at-2025-Melon-Music-Awards-documents-1(1).jpeg",
+          "alt": "Jiwoo — The 17th Melon Music Awards (2025-12-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251220-Hearts2Hearts-Jiwoo-at-The-17th-MELON-MUSIC-AWARDS",
+          "caption": "The 17th Melon Music Awards · 2025-12-20",
+          "shoot": "2025-12-20 the-17th-melon-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786999841004-urdl4w-0.jpg",
+          "alt": "Jiwoo — SMTOWN Live in Fukuoka (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-jiwoo-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-01-31",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709359484-jptza7-9.jpg",
+          "alt": "Jiwoo — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-jiwoo-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788670978502-x03hh9-0.jpg",
+          "alt": "Jiwoo — Instagram update (2026-02-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260226-hearts2hearts-instagram-update-jiwoo",
+          "caption": "Instagram update · 2026-02-26",
+          "shoot": "2026-02-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772507412831-vunzdm-0.jpg",
+          "alt": "Jiwoo — Twitter update (2026-03-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260303-hearts2hearts-twitter-update-with-jiwoo",
+          "caption": "Twitter update · 2026-03-03",
+          "shoot": "2026-03-03 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774724855945-pntknh-0.jpg",
+          "alt": "Jiwoo — HEARTS2HOUSE in LA (2026-03-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260322-jiwoo-at-hearts2house-in-la",
+          "caption": "HEARTS2HOUSE in LA · 2026-03-22",
+          "shoot": "2026-03-22 hearts2house-in-la"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042182547-uyntmg-0.png",
+          "alt": "Jiwoo — Show! Music Core Lemon Tang (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-jiwoo-at-show-music-core-lemon-tang",
+          "caption": "Show! Music Core Lemon Tang · 2026-06-27",
+          "shoot": "2026-06-27 show-music-core-lemon-tang"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784148737296-yy7mzc-0.jpg",
+          "alt": "Jiwoo — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-jiwoo-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/20260827_HEARTS2HEARTS_Jiwoo_%40_K-World_Dream_Awards_(1).jpg/1280px-20260827_HEARTS2HEARTS_Jiwoo_%40_K-World_Dream_Awards_(1).jpg",
+          "alt": "Jiwoo — K-World Dream Awards (2026-08-27)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Jiwoo_%40_K-World_Dream_Awards_(1).jpg",
+          "caption": "K-World Dream Awards · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/20260827_HEARTS2HEARTS_Jiwoo_%40_K-World_Dream_Awards_(3).jpg/1280px-20260827_HEARTS2HEARTS_Jiwoo_%40_K-World_Dream_Awards_(3).jpg",
+          "alt": "Jiwoo — K-World Dream Awards (2026-08-27)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Jiwoo_%40_K-World_Dream_Awards_(3).jpg",
+          "caption": "K-World Dream Awards · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552677596-ypk6c2-0.jpg",
+          "alt": "Jiwoo — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-jiwoo-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795191095026-npwqh4-0.jpg",
+          "alt": "Jiwoo — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-jiwoo-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795282794018-1pryla-0.jpg",
+          "alt": "Jiwoo — Animax Musix 2026 (2026-11-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261121-jiwoo-at-animax-musix-2026",
+          "caption": "Animax Musix 2026 · 2026-11-21",
+          "shoot": "2026-11-21 animax-musix-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795451491550-db89yg-0.jpg",
+          "alt": "Jiwoo — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-jiwoo-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795451893789-nwyrh4-0.jpg",
+          "alt": "Jiwoo — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-jiwoo-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842238919-pf21qp-0.jpg",
+          "alt": "Jiwoo — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-jiwoo-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783043231855-88qfda-0.jpg",
+          "alt": "Jiwoo — Lemon Tang at SBS Inkigayo (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-jiwoo-lemon-tang-at-sbs-inkigayo-on-site-photos",
+          "caption": "Lemon Tang at SBS Inkigayo · 2026-06-28",
+          "shoot": "2026-06-28 lemon-tang-at-sbs-inkigayo"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AChoi%20Jiwoo"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Jiwoo10"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Jiwoo"
+        }
+      ]
+    },
+    {
+      "id": "yuha",
+      "stageName": "Yuha",
+      "hangul": "유하",
+      "birthName": "Yu Ha-ram (유하람)",
+      "birthday": "2007-04-12",
+      "birthplace": "Wonju, Gangwon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Dancer"
+      ],
+      "heightCm": "164",
+      "mbti": "INTJ",
+      "symbol": "🎀",
+      "color": "#f08a5d",
+      "recognitionTips": [
+        "The shortest member (about 164 cm).",
+        "An all-rounder who both sings and dances in the front lines.",
+        "The longest trainee in the group, at about eight years."
+      ],
+      "facts": [
+        "Has a twin sister, two minutes older.",
+        "Has perfect pitch and won a prize for piano.",
+        "The group's best Chinese speaker; she also talks in her sleep."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787625204253-cq2ep6-0.jpg",
+          "alt": "Yuha — GMP→SHA Airport (2025-04-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250406-yuha-at-gmpsha-airport",
+          "caption": "GMP→SHA Airport · 2025-04-06",
+          "shoot": "2025-04-06 gmpsha-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787626686180-vfxm3k-0.jpg",
+          "alt": "Yuha — ICN→CGK Airport (2025-04-24)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250424-yuha-at-icncgk-airport",
+          "caption": "ICN→CGK Airport · 2025-04-24",
+          "shoot": "2025-04-24 icncgk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787627284213-hrk7er-0.jpg",
+          "alt": "Yuha — Cafe Event Fansign in Jakarta (2025-04-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250425-yuha-at-cafe-event-fansign-in-jakarta",
+          "caption": "Cafe Event Fansign in Jakarta · 2025-04-25",
+          "shoot": "2025-04-25 cafe-event-fansign-in-jakarta"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787674722228-vob4rn-0.jpg",
+          "alt": "Yuha — Seoul Spring Festa 2025 Seoul Wonder Show (2025-04-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250430-yuha-at-seoul-spring-festa-2025-seoul-wonder-show",
+          "caption": "Seoul Spring Festa 2025 Seoul Wonder Show · 2025-04-30",
+          "shoot": "2025-04-30 seoul-spring-festa-2025-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787677791817-bg4a1c-0.jpg",
+          "alt": "Yuha — GMP Airport (2025-05-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250502-yuha-at-gmp-airport",
+          "caption": "GMP Airport · 2025-05-02",
+          "shoot": "2025-05-02 gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787682338803-9omjlv-0.jpg",
+          "alt": "Yuha — KIIS FM Wango Tango (2025-05-10)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250510-yuha-at-kiis-fm-wango-tango",
+          "caption": "KIIS FM Wango Tango · 2025-05-10",
+          "shoot": "2025-05-10 kiis-fm-wango-tango"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yuha_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Yuha_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Yuha — Musinsa Beauty Festa pop-up (2025-05-19)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuha_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-19",
+          "shoot": "2025-05-19 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794955402302-4bmv2e-0.png",
+          "alt": "Yuha — Show! Music Core for STYLE (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-yuha-at-show-music-core-for-style-on-site-photos",
+          "caption": "Show! Music Core for STYLE · 2025-06-21",
+          "shoot": "2025-06-21 show-music-core-for-style"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/5/250917-YUHA-AT-HANGYANG-UNIVERSITY-documents-1.jpeg",
+          "alt": "Yuha — KHU Hanyang University (2025-09-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250917-Yuha-at-KHU-Hanyang-University",
+          "caption": "KHU Hanyang University · 2025-09-17",
+          "shoot": "2025-09-17 khu-hanyang-university"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787705627930-c67urp-0.jpg",
+          "alt": "Yuha — ICN Airport (2025-09-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250920-yuha-at-icn-airport",
+          "caption": "ICN Airport · 2025-09-20",
+          "shoot": "2025-09-20 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/3d/4/251220-YUHA-at-2025-Melon-Music-Awards-documents-1.jpeg",
+          "alt": "Yuha — 2025 Melon Music Awards (2025-12-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251220-YUHA-at-2025-Melon-Music-Awards",
+          "caption": "2025 Melon Music Awards · 2025-12-20",
+          "shoot": "2025-12-20 2025-melon-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787000298514-m61g5q-0.jpg",
+          "alt": "Yuha — SMTOWN Live in Fukuoka (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-yuha-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-01-31",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786995184541-nhmbgq-0.jpg",
+          "alt": "Yuha — SMTOWN Live in Fukuoka (2026-02-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260201-yuha-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-02-01",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709334161-jmdw8p-0.jpg",
+          "alt": "Yuha — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-yuha-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788671459113-os0gbx-0.jpg",
+          "alt": "Yuha — Instagram update (2026-02-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260226-hearts2hearts-instagram-update-yuha",
+          "caption": "Instagram update · 2026-02-26",
+          "shoot": "2026-02-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042379591-t7fhkl-0.png",
+          "alt": "Yuha — Lemon Tang at Show! Music Core (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-yuha-lemon-tang-at-show-music-core-on-site-photos",
+          "caption": "Lemon Tang at Show! Music Core · 2026-06-27",
+          "shoot": "2026-06-27 lemon-tang-at-show-music"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783043590985-ds4icq-0.jpg",
+          "alt": "Yuha — SBS Inkigayo Lemon Tang (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-yuha-at-sbs-inkigayo-lemon-tang",
+          "caption": "SBS Inkigayo Lemon Tang · 2026-06-28",
+          "shoot": "2026-06-28 sbs-inkigayo-lemon-tang"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1782918693785-bssyzu-0.jpg",
+          "alt": "Yuha — Instagram update (2026-07-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260701-hearts2hearts-instagram-update-yuha",
+          "caption": "Instagram update · 2026-07-01",
+          "shoot": "2026-07-01 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784148846338-465onl-0.jpg",
+          "alt": "Yuha — Lemon Tang at Inkigayo (2026-07-15)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260715-yuha-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-15",
+          "shoot": "2026-07-15 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20260827_HEARTS2HEARTS_Yuha_%40_K-World_Dream_Awards.jpg/1280px-20260827_HEARTS2HEARTS_Yuha_%40_K-World_Dream_Awards.jpg",
+          "alt": "Yuha — K-World Dream Awards (2026-08-27)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Yuha_%40_K-World_Dream_Awards.jpg",
+          "caption": "K-World Dream Awards · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552621507-lasplx-0.jpg",
+          "alt": "Yuha — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-yuha-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795201278655-weye4c-0.jpg",
+          "alt": "Yuha — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-yuha-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795283039770-v4ghle-0.jpg",
+          "alt": "Yuha — Animax Musix 2026 (2026-11-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261121-yuha-at-animax-musix-2026",
+          "caption": "Animax Musix 2026 · 2026-11-21",
+          "shoot": "2026-11-21 animax-musix-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795452179234-ddsf2l-0.jpg",
+          "alt": "Yuha — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-yuha-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795452368861-w38jt0-2.jpg",
+          "alt": "Yuha — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-yuha-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842304290-v9b8zu-0.jpg",
+          "alt": "Yuha — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-yuha-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782132429993-7gnpfm-0.jpg",
+          "alt": "Yuha — Lemon Tang Comeback Showcase (2026-06-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260622-yuha-at-lemon-tang-comeback-showcase",
+          "caption": "Lemon Tang Comeback Showcase · 2026-06-22",
+          "shoot": "2026-06-22 lemon-tang-comeback-showcase"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AYu%20Ha-ram"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Yuha"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Yuha"
+        }
+      ]
+    },
+    {
+      "id": "stella",
+      "stageName": "Stella",
+      "hangul": "스텔라",
+      "birthName": "Kim Da-hyun (김다현)",
+      "birthday": "2007-06-18",
+      "birthplace": "Ulsan, South Korea",
+      "nationality": "Korean-Canadian",
+      "positions": [
+        "Vocalist"
+      ],
+      "heightCm": "167",
+      "mbti": "ENTP",
+      "symbol": "🧁",
+      "color": "#9b6bd6",
+      "recognitionTips": [
+        "Fluent English speaker who grew up in Vancouver, so she often handles English in interviews.",
+        "Left-handed: watch which hand holds the mic.",
+        "A vocalist; one of the two members born in 2007, with Yuha."
+      ],
+      "facts": [
+        "Moved to Vancouver at about four or five and grew up there.",
+        "Holds a taekwondo black belt.",
+        "Trained at a music academy in Busan before SM, and is known for falling asleep sitting up."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793378893113-3w67hf-0.jpg",
+          "alt": "Stella — AM Fansign (2025-03-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250302-STELLA-AT-AM-FANSIGN",
+          "caption": "AM Fansign · 2025-03-02",
+          "shoot": "2025-03-02 am-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787601287141-5x8g7d-0.jpg",
+          "alt": "Stella — SBS Radio Station (2025-03-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250305-stella-at-sbs-radio-station",
+          "caption": "SBS Radio Station · 2025-03-05",
+          "shoot": "2025-03-05 sbs-radio-station"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787625209746-5b093q-0.jpg",
+          "alt": "Stella — GMP→SHA Airport (2025-04-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250406-stella-at-gmpsha-airport",
+          "caption": "GMP→SHA Airport · 2025-04-06",
+          "shoot": "2025-04-06 gmpsha-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787674825590-d8gbhf-0.jpg",
+          "alt": "Stella — Seoul Spring Festa 2025 Seoul Wonder Show (2025-04-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250430-stella-at-seoul-spring-festa-2025-seoul-wonder-show",
+          "caption": "Seoul Spring Festa 2025 Seoul Wonder Show · 2025-04-30",
+          "shoot": "2025-04-30 seoul-spring-festa-2025-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787679328727-cjhiwi-0.jpg",
+          "alt": "Stella — GMP Airport (2025-05-04)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250504-stella-at-gmp-airport",
+          "caption": "GMP Airport · 2025-05-04",
+          "shoot": "2025-05-04 gmp-airport"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Stella — Musinsa Beauty Festa pop-up (2025-05-20)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-20",
+          "shoot": "2025-05-20 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794955714111-7py7nz-0.png",
+          "alt": "Stella — STYLE Music Core (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-hearts2hearts-style-music-core-on-site-photo-stella",
+          "caption": "STYLE Music Core · 2025-06-21",
+          "shoot": "2025-06-21 style-music-core-on-site"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778009658570-2isvp3-0.jpg",
+          "alt": "Stella — High Five Event (2025-12-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-Stella-at-High-Five-Event",
+          "caption": "High Five Event · 2025-12-14",
+          "shoot": "2025-12-14 high-five-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/3/251215-Stella-at-FOCUS-Tokyo-Open-Space-Event-documents-1.jpeg",
+          "alt": "Stella — FOCUS Tokyo Open Space Event (2025-12-15)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251215-Stella-at-FOCUS-Tokyo-Open-Space-Event",
+          "caption": "FOCUS Tokyo Open Space Event · 2025-12-15",
+          "shoot": "2025-12-15 focus-tokyo-open-space-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783365767005-s2yxgs-0.jpg",
+          "alt": "Stella — KMStation Fansign in Shanghai D1 (2026-01-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260117-stella-at-kmstation-fansign-in-shanghai-d1",
+          "caption": "KMStation Fansign in Shanghai D1 · 2026-01-17",
+          "shoot": "2026-01-17 kmstation-fansign-in-shanghai-d1"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786995445927-w8d14o-0.jpg",
+          "alt": "Stella — SMTOWN Live in Fukuoka (2026-02-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260201-stella-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-02-01",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709330053-tyhj5g-0.jpg",
+          "alt": "Stella — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-stella-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773654585377-w0aqvf-0.png",
+          "alt": "Stella — RUDE! at MBC Show Champion (2026-03-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260314-stella-rude-at-mbc-show-champion",
+          "caption": "RUDE! at MBC Show Champion · 2026-03-14",
+          "shoot": "2026-03-14 rude-at-mbc-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781379979387-0n9la9-0.jpg",
+          "alt": "Stella — Twitter update (2026-06-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260612-hearts2hearts-twitter-update-stella",
+          "caption": "Twitter update · 2026-06-12",
+          "shoot": "2026-06-12 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784301132577-8d9rj2-0.jpg",
+          "alt": "Stella — Twitter Japan update Happy Stella Day (2026-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260618-hearts2hearts-twitter-japan-update-happy-stella-day",
+          "caption": "Twitter Japan update Happy Stella Day · 2026-06-18",
+          "shoot": "2026-06-18 twitter-japan-update-happy-day"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781725756487-szt2m8-0.jpg",
+          "alt": "Stella — Twitter update Happy Stella Day (2026-06-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260618-hearts2hearts-twitter-update-happy-stella-day",
+          "caption": "Twitter update Happy Stella Day · 2026-06-18",
+          "shoot": "2026-06-18 twitter-update-happy-day"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042683030-wdagmc-0.png",
+          "alt": "Stella — Lemon Tang at Show! Music Core (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-lemon-tang-at-show-music-core-on-site-photos-stella",
+          "caption": "Lemon Tang at Show! Music Core · 2026-06-27",
+          "shoot": "2026-06-27 lemon-tang-at-show-music"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783041404946-649cbx-2.jpg",
+          "alt": "Stella — Lemon Tang at SBS Inkigayo (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-lemon-tang-at-sbs-inkigayo-on-site-photos-stella",
+          "caption": "Lemon Tang at SBS Inkigayo · 2026-06-28",
+          "shoot": "2026-06-28 lemon-tang-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784148509490-npg09z-0.jpg",
+          "alt": "Stella — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-stella-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785815792223-m01kms-0.jpg",
+          "alt": "Stella — Twitter update (2026-08-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260804-hearts2hearts-twitter-update-with-stella",
+          "caption": "Twitter update · 2026-08-04",
+          "shoot": "2026-08-04 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552872702-pn72cj-0.jpg",
+          "alt": "Stella — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-stella-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795283111986-gwhq8s-0.jpg",
+          "alt": "Stella — Animax Musix 2026 (2026-11-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261121-stella-at-animax-musix-2026",
+          "caption": "Animax Musix 2026 · 2026-11-21",
+          "shoot": "2026-11-21 animax-musix-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795367418003-3woq2x-0.jpg",
+          "alt": "Stella — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-stella-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795453151231-nfyi95-0.jpg",
+          "alt": "Stella — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-stella-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842341227-2cdtgj-0.jpg",
+          "alt": "Stella — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-stella-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795201090829-ajpyko-0.jpg",
+          "alt": "Stella — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-stella-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AStella%20%28South%20Korean%20pop%20singer%29"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Stella"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Stella"
+        }
+      ]
+    },
+    {
+      "id": "juun",
+      "stageName": "Juun",
+      "hangul": "주은",
+      "birthName": "Kim Ju-eun (김주은)",
+      "birthday": "2008-12-03",
+      "birthplace": "Goyang, Gyeonggi, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Dancer",
+        "Rapper",
+        "Vocalist"
+      ],
+      "heightCm": "166",
+      "mbti": "ISFJ",
+      "symbol": "👽",
+      "color": "#6a8f3a",
+      "recognitionTips": [
+        "The main dancer: the sharpest, hardest-hitting moves in the dance breaks.",
+        "Has a husky, low voice that stands out on her rap and vocal parts.",
+        "Born 17 days before A-na, so the two are the same school year."
+      ],
+      "facts": [
+        "Grew up in Icheon and is known as the fastest in the group at learning choreography.",
+        "Sang Lee Hi's \"Holo\" at her first audition.",
+        "Is scared of flying, and her family has a toy poodle called Haneul."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787615272939-k4eh8s-0.jpg",
+          "alt": "Juun — M Countdown (2025-03-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250306-juun-at-mcountdown",
+          "caption": "M Countdown · 2025-03-06",
+          "shoot": "2025-03-06 mcountdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787617078888-m5d8zz-0.jpg",
+          "alt": "Juun — M Countdown (2025-03-13)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250313-juun-at-mcountdown",
+          "caption": "M Countdown · 2025-03-13",
+          "shoot": "2025-03-13 mcountdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787625183116-c3217d39bc1e-0.jpg",
+          "alt": "Juun — GMP→SHA Airport (2025-04-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250406-juun-at-gmpsha-airport",
+          "caption": "GMP→SHA Airport · 2025-04-06",
+          "shoot": "2025-04-06 gmpsha-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787670170979-unjw5m-0.jpg",
+          "alt": "Juun — ICN Airport (2025-04-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250426-juun-at-icn-airport",
+          "caption": "ICN Airport · 2025-04-26",
+          "shoot": "2025-04-26 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787675044702-92usqn-0.jpg",
+          "alt": "Juun — Seoul Spring Festa 2025 Seoul Wonder Show (2025-04-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250430-juun-at-seoul-spring-festa-2025-seoul-wonder-show",
+          "caption": "Seoul Spring Festa 2025 Seoul Wonder Show · 2025-04-30",
+          "shoot": "2025-04-30 seoul-spring-festa-2025-seoul"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Juun_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Juun — Musinsa Beauty Festa pop-up (2025-05-20)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juun_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-20",
+          "shoot": "2025-05-20 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787692784825-ac87u5-0.jpg",
+          "alt": "Juun — Music Bank (2025-06-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-juun-at-music-bank",
+          "caption": "Music Bank · 2025-06-20",
+          "shoot": "2025-06-20 music-bank"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794955766295-58azc9-0.png",
+          "alt": "Juun — STYLE Music Core (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-hearts2hearts-style-music-core-on-site-photo-juun",
+          "caption": "STYLE Music Core · 2025-06-21",
+          "shoot": "2025-06-21 style-music-core-on-site"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783365722992-8keuni-0.jpg",
+          "alt": "Juun — KMStation Fansign in Shanghai D1 (2026-01-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260117-juun-at-kmstation-fansign-in-shanghai-d1",
+          "caption": "KMStation Fansign in Shanghai D1 · 2026-01-17",
+          "shoot": "2026-01-17 kmstation-fansign-in-shanghai-d1"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787000435277-gubdc1-0.jpg",
+          "alt": "Juun — SMTOWN Live in Fukuoka (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-juun-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-01-31",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786995251399-932kne-0.jpg",
+          "alt": "Juun — SMTOWN Live in Fukuoka (2026-02-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260201-juun-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-02-01",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709185894-306n3t-0.jpg",
+          "alt": "Juun — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-juun-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1785631209973-q7nrmy-0.jpg",
+          "alt": "Juun — Hanteo Music Awards (2026-02-15)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260215-juun-at-hanteo-music-awards",
+          "caption": "Hanteo Music Awards · 2026-02-15",
+          "shoot": "2026-02-15 hanteo-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773310599958-104tsw-0.jpg",
+          "alt": "Juun — RUDE! at SBS Inkigayo (2026-03-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260308-juun-rude-at-sbs-inkigayo-on-site-photos",
+          "caption": "RUDE! at SBS Inkigayo · 2026-03-08",
+          "shoot": "2026-03-08 rude-at-sbs-inkigayo-on"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773654624688-5qguwa-0.png",
+          "alt": "Juun — RUDE! at MBC Show Champion (2026-03-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260314-juun-rude-at-mbc-show-champion",
+          "caption": "RUDE! at MBC Show Champion · 2026-03-14",
+          "shoot": "2026-03-14 rude-at-mbc-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042478812-mwurj6-0.png",
+          "alt": "Juun — Show! Music Core Lemon Tang (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-juun-at-show-music-core-lemon-tang",
+          "caption": "Show! Music Core Lemon Tang · 2026-06-27",
+          "shoot": "2026-06-27 show-music-core-lemon-tang"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784149165664-zjl5ov-0.jpg",
+          "alt": "Juun — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-juun-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/20260827_HEARTS2HEARTS_Juun_%40_K-World_Dream_Awards.jpg/1280px-20260827_HEARTS2HEARTS_Juun_%40_K-World_Dream_Awards.jpg",
+          "alt": "Juun — K-World Dream Awards (2026-08-27)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Juun_%40_K-World_Dream_Awards.jpg",
+          "caption": "K-World Dream Awards · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552560467-al3pbr-0.jpg",
+          "alt": "Juun — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-juun-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794659410187-3aade2-0.jpg",
+          "alt": "Juun — Melon Music Awards MMA 2026 (2026-11-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261114-juun-at-melon-music-awards-mma-2026",
+          "caption": "Melon Music Awards MMA 2026 · 2026-11-14",
+          "shoot": "2026-11-14 melon-music-awards-mma-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795048160971-z2b3mg-0.jpg",
+          "alt": "Juun — GMP→KIX Airport (2026-11-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261118-juun-at-gmpkix-airport",
+          "caption": "GMP→KIX Airport · 2026-11-18",
+          "shoot": "2026-11-18 gmpkix-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795201429609-nyq8lq-0.jpg",
+          "alt": "Juun — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-juun-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795367584131-c94pnj-0.jpg",
+          "alt": "Juun — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-juun-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795553232026-gowxmb-0.jpg",
+          "alt": "Juun — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-juun-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795799788579-iavh7n-0.jpg",
+          "alt": "Juun — GMP→KIX Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-juun-at-gmp-kix-airports",
+          "caption": "GMP→KIX Airport · 2026-11-27",
+          "shoot": "2026-11-27 gmp-kix-airports"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842381110-fr85fd-0.jpg",
+          "alt": "Juun — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-juun-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042982591-62le0r-0.jpg",
+          "alt": "Juun — SBS Inkigayo Lemon Tang (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-juun-at-sbs-inkigayo-lemon-tang",
+          "caption": "SBS Inkigayo Lemon Tang · 2026-06-28",
+          "shoot": "2026-06-28 sbs-inkigayo-lemon-tang"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AJuun"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Juun"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Juun"
+        }
+      ]
+    },
+    {
+      "id": "a-na",
+      "stageName": "A-na",
+      "hangul": "에이나",
+      "birthName": "Roh Yu-na (노유나)",
+      "birthday": "2008-12-20",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Rapper",
+        "Vocalist",
+        "Visual"
+      ],
+      "heightCm": "171",
+      "mbti": "ENFJ",
+      "symbol": "🌻",
+      "color": "#e3a21a",
+      "recognitionTips": [
+        "The tallest member (about 171 cm).",
+        "One of the group's rappers.",
+        "Born in December 2008, the same school year as Juun."
+      ],
+      "facts": [
+        "Grew up in Yongin and joined SM in October 2022.",
+        "Says she is the member who cries most easily, and is a big Detective Conan fan.",
+        "Texts her older sister first thing every morning."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787617083397-46apjr-0.jpg",
+          "alt": "A-na — M Countdown (2025-03-13)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250313-a-na-at-mcountdown",
+          "caption": "M Countdown · 2025-03-13",
+          "shoot": "2025-03-13 mcountdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787626664855-hr6zza-0.jpg",
+          "alt": "A-na — ICN→CGK Airport (2025-04-24)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250424-a-na-at-icncgk-airport",
+          "caption": "ICN→CGK Airport · 2025-04-24",
+          "shoot": "2025-04-24 icncgk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787675099432-s66b0w-0.jpg",
+          "alt": "A-na — Seoul Spring Festa 2025 Seoul Wonder Show (2025-04-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250430-a-na-at-seoul-spring-festa-2025-seoul-wonder-show",
+          "caption": "Seoul Spring Festa 2025 Seoul Wonder Show · 2025-04-30",
+          "shoot": "2025-04-30 seoul-spring-festa-2025-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787677891604-9xoi9n-0.jpg",
+          "alt": "A-na — GMP Airport (2025-05-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250502-a-na-at-gmp-airport",
+          "caption": "GMP Airport · 2025-05-02",
+          "shoot": "2025-05-02 gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787681566409-o5l7b0-0.jpg",
+          "alt": "A-na — ICN Airport (2025-05-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250507-a-na-at-icn-airport",
+          "caption": "ICN Airport · 2025-05-07",
+          "shoot": "2025-05-07 icn-airport"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/A-na_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-A-na_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "A-na — Musinsa Beauty Festa pop-up (2025-05-20)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-na_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-20",
+          "shoot": "2025-05-20 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794955590262-m4as5w-0.png",
+          "alt": "A-na — STYLE Music Core (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-hearts2hearts-style-music-core-on-site-photo-a-na",
+          "caption": "STYLE Music Core · 2025-06-21",
+          "shoot": "2025-06-21 style-music-core-on-site"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/4/251025-A-na-at-Music-Core-Mini-Fanmeeting-documents-1.jpeg",
+          "alt": "A-na — Music Core Mini Fanmeeting (2025-10-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-A-na-at-Music-Core-Mini-Fanmeeting",
+          "caption": "Music Core Mini Fanmeeting · 2025-10-25",
+          "shoot": "2025-10-25 music-core-mini-fanmeeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787000489088-lwqe46-0.jpg",
+          "alt": "A-na — SMTOWN Live in Fukuoka (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-a-na-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-01-31",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786995234751-16fs1f-0.jpg",
+          "alt": "A-na — SMTOWN Live in Fukuoka (2026-02-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260201-a-na-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-02-01",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709131428-hyw5eh-0.jpg",
+          "alt": "A-na — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-a-na-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788671350063-ozqzpf-0.jpg",
+          "alt": "A-na — Instagram update (2026-02-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260226-hearts2hearts-instagram-update-a-na",
+          "caption": "Instagram update · 2026-02-26",
+          "shoot": "2026-02-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786048784139-ics8zc-0.jpg",
+          "alt": "A-na — Twitter update (2026-03-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260314-hearts2hearts-twitter-update-a-na",
+          "caption": "Twitter update · 2026-03-14",
+          "shoot": "2026-03-14 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778677638174-0lrso6-0.jpg",
+          "alt": "A-na — Instagram update (2026-05-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260513-hearts2hearts-instagram-update-a-na",
+          "caption": "Instagram update · 2026-05-13",
+          "shoot": "2026-05-13 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783041992959-dlpkmn-0.png",
+          "alt": "A-na — Lemon Tang at Show! Music Core (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-a-na-lemon-tang-at-show-music-core-on-site-photos",
+          "caption": "Lemon Tang at Show! Music Core · 2026-06-27",
+          "shoot": "2026-06-27 lemon-tang-at-show-music"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783043088955-jkkufm-0.jpg",
+          "alt": "A-na — SBS Inkigayo Lemon Tang (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-a-na-at-sbs-inkigayo-lemon-tang",
+          "caption": "SBS Inkigayo Lemon Tang · 2026-06-28",
+          "shoot": "2026-06-28 sbs-inkigayo-lemon-tang"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784148922044-rd8t2o-0.jpg",
+          "alt": "A-na — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-a-na-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783854106805-up6wk4-0.jpg",
+          "alt": "A-na — Twitter update (2026-07-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-hearts2hearts-twitter-update-with-a-na",
+          "caption": "Twitter update · 2026-07-12",
+          "shoot": "2026-07-12 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784454760399-9a3iy3-0.jpg",
+          "alt": "A-na — Twitter update (2026-07-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260719-hearts2hearts-twitter-update-a-na",
+          "caption": "Twitter update · 2026-07-19",
+          "shoot": "2026-07-19 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552428590-bjb7oq-0.jpg",
+          "alt": "A-na — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-a-na-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795201691492-xrh4z0-0.jpg",
+          "alt": "A-na — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-a-na-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795367803908-9ryntv-0.jpg",
+          "alt": "A-na — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-a-na-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795454683804-icvv6v-2.jpg",
+          "alt": "A-na — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-a-na-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842408368-qi3n1o-0.jpg",
+          "alt": "A-na — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-a-na-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1777724291555-n5u9h2-0.png",
+          "alt": "A-na — Goodbye MC MBC Music Core Special Photos (2026-05-02)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260502-a-na-goodbye-mc-mbc-music-core-special-photos",
+          "caption": "Goodbye MC MBC Music Core Special Photos · 2026-05-02",
+          "shoot": "2026-05-02 goodbye-mc-mbc-music-core"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AA-na"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/A-na"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20A-na"
+        }
+      ]
+    },
+    {
+      "id": "ian",
+      "stageName": "Ian",
+      "hangul": "이안",
+      "birthName": "Jeong I-an (정이안)",
+      "birthday": "2009-10-09",
+      "birthplace": "Jongno-gu, Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Dancer",
+        "Vocalist",
+        "Visual",
+        "Center"
+      ],
+      "heightCm": "165",
+      "mbti": "ESFJ",
+      "symbol": "🫛",
+      "color": "#3b82c4",
+      "recognitionTips": [
+        "Often the center of the formation.",
+        "The group's mood-maker, known for dad jokes.",
+        "Second-youngest (born 2009)."
+      ],
+      "facts": [
+        "Was a child model, and appeared in SM's 30th-anniversary video \"The Future\" before debut.",
+        "Collects perfume.",
+        "Joined SM in October 2022."
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/0b/1/250302-Hearts2Hearts-Ian-The-Chase-at-Inkigayo-documents-1.jpeg",
+          "alt": "Ian — The Chase at Inkigayo (2025-03-02)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250302-Hearts2Hearts-Ian-The-Chase-at-Inkigayo",
+          "caption": "The Chase at Inkigayo · 2025-03-02",
+          "shoot": "2025-03-02 the-chase-at-inkigayo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Ian — Musinsa Beauty Festa pop-up (2025-05-20)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-20",
+          "shoot": "2025-05-20 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://kpopping.com/documents/f9/3/250605-HEARTS2HEART-X-UPDATE-IAN-documents-1.jpeg",
+          "alt": "Ian — X update (2025-06-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250605-HEARTS2HEART-X-UPDATE-IAN",
+          "caption": "X update · 2025-06-05",
+          "shoot": "2025-06-05 x-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787687206554-ftfbxp-0.jpg",
+          "alt": "Ian — HGH→ICN Airport (2025-06-09)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250609-ian-at-hghicn-airport",
+          "caption": "HGH→ICN Airport · 2025-06-09",
+          "shoot": "2025-06-09 hghicn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/c3/4/250620-HEARTS2HEARTS-X-UPDATE-IAN-documents-1.jpeg",
+          "alt": "Ian — X update (2025-06-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250620-HEARTS2HEARTS-X-UPDATE-IAN",
+          "caption": "X update · 2025-06-20",
+          "shoot": "2025-06-20 x-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794955920751-ejckfz-0.png",
+          "alt": "Ian — STYLE Music Core (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-hearts2hearts-style-music-core-on-site-photo-ian",
+          "caption": "STYLE Music Core · 2025-06-21",
+          "shoot": "2025-06-21 style-music-core-on-site"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787700014234-c6ye01-0.jpg",
+          "alt": "Ian — M Countdown (2025-06-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250626-ian-at-mcountdown",
+          "caption": "M Countdown · 2025-06-26",
+          "shoot": "2025-06-26 mcountdown"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787702107356-bz3d8b-0.jpg",
+          "alt": "Ian — GMP→HND Airport (2025-07-04)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250704-ian-at-gmphnd-airport",
+          "caption": "GMP→HND Airport · 2025-07-04",
+          "shoot": "2025-07-04 gmphnd-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/06/0/251018-Hearts2Hearts-Twitter-Ian-documents-1.jpeg",
+          "alt": "Ian — Twitter update (2025-10-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251018-Hearts2Hearts-Twitter-Ian",
+          "caption": "Twitter update · 2025-10-18",
+          "shoot": "2025-10-18 twitter"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/4/251025-Hearts2Hearts-Ian-FOCUS-at-Music-Core-documents-1.jpeg",
+          "alt": "Ian — FOCUS at Music Core (2025-10-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251025-Hearts2Hearts-Ian-FOCUS-at-Music-Core",
+          "caption": "FOCUS at Music Core · 2025-10-25",
+          "shoot": "2025-10-25 focus-at-music-core"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/2/251102-Ian-at-Fansign-event-documents-1.jpeg",
+          "alt": "Ian — NY Music Fansign Event (2025-11-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251102-Ian-at-NY-Music-Fansign-event",
+          "caption": "NY Music Fansign Event · 2025-11-02",
+          "shoot": "2025-11-02 ny-music-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/a9/0/251105-Ian-at-Fansign-event-documents-1.jpeg",
+          "alt": "Ian — Starriver Fansign Event (2025-11-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251105-Ian-at-StarRiver-Fansign-event",
+          "caption": "Starriver Fansign Event · 2025-11-05",
+          "shoot": "2025-11-05 starriver-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/2/251107-Ian-at-SmTown-Store-Fansign-event-documents-1.jpeg",
+          "alt": "Ian — SMTOWN Store Fansign Event (2025-11-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251107-Ian-at-SmTown-Store-Fansign-event",
+          "caption": "SMTOWN Store Fansign Event · 2025-11-07",
+          "shoot": "2025-11-07 smtown-store-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/5/251115-Ian-FOCUS-at-MBC-Show-Music-Core-documents-1.jpeg",
+          "alt": "Ian — FOCUS at MBC Show! Music Core (2025-11-15)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251115-Ian-FOCUS-at-MBC-Show-Music-Core",
+          "caption": "FOCUS at MBC Show! Music Core · 2025-11-15",
+          "shoot": "2025-11-15 focus-at-mbc-show-music"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787000560519-hanplo-0.jpg",
+          "alt": "Ian — SMTOWN Live in Fukuoka (2026-01-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260131-ian-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-01-31",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786995391713-n4fbk9-0.jpg",
+          "alt": "Ian — SMTOWN Live in Fukuoka (2026-02-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260201-ian-at-smtown-live-in-fukuoka",
+          "caption": "SMTOWN Live in Fukuoka · 2026-02-01",
+          "shoot": "2026-01-31 smtown-live-in-fukuoka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787709118087-fqm2uf-0.jpg",
+          "alt": "Ian — ICN→FUK Airport (2026-02-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260202-ian-at-icnfuk-airport",
+          "caption": "ICN→FUK Airport · 2026-02-02",
+          "shoot": "2026-02-02 icnfuk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778677946850-zy6c9t-0.jpg",
+          "alt": "Ian — Instagram update (2026-05-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260513-hearts2hearts-instagram-update-ian",
+          "caption": "Instagram update · 2026-05-13",
+          "shoot": "2026-05-13 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781457045482-mxu4js-0.jpg",
+          "alt": "Ian — Twitter update (2026-06-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-hearts2hearts-twitter-update-ian",
+          "caption": "Twitter update · 2026-06-13",
+          "shoot": "2026-06-13 twitter-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783041781216-utjwft-0.png",
+          "alt": "Ian — Lemon Tang at Show! Music Core (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-lemon-tang-at-show-music-core-ian",
+          "caption": "Lemon Tang at Show! Music Core · 2026-06-27",
+          "shoot": "2026-06-27 lemon-tang-at-show-music"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783043467154-la6l03-0.jpg",
+          "alt": "Ian — Lemon Tang at SBS Inkigayo (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-ian-lemon-tang-at-sbs-inkigayo-on-site-photos",
+          "caption": "Lemon Tang at SBS Inkigayo · 2026-06-28",
+          "shoot": "2026-06-28 lemon-tang-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784148396733-qjiu7i-0.jpg",
+          "alt": "Ian — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-ian-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786358705002-e1am5p-0.jpg",
+          "alt": "Ian — Instagram update (2026-08-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260810-hearts2hearts-instagram-update-ian",
+          "caption": "Instagram update · 2026-08-10",
+          "shoot": "2026-08-10 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/20260827_HEARTS2HEARTS_Ian_%40_K-World_Dream_Awards_(1).jpg/1280px-20260827_HEARTS2HEARTS_Ian_%40_K-World_Dream_Awards_(1).jpg",
+          "alt": "Ian — K-World Dream Awards (2026-08-27)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Ian_%40_K-World_Dream_Awards_(1).jpg",
+          "caption": "K-World Dream Awards · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/20260827_HEARTS2HEARTS_Ian_%40_K-World_Dream_Awards_(4).jpg/1280px-20260827_HEARTS2HEARTS_Ian_%40_K-World_Dream_Awards_(4).jpg",
+          "alt": "Ian — K-World Dream Awards (2026-08-27)",
+          "credit": "sublimitas viii",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Ian_%40_K-World_Dream_Awards_(4).jpg",
+          "caption": "K-World Dream Awards · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795368306301-0hw6ta-0.jpg",
+          "alt": "Ian — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-ian-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795455082816-9crxbb-0.jpg",
+          "alt": "Ian — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-ian-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842434617-ck0cb7-0.jpg",
+          "alt": "Ian — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-ian-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552373032-vnnl0d-0.jpg",
+          "alt": "Ian — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-ian-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AIan%20%28South%20Korean%20singer%29"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Ian5"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Ian"
+        }
+      ]
+    },
+    {
+      "id": "ye-on",
+      "stageName": "Ye-on",
+      "hangul": "예온",
+      "birthName": "Kim Na-yeon (김나연)",
+      "birthday": "2010-04-19",
+      "birthplace": "Yangsan, South Gyeongsang, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Vocalist",
+        "Maknae"
+      ],
+      "heightCm": "167",
+      "mbti": "ISFJ",
+      "symbol": "😊",
+      "color": "#d9534f",
+      "recognitionTips": [
+        "The maknae, born in 2010: at debut she was the youngest idol at SM.",
+        "A vocalist with a background in musicals.",
+        "Said to be the most active member in the group chat."
+      ],
+      "facts": [
+        "Was scouted by DM in sixth grade and started singing at five or six.",
+        "An only child who lists musicals as her specialty and sewing as a hobby.",
+        "Names Taeyeon as her role model."
+      ],
+      "photos": [
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793344568556-ov9ydn-0.jpg",
+          "alt": "Ye-on — The Chase Debut Showcase (2025-02-24)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250224-Hearts2Hearts-Ye-on-1st-Single-Album-The-Chase-Debut-Showcase",
+          "caption": "The Chase Debut Showcase · 2025-02-24",
+          "shoot": "2025-02-24 1st-single-album-the-chase"
+        },
+        {
+          "url": "https://kpopping.com/documents/f5/1/250301-YE-ON-AT-MINI-FANMEETINGYE-documents-1.jpeg",
+          "alt": "Ye-on — Mini Fanmeeting (2025-03-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250301-YE-ON-AT-MINI-FANMEETING",
+          "caption": "Mini Fanmeeting · 2025-03-01",
+          "shoot": "2025-03-01 mini-fanmeeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/1/250302-YE-ON-AT-AM-FANSIGN-documents-1.jpeg",
+          "alt": "Ye-on — AM Fansign (2025-03-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250302-YE-ON-AT-AM-FANSIGN",
+          "caption": "AM Fansign · 2025-03-02",
+          "shoot": "2025-03-02 am-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787615787648-9j8x6o-0.jpg",
+          "alt": "Ye-on — Soundwave Offline Fansign (2025-03-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250308-ye-on-at-soundwave-offline-fansign",
+          "caption": "Soundwave Offline Fansign · 2025-03-08",
+          "shoot": "2025-03-08 soundwave-offline-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787626678076-eg2x1x-0.jpg",
+          "alt": "Ye-on — ICN→CGK Airport (2025-04-24)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250424-ye-on-at-icncgk-airport",
+          "caption": "ICN→CGK Airport · 2025-04-24",
+          "shoot": "2025-04-24 icncgk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787675222236-29snka-0.jpg",
+          "alt": "Ye-on — Seoul Spring Festa 2025 Seoul Wonder Show (2025-04-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250430-ye-on-at-seoul-spring-festa-2025-seoul-wonder-show",
+          "caption": "Seoul Spring Festa 2025 Seoul Wonder Show · 2025-04-30",
+          "shoot": "2025-04-30 seoul-spring-festa-2025-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787678014817-eag6j2-0.jpg",
+          "alt": "Ye-on — GMP Airport (2025-05-02)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250502-ye-on-at-gmp-airport",
+          "caption": "GMP Airport · 2025-05-02",
+          "shoot": "2025-05-02 gmp-airport"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ye-on_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Ye-on_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "alt": "Ye-on — Musinsa Beauty Festa pop-up (2025-05-19)",
+          "credit": "K-POPIT 케이팝잇 TV10",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ye-on_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+          "caption": "Musinsa Beauty Festa pop-up · 2025-05-19",
+          "shoot": "2025-05-19 musinsa-beauty-festa-pop-up"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794955963410-kxilcm-0.png",
+          "alt": "Ye-on — STYLE Music Core (2025-06-21)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250621-hearts2hearts-style-music-core-on-site-photo-ye-on",
+          "caption": "STYLE Music Core · 2025-06-21",
+          "shoot": "2025-06-21 style-music-core-on-site"
+        },
+        {
+          "url": "https://kpopping.com/documents/5a/2/250921-Ye-on-at-KB-Joy-Olpark-Festival-documents-1.jpeg",
+          "alt": "Ye-on — KB Joy Olpark Festival (2025-09-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250921-Ye-on-at-KB-Joy-Olpark-Festival",
+          "caption": "KB Joy Olpark Festival · 2025-09-21",
+          "shoot": "2025-09-21 kb-joy-olpark-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787771686976-bsos5s-0.jpg",
+          "alt": "Ye-on — Bangkok Fansign Event (2026-02-13)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260213-ye-on-at-bangkok-fansign-event",
+          "caption": "Bangkok Fansign Event · 2026-02-13",
+          "shoot": "2026-02-13 bangkok-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788671603053-b2tnjj-0.jpg",
+          "alt": "Ye-on — Instagram update (2026-02-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260226-hearts2hearts-instagram-update-ye-on",
+          "caption": "Instagram update · 2026-02-26",
+          "shoot": "2026-02-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1773654739323-hvy56u-0.png",
+          "alt": "Ye-on — RUDE! at MBC Show Champion (2026-03-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260314-ye-on-rude-at-mbc-show-champion",
+          "caption": "RUDE! at MBC Show Champion · 2026-03-14",
+          "shoot": "2026-03-14 rude-at-mbc-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793901950666-0xqziy-0.jpg",
+          "alt": "Ye-on — Myongji University Festival (2026-04-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260401-ye-on-at-myongji-university-festival",
+          "caption": "Myongji University Festival · 2026-04-01",
+          "shoot": "2026-04-01 myongji-university-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784301278894-6ta83h-0.jpg",
+          "alt": "Ye-on — Twitter Japan update Happy Ye-on Day (2026-04-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260419-hearts2hearts-twitter-japan-update-happy-ye-on-day",
+          "caption": "Twitter Japan update Happy Ye-on Day · 2026-04-19",
+          "shoot": "2026-04-19 twitter-japan-update-happy-day"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782709717292-ymw4xp-0.jpg",
+          "alt": "Ye-on — Instagram update (2026-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-hearts2hearts-instagram-update-ye-on",
+          "caption": "Instagram update · 2026-06-27",
+          "shoot": "2026-06-27 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783043709716-bsrk8s-0.jpg",
+          "alt": "Ye-on — SBS Inkigayo Lemon Tang (2026-06-28)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-ye-on-at-sbs-inkigayo-lemon-tang",
+          "caption": "SBS Inkigayo Lemon Tang · 2026-06-28",
+          "shoot": "2026-06-28 sbs-inkigayo-lemon-tang"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784149232843-rybfbj-0.jpg",
+          "alt": "Ye-on — Lemon Tang at Inkigayo (2026-07-12)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-ye-on-lemon-tang-at-inkigayo",
+          "caption": "Lemon Tang at Inkigayo · 2026-07-12",
+          "shoot": "2026-07-12 lemon-tang-at-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785503241288-3cy75c-0.jpg",
+          "alt": "Ye-on — KMS Fansign in Shanghai (2026-07-31)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260731-ye-on-at-kms-fansign-in-shanghai",
+          "caption": "KMS Fansign in Shanghai · 2026-07-31",
+          "shoot": "2026-07-31 kms-fansign-in-shanghai"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788552754733-4330kj-0.jpg",
+          "alt": "Ye-on — 15-Love at SBS Inkigayo (2026-08-30)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260830-ye-on-15-love-at-sbs-inkigayo",
+          "caption": "15-Love at SBS Inkigayo · 2026-08-30",
+          "shoot": "2026-08-30 15-love-at-sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794154265833-gibrwu-0.jpg",
+          "alt": "Ye-on — 2026 Korea Grand Music Awards KGMA D2 (2026-11-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261108-ye-on-at-2026-korea-grand-music-awards-kgma-d2",
+          "caption": "2026 Korea Grand Music Awards KGMA D2 · 2026-11-08",
+          "shoot": "2026-11-08 2026-korea-grand-music-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794660525017-nra1io-0.jpg",
+          "alt": "Ye-on — Melon Music Awards MMA 2026 (2026-11-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261114-ye-on-at-melon-music-awards-mma-2026",
+          "caption": "Melon Music Awards MMA 2026 · 2026-11-14",
+          "shoot": "2026-11-14 melon-music-awards-mma-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795181608881-lqzgq9-0.jpg",
+          "alt": "Ye-on — 2026 MAMA Awards (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-ye-on-at-2026-mama-awards",
+          "caption": "2026 MAMA Awards · 2026-11-20",
+          "shoot": "2026-11-20 2026-mama-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795368371503-vn6ry2-0.jpg",
+          "alt": "Ye-on — Ready S2U Fan Event in Tokyo D1 (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-ye-on-at-ready-s2u-fan-event-in-tokyo-d1",
+          "caption": "Ready S2U Fan Event in Tokyo D1 · 2026-11-22",
+          "shoot": "2026-11-22 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795557920200-hbzdvs-0.jpg",
+          "alt": "Ye-on — Ready S2U Fan Event in Tokyo D2 (2026-11-23)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261123-ye-on-at-ready-s2u-fan-event-in-tokyo-d2",
+          "caption": "Ready S2U Fan Event in Tokyo D2 · 2026-11-23",
+          "shoot": "2026-11-23 ready-s2u-fan-event-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795842456928-vrftxc-0.jpg",
+          "alt": "Ye-on — Winter Special Live at Universal Studios Japan (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-ye-on-at-winter-special-live-at-universal-studios-japan",
+          "caption": "Winter Special Live at Universal Studios Japan · 2026-11-28",
+          "shoot": "2026-11-28 winter-special-live-at-universal"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783042598795-w0b82b-0.png",
+          "alt": "Ye-on — Show! Music Core Lemon Tang (2026-06-27)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-ye-on-at-show-music-core-lemon-tang",
+          "caption": "Show! Music Core Lemon Tang · 2026-06-27",
+          "shoot": "2026-06-27 show-music-core-lemon-tang"
+        }
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AYe-on"
+        },
+        {
+          "label": "kpopping gallery",
+          "url": "https://kpopping.com/profiles/idol/Ye-on"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=Hearts2Hearts%20Ye-on"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg/1280px-260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg",
+      "alt": "Hearts2Hearts — HEARTS2HOUSE fanmeeting, standing L–R Ye-on, Yuha, A-na, Ian, Juun; kneeling Carmen, Jiwoo, Stella (2026-02-21)",
+      "credit": "sublimitas viii",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg",
+      "caption": "HEARTS2HOUSE fanmeeting, standing L–R Ye-on, Yuha, A-na, Ian, Juun; kneeling Carmen, Jiwoo, Stella · 2026-02-21",
+      "shoot": "2026-02-21 hearts2house-fanmeeting-standing-l-r-ye-"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/H2H_HMA26.jpg/1280px-H2H_HMA26.jpg",
+      "alt": "Hearts2Hearts — Hanteo Music Awards 2026 (2026-02-15)",
+      "credit": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H2H_HMA26.jpg",
+      "caption": "Hanteo Music Awards 2026 · 2026-02-15",
+      "shoot": "2026-02-15 hanteo-music-awards-2026"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Hearts2Hearts_250515.jpg",
+      "alt": "Hearts2Hearts — K-POPIT interview (2025-05-15)",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hearts2Hearts_250515.jpg",
+      "caption": "K-POPIT interview · 2025-05-15",
+      "shoot": "2025-05-15 k-popit-interview"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/250329_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_Airport_Departure.jpg/1280px-250329_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_Airport_Departure.jpg",
+      "alt": "Hearts2Hearts — Airport Departure (2025-03-29)",
+      "credit": "티비텐",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:250329_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_Airport_Departure.jpg",
+      "caption": "Airport Departure · 2025-03-29",
+      "shoot": "2025-03-29 airport-departure"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg/1280px-250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg",
+      "alt": "Hearts2Hearts — SBS Radio Commute (2025-03-05)",
+      "credit": "티비텐",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg",
+      "caption": "SBS Radio Commute · 2025-03-05",
+      "shoot": "2025-03-05 sbs-radio-commute"
+    }
+  ],
+  "releases": [
+    {
+      "id": "the-chase",
+      "title": "The Chase",
+      "type": "single album",
+      "date": "2025-02-24",
+      "titleTracks": [
+        "The Chase"
+      ],
+      "circlePeak": 3,
+      "salesKor": 432217,
+      "certification": "KMCA Platinum",
+      "note": "Debut single album, two tracks."
+    },
+    {
+      "id": "style",
+      "title": "STYLE",
+      "type": "digital single",
+      "date": "2025-06-18",
+      "titleTracks": [
+        "STYLE"
+      ],
+      "note": "Summer digital single, later added to the physical FOCUS EP."
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "type": "EP",
+      "date": "2025-10-20",
+      "titleTracks": [
+        "FOCUS"
+      ],
+      "circlePeak": 4,
+      "salesKor": 482388,
+      "certification": "KMCA Platinum",
+      "note": "First EP. “Pretty Please” came out a month early as a pre-release single."
+    },
+    {
+      "id": "rude",
+      "title": "RUDE!",
+      "type": "digital single",
+      "date": "2026-02-20",
+      "titleTracks": [
+        "RUDE!"
+      ],
+      "note": "Their first Circle Digital #1. A Japanese version and two remixes followed in March."
+    },
+    {
+      "id": "lemon-tang",
+      "title": "Lemon Tang",
+      "type": "EP",
+      "date": "2026-06-22",
+      "titleTracks": [
+        "Lemon Tang"
+      ],
+      "circlePeak": 2,
+      "salesKor": 743646,
+      "certification": "KMCA 2× Platinum",
+      "note": "Second EP and their best-selling release; it also collects RUDE!."
+    },
+    {
+      "id": "iconic-heart",
+      "title": "ICONIC HEART",
+      "type": "other",
+      "date": "2026-08-12",
+      "titleTracks": [
+        "ICONIC HEART"
+      ],
+      "note": "Japanese debut single (#2 on Oricon, about 49,800 copies in Japan)."
+    },
+    {
+      "id": "moonride",
+      "title": "Moonride",
+      "type": "digital single",
+      "date": "2026-09-09",
+      "titleTracks": [
+        "Moonride"
+      ],
+      "note": "Collaboration single with Kia."
+    },
+    {
+      "id": "candy-box-lover",
+      "title": "Candy Box Lover",
+      "type": "digital single",
+      "date": "2026-10-11",
+      "titleTracks": [
+        "Candy Box Lover"
+      ],
+      "note": "Japanese digital single."
+    },
+    {
+      "id": "next-chapter",
+      "title": "Next Chapter",
+      "type": "digital single",
+      "date": "2026-10-16",
+      "titleTracks": [
+        "Next Chapter"
+      ],
+      "note": "First English single, made with Arena of Valor."
+    }
+  ],
+  "songs": [
+    {
+      "title": "The Chase",
+      "release": "the-chase",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "kxUA2wwYiME",
+      "spotifyId": "68UrZQUuO3O6eUiD226xHg",
+      "metrics": {
+        "spotifyStreams": 142867054,
+        "spotifyDaily": 136891,
+        "youtubeViews": 47204672,
+        "circlePeak": 21,
+        "globalPeak": "NC"
+      },
+      "note": "The debut song. Their first music-show win came on The Show just 15 days after debut."
+    },
+    {
+      "title": "Butterflies",
+      "release": "the-chase",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "hJ9Wp3PO3c8",
+      "spotifyId": "3s3Eo4rb6aq3O62g6z6jtZ",
+      "metrics": {
+        "spotifyStreams": 43948917,
+        "spotifyDaily": 55750,
+        "youtubeViews": 6208113,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "The debut single album's B-side, which got its own MV two weeks after debut."
+    },
+    {
+      "title": "STYLE",
+      "release": "style",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "n7kFRxFIPrI",
+      "spotifyId": "5EoV2HmAlkqN1XvsIjOBZZ",
+      "metrics": {
+        "spotifyStreams": 145190553,
+        "spotifyDaily": 151990,
+        "youtubeViews": 83103051,
+        "circlePeak": 17,
+        "globalPeak": "NC"
+      },
+      "note": "A bright summer digital single; their most-viewed MV until RUDE!. Later added to the physical FOCUS EP."
+    },
+    {
+      "title": "Pretty Please",
+      "release": "focus",
+      "year": 2025,
+      "kind": "pre-release",
+      "youtubeId": "ufwB9Uja_wM",
+      "spotifyId": "6a5ldLz6vKhUKHvQp1HxiN",
+      "metrics": {
+        "spotifyStreams": 44510610,
+        "spotifyDaily": 64819,
+        "youtubeViews": 20834806,
+        "circlePeak": 95,
+        "globalPeak": "NC"
+      },
+      "note": "Pre-release single for the FOCUS EP."
+    },
+    {
+      "title": "FOCUS",
+      "release": "focus",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "Ur7aK4FvK-U",
+      "spotifyId": "6jYiHr12NVKLzn0X7K8aSK",
+      "metrics": {
+        "spotifyStreams": 106071130,
+        "spotifyDaily": 173900,
+        "youtubeViews": 63776928,
+        "circlePeak": 14,
+        "globalPeak": "NC"
+      },
+      "note": "Title track of the first EP, a cooler, more grown-up concept."
+    },
+    {
+      "title": "Apple Pie",
+      "release": "focus",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0jnelJPBaLQcN5IearNmdi",
+      "metrics": {
+        "spotifyStreams": 28876281,
+        "spotifyDaily": 48820,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Flutter",
+      "release": "focus",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1lP4paUU6RuyAmK06jLT4K",
+      "metrics": {
+        "spotifyStreams": 12896668,
+        "spotifyDaily": 23542,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Blue Moon",
+      "release": "focus",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1xsr1QsBX1FRygYrcCMYXT",
+      "metrics": {
+        "spotifyStreams": 11430326,
+        "spotifyDaily": 22494,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "RUDE!",
+      "release": "rude",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "F7sGJVUrkjQ",
+      "spotifyId": "0WA27lZzPKFJKAbiDRmQDc",
+      "metrics": {
+        "spotifyStreams": 204750525,
+        "spotifyDaily": 505220,
+        "youtubeViews": 168822495,
+        "circlePeak": 1,
+        "globalPeak": 57
+      },
+      "note": "The breakout: its spoken interlude went viral, it was their first #1 on the Circle Digital Chart, won five music shows, and is by far their most-streamed song. Later included on Lemon Tang."
+    },
+    {
+      "title": "Lemon Tang",
+      "release": "lemon-tang",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "1VqxWNwgf5Q",
+      "spotifyId": "4vaC50FUEn6H8pPalM6jVA",
+      "metrics": {
+        "spotifyStreams": 55305001,
+        "spotifyDaily": 179146,
+        "youtubeViews": 57485478,
+        "circlePeak": 7,
+        "globalPeak": "NC"
+      },
+      "note": "Title track of the second EP, their best-selling album."
+    },
+    {
+      "title": "15-Love",
+      "release": "lemon-tang",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0Gkrpj2IptgQoLFCZ8aoVR",
+      "metrics": {
+        "spotifyStreams": 7605020,
+        "spotifyDaily": 41512,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Baby Steps",
+      "release": "lemon-tang",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1TUN7nPLx9U81EMQlb23Rn",
+      "metrics": {
+        "spotifyStreams": 5200647,
+        "spotifyDaily": 21062,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Heart Emoji (♡)",
+      "release": "lemon-tang",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3otCmBQliI9ao8l5JeBzPD",
+      "metrics": {
+        "spotifyStreams": 7777745,
+        "spotifyDaily": 28845,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Secret Recipe",
+      "release": "lemon-tang",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "45Vg8GaO6Ti9NgOiEMavc8",
+      "metrics": {
+        "spotifyStreams": 4143886,
+        "spotifyDaily": 16640,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "ICONIC HEART",
+      "release": "iconic-heart",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "chl0R8C4NJ8",
+      "spotifyId": "1OLAjffdDJibTrUGAwApVk",
+      "metrics": {
+        "spotifyStreams": 25099809,
+        "spotifyDaily": 183243,
+        "youtubeViews": 20428072,
+        "circlePeak": 110,
+        "globalPeak": null
+      },
+      "note": "Japanese debut single, #2 on both Oricon and the Billboard Japan Hot 100. A Korean version followed in October."
+    },
+    {
+      "title": "Moonride",
+      "release": "moonride",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "gNUMxMuxH20",
+      "spotifyId": "318Irz9qyCcwS0teqsaNcg",
+      "metrics": {
+        "spotifyStreams": 9567653,
+        "spotifyDaily": 104323,
+        "youtubeViews": 5781238,
+        "circlePeak": 151,
+        "globalPeak": null
+      },
+      "note": "A collaboration single with Kia."
+    },
+    {
+      "title": "Candy Box Lover",
+      "release": "candy-box-lover",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "17CbCelYDS8cFpJH2TJEVu",
+      "metrics": {
+        "spotifyStreams": 1001724,
+        "spotifyDaily": 17145,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "A Japanese digital single released through Universal."
+    },
+    {
+      "title": "Next Chapter",
+      "release": "next-chapter",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "lu9GinsuyUQ",
+      "spotifyId": "0eTzMGetnDvA6G3QpQc2d4",
+      "metrics": {
+        "spotifyStreams": 2207603,
+        "spotifyDaily": 32309,
+        "youtubeViews": 7973129,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Their first English-language single, made with the game Arena of Valor."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — Hearts2Hearts Spotify songs (data dated 2026-11-27)",
+      "url": "https://kworb.net/spotify/artist/1ZLU77nRzQIaP23mVSYpCQ_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (SMTOWN and Hearts2Hearts channels), exact view counts read in the browser",
+      "url": "https://www.youtube.com/watch?v=F7sGJVUrkjQ",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — Hearts2Hearts (discography section: Circle, Billboard Global 200, album sales, certifications)",
+      "url": "https://en.wikipedia.org/wiki/Hearts2Hearts",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — The Chase (single album), Focus (Hearts2Hearts EP) and the Lemon Tang track list in the group article",
+      "url": "https://en.wikipedia.org/wiki/Focus_(Hearts2Hearts_EP)",
+      "retrieved": "2026-11-29"
+    },
+    "collabs": {
+      "name": "Soompi and Bandwagon articles on Moonride (Kia) and Next Chapter (Arena of Valor)",
+      "url": "https://www.bandwagon.asia/articles/hearts2hearts-enter-a-new-world-with-arena-of-valor-collaboration-next-chapter-watch",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — Hearts2Hearts members profile and individual member pages",
+      "url": "https://kprofiles.com/?p=487121",
+      "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Hearts2Hearts",
+      "url": "https://commons.wikimedia.org/wiki/Category:Hearts2Hearts",
+      "retrieved": "2026-11-29"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/Hearts2Hearts",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "kworb has no YouTube page for Hearts2Hearts and IMVDb wasn't used, so MV views were read directly from each YouTube watch page on 2026-11-29 (exact, but a single snapshot).",
+    "Wikipedia's 'other charted songs' table only gives the Circle Download chart (KOR DL) for B-sides, not the Digital chart, so B-side circlePeak is null (unknown). B-sides and the Japanese, promotional and collab singles have no Billboard Global 200 column, so their globalPeak is null.",
+    "Candy Box Lover has no chart data and no MV (only an auto-generated Topic video, 2026-11-29: 994,266 views, not used). It is a Japanese digital single per its Universal Music YouTube description (released 2026-10-11); it's not in Wikipedia's discography tables.",
+    "Moonride (Kia) and Next Chapter (Arena of Valor) are brand/game tie-in singles credited only to Hearts2Hearts, so they are kind 'single' (ranked), not 'collab'. Moonride's date (2026-09-09) is the MV upload date.",
+    "The Korean version of ICONIC HEART (Circle #150), RUDE! and Lemon Tang Japanese versions, and all remixes are left out of the song list.",
+    "Album sales differ between copies of the Wikipedia pages (Focus 482,388 vs 482,119; Lemon Tang 743,646 vs 733,472); the discography table values are used. The group article's prose says FOCUS peaked at #3 on the album chart while the table says #4; the table is used.",
+    "Member heights and MBTIs vary between kprofiles pages: Jiwoo 168–169 (one page says 170), Ian 164.7, Juun ISFJ (Nov 2025 update; older pages say ISTP), Jiwoo INFJ (Aug 2026 Weverse; older ISFJ). Carmen's birth name has no hangul given. Ian's romanised birth name varies (Jeong I-an / Jeong Lee-an).",
+    "Fandom name S2U (하츄) and official colour come from kprofiles, not Wikipedia. Member colours on the site are our own picks, not official.",
+    "Commons is thin for this group (1–8 photos per member), so galleries are mostly kpopping fan-taken, music-show and SNS photos; kpopping 2025 coverage is mostly fan-taken."
+  ]
+}
