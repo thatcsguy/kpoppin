@@ -63,11 +63,286 @@
         "Solo debut: the mini album IM NAYEON (June 2022).",
         "One of the four members who performed at the October 2025 Victoria’s Secret Fashion Show."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/db/1/150429-Nayeon-at-SIXTEEN-Press-Conference-documents-1.jpeg",
+          "alt": "Nayeon — At SIXTEEN Press Conference (2015-04-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150429-Nayeon-at-SIXTEEN-Press-Conference",
+          "caption": "At SIXTEEN Press Conference · 2015-04-29",
+          "shoot": "2015-04-29 at-sixteen-press-conference"
+        },
+        {
+          "url": "https://kpopping.com/documents/20/4/150816-TWICE-Instagram-Update-Nayeon-documents-1.jpeg",
+          "alt": "Nayeon — TWICE Instagram Update - Nayeon (2015-08-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150816-TWICE-Instagram-Update-Nayeon",
+          "caption": "TWICE Instagram Update - Nayeon · 2015-08-16",
+          "shoot": "2015-08-16 twice-instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Im_Na-yeon_performing_at_SAC_2016_01.jpg",
+          "alt": "Nayeon — Im Na-yeon performing at SAC 2016",
+          "credit": "Hey Day",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Im_Na-yeon_performing_at_SAC_2016_01.jpg",
+          "caption": "Im Na-yeon performing at SAC 2016 · 2016-02-27",
+          "shoot": "2016-02-27 im-na-yeon-performing-at-sac"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/1/-1(3).webp",
+          "alt": "Nayeon — Photo (2016-06-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/160611-TWICE-Nayeon2",
+          "caption": "Photo · 2016-06-11",
+          "shoot": "2016-06-11 2"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/160617_TWICELAND_ENCORE_CONCERT_1st_1.jpg",
+          "alt": "Nayeon — 160617 TWICELAND ENCORE CONCERT 1st",
+          "credit": "mcjoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160617_TWICELAND_ENCORE_CONCERT_1st_1.jpg",
+          "caption": "160617 TWICELAND ENCORE CONCERT 1st · 2016-06-17",
+          "shoot": "2016-06-17 160617-twiceland-encore-concert-1st"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/2/heartlipped_C1qKXtOUcAEuGmL__20170108.webp",
+          "alt": "Nayeon — At 'Twicecoaster: Lane 1' Fansign (2016-11-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/161114-twice-nayeon-at-twicecoaster-lane-1-fansign",
+          "caption": "At 'Twicecoaster: Lane 1' Fansign · 2016-11-14",
+          "shoot": "2016-11-14 at-twicecoaster-lane-1-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/31/4/IMG_20200817_073206.webp",
+          "alt": "Nayeon — @ Ferrum Tower Fansign (2017-03-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170305-twice-nayeon-ferrum-tower-fansign",
+          "caption": "@ Ferrum Tower Fansign · 2017-03-05",
+          "shoot": "2017-03-05 ferrum-tower-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/fb/4/A27R9419.webp",
+          "alt": "Nayeon — Photo (2017-05-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170505-TWICE-Nayeon2",
+          "caption": "Photo · 2017-05-05",
+          "shoot": "2017-05-05 2"
+        },
+        {
+          "url": "https://kpopping.com/documents/b6/1/171101-MBC-Naver-Post-Twice-Nayeon-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Nayeon — MBC Naver Post - Twice Nayeon at Weekly Idol (2017-11-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/171101-MBC-Naver-Post-Twice-Nayeon-at-Weekly-Idol",
+          "caption": "MBC Naver Post - Twice Nayeon at Weekly Idol · 2017-11-01",
+          "shoot": "2017-11-01 mbc-naver-post-at-weekly"
+        },
+        {
+          "url": "https://kpopping.com/documents/5e/3/180421-TWICE-Nayeon-What-is-Love-at-Music-Core-documents-1.jpeg",
+          "alt": "Nayeon — 'What is Love?' at Music Core (2018-04-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180421-TWICE-Nayeon-What-is-Love-at-Music-Core",
+          "caption": "'What is Love?' at Music Core · 2018-04-21",
+          "shoot": "2018-04-21 what-is-love-at-music"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%288%29.jpg/960px-180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%288%29.jpg",
+          "alt": "Nayeon — 180717 열린음악회 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(8).jpg",
+          "caption": "180717 열린음악회 트와이스 · 2018-07-17",
+          "shoot": "2018-07-17 180717"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/1/180721-TWICE-Nayeon-Dance-The-Night-Away-at-Music-Core-documents-1.jpeg",
+          "alt": "Nayeon — 'Dance The Night Away' at Music Core (2018-07-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180721-TWICE-Nayeon-Dance-The-Night-Away-at-Music-Core",
+          "caption": "'Dance The Night Away' at Music Core · 2018-07-21",
+          "shoot": "2018-07-21 dance-the-night-away-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/a0/5/620149_310804_434_org.webp",
+          "alt": "Nayeon — At M Countdown photo time (2019-05-02)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190502-twice-s-nayeon-at-m-countdown-photo-time",
+          "caption": "At M Countdown photo time · 2019-05-02",
+          "shoot": "2019-05-02 at-m-countdown-photo-time"
+        },
+        {
+          "url": "https://kpopping.com/documents/6e/2/190813-TWICE-Nayeon-ESTEE-LAUDER-New-Product-Launch-Event-documents-1.jpeg",
+          "alt": "Nayeon — ESTÉE LAUDER New Product Launch Event (2019-08-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190813-TWICE-Nayeon-ESTEE-LAUDER-New-Product-Launch-Event",
+          "caption": "ESTÉE LAUDER New Product Launch Event · 2019-08-13",
+          "shoot": "2019-08-13 estee-lauder-new-product-launch"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/1/200104-TWICE-Nayeon-34th-Golden-Disc-Awards-Day-1-documents-1.jpeg",
+          "alt": "Nayeon — 34th Golden Disc Awards Day 1 (2020-01-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200104-TWICE-Nayeon-34th-Golden-Disc-Awards-Day",
+          "caption": "34th Golden Disc Awards Day 1 · 2020-01-04",
+          "shoot": "2020-01-04 34th-golden-disc-awards-day"
+        },
+        {
+          "url": "https://kpopping.com/documents/d5/3/22A457C5-5755-4D58-AF18-E7DD7064D0A4.webp",
+          "alt": "Nayeon — [Twice] Instagram update Nayeon (2020-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200624-twice-instagram-update-nayeon",
+          "caption": "[Twice] Instagram update Nayeon · 2020-06-24",
+          "shoot": "2020-06-24 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/0/132128342_227825662231933_5204189835892659059_n.webp",
+          "alt": "Nayeon — TWICE Instagram Update - Nayeon (2020-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201225-twice-instagram-update-nayeon",
+          "caption": "TWICE Instagram Update - Nayeon · 2020-12-25",
+          "shoot": "2020-12-25 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/5/210621-Nayeon-Instagram-Update-TWICE-documents-1.jpeg",
+          "alt": "Nayeon — Instagram Update (TWICE) (2021-06-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210621-nayeon-instagram-update-twice",
+          "caption": "Instagram Update (TWICE) · 2021-06-21",
+          "shoot": "2021-06-21 instagram-update-twice"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/1/211221-TWICE-Instagram-Update-Nayeon-documents-1.jpeg",
+          "alt": "Nayeon — TWICE Instagram Update - Nayeon (2021-12-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211221-TWICE-Instagram-Update-Nayeon",
+          "caption": "TWICE Instagram Update - Nayeon · 2021-12-21",
+          "shoot": "2021-12-21 twice-instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790468500295-nip7nn-0.jpg",
+          "alt": "Nayeon — Instagram Update (2022-06-02)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220602-nayeon-instagram-update",
+          "caption": "Instagram Update · 2022-06-02",
+          "shoot": "2022-06-02 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/220701_Nayeon%28%EB%82%98%EC%97%B0%29_of_Twice_MusicBank_Fancam.jpg",
+          "alt": "Nayeon — 220701 Nayeon(나연) of Twice MusicBank Fancam",
+          "credit": "mang2goon",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:220701_Nayeon(%EB%82%98%EC%97%B0)_of_Twice_MusicBank_Fancam.jpg",
+          "caption": "220701 Nayeon(나연) of Twice MusicBank Fancam · 2022-07-01",
+          "shoot": "2022-07-01 220701-nayeon-of-twice-musicbank-fancam"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790470255215-c9mjfn-0.jpg",
+          "alt": "Nayeon — Instagram Story Update (2022-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221228-nayeon-instagram-story-update",
+          "caption": "Instagram Story Update · 2022-12-28",
+          "shoot": "2022-12-28 instagram-story-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790471294625-q5d05b-0.jpg",
+          "alt": "Nayeon — Instagram Story Update (2023-06-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230629-nayeon-instagram-story-update",
+          "caption": "Instagram Story Update · 2023-06-29",
+          "shoot": "2023-06-29 instagram-story-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1790472500193-sd5xwo-0.jpg",
+          "alt": "Nayeon — Instagram Story Update (2023-11-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231116-nayeon-instagram-story-update",
+          "caption": "Instagram Story Update · 2023-11-16",
+          "shoot": "2023-11-16 instagram-story-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nayeon_of_Twice_at_Maison_Kitsune_event%2C_October_24%2C_2024.png/960px-Nayeon_of_Twice_at_Maison_Kitsune_event%2C_October_24%2C_2024.png",
+          "alt": "Nayeon — Nayeon of Twice at Maison Kitsune event, October 24, 2024",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nayeon_of_Twice_at_Maison_Kitsune_event,_October_24,_2024.png",
+          "caption": "Nayeon of Twice at Maison Kitsune event, October 24, 2024 · 2024-10-24",
+          "shoot": "2024-10-24 nayeon-of-twice-at-maison-kitsune"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/NAYEON_%28%EB%82%98%EC%97%B0%29_%E2%80%93_STAND_OIL_%E2%80%93_2025.04.17_%E2%80%93_P4.jpg/960px-NAYEON_%28%EB%82%98%EC%97%B0%29_%E2%80%93_STAND_OIL_%E2%80%93_2025.04.17_%E2%80%93_P4.jpg",
+          "alt": "Nayeon — NAYEON (나연) – STAND OIL – 2025.04.17 – P4",
+          "credit": "티비텐 (TV10)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NAYEON_(%EB%82%98%EC%97%B0)_%E2%80%93_STAND_OIL_%E2%80%93_2025.04.17_%E2%80%93_P4.jpg",
+          "caption": "NAYEON (나연) – STAND OIL – 2025.04.17 – P4 · 2025-04-17",
+          "shoot": "2025-04-17 nayeon-stand-oil-2025-04-17"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Nayeon_251120.jpg",
+          "alt": "Nayeon — Nayeon 251120",
+          "credit": "TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nayeon_251120.jpg",
+          "caption": "Nayeon 251120 · 2025-11-20",
+          "shoot": "2025-11-20 nayeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/0/251226-NAYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Nayeon — Instagram Update (2025-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251226-NAYEON-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-26",
+          "shoot": "2025-12-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789603864708-xgyj82-0.jpg",
+          "alt": "Nayeon — At 'THIS IS FOR' World Tour in OAKLAND Day 1 (2026-01-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260117-nayeon-at-this-is-for-world-tour-in-oakland-day-1",
+          "caption": "At 'THIS IS FOR' World Tour in OAKLAND Day 1 · 2026-01-17",
+          "shoot": "2026-01-17 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795698500632-kxbf23-0.jpg",
+          "alt": "Nayeon — Instagram Update (2026-11-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261126-nayeon-instagram-update",
+          "caption": "Instagram Update · 2026-11-26",
+          "shoot": "2026-11-26 instagram-update"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Nayeon"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Nayeon"
         },
         {
           "label": "Google Images",
@@ -100,11 +375,286 @@
         "Took long breaks in 2020–2022 for anxiety and a neck condition, then returned to full activities.",
         "Left JYP for VARO Entertainment in August 2026 but stays in TWICE."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/8f/4/150429-Jeongyeon-at-SIXTEEN-Press-Conference-documents-1.jpeg",
+          "alt": "Jeongyeon — At SIXTEEN Press Conference (2015-04-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150429-Jeongyeon-at-SIXTEEN-Press-Conference",
+          "caption": "At SIXTEEN Press Conference · 2015-04-29",
+          "shoot": "2015-04-29 at-sixteen-press-conference"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771271679425-zwezbh-0.webp",
+          "alt": "Jeongyeon — At Baek A-Yeon Concert (2015-08-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150808-twice-jeongyeon-at-baek-a-yeon-concert",
+          "caption": "At Baek A-Yeon Concert · 2015-08-08",
+          "shoot": "2015-08-08 at-baek-a-yeon-concert"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771273459794-5hhp60-0.webp",
+          "alt": "Jeongyeon — JYP Trainee Showcase (2015-08-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150827-twice-jeongyeon-jyp-trainee-showcase",
+          "caption": "JYP Trainee Showcase · 2015-08-27",
+          "shoot": "2015-08-27 jyp-trainee-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/e8/4/160206-TWICE-Instagram-Update-Jeongyeon-documents-1.jpeg",
+          "alt": "Jeongyeon — TWICE Instagram Update - Jeongyeon (2016-02-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/160206-TWICE-Instagram-Update-Jeongyeon",
+          "caption": "TWICE Instagram Update - Jeongyeon · 2016-02-06",
+          "shoot": "2016-02-06 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/1f/1/161030-TWICE-Jeongyeon-1st-Fansign-TWICEcoaster-Lane-1-documents-2.jpeg",
+          "alt": "Jeongyeon — 1st Fansign 'TWICEcoaster Lane 1' (2016-10-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/161030-TWICE-Jeongyeon-1st-Fansign-TWICEcoaster-Lane",
+          "caption": "1st Fansign 'TWICEcoaster Lane 1' · 2016-10-30",
+          "shoot": "2016-10-30 1st-fansign-twicecoaster-lane"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/5/170122-TWICE-Jeongyeon-Super-Event-documents-1.jpeg",
+          "alt": "Jeongyeon — Super Event (2017-01-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170122-TWICE-Jeongyeon-Super-Event",
+          "caption": "Super Event · 2017-01-22",
+          "shoot": "2017-01-22 super-event"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Yoo_Jeong-yeon_at_Twiceland_Encore_Concert_in_Seoul_on_June_17%2C_2017.jpg",
+          "alt": "Jeongyeon — Yoo Jeong-yeon at Twiceland Encore Concert in Seoul on June 17, 2017",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoo_Jeong-yeon_at_Twiceland_Encore_Concert_in_Seoul_on_June_17,_2017.jpg",
+          "caption": "Yoo Jeong-yeon at Twiceland Encore Concert in Seoul on June 17, 2017 · 2017-06-17",
+          "shoot": "2017-06-17 yoo-jeong-yeon-at-twiceland-encore"
+        },
+        {
+          "url": "https://kpopping.com/documents/a8/4/m4r2pthiin.webp",
+          "alt": "Jeongyeon — Music Core (2017-11-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/171125-twice-jeongyeon-music-core",
+          "caption": "Music Core · 2017-11-25",
+          "shoot": "2017-11-25 music-core"
+        },
+        {
+          "url": "https://kpopping.com/documents/d9/4/180426-TWICE-Jeongyeon-What-is-Love-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Jeongyeon — 'What is Love?' at M COUNTDOWN (2018-04-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180426-TWICE-Jeongyeon-What-is-Love-at-M-COUNTDOWN",
+          "caption": "'What is Love?' at M COUNTDOWN · 2018-04-26",
+          "shoot": "2018-04-26 what-is-love-at-m"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2018.06.23_%EB%A1%AF%EC%84%B8_%ED%8C%A8%EB%B0%80%EB%A6%AC_%EC%BD%98%EC%84%9C%ED%8A%B8_02.jpg/960px-2018.06.23_%EB%A1%AF%EC%84%B8_%ED%8C%A8%EB%B0%80%EB%A6%AC_%EC%BD%98%EC%84%9C%ED%8A%B8_02.jpg",
+          "alt": "Jeongyeon — 2018.06.23 롯세 패밀리 콘서트",
+          "credit": "눈·마·중·달·초·하·루",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.06.23_%EB%A1%AF%EC%84%B8_%ED%8C%A8%EB%B0%80%EB%A6%AC_%EC%BD%98%EC%84%9C%ED%8A%B8_02.jpg",
+          "caption": "2018.06.23 롯세 패밀리 콘서트 · 2018-06-23",
+          "shoot": "2018-06-23 2018-06-23"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/2/EA0ED73A-5135-47EE-8C8D-3E026CB1ACD5.webp",
+          "alt": "Jeongyeon — [Twice] Jeongyeon (2018-09-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180908-twice-jeongyeon",
+          "caption": "[Twice] Jeongyeon · 2018-09-08",
+          "shoot": "2018-09-08 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/3/original_12(40).webp",
+          "alt": "Jeongyeon — 7th Mini Album 'FANCY YOU' Showcase (2019-04-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190422-twice-jeongyeon-7th-mini-album-fancy-you-sh",
+          "caption": "7th Mini Album 'FANCY YOU' Showcase · 2019-04-22",
+          "shoot": "2019-04-22 7th-mini-album-fancy-you"
+        },
+        {
+          "url": "https://kpopping.com/documents/43/0/D8CNi1HUcAAKaol.webp",
+          "alt": "Jeongyeon — Photo (2019-05-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190505-twice-jeongyeon",
+          "caption": "Photo · 2019-05-05",
+          "shoot": "2019-05-05 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/de/4/EImbkCEU4AEJS8U.webp",
+          "alt": "Jeongyeon — SBS twitter update - Unreleased Inkigayo photos  of TWICE Jeongyeon (2019-11-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/191105-SBS-twitter-update-Unreleased-Inkigayo-photos-of-TWICE-Jeongyeon",
+          "caption": "SBS twitter update - Unreleased Inkigayo photos  of TWICE Jeongyeon · 2019-11-05",
+          "shoot": "2019-11-05 sbs-twitter-update-unreleased-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/b5/4/wherever_yuare-1210845507473432576-EM3IhArVAAIVbQ5.webp",
+          "alt": "Jeongyeon — Photo (2019-12-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/191227-twice-jeongyeon",
+          "caption": "Photo · 2019-12-27",
+          "shoot": "2019-12-27 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/17/5/200104-TWICE-Jeongyeon-34th-Golden-Disc-Awards-Day-1-documents-1.jpeg",
+          "alt": "Jeongyeon — 34th Golden Disc Awards Day 1 (2020-01-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200104-TWICE-Jeongyeon-34th-Golden-Disc-Awards-Day",
+          "caption": "34th Golden Disc Awards Day 1 · 2020-01-04",
+          "shoot": "2020-01-04 34th-golden-disc-awards-day"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/1/Near_by_TWICE_20201030123420_2_5____.webp",
+          "alt": "Jeongyeon — JYP Fans Update - Happy Birthday Jeongyeon (2020-11-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201101-jyp-fans-update-happy-birthday-jeongyeon",
+          "caption": "JYP Fans Update - Happy Birthday Jeongyeon · 2020-11-01",
+          "shoot": "2020-11-01 jyp-fans-update-happy-birthday"
+        },
+        {
+          "url": "https://kpopping.com/documents/61/3/211101-JYP-Fans-Update-Happy-Birthday-Jeongyeon-documents-1.jpeg",
+          "alt": "Jeongyeon — JYP Fans Update - Happy Birthday Jeongyeon (2021-11-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211101-JYP-Fans-Update-Happy-Birthday-Jeongyeon",
+          "caption": "JYP Fans Update - Happy Birthday Jeongyeon · 2021-11-01",
+          "shoot": "2021-11-01 jyp-fans-update-happy-birthday"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/4/211112-TWICE-Instagram-Update-Jeongyeon-documents-1.jpeg",
+          "alt": "Jeongyeon — TWICE Instagram Update - Jeongyeon (2021-11-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211112-TWICE-Instagram-Update-Jeongyeon",
+          "caption": "TWICE Instagram Update - Jeongyeon · 2021-11-12",
+          "shoot": "2021-11-12 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/91/1/220520-Jeongyeon-Instagram-Update-TWICE-documents-1.jpeg",
+          "alt": "Jeongyeon — Instagram Update (TWICE) (2022-05-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220520-Jeongyeon-Instagram-Update-TWICE",
+          "caption": "Instagram Update (TWICE) · 2022-05-20",
+          "shoot": "2022-05-20 instagram-update-twice"
+        },
+        {
+          "url": "https://kpopping.com/documents/a1/4/221130-TWICE-Jeongyeon-Instagram-Update-documents-1.jpeg",
+          "alt": "Jeongyeon — Instagram Update (2022-11-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221130-TWICE-Jeongyeon-Instagram-Update",
+          "caption": "Instagram Update · 2022-11-30",
+          "shoot": "2022-11-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/0/230510-TWICE-Update-JEONGYEON-documents-1.jpeg",
+          "alt": "Jeongyeon — TWICE Update - JEONGYEON (2023-05-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230510-TWICE-Update-JEONGYEON",
+          "caption": "TWICE Update - JEONGYEON · 2023-05-10",
+          "shoot": "2023-05-10 twice-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/98/5/231001-TWICE-Jeongyeon-READY-TO-BE-World-Tour-in-Bulacan-Day-4-documents-1.jpeg",
+          "alt": "Jeongyeon — ‘READY TO BE’ World Tour in Bulacan Day 4 (2023-10-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231001-TWICE-Jeongyeon-READY-TO-BE-World-Tour-in-Bulacan-Day",
+          "caption": "‘READY TO BE’ World Tour in Bulacan Day 4 · 2023-10-01",
+          "shoot": "2023-10-01 ready-to-be-world-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/0c/4/240601-JEONGYEON-Snacktacular-Fan-Meet-in-Manila-documents-1.jpeg",
+          "alt": "Jeongyeon — Snacktacular Fan Meet in Manila (2024-06-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240601-JEONGYEON-Snacktacular-Fan-Meet-in-Manila",
+          "caption": "Snacktacular Fan Meet in Manila · 2024-06-01",
+          "shoot": "2024-06-01 snacktacular-fan-meet-in-manila"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Twice_Jeongyeon_in_2023_03.jpg/960px-Twice_Jeongyeon_in_2023_03.jpg",
+          "alt": "Jeongyeon — Twice Jeongyeon in 2023",
+          "credit": "파리게이츠",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_Jeongyeon_in_2023_03.jpg",
+          "caption": "Twice Jeongyeon in 2023 · 2024-07-10",
+          "shoot": "2024-07-10 twice-jeongyeon-in-2023"
+        },
+        {
+          "url": "https://kpopping.com/documents/ca/2/241211-JYP-Naver-Post-TWICE-Jeongyeon-14th-Mini-Album-STRATEGY-Jacket-Behind-documents-1.jpeg",
+          "alt": "Jeongyeon — JYP Naver Post - TWICE Jeongyeon - 14th Mini Album 'STRATEGY' Jacket Behind (2024-12-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241211-JYP-Naver-Post-TWICE-Jeongyeon-14th-Mini-Album-STRATEGY-Jacket-Behind",
+          "caption": "JYP Naver Post - TWICE Jeongyeon - 14th Mini Album 'STRATEGY' Jacket Behind · 2024-12-11",
+          "shoot": "2024-12-11 jyp-naver-post-14th-mini"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/3/250514-JEONGYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Jeongyeon — Instagram Update (2025-05-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250514-JEONGYEON-Instagram-Update",
+          "caption": "Instagram Update · 2025-05-14",
+          "shoot": "2025-05-14 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/3/251231-JEONGYEON-Instagram-Update-documents-1.jpeg",
+          "alt": "Jeongyeon — Instagram Update (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-JEONGYEON-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-31",
+          "shoot": "2025-12-31 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789602450843-oslyr7-0.jpg",
+          "alt": "Jeongyeon — At 'THIS IS FOR' World Tour in SEATTLE Day 2 (2026-01-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260114-jeongyeon-at-this-is-for-world-tour-in-seattle-day-2",
+          "caption": "At 'THIS IS FOR' World Tour in SEATTLE Day 2 · 2026-01-14",
+          "shoot": "2026-01-14 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795768697335-gl9dr3-0.jpg",
+          "alt": "Jeongyeon — Instagram Update (2026-11-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-jeongyeon-instagram-update",
+          "caption": "Instagram Update · 2026-11-27",
+          "shoot": "2026-11-27 instagram-update"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jeongyeon"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Jeongyeon"
         },
         {
           "label": "Google Images",
@@ -139,11 +689,286 @@
         "Scouted from a dance video she filmed with her older sister Hana.",
         "Her name means “peach” in Japanese."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/dc/5/150429-Momo-at-SIXTEEN-Press-Conference-documents-1.jpeg",
+          "alt": "Momo — At SIXTEEN Press Conference (2015-04-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150429-Momo-at-SIXTEEN-Press-Conference",
+          "caption": "At SIXTEEN Press Conference · 2015-04-29",
+          "shoot": "2015-04-29 at-sixteen-press-conference"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771272513368-zkv34e-0.webp",
+          "alt": "Momo — At Baek A-Yeon Concert (2015-08-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150808-twice-momo-at-baek-a-yeon-concert",
+          "caption": "At Baek A-Yeon Concert · 2015-08-08",
+          "shoot": "2015-08-08 at-baek-a-yeon-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/0/Momo1104.webp",
+          "alt": "Momo — Photo (2015-12-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/151206-twice-momo",
+          "caption": "Photo · 2015-12-06",
+          "shoot": "2015-12-06 photo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/160306_%EC%9D%B8%EA%B8%B0%EA%B0%80%EC%9A%94_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_01.jpg/960px-160306_%EC%9D%B8%EA%B8%B0%EA%B0%80%EC%9A%94_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_01.jpg",
+          "alt": "Momo — 160306 인기가요 트와이스",
+          "credit": "준호.",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160306_%EC%9D%B8%EA%B8%B0%EA%B0%80%EC%9A%94_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_01.jpg",
+          "caption": "160306 인기가요 트와이스 · 2016-03-06",
+          "shoot": "2016-03-06 160306"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/16.06.13_%EC%BB%AC%ED%88%AC%EC%87%BC_%EC%83%81%EC%95%94_%ED%94%84%EB%A6%AC%EC%A6%98%ED%83%80%EC%9B%8C_%EA%B3%B5%EA%B0%9C%EB%B0%A9%EC%86%A1_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_2.jpg/960px-16.06.13_%EC%BB%AC%ED%88%AC%EC%87%BC_%EC%83%81%EC%95%94_%ED%94%84%EB%A6%AC%EC%A6%98%ED%83%80%EC%9B%8C_%EA%B3%B5%EA%B0%9C%EB%B0%A9%EC%86%A1_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_2.jpg",
+          "alt": "Momo — 16.06.13 컬투쇼 상암 프리즘타워 공개방송 트와이스",
+          "credit": "yooop",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16.06.13_%EC%BB%AC%ED%88%AC%EC%87%BC_%EC%83%81%EC%95%94_%ED%94%84%EB%A6%AC%EC%A6%98%ED%83%80%EC%9B%8C_%EA%B3%B5%EA%B0%9C%EB%B0%A9%EC%86%A1_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_2.jpg",
+          "caption": "16.06.13 컬투쇼 상암 프리즘타워 공개방송 트와이스 · 2016-06-13",
+          "shoot": "2016-06-13 16-06-13"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/3/Momo107.webp",
+          "alt": "Momo — Photo (2016-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/160628-TWICE-Momo",
+          "caption": "Photo · 2016-06-28",
+          "shoot": "2016-06-28 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/2/Momo491.webp",
+          "alt": "Momo — Photo (2016-11-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/161101-TWICE-Momo",
+          "caption": "Photo · 2016-11-01",
+          "shoot": "2016-11-01 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/37/0/170122-TWICE-Momo-Super-Event-documents-1.jpeg",
+          "alt": "Momo — Super Event (2017-01-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170122-TWICE-Momo-Super-Event",
+          "caption": "Super Event · 2017-01-22",
+          "shoot": "2017-01-22 super-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/18/4/170525-TWICE-Twitter-Update-Momo-documents-1.jpeg",
+          "alt": "Momo — TWICE Twitter Update - Momo (2017-05-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170525-TWICE-Twitter-Update-Momo",
+          "caption": "TWICE Twitter Update - Momo · 2017-05-25",
+          "shoot": "2017-05-25 twice-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/90/1/171101-MBC-Naver-Post-Twice-Momo-at-Weekly-Idol-documents-1.jpeg",
+          "alt": "Momo — MBC Naver Post - Twice Momo at Weekly Idol (2017-11-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/171101-MBC-Naver-Post-Twice-Momo-at-Weekly-Idol",
+          "caption": "MBC Naver Post - Twice Momo at Weekly Idol · 2017-11-01",
+          "shoot": "2017-11-01 mbc-naver-post-at-weekly"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Momo_in_2017.jpg",
+          "alt": "Momo — Momo in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Momo_in_2017.jpg",
+          "caption": "Momo in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 momo-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/dd/5/180426-TWICE-Momo-What-is-Love-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Momo — 'What is Love?' at M COUNTDOWN (2018-04-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180426-TWICE-Momo-What-is-Love-at-M-COUNTDOWN",
+          "caption": "'What is Love?' at M COUNTDOWN · 2018-04-26",
+          "shoot": "2018-04-26 what-is-love-at-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/55/4/180721-TWICE-Momo-Dance-The-Night-Away-at-Music-Core-documents-1.jpeg",
+          "alt": "Momo — 'Dance The Night Away' at Music Core (2018-07-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180721-TWICE-Momo-Dance-The-Night-Away-at-Music-Core",
+          "caption": "'Dance The Night Away' at Music Core · 2018-07-21",
+          "shoot": "2018-07-21 dance-the-night-away-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/70/4/39017627_2003006086409693_8581382934156541952_n.webp",
+          "alt": "Momo — TWICE Instagram Update - Momo (2018-08-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180822-twice-instagram-update-momo",
+          "caption": "TWICE Instagram Update - Momo · 2018-08-22",
+          "shoot": "2018-08-22 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/1/Moji1109-EFE5I-6UwAI_VS9-20190922-09-48.webp",
+          "alt": "Momo — Photo (2019-06-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190613-twice-momo",
+          "caption": "Photo · 2019-06-13",
+          "shoot": "2019-06-13 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/df/0/Ringx3_-Ekyi0TyU0AUWdHR-20201020-12-40.webp",
+          "alt": "Momo — Photo (2019-10-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/191031-twice-momo",
+          "caption": "Photo · 2019-10-31",
+          "shoot": "2019-10-31 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/93/5/2D5C5759-1C92-4E00-A66A-F358AF4B0605.webp",
+          "alt": "Momo — [Twice] Instagram update Momo (2020-06-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200608-twice-instagram-update-momo",
+          "caption": "[Twice] Instagram update Momo · 2020-06-08",
+          "shoot": "2020-06-08 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c3/1/200613-TWICE-Momo-Music-Core-Commute-documents-1.jpeg",
+          "alt": "Momo — Music Core Commute (2020-06-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200613-TWICE-Momo-Music-Core-Commute",
+          "caption": "Music Core Commute · 2020-06-13",
+          "shoot": "2020-06-13 music-core-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/9f/0/134489856_3576770692418493_6590345373116485742_n.webp",
+          "alt": "Momo — TWICE Instagram Update - Momo (2020-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201231-twice-instagram-update-momo",
+          "caption": "TWICE Instagram Update - Momo · 2020-12-31",
+          "shoot": "2020-12-31 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/3f/4/210623-TWICE-Instagram-Update-Momo-documents-1.jpeg",
+          "alt": "Momo — TWICE Instagram Update - Momo (2021-06-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210623-twice-instagram-update-momo",
+          "caption": "TWICE Instagram Update - Momo · 2021-06-23",
+          "shoot": "2021-06-23 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/3/211225-TWICE-4th-World-Tour-Momo-documents-1.jpeg",
+          "alt": "Momo — 4th World Tour in Seoul (2021-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211225-TWICE-Momo-4th-World-Tour-in-Seoul",
+          "caption": "4th World Tour in Seoul · 2021-12-25",
+          "shoot": "2021-12-25 4th-world-tour-in-seoul"
+        },
+        {
+          "url": "https://kpopping.com/documents/31/2/220518-MOMO-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Momo — Instagram Story Update (2022-05-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220518-MOMO-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2022-05-18",
+          "shoot": "2022-05-18 instagram-story-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/220722_Momo_02.jpg",
+          "alt": "Momo — 220722 Momo",
+          "credit": "Itsmomimomo",
+          "license": "CC BY 1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:220722_Momo_02.jpg",
+          "caption": "220722 Momo · 2022-07-22",
+          "shoot": "2022-07-22 220722-momo"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/5/221230-TWICE-Momo-Instagram-Update-documents-1.jpeg",
+          "alt": "Momo — Instagram Update (2022-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221230-TWICE-Momo-Instagram-Update",
+          "caption": "Instagram Update · 2022-12-30",
+          "shoot": "2022-12-30 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/2/230511-MOMO-Hare-Hare-Selfie-documents-1.jpeg",
+          "alt": "Momo — TWICE Update - MOMO (2023-05-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230511-TWICE-Update-MOMO",
+          "caption": "TWICE Update - MOMO · 2023-05-11",
+          "shoot": "2023-05-11 twice-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/4/231223-TWICE-Momo-READY-TO-BE-World-Tour-in-Jakarta-documents-1.jpeg",
+          "alt": "Momo — ‘READY TO BE’ World Tour in Jakarta (2023-12-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231223-TWICE-Momo-READY-TO-BE-World-Tour-in-Jakarta",
+          "caption": "‘READY TO BE’ World Tour in Jakarta · 2023-12-23",
+          "shoot": "2023-12-23 ready-to-be-world-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/1/241228-MOMO-Instagram-Update-documents-1.jpeg",
+          "alt": "Momo — Instagram Update (2024-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-MOMO-Instagram-Update",
+          "caption": "Instagram Update · 2024-12-28",
+          "shoot": "2024-12-28 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f2/2/251231-MOMO-Instagram-Update-documents-1.jpeg",
+          "alt": "Momo — Instagram Update (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-MOMO-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-31",
+          "shoot": "2025-12-31 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Twice_in_Seattle_2026_-_TWICE._Momo_%2855045170523%29.jpg/960px-Twice_in_Seattle_2026_-_TWICE._Momo_%2855045170523%29.jpg",
+          "alt": "Momo — Twice in Seattle 2026 - TWICE. Momo",
+          "credit": "David Lee from Redmond, WA, USA",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Momo_(55045170523).jpg",
+          "caption": "Twice in Seattle 2026 - TWICE. Momo · 2026-01-13",
+          "shoot": "2026-01-13 twice-in-seattle-2026-twice-momo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794908521629-ja6dga-0.jpg",
+          "alt": "Momo — Instagram Update (2026-11-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-momo-instagram-update",
+          "caption": "Instagram Update · 2026-11-17",
+          "shoot": "2026-11-17 instagram-update"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Momo_Hirai"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Momo"
         },
         {
           "label": "Google Images",
@@ -176,11 +1001,286 @@
         "An only child.",
         "Her Ten solo is “DECAFFEINATED” (2025)."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/2c/1/150429-Sana-at-SIXTEEN-Press-Conference-documents-1.jpeg",
+          "alt": "Sana — At SIXTEEN Press Conference (2015-04-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150429-Sana-at-SIXTEEN-Press-Conference",
+          "caption": "At SIXTEEN Press Conference · 2015-04-29",
+          "shoot": "2015-04-29 at-sixteen-press-conference"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1770917761555-6fvs94-0.webp",
+          "alt": "Sana — At SIXTEEN Final Show (2015-07-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150707-twice-sana-at-sixteen-final-show",
+          "caption": "At SIXTEEN Final Show · 2015-07-07",
+          "shoot": "2015-07-07 at-sixteen-final-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/3/A10Y0270_copy.webp",
+          "alt": "Sana — Photo (2015-12-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/151208-twice-sana",
+          "caption": "Photo · 2015-12-08",
+          "shoot": "2015-12-08 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/1/Sana636.webp",
+          "alt": "Sana — Photo (2016-06-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/160611-TWICE-Sana2",
+          "caption": "Photo · 2016-06-11",
+          "shoot": "2016-06-11 2"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/160618_TWICELAND_ENCORE_CONCERT_2nd_3.jpg/960px-160618_TWICELAND_ENCORE_CONCERT_2nd_3.jpg",
+          "alt": "Sana — 160618 TWICELAND ENCORE CONCERT 2nd",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_3.jpg",
+          "caption": "160618 TWICELAND ENCORE CONCERT 2nd · 2016-06-18",
+          "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd"
+        },
+        {
+          "url": "https://kpopping.com/documents/d3/5/Sana913.webp",
+          "alt": "Sana — Photo (2016-10-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/161027-TWICE-Sana2",
+          "caption": "Photo · 2016-10-27",
+          "shoot": "2016-10-27 2"
+        },
+        {
+          "url": "https://kpopping.com/documents/2d/1/170122-TWICE-Sana-Super-Event-documents-1.jpeg",
+          "alt": "Sana — Super Event (2017-01-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170122-TWICE-Sana-Super-Event",
+          "caption": "Super Event · 2017-01-22",
+          "shoot": "2017-01-22 super-event"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/170520_%EB%A1%AF%EB%8D%B0%ED%8C%A8%EB%B0%80%EB%A6%AC_%EC%BD%98%EC%84%9C%ED%8A%B8_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_1.jpg/960px-170520_%EB%A1%AF%EB%8D%B0%ED%8C%A8%EB%B0%80%EB%A6%AC_%EC%BD%98%EC%84%9C%ED%8A%B8_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_1.jpg",
+          "alt": "Sana — 170520 롯데패밀리 콘서트 트와이스",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:170520_%EB%A1%AF%EB%8D%B0%ED%8C%A8%EB%B0%80%EB%A6%AC_%EC%BD%98%EC%84%9C%ED%8A%B8_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_1.jpg",
+          "caption": "170520 롯데패밀리 콘서트 트와이스 · 2017-05-20",
+          "shoot": "2017-05-20 170520"
+        },
+        {
+          "url": "https://kpopping.com/documents/a8/4/171009-TWICE-Instagram-Update-Sana-documents-1.jpeg",
+          "alt": "Sana — TWICE Instagram Update - Sana (2017-10-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/171009-TWICE-Instagram-Update-Sana",
+          "caption": "TWICE Instagram Update - Sana · 2017-10-09",
+          "shoot": "2017-10-09 twice-instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2810%29.jpg/960px-171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2810%29.jpg",
+          "alt": "Sana — 171202 멜론뮤직어워드 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(10).jpg",
+          "caption": "171202 멜론뮤직어워드 트와이스 · 2017-12-02",
+          "shoot": "2017-12-02 171202"
+        },
+        {
+          "url": "https://kpopping.com/documents/d1/4/180421-TWICE-Sana-What-is-Love-at-Music-Core-documents-1.jpeg",
+          "alt": "Sana — 'What is Love?' at Music Core (2018-04-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180421-TWICE-Sana-What-is-Love-at-Music-Core",
+          "caption": "'What is Love?' at Music Core · 2018-04-21",
+          "shoot": "2018-04-21 what-is-love-at-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%282%29_%28cropped%29.jpg",
+          "alt": "Sana — 180717 열린음악회 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(2)_(cropped).jpg",
+          "caption": "180717 열린음악회 트와이스 · 2018-07-17",
+          "shoot": "2018-07-17 180717-2-cropped"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/2/180721-TWICE-Sana-Dance-The-Night-Away-at-Music-Core-documents-1.jpeg",
+          "alt": "Sana — 'Dance The Night Away' at Music Core (2018-07-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180721-TWICE-Sana-Dance-The-Night-Away-at-Music-Core",
+          "caption": "'Dance The Night Away' at Music Core · 2018-07-21",
+          "shoot": "2018-07-21 dance-the-night-away-at"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/4/Sana3511.webp",
+          "alt": "Sana — Idol Room Pre Recording Commute (2019-04-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190418-twice-sana-idol-room-pre-recording-commute",
+          "caption": "Idol Room Pre Recording Commute · 2019-04-18",
+          "shoot": "2019-04-18 idol-room-pre-recording-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/2e/1/191006-TWICE-Sana-documents-1.jpeg",
+          "alt": "Sana — SBS Super Concert (2019-10-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/191006-TWICE-Sana-SBS-Super-Concert",
+          "caption": "SBS Super Concert · 2019-10-06",
+          "shoot": "2019-10-06 sbs-super-concert"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/0/74443383_456141205023422_1655842295657504820_n.webp",
+          "alt": "Sana — Instagram update (2019-10-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/191020-twice-sana-instagram-update",
+          "caption": "Instagram update · 2019-10-20",
+          "shoot": "2019-10-20 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7b/0/103092482_186254909437366_1345296446382743302_n.webp",
+          "alt": "Sana — TWICE Instagram Update - Sana (2020-06-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200613-twice-instagram-update-sana",
+          "caption": "TWICE Instagram Update - Sana · 2020-06-13",
+          "shoot": "2020-06-13 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/4/Near_by_TWICE_20201228200415_1___.webp",
+          "alt": "Sana — JYP Fans Update - Happy Birthday Sana (2020-12-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201229-jyp-fans-update-happy-birthday-sana",
+          "caption": "JYP Fans Update - Happy Birthday Sana · 2020-12-29",
+          "shoot": "2020-12-29 jyp-fans-update-happy-birthday"
+        },
+        {
+          "url": "https://kpopping.com/documents/e7/5/210613-TWICE-Sana-documents-1.jpeg",
+          "alt": "Sana — SBS Inkigayo Commute (2021-06-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210613-twice-sana-sbs-inkigayo-commute",
+          "caption": "SBS Inkigayo Commute · 2021-06-13",
+          "shoot": "2021-06-13 sbs-inkigayo-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/d9/0/210803-SANA-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Sana — Instagram Story Update (2021-08-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210803-SANA-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2021-08-03",
+          "shoot": "2021-08-03 instagram-story-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/2/211217-TWICE-Instagram-Update-Sana-documents-1.jpeg",
+          "alt": "Sana — TWICE Instagram Update - Sana (2021-12-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211217-TWICE-Instagram-Update-Sana",
+          "caption": "TWICE Instagram Update - Sana · 2021-12-17",
+          "shoot": "2021-12-17 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/23/2/220619-TWICE-Instagram-Update-Sana-documents-1.jpeg",
+          "alt": "Sana — TWICE Instagram Update - Sana (2022-06-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220619-TWICE-Instagram-Update-Sana",
+          "caption": "TWICE Instagram Update - Sana · 2022-06-19",
+          "shoot": "2022-06-19 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/2/221013-TWICE-Sana-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Sana — At ICN Airport (2022-10-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221013-TWICE-Sana-at-ICN-Airport",
+          "caption": "At ICN Airport · 2022-10-13",
+          "shoot": "2022-10-13 at-icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/8f/5/221230-TWICE-Sana-Instagram-Update-documents-1(1).jpeg",
+          "alt": "Sana — Instagram Update (2022-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221230-TWICE-Sana-Instagram-Update2",
+          "caption": "Instagram Update · 2022-12-30",
+          "shoot": "2022-12-30 instagram-update2"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/4/230915-Sana-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Sana — Instagram Story Update (2023-09-15)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230915-Sana-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2023-09-15",
+          "shoot": "2023-09-15 instagram-story-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/4/241215-Twice-SANA-Strategy-at-Music-Core-documents-1.jpeg",
+          "alt": "Sana — 'Strategy' - at Music Core (2024-12-15)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241215-Twice-SANA-Strategy-at-Music-Core",
+          "caption": "'Strategy' - at Music Core · 2024-12-15",
+          "shoot": "2024-12-15 strategy-at-music-core"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/1/250630-SANA-Instagram-Update-documents-1.jpeg",
+          "alt": "Sana — Instagram Update (2025-06-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-SANA-Instagram-Update",
+          "caption": "Instagram Update · 2025-06-30",
+          "shoot": "2025-06-30 instagram-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Twice_in_Seattle_2026_-_TWICE._Sana_%2855044093812%29.jpg/960px-Twice_in_Seattle_2026_-_TWICE._Sana_%2855044093812%29.jpg",
+          "alt": "Sana — Twice in Seattle 2026 - TWICE. Sana",
+          "credit": "David Lee from Redmond, WA, USA",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Sana_(55044093812).jpg",
+          "caption": "Twice in Seattle 2026 - TWICE. Sana · 2026-01-13",
+          "shoot": "2026-01-13 twice-in-seattle-2026-twice-sana"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789603855906-6zsga6-0.jpg",
+          "alt": "Sana — At 'THIS IS FOR' World Tour in OAKLAND Day 1 (2026-01-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260117-sana-at-this-is-for-world-tour-in-oakland-day-1",
+          "caption": "At 'THIS IS FOR' World Tour in OAKLAND Day 1 · 2026-01-17",
+          "shoot": "2026-01-17 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795130184598-47dskt-0.jpg",
+          "alt": "Sana — Instagram Update (2026-11-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261119-sana-instagram-update",
+          "caption": "Instagram Update · 2026-11-19",
+          "shoot": "2026-11-19 instagram-update"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Sana_Minatozaki"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Sana"
         },
         {
           "label": "Google Images",
@@ -214,11 +1314,286 @@
         "Chosen as leader by an anonymous vote of the members.",
         "Solo debut: the mini album ZONE (August 2023)."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/fe/3/150607-TWICE-Jihyo-at-Nexen-Heroes-Baseball-Game-documents-1.jpeg",
+          "alt": "Jihyo — At Nexen Heroes Baseball Game (2015-06-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150607-TWICE-Jihyo-at-Nexen-Heroes-Baseball-Game",
+          "caption": "At Nexen Heroes Baseball Game · 2015-06-07",
+          "shoot": "2015-06-07 at-nexen-heroes-baseball-game"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1770917468430-14c3n3-0.webp",
+          "alt": "Jihyo — At SIXTEEN Final Show (2015-07-07)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150707-twice-jihyo-at-sixteen-final-show",
+          "caption": "At SIXTEEN Final Show · 2015-07-07",
+          "shoot": "2015-07-07 at-sixteen-final-show"
+        },
+        {
+          "url": "https://kpopping.com/documents/17/0/Jihyo191.webp",
+          "alt": "Jihyo — Photo (2015-11-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/151111-twice-jihyo",
+          "caption": "Photo · 2015-11-11",
+          "shoot": "2015-11-11 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/29/5/160507-TWICE-Instagram-Update-Jihyo-documents-1.jpeg",
+          "alt": "Jihyo — TWICE Instagram Update - Jihyo (2016-05-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/160507-TWICE-Instagram-Update-Jihyo",
+          "caption": "TWICE Instagram Update - Jihyo · 2016-05-07",
+          "shoot": "2016-05-07 twice-instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/160618_TWICELAND_ENCORE_CONCERT_2nd_4.jpg",
+          "alt": "Jihyo — 160618 TWICELAND ENCORE CONCERT 2nd",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_4.jpg",
+          "caption": "160618 TWICELAND ENCORE CONCERT 2nd · 2016-06-18",
+          "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/4/111.webp",
+          "alt": "Jihyo — Photo (2016-12-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/161204-twice-jihyo",
+          "caption": "Photo · 2016-12-04",
+          "shoot": "2016-12-04 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/e4/2/170122-TWICE-Jihyo-Super-Event-documents-5.jpeg",
+          "alt": "Jihyo — Super Event (2017-01-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170122-TWICE-Jihyo-Super-Event",
+          "caption": "Super Event · 2017-01-22",
+          "shoot": "2017-01-22 super-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/da/4/170807-TWICE-Jihyo-documents-1.webp",
+          "alt": "Jihyo — Photo (2017-08-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/170807-twice-jihyo",
+          "caption": "Photo · 2017-08-07",
+          "shoot": "2017-08-07 photo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jihyo_in_2017.jpg",
+          "alt": "Jihyo — Jihyo in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jihyo_in_2017.jpg",
+          "caption": "Jihyo in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 jihyo-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/b0/2/180426-TWICE-Jihyo-What-is-Love-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Jihyo — 'What is Love?' at M COUNTDOWN (2018-04-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180426-TWICE-Jihyo-What-is-Love-at-M-COUNTDOWN",
+          "caption": "'What is Love?' at M COUNTDOWN · 2018-04-26",
+          "shoot": "2018-04-26 what-is-love-at-m"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/180629_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%A4%91%EA%B0%84_%EC%B6%9C%EA%B7%BC_%EC%9E%AC%EB%B3%B4%EC%A0%95_1.jpg/960px-180629_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%A4%91%EA%B0%84_%EC%B6%9C%EA%B7%BC_%EC%9E%AC%EB%B3%B4%EC%A0%95_1.jpg",
+          "alt": "Jihyo — 180629 뮤직뱅크 중간 출근 재보정",
+          "credit": "Wink Angel",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180629_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%A4%91%EA%B0%84_%EC%B6%9C%EA%B7%BC_%EC%9E%AC%EB%B3%B4%EC%A0%95_1.jpg",
+          "caption": "180629 뮤직뱅크 중간 출근 재보정 · 2018-06-29",
+          "shoot": "2018-06-29 180629"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/1/180721-TWICE-Jihyo-Dance-The-Night-Away-at-Music-Core-documents-1.jpeg",
+          "alt": "Jihyo — 'Dance The Night Away' at Music Core (2018-07-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180721-TWICE-Jihyo-Dance-The-Night-Away-at-Music-Core",
+          "caption": "'Dance The Night Away' at Music Core · 2018-07-21",
+          "shoot": "2018-07-21 dance-the-night-away-at"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Park_Jihyo_at_the_Golden_Disc_Awards_2019.png",
+          "alt": "Jihyo — Park Jihyo at the Golden Disc Awards 2019",
+          "credit": "Newsen",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park_Jihyo_at_the_Golden_Disc_Awards_2019.png",
+          "caption": "Park Jihyo at the Golden Disc Awards 2019 · 2019-01-06",
+          "shoot": "2019-01-06 park-jihyo-at-the-golden-disc"
+        },
+        {
+          "url": "https://kpopping.com/documents/34/1/IMG_20200821_194321.webp",
+          "alt": "Jihyo — Photo (2019-05-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/190503-twice-s-jihyo",
+          "caption": "Photo · 2019-05-03",
+          "shoot": "2019-05-03 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/1/191004-TWICE-Nayeon-Music-Bank-documents-1(1).jpeg",
+          "alt": "Jihyo — Music Bank at Gangneung (2019-10-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/191004-TWICE-Jihyo-Music-Bank-at-Gangneung",
+          "caption": "Music Bank at Gangneung · 2019-10-04",
+          "shoot": "2019-10-04 music-bank-at-gangneung"
+        },
+        {
+          "url": "https://kpopping.com/documents/48/4/200105-TWICE-Jihyo-34th-Golden-Disc-Awards-Day-2-documents-1.jpeg",
+          "alt": "Jihyo — 34th Golden Disc Awards Day 2 (2020-01-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200105-TWICE-Jihyo-34th-Golden-Disc-Awards-Day",
+          "caption": "34th Golden Disc Awards Day 2 · 2020-01-05",
+          "shoot": "2020-01-05 34th-golden-disc-awards-day"
+        },
+        {
+          "url": "https://kpopping.com/documents/13/3/GirlsGarden18-EfX0qDYVoAAegAe-20200814.webp",
+          "alt": "Jihyo — Photo (2020-08-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/200813-twice-jihyo",
+          "caption": "Photo · 2020-08-13",
+          "shoot": "2020-08-13 photo"
+        },
+        {
+          "url": "https://kpopping.com/documents/e0/4/131561303_684222838957360_7055249951804991876_n.webp",
+          "alt": "Jihyo — TWICE Instagram Update - Jihyo (2020-12-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/201219-twice-instagram-update-jihyo",
+          "caption": "TWICE Instagram Update - Jihyo · 2020-12-19",
+          "shoot": "2020-12-19 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/27/1/210619-TWICE-Instagram-Update-Jihyo-documents-1.jpeg",
+          "alt": "Jihyo — TWICE Instagram Update - Jihyo (2021-06-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/210619-twice-instagram-update-jihyo",
+          "caption": "TWICE Instagram Update - Jihyo · 2021-06-19",
+          "shoot": "2021-06-19 twice-instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/4/211225-TWICE-4th-World-Tour-Jihyo-documents-1.jpeg",
+          "alt": "Jihyo — 4TH WORLD TOUR ‘Ⅲ’ in SEOUL (2021-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/211225-TWICE-Jihyo-4TH-WORLD-TOUR-III-in-SEOUL",
+          "caption": "4TH WORLD TOUR ‘Ⅲ’ in SEOUL · 2021-12-25",
+          "shoot": "2021-12-25 4th-world-tour-iii-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/0/220623-TWICE-Jihyo-SNS-Update-documents-1.jpeg",
+          "alt": "Jihyo — SNS Update (2022-06-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220623-TWICE-Jihyo-SNS-Update",
+          "caption": "SNS Update · 2022-06-23",
+          "shoot": "2022-06-23 sns-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/46/3/221210-Jihyo-Instagram-Story-Update-documents-1.jpeg",
+          "alt": "Jihyo — Instagram Story Update (2022-12-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/221210-Jihyo-Instagram-Story-Update",
+          "caption": "Instagram Story Update · 2022-12-10",
+          "shoot": "2022-12-10 instagram-story-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b6/1/230101-JIHYO-Instagram-Update-documents-1.jpeg",
+          "alt": "Jihyo — Instagram Update (2023-01-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230101-JIHYO-Instagram-Update",
+          "caption": "Instagram Update · 2023-01-01",
+          "shoot": "2023-01-01 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/2/230513-TWICE-Update-JIHYO-documents-1.jpeg",
+          "alt": "Jihyo — TWICE Update - JIHYO (2023-05-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230513-TWICE-Update-JIHYO",
+          "caption": "TWICE Update - JIHYO · 2023-05-13",
+          "shoot": "2023-05-13 twice-update"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20230817_Park_Jihyo_for_pearly_gates_02.jpg/960px-20230817_Park_Jihyo_for_pearly_gates_02.jpg",
+          "alt": "Jihyo — 20230817 Park Jihyo for pearly gates",
+          "credit": "Pearly Gates Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230817_Park_Jihyo_for_pearly_gates_02.jpg",
+          "caption": "20230817 Park Jihyo for pearly gates · 2023-08-17",
+          "shoot": "2023-08-17 20230817-park-jihyo-for-pearly-gates"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/TWICE_Jihyo_Fred_May_2024.jpg",
+          "alt": "Jihyo — TWICE Jihyo Fred May 2024",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TWICE_Jihyo_Fred_May_2024.jpg",
+          "caption": "TWICE Jihyo Fred May 2024 · 2024-05-02",
+          "shoot": "2024-05-02 twice-jihyo-fred-may"
+        },
+        {
+          "url": "https://kpopping.com/documents/74/2/241216-TWICE-Jihyo-Music-Korea-Fansign-documents-1.jpeg",
+          "alt": "Jihyo — Music Korea Fansign (2024-12-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241216-TWICE-Jihyo-Music-Korea-Fansign",
+          "caption": "Music Korea Fansign · 2024-12-16",
+          "shoot": "2024-12-16 music-korea-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/4/251214-JIHYO-at-THIS-IS-FOR-World-Tour-in-Bangkok-Day-2-documents-1.jpeg",
+          "alt": "Jihyo — At “THIS IS FOR” World Tour in Bangkok - Day 2 (2025-12-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-JIHYO-at-THIS-IS-FOR-World-Tour-in-Bangkok-Day",
+          "caption": "At “THIS IS FOR” World Tour in Bangkok - Day 2 · 2025-12-14",
+          "shoot": "2025-12-14 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789606170626-9y7xh8-0.jpg",
+          "alt": "Jihyo — At 'THIS IS FOR' World Tour in OAKLAND Day 2 (2026-01-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260118-jihyo-at-this-is-for-world-tour-in-oakland-day-2",
+          "caption": "At 'THIS IS FOR' World Tour in OAKLAND Day 2 · 2026-01-18",
+          "shoot": "2026-01-18 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795768629921-47cibt-0.jpg",
+          "alt": "Jihyo — Instagram Update (2026-11-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-jihyo-instagram-update",
+          "caption": "Instagram Update · 2026-11-27",
+          "shoot": "2026-11-27 instagram-update"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Park_Ji-hyo"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Jihyo"
         },
         {
           "label": "Google Images",
@@ -252,11 +1627,286 @@
         "Took a break in 2019 for anxiety and returned in 2020.",
         "Her Ten solo is “STONE COLD” (2025)."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/d4/1/150429-Mina-at-SIXTEEN-Press-Conference-documents-1.jpeg",
+          "alt": "Mina — At SIXTEEN Press Conference (2015-04-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/150429-Mina-at-SIXTEEN-Press-Conference",
+          "caption": "At SIXTEEN Press Conference · 2015-04-29",
+          "shoot": "2015-04-29 at-sixteen-press-conference"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771273775558-hi1vka-0.webp",
+          "alt": "Mina — SBS Inkigayo Commute (2015-10-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/151019-twice-mina-sbs-inkigayo-commute",
+          "caption": "SBS Inkigayo Commute · 2015-10-19",
+          "shoot": "2015-10-19 sbs-inkigayo-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/fd/4/151121-Mina-at-Fansign-documents-1.jpeg",
+          "alt": "Mina — At Fansign (2015-11-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/151121-Mina-at-Fansign",
+          "caption": "At Fansign · 2015-11-21",
+          "shoot": "2015-11-21 at-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/9f/4/151225-TWICE-Instagram-Update-Mina-documents-1.jpeg",
+          "alt": "Mina — TWICE Instagram Update - Mina (2015-12-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/151225-TWICE-Instagram-Update-Mina",
+          "caption": "TWICE Instagram Update - Mina · 2015-12-25",
+          "shoot": "2015-12-25 twice-instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/160618_TWICELAND_ENCORE_CONCERT_2nd_6_%28cropped%29.jpg",
+          "alt": "Mina — 160618 TWICELAND ENCORE CONCERT 2nd 6",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_6_(cropped).jpg",
+          "caption": "160618 TWICELAND ENCORE CONCERT 2nd 6 · 2016-06-18",
+          "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd-6"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/170303_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4.jpg/960px-170303_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4.jpg",
+          "alt": "Mina — 170303 뮤직뱅크 출근길 트와이스",
+          "credit": "SHAQ Photo",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:170303_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4.jpg",
+          "caption": "170303 뮤직뱅크 출근길 트와이스 · 2017-03-03",
+          "shoot": "2017-03-03 170303"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Mina_in_2017_Fan_meeting.jpg",
+          "alt": "Mina — Mina in 2017 Fan meeting",
+          "credit": "https://mcjoun.tistory.com/",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mina_in_2017_Fan_meeting.jpg",
+          "caption": "Mina in 2017 Fan meeting · 2017-06-08",
+          "shoot": "2017-06-08 mina-in-2017-fan-meeting"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mina_in_2017.jpg",
+          "alt": "Mina — Mina in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mina_in_2017.jpg",
+          "caption": "Mina in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 mina-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/c0/4/180426-TWICE-Mina-What-is-Love-at-M-COUNTDOWN-documents-1.jpeg",
+          "alt": "Mina — 'What is Love?' at M COUNTDOWN (2018-04-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180426-TWICE-Mina-What-is-Love-at-M-COUNTDOWN",
+          "caption": "'What is Love?' at M COUNTDOWN · 2018-04-26",
+          "shoot": "2018-04-26 what-is-love-at-m"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/3/180617-TWICE-Mina-TWICELAND-ZONE-2-Fantasy-Park-in-Singapore-documents-1.jpeg",
+          "alt": "Mina — 'TWICELAND ZONE 2: Fantasy Park' in Singapore (2018-06-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180617-TWICE-Mina-TWICELAND-ZONE-2-Fantasy-Park-in-Singapore",
+          "caption": "'TWICELAND ZONE 2: Fantasy Park' in Singapore · 2018-06-17",
+          "shoot": "2018-06-17 twiceland-zone-2-fantasy-park"
+        },
+        {
+          "url": "https://kpopping.com/documents/a2/1/180721-TWICE-Mina-Dance-The-Night-Away-at-Music-Core-documents-1.jpeg",
+          "alt": "Mina — 'Dance The Night Away' at Music Core (2018-07-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/180721-TWICE-Mina-Dance-The-Night-Away-at-Music-Core",
+          "caption": "'Dance The Night Away' at Music Core · 2018-07-21",
+          "shoot": "2018-07-21 dance-the-night-away-at"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Myoui_Mina_at_the_KBS_Music_Bank_2019.png",
+          "alt": "Mina — Myoui Mina at the KBS Music Bank 2019",
+          "credit": "디스패치 / Dispatch",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myoui_Mina_at_the_KBS_Music_Bank_2019.png",
+          "caption": "Myoui Mina at the KBS Music Bank 2019 · 2019-05-03",
+          "shoot": "2019-05-03 myoui-mina-at-the-kbs-music"
+        },
+        {
+          "url": "https://kpopping.com/documents/b6/5/230619-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2023-06-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230619-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2023-06-19",
+          "shoot": "2023-06-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/5/230627-Mina-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2023-06-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230627-Mina-Instagram-Update",
+          "caption": "Instagram Update · 2023-06-27",
+          "shoot": "2023-06-27 instagram-update"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/20230711_TWICE%27s_Mina_Myoui_01.png",
+          "alt": "Mina — 20230711 TWICE's Mina Myoui",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230711_TWICE%27s_Mina_Myoui_01.png",
+          "caption": "20230711 TWICE's Mina Myoui · 2023-07-11",
+          "shoot": "2023-07-11 20230711-twice-s-mina-myoui"
+        },
+        {
+          "url": "https://kpopping.com/documents/fb/0/231218-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2023-12-18)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231218-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2023-12-18",
+          "shoot": "2023-12-18 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/5/231223-TWICE-Mina-READY-TO-BE-World-Tour-in-Jakarta-documents-1.jpeg",
+          "alt": "Mina — ‘READY TO BE’ World Tour in Jakarta (2023-12-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231223-TWICE-Mina-READY-TO-BE-World-Tour-in-Jakarta",
+          "caption": "‘READY TO BE’ World Tour in Jakarta · 2023-12-23",
+          "shoot": "2023-12-23 ready-to-be-world-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/36/1/240531-MINA-at-ICN-INTERNATIONAL-AIRPORT-documents-1.jpeg",
+          "alt": "Mina — At Incheon International Airport (2024-05-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240531-TWICE-Mina-at-Incheon-International-Airport",
+          "caption": "At Incheon International Airport · 2024-05-31",
+          "shoot": "2024-05-31 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/0/240624-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2024-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240624-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2024-06-24",
+          "shoot": "2024-06-24 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e9/2/241204-TWICE-Mina-STRATEGY-Premiere-Event-Commute-documents-1.jpeg",
+          "alt": "Mina — 'STRATEGY' Premiere Event Commute (2024-12-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241204-TWICE-Mina-STRATEGY-Premiere-Event-Commute",
+          "caption": "'STRATEGY' Premiere Event Commute · 2024-12-04",
+          "shoot": "2024-12-04 strategy-premiere-event-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/5/241226-TWICE-Mina-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Mina — At Gimpo International Airport (2024-12-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-TWICE-Mina-at-Gimpo-International-Airport",
+          "caption": "At Gimpo International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/3/241228-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2024-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2024-12-28",
+          "shoot": "2024-12-28 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/ef/0/250525-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2025-05-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250525-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2025-05-25",
+          "shoot": "2025-05-25 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/45/0/250624-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2025-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250624-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2025-06-24",
+          "shoot": "2025-06-24 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/dc/0/251203-MINA-Instagram-Update-documents-1.jpeg",
+          "alt": "Mina — Instagram Update (2025-12-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251203-MINA-Instagram-Update",
+          "caption": "Instagram Update · 2025-12-03",
+          "shoot": "2025-12-03 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/cb/4/251214-Mina-at-THIS-IS-FOR-World-Tour-in-Bangkok-D1-documents-1.jpeg",
+          "alt": "Mina — At “THIS IS FOR” World Tour in Bangkok D1 (2025-12-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-Mina-at-THIS-IS-FOR-World-Tour-in-Bangkok-D1",
+          "caption": "At “THIS IS FOR” World Tour in Bangkok D1 · 2025-12-14",
+          "shoot": "2025-12-14 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789606163953-ct9zc4-0.jpg",
+          "alt": "Mina — At 'THIS IS FOR' World Tour in OAKLAND Day 2 (2026-01-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260118-mina-at-this-is-for-world-tour-in-oakland-day-2",
+          "caption": "At 'THIS IS FOR' World Tour in OAKLAND Day 2 · 2026-01-18",
+          "shoot": "2026-01-18 at-this-is-for-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771511232036-30xuwr-0.png",
+          "alt": "Mina — X TFIT (2026-02-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/mina-x-tfit",
+          "caption": "X TFIT · 2026-02-19",
+          "shoot": "2026-02-19 x-tfit"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787232310575-1ll7kf-0.jpg",
+          "alt": "Mina — X FENDI (2026-08-20)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260820-mina-x-fendi",
+          "caption": "X FENDI · 2026-08-20",
+          "shoot": "2026-08-20 x-fendi"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795938078488-kaorv5-0.jpg",
+          "alt": "Mina — At Gimpo Airport (2026-11-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-mina-at-gimpo-airport",
+          "caption": "At Gimpo Airport · 2026-11-28",
+          "shoot": "2026-11-28 at-gimpo-airport"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Mina_Myoui"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Mina2"
         },
         {
           "label": "Google Images",
@@ -290,11 +1940,88 @@
         "Credited as a lyricist on several TWICE songs, including tracks on Ready to Be.",
         "Her Ten solo is “CHESS” (2025)."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/160618_TWICELAND_ENCORE_CONCERT_2nd_3_%28cropped%29.jpg",
+          "alt": "Dahyun — 160618 TWICELAND ENCORE CONCERT 2nd 3",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_3_(cropped).jpg",
+          "caption": "160618 TWICELAND ENCORE CONCERT 2nd 3 · 2016-06-18",
+          "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd-3"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kim_Da-hyun_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg/960px-Kim_Da-hyun_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg",
+          "alt": "Dahyun — Kim Da-hyun at Lotte Family Concert on May 20, 2017",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Da-hyun_at_Lotte_Family_Concert_on_May_20,_2017_(1).jpg",
+          "caption": "Kim Da-hyun at Lotte Family Concert on May 20, 2017 · 2017-05-20",
+          "shoot": "2017-05-20 kim-da-hyun-at-lotte-family"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%285%29.jpg/960px-171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%285%29.jpg",
+          "alt": "Dahyun — 171202 멜론뮤직어워드 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(5).jpg",
+          "caption": "171202 멜론뮤직어워드 트와이스 · 2017-12-02",
+          "shoot": "2017-12-02 171202"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/20180214_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%8B%A4%ED%98%84_%EC%9D%B4%ED%8A%B9_%EA%B0%80%EC%98%A8%EC%B0%A8%ED%8A%B8_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_%282%29_%28cropped%29.jpg",
+          "alt": "Dahyun — 20180214 트와이스 다현 이특 가온차트 레드카펫",
+          "credit": "f2.8",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180214_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%8B%A4%ED%98%84_%EC%9D%B4%ED%8A%B9_%EA%B0%80%EC%98%A8%EC%B0%A8%ED%8A%B8_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_(2)_(cropped).jpg",
+          "caption": "20180214 트와이스 다현 이특 가온차트 레드카펫 · 2018-02-14",
+          "shoot": "2018-02-14 20180214-2-cropped"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2814%29_%28cropped%29.jpg",
+          "alt": "Dahyun — 180717 열린음악회 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(14)_(cropped).jpg",
+          "caption": "180717 열린음악회 트와이스 · 2018-07-17",
+          "shoot": "2018-07-17 180717-14-cropped"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Kim_Dahyun_at_the_KBS_Music_Bank_2019.png",
+          "alt": "Dahyun — Kim Dahyun at the KBS Music Bank 2019",
+          "credit": "디스패치 / Dispatch",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Dahyun_at_the_KBS_Music_Bank_2019.png",
+          "caption": "Kim Dahyun at the KBS Music Bank 2019 · 2019-05-03",
+          "shoot": "2019-05-03 kim-dahyun-at-the-kbs-music"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Twice_Dahyun_Marie_Claire_Korea_2022_1.png",
+          "alt": "Dahyun — Twice Dahyun Marie Claire Korea 2022",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_Dahyun_Marie_Claire_Korea_2022_1.png",
+          "caption": "Twice Dahyun Marie Claire Korea 2022 · 2022-03-08",
+          "shoot": "2022-03-08 twice-dahyun-marie-claire-korea-2022"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dahyun_2022.jpg",
+          "alt": "Dahyun — Dahyun 2022",
+          "credit": "mang2goon",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_2022.jpg",
+          "caption": "Dahyun 2022 · 2022-09-04",
+          "shoot": "2022-09-04 dahyun"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Dahyun"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Dahyun"
         },
         {
           "label": "Google Images",
@@ -328,11 +2055,106 @@
         "Released her own solo album, LIL FANTASY vol.1, in 2025.",
         "Left JYP in August 2026 but stays in TWICE."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Son_Chae-young_at_Cheer_Up_Showcase_in_April_2016.jpg",
+          "alt": "Chaeyoung — Son Chae-young at Cheer Up Showcase in April 2016",
+          "credit": "SHAQ Photo",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chae-young_at_Cheer_Up_Showcase_in_April_2016.jpg",
+          "caption": "Son Chae-young at Cheer Up Showcase in April 2016 · 2016-04-25",
+          "shoot": "2016-04-25 son-chae-young-at-cheer-up"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/160618_TWICELAND_ENCORE_CONCERT_2nd_14.jpg",
+          "alt": "Chaeyoung — 160618 TWICELAND ENCORE CONCERT 2nd",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_14.jpg",
+          "caption": "160618 TWICELAND ENCORE CONCERT 2nd · 2016-06-18",
+          "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Son_Chae-young_at_WFMF_concert_in_September_2016_02.jpg/960px-Son_Chae-young_at_WFMF_concert_in_September_2016_02.jpg",
+          "alt": "Chaeyoung — Son Chae-young at WFMF concert in September 2016",
+          "credit": "147 Company",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chae-young_at_WFMF_concert_in_September_2016_02.jpg",
+          "caption": "Son Chae-young at WFMF concert in September 2016 · 2016-09-11",
+          "shoot": "2016-09-11 son-chae-young-at-wfmf-concert"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_%289%29.jpg/960px-170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_%289%29.jpg",
+          "alt": "Chaeyoung — 170304 여의도 트와이스 팬싸",
+          "credit": "mcjoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_(9).jpg",
+          "caption": "170304 여의도 트와이스 팬싸 · 2017-03-04",
+          "shoot": "2017-03-04 170304"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/171109_%EC%97%A0%EC%B9%B4%EB%AF%B8%EB%8B%88%ED%8C%AC%EB%AF%B8%ED%8C%85_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%281%29.jpg",
+          "alt": "Chaeyoung — 171109 엠카미니팬미팅 트와이스 채영",
+          "credit": "Strawberry Delight",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171109_%EC%97%A0%EC%B9%B4%EB%AF%B8%EB%8B%88%ED%8C%AC%EB%AF%B8%ED%8C%85_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_(1).jpg",
+          "caption": "171109 엠카미니팬미팅 트와이스 채영 · 2017-11-09",
+          "shoot": "2017-11-09 171109"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/180101_%EA%B9%80%ED%8F%AC%EA%B3%B5%ED%95%AD%EC%9E%85%EA%B5%AD_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%282%29.jpg",
+          "alt": "Chaeyoung — 180101 김포공항입국 트와이스 채영",
+          "credit": "Strawberry Delight",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180101_%EA%B9%80%ED%8F%AC%EA%B3%B5%ED%95%AD%EC%9E%85%EA%B5%AD_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_(2).jpg",
+          "caption": "180101 김포공항입국 트와이스 채영 · 2018-01-01",
+          "shoot": "2018-01-01 180101"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Chaeyoung_at_a_fansigning_event_on_November_24%2C_2018_%282%29.jpg",
+          "alt": "Chaeyoung — Chaeyoung at a fansigning event on November 24, 2018",
+          "credit": "시간은금!",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_a_fansigning_event_on_November_24,_2018_(2).jpg",
+          "caption": "Chaeyoung at a fansigning event on November 24, 2018 · 2018-11-24",
+          "shoot": "2018-11-24 chaeyoung-at-a-fansigning-event-on"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chaeyoung_at_Asian_Artist_Awards_on_November_28%2C_2018_%282%29_%28cropped%29.jpg",
+          "alt": "Chaeyoung — Chaeyoung at Asian Artist Awards on November 28, 2018",
+          "credit": "시간은금!, crop by Satsukihuffingtoon40",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_Asian_Artist_Awards_on_November_28,_2018_(2)_(cropped).jpg",
+          "caption": "Chaeyoung at Asian Artist Awards on November 28, 2018 · 2018-11-28",
+          "shoot": "2018-11-28 chaeyoung-at-asian-artist-awards-on"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Chaeyoung_in_2022_01.jpg",
+          "alt": "Chaeyoung — Chaeyoung in 2022",
+          "credit": "Pearly Gates",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_in_2022_01.jpg",
+          "caption": "Chaeyoung in 2022 · 2022-01-20",
+          "shoot": "2022-01-20 chaeyoung-in-2022"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/241204_Chaeyoung_at_Rokh_H%26M_%281%29.png",
+          "alt": "Chaeyoung — 241204 Chaeyoung at Rokh H&M",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:241204_Chaeyoung_at_Rokh_H%26M_(1).png",
+          "caption": "241204 Chaeyoung at Rokh H&M · 2024-12-04",
+          "shoot": "2024-12-04 241204-chaeyoung-at-rokh-h-m"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chaeyoung"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Chaeyoung"
         },
         {
           "label": "Google Images",
@@ -368,11 +2190,106 @@
         "Solo debut: aboutTZU (September 2024), led by “Run Away”.",
         "One of the four members who performed at the October 2025 Victoria’s Secret Fashion Show."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._27.jpg",
+          "alt": "Tzuyu — 151208. 2015 KBO 골든 글러브 시상식.",
+          "credit": "MFDICE의 이것저것",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._27.jpg",
+          "caption": "151208. 2015 KBO 골든 글러브 시상식. · 2015-12-08",
+          "shoot": "2015-12-08 151208-2015-kbo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tzuyu_160227_%282%29.jpg/960px-Tzuyu_160227_%282%29.jpg",
+          "alt": "Tzuyu — Tzuyu 160227",
+          "credit": "HeyDay",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tzuyu_160227_(2).jpg",
+          "caption": "Tzuyu 160227 · 2016-02-27",
+          "shoot": "2016-02-27 tzuyu-160227"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/160526_%EC%B9%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%B6%95%EC%A0%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_2.jpg/960px-160526_%EC%B9%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%B6%95%EC%A0%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_2.jpg",
+          "alt": "Tzuyu — 160526 카이스트 축제 트와이스 쯔위",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160526_%EC%B9%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%B6%95%EC%A0%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_2.jpg",
+          "caption": "160526 카이스트 축제 트와이스 쯔위 · 2016-05-26",
+          "shoot": "2016-05-26 160526"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/161226_%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84_%EC%AF%94%EC%9C%84_3pic_%283%29.jpg/960px-161226_%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84_%EC%AF%94%EC%9C%84_3pic_%283%29.jpg",
+          "alt": "Tzuyu — 161226 가요대전 쯔위 3pic",
+          "credit": "TWICE FRAME",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:161226_%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84_%EC%AF%94%EC%9C%84_3pic_(3).jpg",
+          "caption": "161226 가요대전 쯔위 3pic · 2016-12-26",
+          "shoot": "2016-12-26 161226-3pic"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Chou_Tzu-yu_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg/960px-Chou_Tzu-yu_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg",
+          "alt": "Tzuyu — Chou Tzu-yu at Lotte Family Concert on May 20, 2017",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_at_Lotte_Family_Concert_on_May_20,_2017_(1).jpg",
+          "caption": "Chou Tzu-yu at Lotte Family Concert on May 20, 2017 · 2017-05-20",
+          "shoot": "2017-05-20 chou-tzu-yu-at-lotte-family"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%286%29.jpg",
+          "alt": "Tzuyu — 171202 멜론뮤직어워드 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(6).jpg",
+          "caption": "171202 멜론뮤직어워드 트와이스 · 2017-12-02",
+          "shoot": "2017-12-02 171202"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chou_Tzu-yu_at_a_Fansign_Event_in_Sangam_on_April_28%2C_2018.jpg/960px-Chou_Tzu-yu_at_a_Fansign_Event_in_Sangam_on_April_28%2C_2018.jpg",
+          "alt": "Tzuyu — Chou Tzu-yu at a Fansign Event in Sangam on April 28, 2018",
+          "credit": "PEAK BLOOM",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_at_a_Fansign_Event_in_Sangam_on_April_28,_2018.jpg",
+          "caption": "Chou Tzu-yu at a Fansign Event in Sangam on April 28, 2018 · 2018-04-28",
+          "shoot": "2018-04-28 chou-tzu-yu-at-a-fansign"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chou_Tzuyu_2023.jpg",
+          "alt": "Tzuyu — Chou Tzuyu 2023",
+          "credit": "230415 트와이스 Twice 콘서트 Concert 쯔위 Tzuyu HOCH Solo Performance 'Ready to be' 4k 60",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzuyu_2023.jpg",
+          "caption": "Chou Tzuyu 2023 · 2023-01",
+          "shoot": "2023-01 April 2 chou-tzuyu"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/230415_Tour_%22Ready_to_Be%22_Tzuyu_Solo_Performance_02.png/960px-230415_Tour_%22Ready_to_Be%22_Tzuyu_Solo_Performance_02.png",
+          "alt": "Tzuyu — 230415 Tour \"Ready to Be\" Tzuyu Solo Performance",
+          "credit": "On the street",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:230415_Tour_%22Ready_to_Be%22_Tzuyu_Solo_Performance_02.png",
+          "caption": "230415 Tour \"Ready to Be\" Tzuyu Solo Performance · 2023-04-15",
+          "shoot": "2023-04-15 230415-tour-ready-to-be-tzuyu"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/20240305_Chou_Tzuyu_%E5%91%A8%E5%AD%90%E7%91%9C_02.jpg",
+          "alt": "Tzuyu — 20240305 Chou Tzuyu 周子瑜",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240305_Chou_Tzuyu_%E5%91%A8%E5%AD%90%E7%91%9C_02.jpg",
+          "caption": "20240305 Chou Tzuyu 周子瑜 · 2024-03-05",
+          "shoot": "2024-03-05 20240305-chou-tzuyu"
+        }
+      ],
       "photoSearch": [
         {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Tzuyu"
+        },
+        {
           "label": "kpopping galleries",
-          "url": "https://kpopping.com/profiles/group/TWICE"
+          "url": "https://kpopping.com/profiles/idol/Tzuyu"
         },
         {
           "label": "Google Images",
@@ -381,7 +2298,35 @@
       ]
     }
   ],
-  "groupPhotos": [],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Twice_This_Is_For_World_Tour_in_Vancouver%2C_post-finale_send_off%2C_January_9%2C_2026.jpg/960px-Twice_This_Is_For_World_Tour_in_Vancouver%2C_post-finale_send_off%2C_January_9%2C_2026.jpg",
+      "alt": "TWICE — Twice This Is For World Tour in Vancouver, post-finale send off, January 9, 2026",
+      "credit": "Yuet Man Lee",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_This_Is_For_World_Tour_in_Vancouver,_post-finale_send_off,_January_9,_2026.jpg",
+      "caption": "Twice This Is For World Tour in Vancouver, post-finale send off, January 9, 2026 · 2026-01-09",
+      "shoot": "2026-01-09 group"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/230415_Twice_at_Tour_%22Ready_to_Be%22_01.png/960px-230415_Twice_at_Tour_%22Ready_to_Be%22_01.png",
+      "alt": "TWICE — 230415 Twice at Tour \"Ready to Be\" 01",
+      "credit": "On the street",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:230415_Twice_at_Tour_%22Ready_to_Be%22_01.png",
+      "caption": "230415 Twice at Tour \"Ready to Be\" 01 · 2023-04-15",
+      "shoot": "2023-04-15 group"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Twice_in_2017.jpg",
+      "alt": "TWICE — Twice in 2017",
+      "credit": "McJoun",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_in_2017.jpg",
+      "caption": "Twice in 2017 · 2017-12-16",
+      "shoot": "2017-12-16 group"
+    }
+  ],
   "releases": [
     {
       "id": "the-story-begins",
@@ -4131,6 +6076,16 @@
       "name": "Wikipedia — Twice",
       "url": "https://en.wikipedia.org/wiki/Twice",
       "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Members of Twice (musical group), Category:Twice by year",
+      "url": "https://commons.wikimedia.org/wiki/Category:Members_of_Twice_(musical_group)",
+      "retrieved": "2026-11-29"
+    },
+    "photosFan": {
+      "name": "kpopping — TWICE member galleries",
+      "url": "https://kpopping.com/profiles/group/TWICE",
+      "retrieved": "2026-11-29"
     }
   },
   "lastUpdated": "2026-11-29",
@@ -4143,6 +6098,6 @@
     "Dropped from the song list: Japanese/English/Korean alternate versions, remixes, instrumentals and extended mixes; “Bye Bye Inhibitions” (a 2026 feature not yet in any source read; identify it on the next refresh).",
     "Group status (kprofiles, 2026): Jeongyeon (VARO Entertainment, August 2026) and Chaeyoung (August 2026) left JYP but remain TWICE members; kprofiles also reports Jihyo leaving JYP in October 2026, which Wikipedia did not mention. Agency is still given as JYP for the group.",
     "Member heights and MBTIs are self-reported (kprofiles); fan-measured heights are lower for several members. Positions follow kprofiles.",
-    "Photos: pending (the sandbox can’t reach kpopping or Commons; they need the desktop built-in browser)."
+    "Photos: kpopping fan/press/SNS galleries (hotlinked) plus freely licensed Commons photos. Dahyun, Chaeyoung and Tzuyu have only Commons photos so far because kpopping rate-limited the photo API; refill them from kpopping next. Galleries are de-duplicated by shoot key and spread over 2015–2026 but not yet checked on a contact sheet."
   ]
 }
