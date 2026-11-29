@@ -1,0 +1,2994 @@
+{
+  "slug": "babymonster",
+  "name": "BABYMONSTER",
+  "hangul": "베이비몬스터",
+  "agency": "YG Entertainment",
+  "debut": "2023-11-27",
+  "debutSong": "BATTER UP",
+  "fandom": "MONSTIEZ (몬스티즈)",
+  "tagline": "YG’s seven-member “next BLACKPINK”, known for live vocals and rap, who became K-pop’s fastest-growing girl group on YouTube.",
+  "intro": "BABYMONSTER is YG Entertainment’s first girl group since BLACKPINK: three Korean, two Japanese and two Thai members chosen on the 2023 reality show Last Evaluation. Six of them released the pre-debut single “BATTER UP” in November 2023, whose MV set a record for a K-pop debut, and all seven officially debuted in April 2024 with the EP BABYMONS7ER and “SHEESH”. Their sound mixes YG-style hip-hop and big rap parts with strong live vocals, and their reputation was built largely on live stages and performance videos. The 2024 album DRIP sold over a million copies, its title track became their biggest hit, and they toured the world in 2025. Member Rami has been on a health hiatus since May 2025, so recent releases feature six members.",
+  "startHere": [
+    {
+      "title": "SHEESH",
+      "why": "Their official debut title track: loud, brassy hip-hop and their most-streamed song."
+    },
+    {
+      "title": "DRIP",
+      "why": "Their biggest hit, co-written by G-Dragon, and their highest Billboard Global 200 entry."
+    },
+    {
+      "title": "BATTER UP",
+      "why": "The record-breaking pre-debut single that introduced the group (minus Ahyeon)."
+    },
+    {
+      "title": "FOREVER",
+      "why": "A bright, catchy summer pop song that shows their softer side."
+    },
+    {
+      "title": "LIKE THAT",
+      "why": "A smooth R&B b-side written by Charlie Puth that shows off their vocals."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "ruka",
+      "stageName": "Ruka",
+      "hangul": "루카",
+      "birthName": "Kawai Ruka (河井瑠花)",
+      "birthday": "2002-03-20",
+      "birthplace": "Yamaguchi, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Main Dancer",
+        "Main Rapper"
+      ],
+      "heightCm": "159",
+      "symbol": "🦥 Sloth",
+      "color": "#2e7d4f",
+      "recognitionTips": [
+        "The oldest member and the shortest (about 159 cm).",
+        "Main rapper and main dancer: usually the sharpest, hardest-hitting rapper in the choreography, with a hip-hop dance style.",
+        "One of the two Japanese members; does a lot of the Japanese-language talking alongside Asa."
+      ],
+      "facts": [
+        "The longest-trained member: about six years at YG before debut.",
+        "Was in the Japanese girl-group project Shibu3 before joining YG.",
+        "Sings the unit song “Woke Up In Tokyo” with Asa."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Ruka_(Japanese_singer)"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Ruka2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Ruka"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/bc/0/20230530-BABYMONSTER-Instagram-Update-RUKA-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update – RUKA (2023-05-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/20230530-BABYMONSTER-Instagram-Update-RUKA",
+          "caption": "BABYMONSTER Instagram Update – RUKA · 2023-05-30",
+          "shoot": "2023-05-30 30-babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/1/230620-BABYMONSTER-Instagram-Update-Ruka-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2023-06-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230620-BABYMONSTER-Instagram-Update-Ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2023-06-20",
+          "shoot": "2023-06-20 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/f0/1/230728-BABYMONSTER-Instagram-Update-Ruka-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2023-07-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230728-BABYMONSTER-Instagram-Update-Ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2023-07-28",
+          "shoot": "2023-07-28 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/4a/5/231120-BABYMONSTER-Instagram-Update-Ruka-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2023-11-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231120-BABYMONSTER-Instagram-Update-Ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2023-11-20",
+          "shoot": "2023-11-20 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/2/231205-BABYMONSTER-Instagram-Update-Ruka-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2023-12-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231205-BABYMONSTER-Instagram-Update-Ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2023-12-05",
+          "shoot": "2023-12-05 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/1/240411-ruka-twitter-update-documents-1.jpeg",
+          "alt": "Ruka — ruka twitter update (2024-04-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240411-ruka-twitter-update",
+          "caption": "ruka twitter update · 2024-04-11",
+          "shoot": "2024-04-11 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c3/1/240613-BABYMONSTER-Ruka-LIKE-THAT-at-M-Countdown-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Ruka - 'LIKE THAT' at M Countdown (2024-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-BABYMONSTER-Ruka-LIKE-THAT-at-M-Countdown",
+          "caption": "BABYMONSTER Ruka - 'LIKE THAT' at M Countdown · 2024-06-13",
+          "shoot": "2024-06-13 like-that-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/28/0/240628-RUKA-FAN-GREETING-documents-1.jpeg",
+          "alt": "Ruka — RUKA - FAN GREETING (2024-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240628-RUKA-FAN-GREETING",
+          "caption": "RUKA - FAN GREETING · 2024-06-28",
+          "shoot": "2024-06-28 fan-greeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/1/240630-RUKA-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK-documents-1.jpeg",
+          "alt": "Ruka — RUKA - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK (2024-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-RUKA-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK",
+          "caption": "RUKA - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK · 2024-06-30",
+          "shoot": "2024-06-30 babymonster-see-you-there-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/ba/4/241110-BABYMONSTER-Ruka-YG-SELECT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Ruka - YG SELECT FANSIGN EVENT (2024-11-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241110-BABYMONSTER-Ruka-YG-SELECT-FANSIGN-EVENT",
+          "caption": "BABYMONSTER Ruka - YG SELECT FANSIGN EVENT · 2024-11-10",
+          "shoot": "2024-11-10 yg-select-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ac/1/241124-BABYMONSTER-Ruka-DRIP-at-Inkigayo-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Ruka - 'DRIP' at Inkigayo (2024-11-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241124-BABYMONSTER-Ruka-DRIP-at-Inkigayo",
+          "caption": "BABYMONSTER Ruka - 'DRIP' at Inkigayo · 2024-11-24",
+          "shoot": "2024-11-24 drip-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/89/3/241223-BABYMONSTER-JAPAN-Twitter-Update-with-RUKA-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER JAPAN Twitter Update with RUKA (2024-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241223-BABYMONSTER-JAPAN-Twitter-Update-with-RUKA",
+          "caption": "BABYMONSTER JAPAN Twitter Update with RUKA · 2024-12-23",
+          "shoot": "2024-12-23 babymonster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/1/241225-Babymonster-Ruka-at-2024-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Ruka — Babymonster Ruka at 2024 SBS Gayo Daejeon (2024-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-Babymonster-Ruka-at-2024-SBS-Gayo-Daejeon",
+          "caption": "Babymonster Ruka at 2024 SBS Gayo Daejeon · 2024-12-25",
+          "shoot": "2024-12-25 at-2024-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/5d/3/241226-BABYMONSTER-Ruka-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Ruka at Gimpo International Airport (2024-12-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-BABYMONSTER-Ruka-at-Gimpo-International-Airport",
+          "caption": "BABYMONSTER Ruka at Gimpo International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/4/250611-BABYMONSTER-Instagram-Update-with-RUKA-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update with RUKA (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-BABYMONSTER-Instagram-Update-with-RUKA",
+          "caption": "BABYMONSTER Instagram Update with RUKA · 2025-06-11",
+          "shoot": "2025-06-11 babymonster-instagram-update-with-ruka"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ruka_at_KLIA_20-06-2025.jpg/960px-Ruka_at_KLIA_20-06-2025.jpg",
+          "alt": "Ruka — Ruka at KLIA 20-06-2025",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruka_at_KLIA_20-06-2025.jpg",
+          "caption": "Ruka at KLIA 20-06-2025 · 2025-06-20",
+          "shoot": "2025-06-20 klia-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/5/250627-ICN-Airport-RUKA-documents-1.jpeg",
+          "alt": "Ruka — ICN Airport - RUKA (2025-06-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250627-ICN-Airport-RUKA",
+          "caption": "ICN Airport - RUKA · 2025-06-27",
+          "shoot": "2025-06-27 icn-airport-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/ad/4/250628-Babymonster-instagram-update-with-RUKA-documents-1.jpeg",
+          "alt": "Ruka — Babymonster instagram update with RUKA (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-Babymonster-instagram-update-with-RUKA",
+          "caption": "Babymonster instagram update with RUKA · 2025-06-28",
+          "shoot": "2025-06-28 babymonster-instagram-update-with-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/77/3/250628-HELLO-MONSTERS-in-TAIPEI-Ruka-documents-1.jpeg",
+          "alt": "Ruka — HELLO MONSTERS in TAIPEI - Ruka (2025-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-HELLO-MONSTERS-in-TAIPEI-Ruka",
+          "caption": "HELLO MONSTERS in TAIPEI - Ruka · 2025-06-28",
+          "shoot": "2025-06-28 hello-monsters-in-taipei-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/fd/5/250629-HELLO-MONSTERS-in-TAIPEI-D2-Ruka-documents-1.jpeg",
+          "alt": "Ruka — HELLO MONSTERS in TAIPEI D2 - Ruka (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-HELLO-MONSTERS-in-TAIPEI-D2-Ruka",
+          "caption": "HELLO MONSTERS in TAIPEI D2 - Ruka · 2025-06-29",
+          "shoot": "2025-06-29 hello-monsters-in-taipei-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/5b/2/251026-Ruka-WE-GO-UP-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Ruka — Ruka ‘WE GO UP’ at SBS Inkigayo (2025-10-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251026-Ruka-WE-GO-UP-at-SBS-Inkigayo",
+          "caption": "Ruka ‘WE GO UP’ at SBS Inkigayo · 2025-10-26",
+          "shoot": "2025-10-26 we-go-up-at-sbs"
+        },
+        {
+          "url": "https://kpopping.com/documents/89/4/251128-Ruka-at-MAMA-AWARDS-2025-documents-1.jpeg",
+          "alt": "Ruka — Ruka at MAMA AWARDS 2025 (2025-11-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251128-Ruka-at-MAMA-AWARDS",
+          "caption": "Ruka at MAMA AWARDS 2025 · 2025-11-28",
+          "shoot": "2025-11-28 at-mama-awards-2025"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/5/251226-BABYMONSTER-Japan-Twitter-Ruka-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Japan Twitter - Ruka (2025-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251226-BABYMONSTER-Japan-Twitter-Ruka",
+          "caption": "BABYMONSTER Japan Twitter - Ruka · 2025-12-26",
+          "shoot": "2025-12-26 babymonster-japan-twitter-ruka"
+        },
+        {
+          "url": "https://kpopping.com/documents/c4/5/251227-Ruka-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1-documents-1.jpeg",
+          "alt": "Ruka — Ruka at “LOVE MONSTERS” Asia Tour in Bangkok D1 (2025-12-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Ruka-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1",
+          "caption": "Ruka at “LOVE MONSTERS” Asia Tour in Bangkok D1 · 2025-12-27",
+          "shoot": "2025-12-27 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/5e/0/251231-BABYMONSTER-Instagram-Update-Ruka-documents-1.jpeg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-BABYMONSTER-Instagram-Update-Ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2025-12-31",
+          "shoot": "2025-12-31 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788030467537-y54wkh-0.jpg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2026-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260119-babymonster-instagram-update-ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2026-01-19",
+          "shoot": "2026-01-19 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788033773773-s33tk6-0.jpg",
+          "alt": "Ruka — A-eye Instagram Update - Ruka (2026-01-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260126-a-eye-instagram-update-ruka",
+          "caption": "A-eye Instagram Update - Ruka · 2026-01-26",
+          "shoot": "2026-01-26 a-eye-instagram-update-ruka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781966372509-zlqt1u-0.jpg",
+          "alt": "Ruka — Babymonster RUKA- 'Sugar Honey Ice Tea' - at Music core (2026-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-babymonster-ruka-sugar-honey-ice-tea-at-music-core",
+          "caption": "Babymonster RUKA- 'Sugar Honey Ice Tea' - at Music core · 2026-06-13",
+          "shoot": "2026-06-13 sugar-honey-ice-tea-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782659803472-2kkv20-0.jpg",
+          "alt": "Ruka — RUKA - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-ruka-at-babymonster-world-tour-choom-in-seoul-day-3",
+          "caption": "RUKA - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 · 2026-06-28",
+          "shoot": "2026-06-28 at-babymonster-world-tour-choom"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787815600634-fvt8qo-0.jpg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2026-08-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-babymonster-instagram-update-ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2026-08-27",
+          "shoot": "2026-08-27 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg/960px-Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg",
+          "alt": "Ruka — Adidas Orchard Ignition Event X Babymonster - Ruka 30082026",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg",
+          "caption": "Adidas Orchard Ignition Event X Babymonster - Ruka 30082026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791472436706-9yulz8-0.jpg",
+          "alt": "Ruka — BABYMONSTER Instagram Update - Ruka (2026-10-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261008-babymonster-instagram-update-ruka",
+          "caption": "BABYMONSTER Instagram Update - Ruka · 2026-10-08",
+          "shoot": "2026-10-08 babymonster-instagram-update-ruka"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795756076447-at027x-0.jpg",
+          "alt": "Ruka — Ruka at ICN Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-ruka-at-icn-airport",
+          "caption": "Ruka at ICN Airport · 2026-11-27",
+          "shoot": "2026-11-27 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795162637786-y7fj4u-0.webp",
+          "alt": "Ruka — Ruka at 2026 MAMA Awards Red Carpet (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-ruka-at-2026-mama-awards-red-carpet",
+          "caption": "Ruka at 2026 MAMA Awards Red Carpet · 2026-11-20",
+          "shoot": "2026-11-20 at-2026-mama-awards-red"
+        }
+      ]
+    },
+    {
+      "id": "pharita",
+      "stageName": "Pharita",
+      "hangul": "파리타",
+      "birthName": "Pharita Boonpakdeethaveeyod (ภริตา บุญภักดีทวียศ)",
+      "birthday": "2005-08-26",
+      "birthplace": "Bangkok, Thailand",
+      "nationality": "Thai",
+      "positions": [
+        "Vocalist"
+      ],
+      "heightCm": "167",
+      "symbol": "🦌 Deer",
+      "color": "#e0457b",
+      "recognitionTips": [
+        "Tied with Rora as the tallest (about 167 cm).",
+        "One of the two Thai members; the older of the two (Chiquita is the youngest).",
+        "A vocalist with a soft, breathy tone; usually takes melodic verses rather than raps."
+      ],
+      "facts": [
+        "Picked from 1,226 applicants at YG’s Thailand audition.",
+        "Did modelling contests and the Thai audition show Idol Paradise before YG.",
+        "Names BLACKPINK’s Lisa as her role model."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Pharita"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Pharita"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Pharita"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/b1/1/20230528-BABYMONSTER-Instagram-Update-PHARITA-documents-1(1).jpeg",
+          "alt": "Pharita — BABYMONSTER Instagram Update – PHARITA (2023-05-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/20230528-BABYMONSTER-Instagram-Update-PHARITA",
+          "caption": "BABYMONSTER Instagram Update – PHARITA · 2023-05-28",
+          "shoot": "2023-05-28 28-babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/33/1/230626-BABYMONSTER-Instagram-Update-Pharita-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2023-06-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230626-BABYMONSTER-Instagram-Update-Pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2023-06-26",
+          "shoot": "2023-06-26 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/62/3/230726-BABYMONSTER-Instagram-Update-Pharita-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2023-07-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230726-BABYMONSTER-Instagram-Update-Pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2023-07-26",
+          "shoot": "2023-07-26 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/b3/2/231123-ringo5544-Instagram-Update-with-PHARITA-documents-1.jpeg",
+          "alt": "Pharita — ringo5544 Instagram Update with PHARITA (2023-11-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231123-ringo5544-Instagram-Update-with-PHARITA",
+          "caption": "ringo5544 Instagram Update with PHARITA · 2023-11-23",
+          "shoot": "2023-11-23 ringo5544-instagram-update-with-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/4/231205-BABYMONSTER-Instagram-Update-Pharita-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2023-12-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231205-BABYMONSTER-Instagram-Update-Pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2023-12-05",
+          "shoot": "2023-12-05 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/e1/0/240420-PHARITA-Weibo-Update-documents-1.jpeg",
+          "alt": "Pharita — PHARITA Weibo Update (2024-04-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240420-PHARITA-Weibo-Update",
+          "caption": "PHARITA Weibo Update · 2024-04-20",
+          "shoot": "2024-04-20 weibo-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f9/4/240614-BABYMONSTER-Pharita-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Pharita at Incheon International Airport (2024-06-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240614-BABYMONSTER-Pharita-at-Incheon-International-Airport",
+          "caption": "BABYMONSTER Pharita at Incheon International Airport · 2024-06-14",
+          "shoot": "2024-06-14 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/cf/4/240622-BABYMONSTER-Pharita-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Pharita at Incheon International Airport (2024-06-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240622-BABYMONSTER-Pharita-at-Incheon-International-Airport",
+          "caption": "BABYMONSTER Pharita at Incheon International Airport · 2024-06-22",
+          "shoot": "2024-06-22 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/44/0/240626-BABYMONSTER-Pharita-at-Incheon-International-Airport-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Pharita at Incheon International Airport (2024-06-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240626-BABYMONSTER-Pharita-at-Incheon-International-Airport",
+          "caption": "BABYMONSTER Pharita at Incheon International Airport · 2024-06-26",
+          "shoot": "2024-06-26 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/53/5/240630-PHARITA-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK-documents-1.jpeg",
+          "alt": "Pharita — PHARITA - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK (2024-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-PHARITA-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK",
+          "caption": "PHARITA - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK · 2024-06-30",
+          "shoot": "2024-06-30 babymonster-see-you-there-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/15/3/241124-BABYMONSTER-Pharita-DRIP-at-Inkigayo-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Pharita - 'DRIP' at Inkigayo (2024-11-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241124-BABYMONSTER-Pharita-DRIP-at-Inkigayo",
+          "caption": "BABYMONSTER Pharita - 'DRIP' at Inkigayo · 2024-11-24",
+          "shoot": "2024-11-24 drip-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/ad/4/241224-BABYMONSTER-JAPAN-Twitter-Update-with-PHARITA-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER JAPAN Twitter Update with PHARITA (2024-12-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241224-BABYMONSTER-JAPAN-Twitter-Update-with-PHARITA",
+          "caption": "BABYMONSTER JAPAN Twitter Update with PHARITA · 2024-12-24",
+          "shoot": "2024-12-24 babymonster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/0/241225-Babymonster-Pharita-at-2024-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Pharita — Babymonster Pharita at 2024 SBS Gayo Daejeon (2024-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-Babymonster-Pharita-at-2024-SBS-Gayo-Daejeon",
+          "caption": "Babymonster Pharita at 2024 SBS Gayo Daejeon · 2024-12-25",
+          "shoot": "2024-12-25 at-2024-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/1/241226-BABYMONSTER-Pharita-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Pharita at Gimpo International Airport (2024-12-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-BABYMONSTER-Pharita-at-Gimpo-International-Airport",
+          "caption": "BABYMONSTER Pharita at Gimpo International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/8d/5/250611-BABYMONSTER-Instagram-Update-with-PHARITA-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Instagram Update with PHARITA (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-BABYMONSTER-Instagram-Update-with-PHARITA",
+          "caption": "BABYMONSTER Instagram Update with PHARITA · 2025-06-11",
+          "shoot": "2025-06-11 babymonster-instagram-update-with-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/27/4/250628-Babymonster-instagram-update-with-PHARITA-documents-1.jpeg",
+          "alt": "Pharita — Babymonster instagram update with PHARITA (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-Babymonster-instagram-update-with-PHARITA",
+          "caption": "Babymonster instagram update with PHARITA · 2025-06-28",
+          "shoot": "2025-06-28 babymonster-instagram-update-with-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/02/1/250628-HELLO-MONSTERS-in-TAIPEI-Pharita-documents-1.jpeg",
+          "alt": "Pharita — HELLO MONSTERS in TAIPEI - Pharita (2025-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-HELLO-MONSTERS-in-TAIPEI-Pharita",
+          "caption": "HELLO MONSTERS in TAIPEI - Pharita · 2025-06-28",
+          "shoot": "2025-06-28 hello-monsters-in-taipei-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/ed/5/250629-HELLO-MONSTERS-in-TAIPEI-D2-Pharita-documents-1.jpeg",
+          "alt": "Pharita — HELLO MONSTERS in TAIPEI D2 - Pharita (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-HELLO-MONSTERS-in-TAIPEI-D2-Pharita",
+          "caption": "HELLO MONSTERS in TAIPEI D2 - Pharita · 2025-06-29",
+          "shoot": "2025-06-29 hello-monsters-in-taipei-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/7d/2/250630-TPE-Airport-Pharita-documents-1.jpeg",
+          "alt": "Pharita — TPE/ICN Airport - Pharita (2025-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-TPE-ICN-Airport-Pharita",
+          "caption": "TPE/ICN Airport - Pharita · 2025-06-30",
+          "shoot": "2025-06-30 tpe-icn-airport-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/c3/5/251026-Pharita-WE-GO-UP-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Pharita — Pharita ‘WE GO UP’ at SBS Inkigayo (2025-10-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251026-Pharita-WE-GO-UP-at-SBS-Inkigayo",
+          "caption": "Pharita ‘WE GO UP’ at SBS Inkigayo · 2025-10-26",
+          "shoot": "2025-10-26 we-go-up-at-sbs"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/4/251206-Pharita-at-LOVE-MONSTERS-Asia-Tour-in-Kobe-documents-1.jpeg",
+          "alt": "Pharita — Pharita at “LOVE MONSTERS” Asia Tour in Kobe (2025-12-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-Pharita-at-LOVE-MONSTERS-Asia-Tour-in-Kobe",
+          "caption": "Pharita at “LOVE MONSTERS” Asia Tour in Kobe · 2025-12-06",
+          "shoot": "2025-12-06 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Pharita_SBS_Gayo_Daejeon_2025.jpg",
+          "alt": "Pharita — Pharita SBS Gayo Daejeon 2025",
+          "credit": "Boby2006",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharita_SBS_Gayo_Daejeon_2025.jpg",
+          "caption": "Pharita SBS Gayo Daejeon 2025 · 2025-12-25",
+          "shoot": "2025-12-25 sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/20/4/251227-Pharita-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1-documents-1.jpeg",
+          "alt": "Pharita — Pharita at “LOVE MONSTERS” Asia Tour in Bangkok D1 (2025-12-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Pharita-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1",
+          "caption": "Pharita at “LOVE MONSTERS” Asia Tour in Bangkok D1 · 2025-12-27",
+          "shoot": "2025-12-27 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/75/3/251227-BABYMONSTER-Japan-Twitter-Pharita-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Japan Twitter - Pharita (2025-12-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-BABYMONSTER-Japan-Twitter-Pharita",
+          "caption": "BABYMONSTER Japan Twitter - Pharita · 2025-12-27",
+          "shoot": "2025-12-27 babymonster-japan-twitter-pharita"
+        },
+        {
+          "url": "https://kpopping.com/documents/01/4/251231-BABYMONSTER-Instagram-Update-Pharita-documents-1.jpeg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-BABYMONSTER-Instagram-Update-Pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2025-12-31",
+          "shoot": "2025-12-31 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788030565120-0hw0wf-0.jpg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2026-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260119-babymonster-instagram-update-pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2026-01-19",
+          "shoot": "2026-01-19 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788033286542-xa32t4-0.jpg",
+          "alt": "Pharita — A-eye Instagram Update - Pharita (2026-01-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260122-a-eye-instagram-update-pharita",
+          "caption": "A-eye Instagram Update - Pharita · 2026-01-22",
+          "shoot": "2026-01-22 a-eye-instagram-update-pharita"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781966370700-an0i8t-0.jpg",
+          "alt": "Pharita — Babymonster PHARITA- 'Sugar Honey Ice Tea' - at Music core (2026-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-babymonster-pharita-sugar-honey-ice-tea-at-music-core",
+          "caption": "Babymonster PHARITA- 'Sugar Honey Ice Tea' - at Music core · 2026-06-13",
+          "shoot": "2026-06-13 sugar-honey-ice-tea-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782659388034-wnv29i-0.jpg",
+          "alt": "Pharita — Pharita - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-pharita-at-babymonster-world-tour-choom-in-seoul-day-3",
+          "caption": "Pharita - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 · 2026-06-28",
+          "shoot": "2026-06-28 at-babymonster-world-tour-choom"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Pharita_Summer_Sonic_2026.jpg/960px-Pharita_Summer_Sonic_2026.jpg",
+          "alt": "Pharita — Pharita Summer Sonic 2026",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharita_Summer_Sonic_2026.jpg",
+          "caption": "Pharita Summer Sonic 2026 · 2026-08-14",
+          "shoot": "2026-08-14 summer-sonic"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787816800958-nbfawn-0.jpg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2026-08-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-babymonster-instagram-update-pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2026-08-27",
+          "shoot": "2026-08-27 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Pharita_30082026.jpg/960px-Adidas_Orchard_Ignition_Event_X_Babymonster_-_Pharita_30082026.jpg",
+          "alt": "Pharita — Adidas Orchard Ignition Event X Babymonster - Pharita 30082026",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Pharita_30082026.jpg",
+          "caption": "Adidas Orchard Ignition Event X Babymonster - Pharita 30082026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pharita_at_Adidas_Orchard_Incognition_in_Singapore_2026.jpg/960px-Pharita_at_Adidas_Orchard_Incognition_in_Singapore_2026.jpg",
+          "alt": "Pharita — Pharita at Adidas Orchard Incognition in Singapore 2026",
+          "credit": "Izzatfikry99",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharita_at_Adidas_Orchard_Incognition_in_Singapore_2026.jpg",
+          "caption": "Pharita at Adidas Orchard Incognition in Singapore 2026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791472403601-ykfvq5-0.jpg",
+          "alt": "Pharita — BABYMONSTER Instagram Update - Pharita (2026-10-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261008-babymonster-instagram-update-pharita",
+          "caption": "BABYMONSTER Instagram Update - Pharita · 2026-10-08",
+          "shoot": "2026-10-08 babymonster-instagram-update-pharita"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795755985920-pq0khg-0.jpg",
+          "alt": "Pharita — Pharita at ICN Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-pharita-at-icn-airport",
+          "caption": "Pharita at ICN Airport · 2026-11-27",
+          "shoot": "2026-11-27 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795162697996-hl3thp-0.webp",
+          "alt": "Pharita — Pharita at 2026 MAMA Awards Red Carpet (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-pharita-at-2026-mama-awards-red-carpet",
+          "caption": "Pharita at 2026 MAMA Awards Red Carpet · 2026-11-20",
+          "shoot": "2026-11-20 at-2026-mama-awards-red"
+        }
+      ]
+    },
+    {
+      "id": "asa",
+      "stageName": "Asa",
+      "hangul": "아사",
+      "birthName": "Enami Asa (榎並杏紗)",
+      "birthday": "2006-04-17",
+      "birthplace": "Tokyo, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Main Rapper",
+        "Vocalist",
+        "Dancer"
+      ],
+      "heightCm": "161",
+      "mbti": "ENFP",
+      "symbol": "🐰 Rabbit",
+      "color": "#7b4fc9",
+      "recognitionTips": [
+        "The second main rapper, with a fast, punchy delivery; often gets the song’s hook raps.",
+        "One of the two Japanese members, and the group’s songwriter: she co-wrote BATTER UP.",
+        "Known for a very high-pitched laugh in variety content."
+      ],
+      "facts": [
+        "Co-wrote the lyrics and music of the pre-debut single “BATTER UP”.",
+        "Did musical theatre as a child.",
+        "Trained at YG for about six years."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Asa_(Japanese_singer)"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Asa"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Asa"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/cf/2/230417-BABYMONSTER-Instagram-Update-Asa-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update - Asa (2023-04-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230417-BABYMONSTER-Instagram-Update-Asa",
+          "caption": "BABYMONSTER Instagram Update - Asa · 2023-04-17",
+          "shoot": "2023-04-17 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/ec/2/20230531-BABYMONSTER-Instagram-Update-ASA-documents-2.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update – ASA (2023-05-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230531-babymonster-instagram-update-asa",
+          "caption": "BABYMONSTER Instagram Update – ASA · 2023-05-31",
+          "shoot": "2023-05-31 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/1/230625-BABYMONSTER-Instagram-Update-Asa-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update - Asa (2023-06-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230625-BABYMONSTER-Instagram-Update-Asa",
+          "caption": "BABYMONSTER Instagram Update - Asa · 2023-06-25",
+          "shoot": "2023-06-25 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/4/230724-BABYMONSTER-Instagram-Update-Asa-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update - Asa (2023-07-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230724-BABYMONSTER-Instagram-Update-Asa",
+          "caption": "BABYMONSTER Instagram Update - Asa · 2023-07-24",
+          "shoot": "2023-07-24 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/25/2/231206-BABYMONSTER-Instagram-Update-Asa-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update - Asa (2023-12-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231206-BABYMONSTER-Instagram-Update-Asa",
+          "caption": "BABYMONSTER Instagram Update - Asa · 2023-12-06",
+          "shoot": "2023-12-06 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/e2/5/240420-ASA-Weibo-Update-documents-1.jpeg",
+          "alt": "Asa — ASA Weibo Update (2024-04-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240420-ASA-Weibo-Update",
+          "caption": "ASA Weibo Update · 2024-04-20",
+          "shoot": "2024-04-20 weibo-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c9/1/240613-BABYMONSTER-Asa-LIKE-THAT-at-M-Countdown-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Asa - 'LIKE THAT' at M Countdown (2024-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-BABYMONSTER-Asa-LIKE-THAT-at-M-Countdown",
+          "caption": "BABYMONSTER Asa - 'LIKE THAT' at M Countdown · 2024-06-13",
+          "shoot": "2024-06-13 like-that-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/08/0/240622-ASA-Fansign-event-documents-1.jpeg",
+          "alt": "Asa — ASA - Fansign event (2024-06-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240622-ASA-Fansign-event",
+          "caption": "ASA - Fansign event · 2024-06-22",
+          "shoot": "2024-06-22 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/f8/1/241110-BABYMONSTER-Asa-YG-SELECT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Asa - YG SELECT FANSIGN EVENT (2024-11-10)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241110-BABYMONSTER-Asa-YG-SELECT-FANSIGN-EVENT",
+          "caption": "BABYMONSTER Asa - YG SELECT FANSIGN EVENT · 2024-11-10",
+          "shoot": "2024-11-10 yg-select-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/4/241124-BABYMONSTER-Asa-DRIP-at-Inkigayo-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Asa - 'DRIP' at Inkigayo (2024-11-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241124-BABYMONSTER-Asa-DRIP-at-Inkigayo",
+          "caption": "BABYMONSTER Asa - 'DRIP' at Inkigayo · 2024-11-24",
+          "shoot": "2024-11-24 drip-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/9b/1/241225-ASA-at-2024-SBS-Gayo-Daejeon-Red-Carpet-documents-1.jpeg",
+          "alt": "Asa — ASA at 2024 SBS Gayo Daejeon Red Carpet (2024-12-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-ASA-at-2024-SBS-Gayo-Daejeon-Red-Carpet",
+          "caption": "ASA at 2024 SBS Gayo Daejeon Red Carpet · 2024-12-25",
+          "shoot": "2024-12-25 at-2024-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/33/0/241226-BABYMONSTER-Asa-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Asa at Gimpo International Airport (2024-12-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-BABYMONSTER-Asa-at-Gimpo-International-Airport",
+          "caption": "BABYMONSTER Asa at Gimpo International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/69/2/241226-BABYMONSTER-JAPAN-Twitter-Update-with-ASA-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER JAPAN Twitter Update with ASA (2024-12-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-BABYMONSTER-JAPAN-Twitter-Update-with-ASA",
+          "caption": "BABYMONSTER JAPAN Twitter Update with ASA · 2024-12-26",
+          "shoot": "2024-12-26 babymonster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/GIMPO_DEPARTURE_20250312_ASA_cropped.jpg",
+          "alt": "Asa — GIMPO DEPARTURE 20250312 ASA cropped",
+          "credit": "Peterchxi",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GIMPO_DEPARTURE_20250312_ASA_cropped.jpg",
+          "caption": "GIMPO DEPARTURE 20250312 ASA cropped · 2025-03-12",
+          "shoot": "2025-03-12 gimpo-departure"
+        },
+        {
+          "url": "https://kpopping.com/documents/ea/2/250323-ASA-at-𝟏𝐬𝐭-𝐖𝐎𝐑𝐋𝐃-𝐓𝐎𝐔𝐑-𝐇𝐄𝐋𝐋𝐎-𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒-in-Nagoya-Day-2-documents-1.jpeg",
+          "alt": "Asa — ASA at 𝟏𝐬𝐭 𝐖𝐎𝐑𝐋𝐃 𝐓𝐎𝐔𝐑 <𝐇𝐄𝐋𝐋𝐎 𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒> in Nagoya Day 2 (2025-03-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250323-ASA-at-𝟏𝐬𝐭-𝐖𝐎𝐑𝐋𝐃-𝐓𝐎𝐔𝐑-𝐇𝐄𝐋𝐋𝐎-𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒-in-Nagoya-Day",
+          "caption": "ASA at 𝟏𝐬𝐭 𝐖𝐎𝐑𝐋𝐃 𝐓𝐎𝐔𝐑 <𝐇𝐄𝐋𝐋𝐎 𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒> in Nagoya Day 2 · 2025-03-23",
+          "shoot": "2025-03-23 at-in-nagoya-day-2"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/3/250611-BABYMONSTER-Instagram-Update-with-ASA-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update with ASA (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-BABYMONSTER-Instagram-Update-with-ASA",
+          "caption": "BABYMONSTER Instagram Update with ASA · 2025-06-11",
+          "shoot": "2025-06-11 babymonster-instagram-update-with-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/4c/1/250628-Babymonster-instagram-update-with-ASA-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Instagram Update with ASA (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-BABYMONSTER-Instagram-Update-with-ASA",
+          "caption": "BABYMONSTER Instagram Update with ASA · 2025-06-28",
+          "shoot": "2025-06-28 babymonster-instagram-update-with-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/79/3/250628-HELLO-MONSTERS-in-TAIPEI-Asa-documents-1.jpeg",
+          "alt": "Asa — HELLO MONSTERS in TAIPEI - Asa (2025-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-HELLO-MONSTERS-in-TAIPEI-Asa",
+          "caption": "HELLO MONSTERS in TAIPEI - Asa · 2025-06-28",
+          "shoot": "2025-06-28 hello-monsters-in-taipei-asa"
+        },
+        {
+          "url": "https://kpopping.com/documents/00/0/250629-HELLO-MONSTERS-in-TAIPEI-D2-Asa-documents-2(2).jpeg",
+          "alt": "Asa — Asa at “HELLO MONSTERS” in Taipei D2 (2025-06-29)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-Asa-at-HELLO-MONSTERS-in-Taipei-D2",
+          "caption": "Asa at “HELLO MONSTERS” in Taipei D2 · 2025-06-29",
+          "shoot": "2025-06-29 at-hello-monsters-in-taipei"
+        },
+        {
+          "url": "https://kpopping.com/documents/38/1/251026-Asa-WE-GO-UP-at-SBS-Inkigayo-documents-1.jpeg",
+          "alt": "Asa — Asa ‘WE GO UP’ at SBS Inkigayo (2025-10-26)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251026-Asa-WE-GO-UP-at-SBS-Inkigayo",
+          "caption": "Asa ‘WE GO UP’ at SBS Inkigayo · 2025-10-26",
+          "shoot": "2025-10-26 we-go-up-at-sbs"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775038237422-b0h2ky-0.jpg",
+          "alt": "Asa — Asa “WE GO UP” at MBC Show Champion (2025-11-01)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251101-asa-we-go-up-at-mbc-show-champion",
+          "caption": "Asa “WE GO UP” at MBC Show Champion · 2025-11-01",
+          "shoot": "2025-11-01 we-go-up-at-mbc"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/1/251227-BABYMONSTER-Asa-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1-documents-1.jpeg",
+          "alt": "Asa — BABYMONSTER Asa at “LOVE MONSTERS” Asia Tour in Bangkok D1 (2025-12-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-BABYMONSTER-Asa-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1",
+          "caption": "BABYMONSTER Asa at “LOVE MONSTERS” Asia Tour in Bangkok D1 · 2025-12-27",
+          "shoot": "2025-12-27 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/3a/4/251228-Asa-at-BKK-Airport-documents-1.jpeg",
+          "alt": "Asa — Asa at BKK Airport (2025-12-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251228-Asa-at-BKK-Airport",
+          "caption": "Asa at BKK Airport · 2025-12-28",
+          "shoot": "2025-12-28 at-bkk-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788030644133-35uf7j-0.jpg",
+          "alt": "Asa — BABYMONSTER Instagram Update - Asa (2026-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260119-babymonster-instagram-update-asa",
+          "caption": "BABYMONSTER Instagram Update - Asa · 2026-01-19",
+          "shoot": "2026-01-19 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786410394805-ff0246e7ea83-0.jpg",
+          "alt": "Asa — BABYMONSTER TWITTER JAPAN UPDATE - ASA (2026-03-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260315-babymonster-twitter-japan-update-asa",
+          "caption": "BABYMONSTER TWITTER JAPAN UPDATE - ASA · 2026-03-15",
+          "shoot": "2026-03-15 babymonster-twitter-japan-update-asa"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BABYMONSTER_ASA_BANILA_CO.png/960px-BABYMONSTER_ASA_BANILA_CO.png",
+          "alt": "Asa — BABYMONSTER ASA BANILA CO",
+          "credit": "티비텐",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BABYMONSTER_ASA_BANILA_CO.png",
+          "caption": "BABYMONSTER ASA BANILA CO · 2026-05-19",
+          "shoot": "2026-05-19 banila-co"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781966376138-dntuya-0.jpg",
+          "alt": "Asa — Babymonster ASA - 'Sugar Honey Ice Tea' - at Music core (2026-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-babymonster-asa-sugar-honey-ice-tea-at-music-core",
+          "caption": "Babymonster ASA - 'Sugar Honey Ice Tea' - at Music core · 2026-06-13",
+          "shoot": "2026-06-13 sugar-honey-ice-tea-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782659845021-l7bh9r-3.jpg",
+          "alt": "Asa — ASA - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-asa-at-babymonster-world-tour-choom-in-seoul-day-3",
+          "caption": "ASA - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 · 2026-06-28",
+          "shoot": "2026-06-28 at-babymonster-world-tour-choom"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Asa_30082026.jpg/960px-Adidas_Orchard_Ignition_Event_X_Babymonster_-_Asa_30082026.jpg",
+          "alt": "Asa — Adidas Orchard Ignition Event X Babymonster - Asa 30082026",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Asa_30082026.jpg",
+          "caption": "Adidas Orchard Ignition Event X Babymonster - Asa 30082026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788933919760-rw8bat-0.jpg",
+          "alt": "Asa — BABYMONSTER JP SNS Update with Asa (2026-09-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260905-babymonster-jp-sns-update-with-asa",
+          "caption": "BABYMONSTER JP SNS Update with Asa · 2026-09-05",
+          "shoot": "2026-09-05 babymonster-jp-sns-update-with"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791472355534-n9u3h3-0.jpg",
+          "alt": "Asa — BABYMONSTER Instagram Update - Asa (2026-10-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261008-babymonster-instagram-update-asa",
+          "caption": "BABYMONSTER Instagram Update - Asa · 2026-10-08",
+          "shoot": "2026-10-08 babymonster-instagram-update-asa"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795756058868-24d4gu-0.jpg",
+          "alt": "Asa — Asa at ICN Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-asa-at-icn-airport",
+          "caption": "Asa at ICN Airport · 2026-11-27",
+          "shoot": "2026-11-27 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795179739649-0rjbq9-0.jpg",
+          "alt": "Asa — Asa at 2026 MAMA Awards in Osaka (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-asa-at-2026-mama-awards-in-osaka",
+          "caption": "Asa at 2026 MAMA Awards in Osaka · 2026-11-20",
+          "shoot": "2026-11-20 at-2026-mama-awards-in"
+        }
+      ]
+    },
+    {
+      "id": "ahyeon",
+      "stageName": "Ahyeon",
+      "hangul": "아현",
+      "birthName": "Jung Ahyeon (정아현)",
+      "birthday": "2007-04-11",
+      "birthplace": "Chuncheon, Gangwon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Vocalist",
+        "Rapper",
+        "Dancer",
+        "Visual",
+        "Center"
+      ],
+      "heightCm": "163",
+      "mbti": "ISTJ",
+      "symbol": "🦋 Butterfly",
+      "color": "#ff7a1a",
+      "recognitionTips": [
+        "The all-rounder at the center: main vocal who also raps and dances, and often stands in the middle of the formation.",
+        "Missing from the six-member BATTER UP and Stuck In The Middle releases (she was on a health break) and joined for the April 2024 debut.",
+        "Her viral cover of Charlie Puth’s “Dangerously” led to him gifting the group “LIKE THAT”."
+      ],
+      "facts": [
+        "Speaks Korean, English and Chinese.",
+        "Rooms with Chiquita.",
+        "Can’t handle spicy food but eats it anyway."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Ahyeon"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Ahyeon"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Ahyeon"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/eb/2/230404-BABYMONSTER-Instagram-Update-with-AHYEON-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update with AHYEON (2023-04-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230404-BABYMONSTER-Instagram-Update-with-AHYEON",
+          "caption": "BABYMONSTER Instagram Update with AHYEON · 2023-04-04",
+          "shoot": "2023-04-04 babymonster-instagram-update-with-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/72/3/20230530-BABYMONSTER-Instagram-Update-AHYEON-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update – AHYEON (2023-05-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/20230530-BABYMONSTER-Instagram-Update-AHYEON",
+          "caption": "BABYMONSTER Instagram Update – AHYEON · 2023-05-30",
+          "shoot": "2023-05-30 30-babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/59/2/230628-BABYMONSTER-Instagram-Update-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update - Ahyeon (2023-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230628-BABYMONSTER-Instagram-Update-Ahyeon",
+          "caption": "BABYMONSTER Instagram Update - Ahyeon · 2023-06-28",
+          "shoot": "2023-06-28 babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/16/1/240420-AHYEON-Weibo-Update-documents-1.jpeg",
+          "alt": "Ahyeon — AHYEON Weibo Update (2024-04-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240420-AHYEON-Weibo-Update",
+          "caption": "AHYEON Weibo Update · 2024-04-20",
+          "shoot": "2024-04-20 weibo-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/97/1/240425-BABYMONSTER-Ahyeon-SHEESH-at-M-Countdown-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Ahyeon - 'SHEESH' at M Countdown (2024-04-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240425-BABYMONSTER-Ahyeon-SHEESH-at-M-Countdown",
+          "caption": "BABYMONSTER Ahyeon - 'SHEESH' at M Countdown · 2024-04-25",
+          "shoot": "2024-04-25 sheesh-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/10/3/240613-BABYMONSTER-Ahyeon-LIKE-THAT-at-M-Countdown-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Ahyeon - 'LIKE THAT' at M Countdown (2024-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-BABYMONSTER-Ahyeon-LIKE-THAT-at-M-Countdown",
+          "caption": "BABYMONSTER Ahyeon - 'LIKE THAT' at M Countdown · 2024-06-13",
+          "shoot": "2024-06-13 like-that-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/9e/4/240628-AHYEON-FANS-GREETING-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Ahyeon - Fans Greeting in Bangkok (2024-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240628-BABYMONSTER-Ahyeon-Fans-Greeting-in-Bangkok",
+          "caption": "BABYMONSTER Ahyeon - Fans Greeting in Bangkok · 2024-06-28",
+          "shoot": "2024-06-28 fans-greeting-in-bangkok"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/4/240629-AHYEON-SEE-YOU-THERE-Fanmeeting-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Ahyeon - 'SEE YOU THERE' Fanmeeting in Bangkok (2024-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240629-BABYMONSTER-Ahyeon-SEE-YOU-THERE-Fanmeeting-in-Bangkok",
+          "caption": "BABYMONSTER Ahyeon - 'SEE YOU THERE' Fanmeeting in Bangkok · 2024-06-29",
+          "shoot": "2024-06-29 see-you-there-fanmeeting-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/8b/3/240711-BABYMONSTER-Ahyeon-FOREVER-at-M-Countdown-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Ahyeon - 'FOREVER' at M Countdown (2024-07-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240711-BABYMONSTER-Ahyeon-FOREVER-at-M-Countdown",
+          "caption": "BABYMONSTER Ahyeon - 'FOREVER' at M Countdown · 2024-07-11",
+          "shoot": "2024-07-11 forever-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/29/1/241003-AHYEON-AT-ADIDAS-GROUND-SEONGSU-documents-1.jpeg",
+          "alt": "Ahyeon — AHYEON AT ADIDAS GROUND SEONGSU (2024-10-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241003-AHYEON-AT-ADIDAS-GROUND-SEONGSU",
+          "caption": "AHYEON AT ADIDAS GROUND SEONGSU · 2024-10-03",
+          "shoot": "2024-10-03 at-adidas-ground-seongsu"
+        },
+        {
+          "url": "https://kpopping.com/documents/f1/3/241223-BABYMONSTER-Instagram-Update-with-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update with Ahyeon (2024-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241223-BABYMONSTER-Instagram-Update-with-Ahyeon",
+          "caption": "BABYMONSTER Instagram Update with Ahyeon · 2024-12-23",
+          "shoot": "2024-12-23 babymonster-instagram-update-with-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/2c/4/241227-BABYMOSTER-JAPAN-Twitter-Update-with-AHYEON-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMOSTER JAPAN Twitter Update with AHYEON (2024-12-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241227-BABYMOSTER-JAPAN-Twitter-Update-with-AHYEON",
+          "caption": "BABYMOSTER JAPAN Twitter Update with AHYEON · 2024-12-27",
+          "shoot": "2024-12-27 babymoster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/25/4/241229-Ahyeon-at-Incheon-international-airport-documents-1.jpeg",
+          "alt": "Ahyeon — Ahyeon at Incheon international airport (2024-12-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241229-Ahyeon-at-Incheon-international-airport",
+          "caption": "Ahyeon at Incheon international airport · 2024-12-29",
+          "shoot": "2024-12-29 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/e8/3/250611-BABYMONSTER-Instagram-Update-with-AHYEON-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update with AHYEON (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-BABYMONSTER-Instagram-Update-with-AHYEON",
+          "caption": "BABYMONSTER Instagram Update with AHYEON · 2025-06-11",
+          "shoot": "2025-06-11 babymonster-instagram-update-with-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/a5/2/250627-ICN-Airport-AHYEON-documents-1.jpeg",
+          "alt": "Ahyeon — ICN Airport - AHYEON (2025-06-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250627-ICN-Airport-AHYEON",
+          "caption": "ICN Airport - AHYEON · 2025-06-27",
+          "shoot": "2025-06-27 icn-airport-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/8c/4/250628-Babymonster-instagram-update-with-AHYEON-documents-1.jpeg",
+          "alt": "Ahyeon — Babymonster instagram update with AHYEON (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-Babymonster-instagram-update-with-AHYEON",
+          "caption": "Babymonster instagram update with AHYEON · 2025-06-28",
+          "shoot": "2025-06-28 babymonster-instagram-update-with-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/76/1/250629-HELLO-MONSTERS-in-TAIPEI-D2-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — HELLO MONSTERS in TAIPEI D2 - Ahyeon (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-HELLO-MONSTERS-in-TAIPEI-D2-Ahyeon",
+          "caption": "HELLO MONSTERS in TAIPEI D2 - Ahyeon · 2025-06-29",
+          "shoot": "2025-06-29 hello-monsters-in-taipei-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/2/250630-TPE-Airport-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — TPE/ICN Airport - Ahyeon (2025-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250630-TPE-ICN-Airport-Ahyeon",
+          "caption": "TPE/ICN Airport - Ahyeon · 2025-06-30",
+          "shoot": "2025-06-30 tpe-icn-airport-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/1/250710-AHYEON-AT-MCOUNTDOWN-documents-1.jpeg",
+          "alt": "Ahyeon — AHYEON AT MCOUNTDOWN (2025-07-10)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250710-AHYEON-AT-MCOUNTDOWN",
+          "caption": "AHYEON AT MCOUNTDOWN · 2025-07-10",
+          "shoot": "2025-07-10 at-mcountdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/09/5/251122-Ahyeon-at-World-Tour-LoveMonsters-in-Nagoya-documents-1.jpeg",
+          "alt": "Ahyeon — Ahyeon at World Tour ‘LoveMonsters’ in Nagoya (2025-11-22)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251122-Ahyeon-at-World-Tour-LoveMonsters-in-Nagoya",
+          "caption": "Ahyeon at World Tour ‘LoveMonsters’ in Nagoya · 2025-11-22",
+          "shoot": "2025-11-22 at-world-tour-lovemonsters-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/80/1/251210-Babymonster-Instagram-update-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — Babymonster Instagram update - Ahyeon (2025-12-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251210-Babymonster-Instagram-update-Ahyeon",
+          "caption": "Babymonster Instagram update - Ahyeon · 2025-12-10",
+          "shoot": "2025-12-10 babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/2/251222-Babymonster-Instagram-update-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — Babymonster Instagram update - Ahyeon (2025-12-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251222-Babymonster-Instagram-update-Ahyeon",
+          "caption": "Babymonster Instagram update - Ahyeon · 2025-12-22",
+          "shoot": "2025-12-22 babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/eb/1/251231-BABYMONSTER-Instagram-Update-Ahyeon-documents-1.jpeg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update - Ahyeon (2025-12-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251231-BABYMONSTER-Instagram-Update-Ahyeon",
+          "caption": "BABYMONSTER Instagram Update - Ahyeon · 2025-12-31",
+          "shoot": "2025-12-31 babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788030724654-b5nuvh-0.jpg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update - Ahyeon (2026-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260119-babymonster-instagram-update-ahyeon",
+          "caption": "BABYMONSTER Instagram Update - Ahyeon · 2026-01-19",
+          "shoot": "2026-01-19 babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786410477736-0ecde267d387-0.jpg",
+          "alt": "Ahyeon — BABYMONSTER TWITTER JAPAN UPDATE - AHYEON (2026-03-12)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260312-babymonster-twitter-japan-update-ahyeon",
+          "caption": "BABYMONSTER TWITTER JAPAN UPDATE - AHYEON · 2026-03-12",
+          "shoot": "2026-03-12 babymonster-twitter-japan-update-ahyeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781966425040-fwgfvc-0.jpg",
+          "alt": "Ahyeon — Babymonster AHYEON- 'Sugar Honey Ice Tea' - at Music core (2026-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-babymonster-ahyeon-sugar-honey-ice-tea-at-music-core",
+          "caption": "Babymonster AHYEON- 'Sugar Honey Ice Tea' - at Music core · 2026-06-13",
+          "shoot": "2026-06-13 sugar-honey-ice-tea-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782659793350-nzflln-0.jpg",
+          "alt": "Ahyeon — Ahyeon - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-ahyeon-at-babymonster-world-tour-choom-in-seoul-day-3",
+          "caption": "Ahyeon - at BABYMONSTER World Tour CHOOM - in Seoul Day 3 · 2026-06-28",
+          "shoot": "2026-06-28 at-babymonster-world-tour-choom"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ahyeon_Summer_Sonic_2026.jpg/960px-Ahyeon_Summer_Sonic_2026.jpg",
+          "alt": "Ahyeon — Ahyeon Summer Sonic 2026",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahyeon_Summer_Sonic_2026.jpg",
+          "caption": "Ahyeon Summer Sonic 2026 · 2026-08-14",
+          "shoot": "2026-08-14 summer-sonic"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ahyeon_30082026.jpg/960px-Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ahyeon_30082026.jpg",
+          "alt": "Ahyeon — Adidas Orchard Ignition Event X Babymonster - Ahyeon 30082026",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ahyeon_30082026.jpg",
+          "caption": "Adidas Orchard Ignition Event X Babymonster - Ahyeon 30082026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ahyeon_20260905_Manila.jpg/960px-Ahyeon_20260905_Manila.jpg",
+          "alt": "Ahyeon — Ahyeon 20260905 Manila",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahyeon_20260905_Manila.jpg",
+          "caption": "Ahyeon 20260905 Manila · 2026-09-05",
+          "shoot": "2026-09-05 manila"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ahyeon_20260905_Manila_2.jpg/960px-Ahyeon_20260905_Manila_2.jpg",
+          "alt": "Ahyeon — Ahyeon 20260905 Manila 2",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahyeon_20260905_Manila_2.jpg",
+          "caption": "Ahyeon 20260905 Manila 2 · 2026-09-05",
+          "shoot": "2026-09-05 manila"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791472379669-lfpyon-0.jpg",
+          "alt": "Ahyeon — BABYMONSTER Instagram Update - Ahyeon (2026-10-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261008-babymonster-instagram-update-ahyeon",
+          "caption": "BABYMONSTER Instagram Update - Ahyeon · 2026-10-08",
+          "shoot": "2026-10-08 babymonster-instagram-update-ahyeon"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795255286793-qd8xxe-0.webp",
+          "alt": "Ahyeon — Ahyeon at ICN Airport (2026-11-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261121-ahyeon-at-icn-airport",
+          "caption": "Ahyeon at ICN Airport · 2026-11-21",
+          "shoot": "2026-11-21 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795948177609-jzq6pw-0.webp",
+          "alt": "Ahyeon — Ahyeon at CHOOM World Tour in Singapore (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-ahyeon-at-choom-world-tour-in-singapore",
+          "caption": "Ahyeon at CHOOM World Tour in Singapore · 2026-11-28",
+          "shoot": "2026-11-28 at-choom-world-tour-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795756248869-nshdi4-0.jpg",
+          "alt": "Ahyeon — Ahyeon at ICN Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-ahyeon-at-icn-airport",
+          "caption": "Ahyeon at ICN Airport · 2026-11-27",
+          "shoot": "2026-11-27 at-icn-airport"
+        }
+      ]
+    },
+    {
+      "id": "rami",
+      "stageName": "Rami",
+      "hangul": "라미",
+      "birthName": "Shin Haram (신하람)",
+      "birthday": "2007-10-17",
+      "birthplace": "Seoul, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Main Vocalist"
+      ],
+      "mbti": "ISFJ",
+      "symbol": "🐬 Dolphin",
+      "color": "#4aa8e0",
+      "recognitionTips": [
+        "A main vocalist with a powerful belting voice; on the 2023–2024 releases she takes many of the big high notes.",
+        "On an indefinite health hiatus since May 2025, so she is not in HOT SAUCE, WE GO UP, CHOOM or later videos.",
+        "The first member revealed to the public in January 2023."
+      ],
+      "facts": [
+        "Started as a child model at age two.",
+        "Changed her stage name from Haram to Rami before debut.",
+        "Joined YG in 2018 and trained for about five years."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Babymonster"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Rami"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Rami"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/31/4/231206-BABYMONSTER-Instagram-Update-Rami-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Instagram Update - Rami (2023-12-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231206-BABYMONSTER-Instagram-Update-Rami",
+          "caption": "BABYMONSTER Instagram Update - Rami · 2023-12-06",
+          "shoot": "2023-12-06 babymonster-instagram-update-rami"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/1/240420-RAMI-Weibo-Update-documents-1.jpeg",
+          "alt": "Rami — RAMI Weibo Update (2024-04-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240420-RAMI-Weibo-Update",
+          "caption": "RAMI Weibo Update · 2024-04-20",
+          "shoot": "2024-04-20 weibo-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/1/240508-RAMI-at-the-1st-Mini-Album-BABYMONS7ER-Pop-Up-Store-documents-1.jpeg",
+          "alt": "Rami — RAMI at the 1st Mini Album [BABYMONS7ER] Pop-Up Store (2024-05-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240508-RAMI-at-the-1st-Mini-Album-BABYMONS7ER-Pop-Up-Store",
+          "caption": "RAMI at the 1st Mini Album [BABYMONS7ER] Pop-Up Store · 2024-05-08",
+          "shoot": "2024-05-08 at-the-1st-mini-album"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/2/240511-RAMI-See-You-There-Fan-Meeting-in-Tokyo-Japan-documents-1.jpeg",
+          "alt": "Rami — RAMI - ‘See You There’ Fan Meeting in Tokyo Japan (2024-05-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240511-RAMI-See-You-There-Fan-Meeting-in-Tokyo-Japan",
+          "caption": "RAMI - ‘See You There’ Fan Meeting in Tokyo Japan · 2024-05-11",
+          "shoot": "2024-05-11 see-you-there-fan-meeting"
+        },
+        {
+          "url": "https://kpopping.com/documents/04/0/240613-BABYMONSTER-Rami-LIKE-THAT-at-M-Countdown-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Rami - 'LIKE THAT' at M Countdown (2024-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-BABYMONSTER-Rami-LIKE-THAT-at-M-Countdown",
+          "caption": "BABYMONSTER Rami - 'LIKE THAT' at M Countdown · 2024-06-13",
+          "shoot": "2024-06-13 like-that-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/0/240628-RAMI-FANSIGN-EVENT-Commute-documents-1.jpeg",
+          "alt": "Rami — RAMI - FANSIGN EVENT Commute (2024-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240628-RAMI-FANSIGN-EVENT-Commute",
+          "caption": "RAMI - FANSIGN EVENT Commute · 2024-06-28",
+          "shoot": "2024-06-28 fansign-event-commute"
+        },
+        {
+          "url": "https://kpopping.com/documents/56/3/240630-RAMI-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK-documents-1.jpeg",
+          "alt": "Rami — RAMI - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK (2024-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-RAMI-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK",
+          "caption": "RAMI - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK · 2024-06-30",
+          "shoot": "2024-06-30 babymonster-see-you-there-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/fc/1/240830-BABYMONSTER-Japan-Twitter-Update-with-RAMI-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Japan Twitter Update with RAMI (2024-08-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240830-BABYMONSTER-Japan-Twitter-Update-with-RAMI",
+          "caption": "BABYMONSTER Japan Twitter Update with RAMI · 2024-08-30",
+          "shoot": "2024-08-30 babymonster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/50/3/240921-BABYMONSTER-Rami-Formula-1-Singapore-Airlines-Grand-Prix-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Rami - Formula 1 Singapore Airlines Grand Prix (2024-09-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240921-BABYMONSTER-Rami-Formula-1-Singapore-Airlines-Grand-Prix",
+          "caption": "BABYMONSTER Rami - Formula 1 Singapore Airlines Grand Prix · 2024-09-21",
+          "shoot": "2024-09-21 formula-1-singapore-airlines-grand"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/1/241110-BABYMONSTER-Rami-YG-SELECT-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Rami - YG SELECT FANSIGN EVENT (2024-11-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241110-BABYMONSTER-Rami-YG-SELECT-FANSIGN-EVENT",
+          "caption": "BABYMONSTER Rami - YG SELECT FANSIGN EVENT · 2024-11-10",
+          "shoot": "2024-11-10 yg-select-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/4/241124-BABYMONSTER-Rami-DRIP-at-Inkigayo-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Rami - 'DRIP' at Inkigayo (2024-11-24)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241124-BABYMONSTER-Rami-DRIP-at-Inkigayo",
+          "caption": "BABYMONSTER Rami - 'DRIP' at Inkigayo · 2024-11-24",
+          "shoot": "2024-11-24 drip-at-inkigayo"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/3/241223-BABYMONSTER-Instagram-Update-with-Rami-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Instagram Update with Rami (2024-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241223-BABYMONSTER-Instagram-Update-with-Rami",
+          "caption": "BABYMONSTER Instagram Update with Rami · 2024-12-23",
+          "shoot": "2024-12-23 babymonster-instagram-update-with-rami"
+        },
+        {
+          "url": "https://kpopping.com/documents/10/4/241226-BABYMONSTER-Rami-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Rami at Gimpo International Airport (2024-12-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-BABYMONSTER-Rami-at-Gimpo-International-Airport",
+          "caption": "BABYMONSTER Rami at Gimpo International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/cd/1/241228-BABYMONSTER-Japan-Twitter-Update-with-RAMI-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Japan Twitter Update with RAMI (2024-12-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241228-BABYMONSTER-Japan-Twitter-Update-with-RAMI",
+          "caption": "BABYMONSTER Japan Twitter Update with RAMI · 2024-12-28",
+          "shoot": "2024-12-28 babymonster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/2f/4/250119-BABYMONSTER-Instagram-Update-Rami-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Instagram Update - Rami (2025-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250119-BABYMONSTER-Instagram-Update-Rami",
+          "caption": "BABYMONSTER Instagram Update - Rami · 2025-01-19",
+          "shoot": "2025-01-19 babymonster-instagram-update-rami"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/4/250228-HELLO-MONSTERS-NEWARK-NJ-Rami-documents-1.jpeg",
+          "alt": "Rami — HELLO MONSTERS @NEWARK, NJ - Rami (2025-02-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250228-HELLO-MONSTERS-NEWARK-NJ-Rami",
+          "caption": "HELLO MONSTERS @NEWARK, NJ - Rami · 2025-02-28",
+          "shoot": "2025-02-28 hello-monsters-newark-nj-rami"
+        },
+        {
+          "url": "https://kpopping.com/documents/d6/2/250323-RAMI-at-𝟏𝐬𝐭-𝐖𝐎𝐑𝐋𝐃-𝐓𝐎𝐔𝐑-𝐇𝐄𝐋𝐋𝐎-𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒-in-Nagoya-Day-2-documents-1.jpeg",
+          "alt": "Rami — RAMI at 𝟏𝐬𝐭 𝐖𝐎𝐑𝐋𝐃 𝐓𝐎𝐔𝐑 <𝐇𝐄𝐋𝐋𝐎 𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒> in Nagoya Day 2 (2025-03-23)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250323-RAMI-at-𝟏𝐬𝐭-𝐖𝐎𝐑𝐋𝐃-𝐓𝐎𝐔𝐑-𝐇𝐄𝐋𝐋𝐎-𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒-in-Nagoya-Day",
+          "caption": "RAMI at 𝟏𝐬𝐭 𝐖𝐎𝐑𝐋𝐃 𝐓𝐎𝐔𝐑 <𝐇𝐄𝐋𝐋𝐎 𝐌𝐎𝐍𝐒𝐓𝐄𝐑𝐒> in Nagoya Day 2 · 2025-03-23",
+          "shoot": "2025-03-23 at-in-nagoya-day-2"
+        },
+        {
+          "url": "https://kpopping.com/documents/84/2/250411-RAMI-at-1st-WORLD-TOUR-IN-KANAGAWA-K-Arena-D-1-documents-1.jpeg",
+          "alt": "Rami — RAMI at 1st WORLD TOUR IN KANAGAWA K Arena D-1 (2025-04-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250411-RAMI-at-1st-WORLD-TOUR-IN-KANAGAWA-K-Arena-D",
+          "caption": "RAMI at 1st WORLD TOUR IN KANAGAWA K Arena D-1 · 2025-04-11",
+          "shoot": "2025-04-11 at-1st-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/28/1/250412-RAMI-at-1st-WORLD-TOUR-IN-KANAGAWA-K-Arena-D-2-documents-1.jpeg",
+          "alt": "Rami — RAMI at 1st WORLD TOUR IN KANAGAWA K Arena D-2 (2025-04-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250412-RAMI-at-1st-WORLD-TOUR-IN-KANAGAWA-K-Arena-D",
+          "caption": "RAMI at 1st WORLD TOUR IN KANAGAWA K Arena D-2 · 2025-04-12",
+          "shoot": "2025-04-12 at-1st-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/e6/2/250414-Babymonster-RAMI-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Rami — Babymonster RAMI - at Gimpo International Airport (2025-04-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250414-Babymonster-RAMI-at-Gimpo-International-Airport",
+          "caption": "Babymonster RAMI - at Gimpo International Airport · 2025-04-14",
+          "shoot": "2025-04-14 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/3/250418-RAMI-AT-ICN-AIRPORT-documents-1.jpeg",
+          "alt": "Rami — BABYMONSTER Rami at Incheon International Airport (2025-04-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250418-BABYMONSTER-Rami-at-Incheon-International-Airport",
+          "caption": "BABYMONSTER Rami at Incheon International Airport · 2025-04-18",
+          "shoot": "2025-04-18 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/5/250419-RAMI-AT-1st-WORLD-TOUR-IN-FUKUOKA-D-1-documents-1.jpeg",
+          "alt": "Rami — RAMI AT 1st WORLD TOUR IN FUKUOKA D-1 (2025-04-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250419-RAMI-AT-1st-WORLD-TOUR-IN-FUKUOKA-D",
+          "caption": "RAMI AT 1st WORLD TOUR IN FUKUOKA D-1 · 2025-04-19",
+          "shoot": "2025-04-19 at-1st-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/5c/4/250420-RAMI-at-1st-WORLD-TOUR-IN-FUKUOKA-D-2-documents-1.jpeg",
+          "alt": "Rami — RAMI at 1st WORLD TOUR IN FUKUOKA D-2 (2025-04-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250420-RAMI-at-1st-WORLD-TOUR-IN-FUKUOKA-D",
+          "caption": "RAMI at 1st WORLD TOUR IN FUKUOKA D-2 · 2025-04-20",
+          "shoot": "2025-04-20 at-1st-world-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/c0/4/240628-rami-twitter-update-documents-1.jpeg",
+          "alt": "Rami — rami twitter update (2024-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240628-rami-twitter-update",
+          "caption": "rami twitter update · 2024-06-28",
+          "shoot": "2024-06-28 twitter-update"
+        }
+      ]
+    },
+    {
+      "id": "rora",
+      "stageName": "Rora",
+      "hangul": "로라",
+      "birthName": "Lee Dain (이다인)",
+      "birthday": "2008-08-14",
+      "birthplace": "Gangneung, Gangwon, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Lead Vocalist",
+        "Visual"
+      ],
+      "heightCm": "167",
+      "mbti": "ENTP",
+      "symbol": "🐼 Panda",
+      "color": "#e8c400",
+      "recognitionTips": [
+        "Tied with Pharita as the tallest (about 167 cm).",
+        "Lead vocalist with a clear, bright tone; the second-youngest member.",
+        "Describes herself as the only extrovert (E) in the group."
+      ],
+      "facts": [
+        "Was in the children’s band U.SSO Girl, alongside Hyein of NewJeans.",
+        "Her stage name comes from “aurora”.",
+        "Plays piano."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rora_(Korean_singer)"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Rora2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Rora"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/c7/1/20230528-BABYMONSTER-Instagram-Update-RORA-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Instagram Update – RORA (2023-05-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/20230528-BABYMONSTER-Instagram-Update-RORA",
+          "caption": "BABYMONSTER Instagram Update – RORA · 2023-05-28",
+          "shoot": "2023-05-28 28-babymonster-instagram-update-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/3/230621-BABYMONSTER-Instagram-Update-Rora-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Instagram Update - Rora (2023-06-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230621-BABYMONSTER-Instagram-Update-Rora",
+          "caption": "BABYMONSTER Instagram Update - Rora · 2023-06-21",
+          "shoot": "2023-06-21 babymonster-instagram-update-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/ad/5/230714-BABYMONSTER-Instagram-Update-Rora-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Instagram Update - Rora (2023-07-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230714-BABYMONSTER-Instagram-Update-Rora",
+          "caption": "BABYMONSTER Instagram Update - Rora · 2023-07-14",
+          "shoot": "2023-07-14 babymonster-instagram-update-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/1/231207-BABYMONSTER-Instagram-Update-Rora-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Instagram Update - Rora (2023-12-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231207-BABYMONSTER-Instagram-Update-Rora",
+          "caption": "BABYMONSTER Instagram Update - Rora · 2023-12-07",
+          "shoot": "2023-12-07 babymonster-instagram-update-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/75/3/240420-RORA-Weibo-Update-documents-1.jpeg",
+          "alt": "Rora — RORA Weibo Update (2024-04-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240420-RORA-Weibo-Update",
+          "caption": "RORA Weibo Update · 2024-04-20",
+          "shoot": "2024-04-20 weibo-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2a/2/240613-BABYMONSTER-Rora-LIKE-THAT-at-M-Countdown-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Rora - 'LIKE THAT' at M Countdown (2024-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-BABYMONSTER-Rora-LIKE-THAT-at-M-Countdown",
+          "caption": "BABYMONSTER Rora - 'LIKE THAT' at M Countdown · 2024-06-13",
+          "shoot": "2024-06-13 like-that-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/4/240628-rora-twitter-update-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Twitter Update with RORA (2024-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240628-BABYMONSTER-Twitter-Update-with-RORA",
+          "caption": "BABYMONSTER Twitter Update with RORA · 2024-06-28",
+          "shoot": "2024-06-28 babymonster-twitter-update-with-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/83/2/240828-BABYMONSTER-Japan-Twitter-Update-with-RORA-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Japan Twitter Update with RORA (2024-08-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240828-BABYMONSTER-Japan-Twitter-Update-with-RORA",
+          "caption": "BABYMONSTER Japan Twitter Update with RORA · 2024-08-28",
+          "shoot": "2024-08-28 babymonster-japan-twitter-update-with"
+        },
+        {
+          "url": "https://kpopping.com/documents/99/0/241223-BABYMONSTER-Instagram-Update-with-Rora-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Instagram Update with Rora (2024-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241223-BABYMONSTER-Instagram-Update-with-Rora",
+          "caption": "BABYMONSTER Instagram Update with Rora · 2024-12-23",
+          "shoot": "2024-12-23 babymonster-instagram-update-with-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/1/241229-Rora-at-Incheon-international-airport-documents-1.jpeg",
+          "alt": "Rora — Rora at Incheon international airport (2024-12-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241229-Rora-at-Incheon-international-airport",
+          "caption": "Rora at Incheon international airport · 2024-12-29",
+          "shoot": "2024-12-29 at-incheon-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/0/250611-BABYMONSTER-Instagram-Update-with-RORA-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Instagram Update with RORA (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-BABYMONSTER-Instagram-Update-with-RORA",
+          "caption": "BABYMONSTER Instagram Update with RORA · 2025-06-11",
+          "shoot": "2025-06-11 babymonster-instagram-update-with-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/4/250628-Babymonster-instagram-update-with-RORA-documents-1.jpeg",
+          "alt": "Rora — Babymonster instagram update with RORA (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-Babymonster-instagram-update-with-RORA",
+          "caption": "Babymonster instagram update with RORA · 2025-06-28",
+          "shoot": "2025-06-28 babymonster-instagram-update-with-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/b7/1/250628-HELLO-MONSTERS-in-TAIPEI-Rora-documents-1.jpeg",
+          "alt": "Rora — HELLO MONSTERS in TAIPEI - Rora (2025-06-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-HELLO-MONSTERS-in-TAIPEI-Rora",
+          "caption": "HELLO MONSTERS in TAIPEI - Rora · 2025-06-28",
+          "shoot": "2025-06-28 hello-monsters-in-taipei-rora"
+        },
+        {
+          "url": "https://kpopping.com/documents/f6/3/250629-HELLO-MONSTERS-in-TAIPEI-D2-Rora-documents-1.jpeg",
+          "alt": "Rora — HELLO MONSTERS in TAIPEI D2 - Rora (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-HELLO-MONSTERS-in-TAIPEI-D2-Rora",
+          "caption": "HELLO MONSTERS in TAIPEI D2 - Rora · 2025-06-29",
+          "shoot": "2025-06-29 hello-monsters-in-taipei-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/f3/1/251023-Rora-at-MCountdown-documents-1.jpeg",
+          "alt": "Rora — Rora at MCountdown (2025-10-23)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251023-Rora-at-MCountdown",
+          "caption": "Rora at MCountdown · 2025-10-23",
+          "shoot": "2025-10-23 at-mcountdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/58/4/251207-Rora-at-LOVE-MONSTERS-Asia-Tour-in-Kobe-D2-documents-1.jpeg",
+          "alt": "Rora — Rora at “LOVE MONSTERS” Asia Tour in Kobe D2 (2025-12-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-Rora-at-LOVE-MONSTERS-Asia-Tour-in-Kobe-D2",
+          "caption": "Rora at “LOVE MONSTERS” Asia Tour in Kobe D2 · 2025-12-07",
+          "shoot": "2025-12-07 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/28/1/251227-Rora-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1-documents-1.jpeg",
+          "alt": "Rora — Rora at “LOVE MONSTERS” Asia Tour in Bangkok D1 (2025-12-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251227-Rora-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D1",
+          "caption": "Rora at “LOVE MONSTERS” Asia Tour in Bangkok D1 · 2025-12-27",
+          "shoot": "2025-12-27 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/fe/0/251228-Rora-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D2-documents-1.jpeg",
+          "alt": "Rora — Rora at “LOVE MONSTERS” Asia Tour in Bangkok D2 (2025-12-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251228-Rora-at-LOVE-MONSTERS-Asia-Tour-in-Bangkok-D2",
+          "caption": "Rora at “LOVE MONSTERS” Asia Tour in Bangkok D2 · 2025-12-28",
+          "shoot": "2025-12-28 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://kpopping.com/documents/ce/4/251230-BABYMONSTER-Twitter-Update-Rora-documents-1.jpeg",
+          "alt": "Rora — BABYMONSTER Twitter Update - Rora (2025-12-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251230-BABYMONSTER-Twitter-Update-Rora",
+          "caption": "BABYMONSTER Twitter Update - Rora · 2025-12-30",
+          "shoot": "2025-12-30 babymonster-twitter-update-rora"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1788030406420-5p1ibh-0.jpg",
+          "alt": "Rora — BABYMONSTER Instagram Update - Rora (2026-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260119-babymonster-instagram-update-rora",
+          "caption": "BABYMONSTER Instagram Update - Rora · 2026-01-19",
+          "shoot": "2026-01-19 babymonster-instagram-update-rora"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786410259450-86a196d0ef91-0.jpg",
+          "alt": "Rora — BABYMONSTER TWITTER JAPAN UPDATE - RORA (2026-03-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260309-babymonster-twitter-japan-update-rora",
+          "caption": "BABYMONSTER TWITTER JAPAN UPDATE - RORA · 2026-03-09",
+          "shoot": "2026-03-09 babymonster-twitter-japan-update-rora"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781966406210-ak3ewp-0.jpg",
+          "alt": "Rora — Babymonster RORA - 'Sugar Honey Ice Tea' - at Music core (2026-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260613-babymonster-rora-sugar-honey-ice-tea-at-music-core",
+          "caption": "Babymonster RORA - 'Sugar Honey Ice Tea' - at Music core · 2026-06-13",
+          "shoot": "2026-06-13 sugar-honey-ice-tea-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782309698784-pv77kz-0.jpg",
+          "alt": "Rora — Babymonster Japan X update with RORA (2026-06-24)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260624-babymonster-japan-x-update-with-rora",
+          "caption": "Babymonster Japan X update with RORA · 2026-06-24",
+          "shoot": "2026-06-24 babymonster-japan-x-update-with"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782752726649-zqn9nq-0.jpg",
+          "alt": "Rora — RORA- at BABYMONSTER World Tour CHOOM - in Seoul Day 3 (2026-06-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260628-rora-at-babymonster-world-tour-choom-in-seoul-day-3",
+          "caption": "RORA- at BABYMONSTER World Tour CHOOM - in Seoul Day 3 · 2026-06-28",
+          "shoot": "2026-06-28 at-babymonster-world-tour-choom"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rora_Summer_Sonic_2026.jpg/960px-Rora_Summer_Sonic_2026.jpg",
+          "alt": "Rora — Rora Summer Sonic 2026",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rora_Summer_Sonic_2026.jpg",
+          "caption": "Rora Summer Sonic 2026 · 2026-08-14",
+          "shoot": "2026-08-14 summer-sonic"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Rora_30082026.jpg/960px-Adidas_Orchard_Ignition_Event_X_Babymonster_-_Rora_30082026.jpg",
+          "alt": "Rora — Adidas Orchard Ignition Event X Babymonster - Rora 30082026",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Rora_30082026.jpg",
+          "caption": "Adidas Orchard Ignition Event X Babymonster - Rora 30082026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Rora_20260905_Manila.jpg/960px-Rora_20260905_Manila.jpg",
+          "alt": "Rora — Rora 20260905 Manila",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rora_20260905_Manila.jpg",
+          "caption": "Rora 20260905 Manila · 2026-09-05",
+          "shoot": "2026-09-05 manila"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rora_20260905_Manila_2.jpg/960px-Rora_20260905_Manila_2.jpg",
+          "alt": "Rora — Rora 20260905 Manila 2",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rora_20260905_Manila_2.jpg",
+          "caption": "Rora 20260905 Manila 2 · 2026-09-05",
+          "shoot": "2026-09-05 manila"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791472510090-9g9qoa-0.jpg",
+          "alt": "Rora — BABYMONSTER Instagram Update - Rora (2026-10-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261008-babymonster-instagram-update-rora",
+          "caption": "BABYMONSTER Instagram Update - Rora · 2026-10-08",
+          "shoot": "2026-10-08 babymonster-instagram-update-rora"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1793261538670-lxjpt1-0.jpg",
+          "alt": "Rora — Babymonster Instagram Story Update - Rora (2026-10-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261027-babymonster-instagram-story-update-rora",
+          "caption": "Babymonster Instagram Story Update - Rora · 2026-10-27",
+          "shoot": "2026-10-27 babymonster-instagram-story-update-rora"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795756092809-rp8its-0.jpg",
+          "alt": "Rora — Rora at ICN Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-rora-at-icn-airport",
+          "caption": "Rora at ICN Airport · 2026-11-27",
+          "shoot": "2026-11-27 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795948245313-7i2ky7-0.webp",
+          "alt": "Rora — Rora at CHOOM World Tour in Singapore (2026-11-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261128-rora-at-choom-world-tour-in-singapore",
+          "caption": "Rora at CHOOM World Tour in Singapore · 2026-11-28",
+          "shoot": "2026-11-28 at-choom-world-tour-in"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795255384595-aze4qt-0.webp",
+          "alt": "Rora — Rora at 2026 MAMA Awards Red Carpet (2026-11-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261120-rora-at-2026-mama-awards-red-carpet",
+          "caption": "Rora at 2026 MAMA Awards Red Carpet · 2026-11-20",
+          "shoot": "2026-11-20 at-2026-mama-awards-red"
+        }
+      ]
+    },
+    {
+      "id": "chiquita",
+      "stageName": "Chiquita",
+      "hangul": "치키타",
+      "birthName": "Riracha Phondechaphiphat (ริราชา พรเดชาพิพัฒน์)",
+      "birthday": "2009-02-17",
+      "birthplace": "Nakhon Ratchasima, Thailand",
+      "nationality": "Thai",
+      "positions": [
+        "Vocalist",
+        "Dancer",
+        "Rapper",
+        "Maknae"
+      ],
+      "heightCm": "165",
+      "mbti": "ISTP",
+      "symbol": "🐈‍⬛ Black cat",
+      "color": "#d4198a",
+      "recognitionTips": [
+        "The maknae (youngest), born 2009.",
+        "One of the two Thai members, with Pharita.",
+        "A cute-sounding vocalist who also raps; often gets playful lines and ad-libs."
+      ],
+      "facts": [
+        "The last recruit: she trained for only a few months before joining the line-up.",
+        "Her older brother Copper is in the Thai boy group BUS.",
+        "Rooms with Ahyeon."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chiquita_(Thai_vocalist)"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Chiquita"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=BABYMONSTER%20Chiquita"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/bf/0/230404-BABYMONSTER-Instagram-Update-CHIQUITA-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update - CHIQUITA (2023-04-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230404-BABYMONSTER-Instagram-Update-CHIQUITA",
+          "caption": "BABYMONSTER Instagram Update - CHIQUITA · 2023-04-04",
+          "shoot": "2023-04-04 babymonster-instagram-update-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/5f/0/20230529-BABYMONSTER-Instagram-Update-CHIQUITA-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update – CHIQUITA (2023-05-29)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/20230529-BABYMONSTER-Instagram-Update-CHIQUITA",
+          "caption": "BABYMONSTER Instagram Update – CHIQUITA · 2023-05-29",
+          "shoot": "2023-05-29 29-babymonster-instagram-update-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/4/230620-BABYMONSTER-Instagram-Update-Chiquita-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update - Chiquita (2023-06-20)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230620-BABYMONSTER-Instagram-Update-Chiquita",
+          "caption": "BABYMONSTER Instagram Update - Chiquita · 2023-06-20",
+          "shoot": "2023-06-20 babymonster-instagram-update-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/12/5/230708-BABYMONSTER-Instagram-Update-Chiquita-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update - Chiquita (2023-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/230708-BABYMONSTER-Instagram-Update-Chiquita",
+          "caption": "BABYMONSTER Instagram Update - Chiquita · 2023-07-08",
+          "shoot": "2023-07-08 babymonster-instagram-update-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/fa/1/231207-BABYMONSTER-Instagram-Update-Chiquita-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update - Chiquita (2023-12-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/231207-BABYMONSTER-Instagram-Update-Chiquita",
+          "caption": "BABYMONSTER Instagram Update - Chiquita · 2023-12-07",
+          "shoot": "2023-12-07 babymonster-instagram-update-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/36/5/240425-BABYMONSTER-Chiquita-SHEESH-at-M-Countdown-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Chiquita - 'SHEESH' at M Countdown (2024-04-25)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240425-BABYMONSTER-Chiquita-SHEESH-at-M-Countdown",
+          "caption": "BABYMONSTER Chiquita - 'SHEESH' at M Countdown · 2024-04-25",
+          "shoot": "2024-04-25 sheesh-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/4/240613-BABYMONSTER-Chiquita-LIKE-THAT-at-M-Countdown-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Chiquita - 'LIKE THAT' at M Countdown (2024-06-13)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240613-BABYMONSTER-Chiquita-LIKE-THAT-at-M-Countdown",
+          "caption": "BABYMONSTER Chiquita - 'LIKE THAT' at M Countdown · 2024-06-13",
+          "shoot": "2024-06-13 like-that-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/8b/4/240630-CHIQUITA-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK-documents-1.jpeg",
+          "alt": "Chiquita — CHIQUITA - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK (2024-06-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240630-CHIQUITA-BABYMONSTER-SEE-YOU-THERE-in-BANGKOK",
+          "caption": "CHIQUITA - BABYMONSTER ‘SEE YOU THERE’ in BANGKOK · 2024-06-30",
+          "shoot": "2024-06-30 babymonster-see-you-there-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/d9/1/240711-BABYMONSTER-Chiquita-FOREVER-at-M-Countdown-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Chiquita - 'FOREVER' at M Countdown (2024-07-11)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240711-BABYMONSTER-Chiquita-FOREVER-at-M-Countdown",
+          "caption": "BABYMONSTER Chiquita - 'FOREVER' at M Countdown · 2024-07-11",
+          "shoot": "2024-07-11 forever-at-m-countdown"
+        },
+        {
+          "url": "https://kpopping.com/documents/85/3/240831-BABYMONSTER-Instagram-Update-with-CHIQUITA-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update with CHIQUITA (2024-08-31)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240831-BABYMONSTER-Instagram-Update-with-CHIQUITA",
+          "caption": "BABYMONSTER Instagram Update with CHIQUITA · 2024-08-31",
+          "shoot": "2024-08-31 babymonster-instagram-update-with-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/f5/4/241223-BABYMONSTER-Instagram-Update-with-Chiquita-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update with Chiquita (2024-12-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241223-BABYMONSTER-Instagram-Update-with-Chiquita",
+          "caption": "BABYMONSTER Instagram Update with Chiquita · 2024-12-23",
+          "shoot": "2024-12-23 babymonster-instagram-update-with-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/34/1/241225-Babymonster-Chiquita-at-2024-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Chiquita — Babymonster Chiquita at 2024 SBS Gayo Daejeon (2024-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-Babymonster-Chiquita-at-2024-SBS-Gayo-Daejeon",
+          "caption": "Babymonster Chiquita at 2024 SBS Gayo Daejeon · 2024-12-25",
+          "shoot": "2024-12-25 at-2024-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/6f/5/241226-BABYMONSTER-Chiquita-at-Gimpo-International-Airport-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Chiquita at Gimpo International Airport (2024-12-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241226-BABYMONSTER-Chiquita-at-Gimpo-International-Airport",
+          "caption": "BABYMONSTER Chiquita at Gimpo International Airport · 2024-12-26",
+          "shoot": "2024-12-26 at-gimpo-international-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/87/1/250126-CHIQUITA-at-HELLO-MONSTERS-in-Seoul-DAY-2-documents-1.jpeg",
+          "alt": "Chiquita — CHIQUITA at < HELLO MONSTERS > in Seoul DAY 2 (2025-01-26)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250126-CHIQUITA-at-HELLO-MONSTERS-in-Seoul-DAY",
+          "caption": "CHIQUITA at < HELLO MONSTERS > in Seoul DAY 2 · 2025-01-26",
+          "shoot": "2025-01-26 at-hello-monsters-in-seoul"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771530259288-xo8od1-0.png",
+          "alt": "Chiquita — Chiquita at ICN Airport (2025-05-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250530-chiquita-at-icn-airport2",
+          "caption": "Chiquita at ICN Airport · 2025-05-30",
+          "shoot": "2025-05-30 at-icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/1/250611-BABYMONSTER-Instagram-Update-with-CHIQUITA-documents-1.jpeg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update with CHIQUITA (2025-06-11)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250611-BABYMONSTER-Instagram-Update-with-CHIQUITA",
+          "caption": "BABYMONSTER Instagram Update with CHIQUITA · 2025-06-11",
+          "shoot": "2025-06-11 babymonster-instagram-update-with-chiquita"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Chiquita_at_KLIA_20-06-2025.jpg/960px-Chiquita_at_KLIA_20-06-2025.jpg",
+          "alt": "Chiquita — Chiquita at KLIA 20-06-2025",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiquita_at_KLIA_20-06-2025.jpg",
+          "caption": "Chiquita at KLIA 20-06-2025 · 2025-06-20",
+          "shoot": "2025-06-20 klia-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/34/2/250628-Babymonster-instagram-update-with-CHIQUITA-documents-1.jpeg",
+          "alt": "Chiquita — Babymonster instagram update with CHIQUITA (2025-06-28)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250628-Babymonster-instagram-update-with-CHIQUITA",
+          "caption": "Babymonster instagram update with CHIQUITA · 2025-06-28",
+          "shoot": "2025-06-28 babymonster-instagram-update-with-chiquita"
+        },
+        {
+          "url": "https://kpopping.com/documents/f5/1/250629-HELLO-MONSTERS-in-TAIPEI-D2-Chiquita-documents-1.jpeg",
+          "alt": "Chiquita — HELLO MONSTERS in TAIPEI D2 - Chiquita (2025-06-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250629-HELLO-MONSTERS-in-TAIPEI-D2-Chiquita",
+          "caption": "HELLO MONSTERS in TAIPEI D2 - Chiquita · 2025-06-29",
+          "shoot": "2025-06-29 hello-monsters-in-taipei-d2"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/3/250910-Chiquita-at-HELLO-MONSTERS-Tour-in-Oakland-documents-1.jpeg",
+          "alt": "Chiquita — Chiquita at HELLO MONSTERS Tour in Oakland (2025-09-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250910-Chiquita-at-HELLO-MONSTERS-Tour-in-Oakland",
+          "caption": "Chiquita at HELLO MONSTERS Tour in Oakland · 2025-09-10",
+          "shoot": "2025-09-10 at-hello-monsters-tour-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/c5/5/Chiquita-BABYMONSTER-Twitter-update-documents-1.jpeg",
+          "alt": "Chiquita — Chiquita BABYMONSTER Twitter update (2025-10-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251014Chiquita-BABYMONSTER-Twitter-update",
+          "caption": "Chiquita BABYMONSTER Twitter update · 2025-10-14",
+          "shoot": "2025-10-14 babymonster-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7e/1/251128-Chiquita-at-2025-MAMA-Awards-in-Hong-Kong-documents-1.jpeg",
+          "alt": "Chiquita — Chiquita at 2025 MAMA Awards in Hong Kong (2025-11-28)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251128-Chiquita-at-2025-MAMA-Awards-in-Hong-Kong",
+          "caption": "Chiquita at 2025 MAMA Awards in Hong Kong · 2025-11-28",
+          "shoot": "2025-11-28 at-2025-mama-awards-in"
+        },
+        {
+          "url": "https://kpopping.com/documents/06/1/251225-Chiquita-at-2025-SBS-Gayo-Daejeon-documents-1.jpeg",
+          "alt": "Chiquita — Chiquita at 2025 SBS Gayo Daejeon (2025-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251225-Chiquita-at-2025-SBS-Gayo-Daejeon",
+          "caption": "Chiquita at 2025 SBS Gayo Daejeon · 2025-12-25",
+          "shoot": "2025-12-25 at-2025-sbs-gayo-daejeon"
+        },
+        {
+          "url": "https://kpopping.com/documents/a7/4/260103-Chiquita-at-LOVE-MONSTERS-Asia-Tour-in-Taipei-D2-documents-1.jpeg",
+          "alt": "Chiquita — Chiquita at LOVE MONSTERS Asia Tour in Taipei D2 (2026-01-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260103-Chiquita-at-LOVE-MONSTERS-Asia-Tour-in-Taipei-D2",
+          "caption": "Chiquita at LOVE MONSTERS Asia Tour in Taipei D2 · 2026-01-03",
+          "shoot": "2026-01-03 at-love-monsters-asia-tour"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778661688014-blhxsm-0.jpg",
+          "alt": "Chiquita — BABYMONSTER Instagram Update - Chiquita (2026-05-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260513-babymonster-instagram-update-chiquita",
+          "caption": "BABYMONSTER Instagram Update - Chiquita · 2026-05-13",
+          "shoot": "2026-05-13 babymonster-instagram-update-chiquita"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1781961139750-2n57fh-0.jpg",
+          "alt": "Chiquita — Babymonster CHIQUITA- 'Sugar Honey Ice Tea' - at Inkigayo (2026-06-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260614-babymonster-chiquita-sugar-honey-ice-tea-at-inkigayo",
+          "caption": "Babymonster CHIQUITA- 'Sugar Honey Ice Tea' - at Inkigayo · 2026-06-14",
+          "shoot": "2026-06-14 sugar-honey-ice-tea-at"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783263158324-6soh1l-0.jpg",
+          "alt": "Chiquita — Chiquita at Ragnarok: The New World Event in Bangkok (2026-07-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260705-chiquita-at-ragnarok-the-new-world-event-in-bangkok",
+          "caption": "Chiquita at Ragnarok: The New World Event in Bangkok · 2026-07-05",
+          "shoot": "2026-07-05 at-ragnarok-the-new-world"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785270628352-ew9fbq-0.jpg",
+          "alt": "Chiquita — Chiquita at BABYMONSTER World Tour 'CHOOM' in Fukuoka D1 (2026-07-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260728-chiquita-at-babymonster-world-tour-choom-in-fukuoka-d1",
+          "caption": "Chiquita at BABYMONSTER World Tour 'CHOOM' in Fukuoka D1 · 2026-07-28",
+          "shoot": "2026-07-28 at-babymonster-world-tour-choom"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786792567672-i9oml9-0.jpg",
+          "alt": "Chiquita — CHIQUITA AT Summer Sonic 2026 (2026-08-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260814-chiquita-at-summer-sonic-2026",
+          "caption": "CHIQUITA AT Summer Sonic 2026 · 2026-08-14",
+          "shoot": "2026-08-14 at-summer-sonic-2026"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Chiquita_30082026.jpg/960px-Adidas_Orchard_Ignition_Event_X_Babymonster_-_Chiquita_30082026.jpg",
+          "alt": "Chiquita — Adidas Orchard Ignition Event X Babymonster - Chiquita 30082026",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Chiquita_30082026.jpg",
+          "caption": "Adidas Orchard Ignition Event X Babymonster - Chiquita 30082026 · 2026-08-30",
+          "shoot": "2026-08-30 adidas-singapore"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1789029678642-xlyndx-0.jpg",
+          "alt": "Chiquita — Chiquita at ICN Airport (2026-09-10)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260910-chiquita-at-icn-airport",
+          "caption": "Chiquita at ICN Airport · 2026-09-10",
+          "shoot": "2026-09-10 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1792226474076-pc5fxn-1.jpg",
+          "alt": "Chiquita — Chiquita at ICN Airport (2026-10-16)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261016-chiquita-at-icn-airport",
+          "caption": "Chiquita at ICN Airport · 2026-10-16",
+          "shoot": "2026-10-16 at-icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795756004529-riq9mk-0.jpg",
+          "alt": "Chiquita — Chiquita at ICN Airport (2026-11-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261127-chiquita-at-icn-airport",
+          "caption": "Chiquita at ICN Airport · 2026-11-27",
+          "shoot": "2026-11-27 at-icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/38/1/251017-Babymonster-Instagram-update-Chiquita-documents-1.jpeg",
+          "alt": "Chiquita — Babymonster Instagram update - Chiquita (2025-10-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251017-Babymonster-Instagram-update-Chiquita",
+          "caption": "Babymonster Instagram update - Chiquita · 2025-10-17",
+          "shoot": "2025-10-17 babymonster-instagram-update-chiquita"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Babymonster_Sep%2724.png/960px-Babymonster_Sep%2724.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babymonster_Sep%2724.png",
+      "credit": "티비텐",
+      "license": "CC BY 3.0",
+      "alt": "BABYMONSTER — Babymonster Sep'24",
+      "caption": "Babymonster Sep'24 · 2024-09-19",
+      "shoot": "2024-09-19 group-sep-2024"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BABYMONSTER_in_Seattle.jpg/960px-BABYMONSTER_in_Seattle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BABYMONSTER_in_Seattle.jpg",
+      "credit": "David Lee",
+      "license": "CC BY 4.0",
+      "alt": "BABYMONSTER — BABYMONSTER in Seattle",
+      "caption": "BABYMONSTER in Seattle · 2025-09-12",
+      "shoot": "2025-09-12 hello-monsters-seattle"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Babymonster_at_Incheon_Airport.jpg/960px-Babymonster_at_Incheon_Airport.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babymonster_at_Incheon_Airport.jpg",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "alt": "BABYMONSTER — Babymonster at Incheon Airport",
+      "caption": "Babymonster at Incheon Airport · 2025-05-22",
+      "shoot": "2025-05-22 incheon-airport"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BabyMonster_at_SBS_Radio_on_20240428.jpg/960px-BabyMonster_at_SBS_Radio_on_20240428.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BabyMonster_at_SBS_Radio_on_20240428.jpg",
+      "credit": "SBS Radio",
+      "license": "CC BY 3.0",
+      "alt": "BABYMONSTER — BabyMonster at SBS Radio on 20240428",
+      "caption": "BabyMonster at SBS Radio on 20240428 · 2024-04-28",
+      "shoot": "2024-04-28 sbs-radio"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/BabyMonster_Promoting_drip_on_2024112.png/960px-BabyMonster_Promoting_drip_on_2024112.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BabyMonster_Promoting_drip_on_2024112.png",
+      "credit": "SBS Radio",
+      "license": "CC BY 3.0",
+      "alt": "BABYMONSTER — BabyMonster Promoting drip on 2024112",
+      "caption": "BabyMonster Promoting drip on 2024112 · 2024-11-12",
+      "shoot": "2024-11-12 sbs-radio-drip"
+    }
+  ],
+  "releases": [
+    {
+      "id": "batter-up",
+      "title": "BATTER UP",
+      "type": "digital single",
+      "date": "2023-11-27",
+      "titleTracks": [
+        "BATTER UP"
+      ],
+      "note": "Pre-debut single by six members."
+    },
+    {
+      "id": "stuck-in-the-middle",
+      "title": "Stuck In The Middle",
+      "type": "digital single",
+      "date": "2024-02-01",
+      "titleTracks": [
+        "Stuck In The Middle"
+      ],
+      "note": "Pre-debut single by six members."
+    },
+    {
+      "id": "babymons7er",
+      "title": "BABYMONS7ER",
+      "type": "EP",
+      "date": "2024-04-01",
+      "titleTracks": [
+        "SHEESH"
+      ],
+      "circlePeak": 3,
+      "salesKor": 848846,
+      "certification": "KMCA Platinum",
+      "note": "Official seven-member debut. Also includes seven-member versions of BATTER UP and Stuck In The Middle."
+    },
+    {
+      "id": "drip",
+      "title": "DRIP",
+      "type": "studio album",
+      "date": "2024-11-01",
+      "titleTracks": [
+        "CLIK CLAK",
+        "DRIP"
+      ],
+      "circlePeak": 1,
+      "salesKor": 1060937,
+      "certification": "KMCA Platinum",
+      "note": "First studio album; first million-seller. FOREVER was pre-released in July 2024."
+    },
+    {
+      "id": "hot-sauce",
+      "title": "HOT SAUCE",
+      "type": "digital single",
+      "date": "2025-07-01",
+      "titleTracks": [
+        "HOT SAUCE"
+      ]
+    },
+    {
+      "id": "we-go-up",
+      "title": "WE GO UP",
+      "type": "EP",
+      "date": "2025-10-10",
+      "titleTracks": [
+        "WE GO UP"
+      ],
+      "circlePeak": 1,
+      "salesKor": 758789,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "choom",
+      "title": "CHOOM",
+      "type": "EP",
+      "date": "2026-05-04",
+      "titleTracks": [
+        "CHOOM"
+      ],
+      "circlePeak": 3,
+      "salesKor": 839975,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "sugar-honey-ice-tea",
+      "title": "SUGAR HONEY ICE TEA",
+      "type": "digital single",
+      "date": "2026-06-08",
+      "titleTracks": [
+        "SUGAR HONEY ICE TEA"
+      ]
+    },
+    {
+      "id": "deserve",
+      "title": "DESERVE",
+      "type": "digital single",
+      "date": "2026-10-23",
+      "titleTracks": [
+        "DESERVE"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "DREAM",
+      "release": "babymons7er",
+      "year": 2023,
+      "kind": "pre-release",
+      "youtubeId": "ynOtYmpZxak",
+      "spotifyId": "580sy6eZ6j0LrjvayPKD0k",
+      "metrics": {
+        "spotifyStreams": 71341872,
+        "spotifyDaily": 72744,
+        "youtubeViews": 96056928,
+        "circlePeak": null,
+        "globalPeak": "NC"
+      },
+      "note": "Pre-debut song released with the Last Evaluation show in May 2023; later included on BABYMONS7ER."
+    },
+    {
+      "title": "BATTER UP",
+      "release": "batter-up",
+      "year": 2023,
+      "kind": "single",
+      "youtubeId": "olDWm2veCrM",
+      "metrics": {
+        "spotifyStreams": null,
+        "spotifyDaily": null,
+        "youtubeViews": 354971216,
+        "circlePeak": 123,
+        "globalPeak": 101
+      },
+      "note": "Pre-debut single recorded by six members (Ahyeon was absent); re-recorded by all seven as \"BATTER UP (7 ver.)\" on BABYMONS7ER."
+    },
+    {
+      "title": "Stuck In The Middle",
+      "release": "stuck-in-the-middle",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "GsV1i0QHi-o",
+      "spotifyId": "1Ad4anaX6hJyfZvVDkrKQg",
+      "metrics": {
+        "spotifyStreams": 63273549,
+        "spotifyDaily": 35992,
+        "youtubeViews": 142509412,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Six-member ballad single; re-recorded by all seven on BABYMONS7ER."
+    },
+    {
+      "title": "MONSTERS (Intro)",
+      "release": "babymons7er",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "2TDIYXFSaesHBw3ZtWpFev",
+      "metrics": {
+        "spotifyStreams": 38807051,
+        "spotifyDaily": 32024,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "SHEESH",
+      "release": "babymons7er",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "2wA_b6YHjqQ",
+      "spotifyId": "1njlnn8ZKHI77Pe9szIONR",
+      "metrics": {
+        "spotifyStreams": 440465345,
+        "spotifyDaily": 201000,
+        "youtubeViews": 427560426,
+        "circlePeak": 10,
+        "globalPeak": 33
+      }
+    },
+    {
+      "title": "LIKE THAT",
+      "release": "babymons7er",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "7GDgpad2BQVuDUzaxHFakc",
+      "metrics": {
+        "spotifyStreams": 231393294,
+        "spotifyDaily": 120573,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Written by Charlie Puth. Promoted with an exclusive performance video rather than an MV."
+    },
+    {
+      "title": "FOREVER",
+      "release": "drip",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "eJCHKjt0MPw",
+      "spotifyId": "6b6KXDbDn0s0Jepxm8a3nr",
+      "metrics": {
+        "spotifyStreams": 243820936,
+        "spotifyDaily": 139060,
+        "youtubeViews": 273580349,
+        "circlePeak": 101,
+        "globalPeak": 141
+      }
+    },
+    {
+      "title": "CLIK CLAK",
+      "release": "drip",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "o0oW3lPoOXM",
+      "spotifyId": "0Rq9lIn9fl4wiW9Tg72ifr",
+      "metrics": {
+        "spotifyStreams": 93409143,
+        "spotifyDaily": 69502,
+        "youtubeViews": 138777225,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "DRIP",
+      "release": "drip",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "Zp-Jhuhq0bQ",
+      "spotifyId": "198zDKzyktXRG1PGpidY9h",
+      "metrics": {
+        "spotifyStreams": 330251359,
+        "spotifyDaily": 256248,
+        "youtubeViews": 425575590,
+        "circlePeak": 10,
+        "globalPeak": 30
+      }
+    },
+    {
+      "title": "Love, Maybe",
+      "release": "drip",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "5Mysty4YeFTdu2Xm7O2yHM",
+      "metrics": {
+        "spotifyStreams": 33210866,
+        "spotifyDaily": 23252,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Really Like You",
+      "release": "drip",
+      "year": 2024,
+      "kind": "b-side",
+      "youtubeId": "XShaIZs7J7M",
+      "spotifyId": "3entdIWiOuQfcXIkJEABsV",
+      "metrics": {
+        "spotifyStreams": 86218686,
+        "spotifyDaily": 100410,
+        "youtubeViews": 136149372,
+        "circlePeak": 79,
+        "globalPeak": "NC"
+      },
+      "note": "Went viral on short-form video in January 2026 and charted in Korea a year after release."
+    },
+    {
+      "title": "BILLIONAIRE",
+      "release": "drip",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "0QICKhP44TRnb4EurQ3tN9",
+      "metrics": {
+        "spotifyStreams": 100586337,
+        "spotifyDaily": 90337,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Promoted with an exclusive performance video rather than an MV."
+    },
+    {
+      "title": "Love In My Heart",
+      "release": "drip",
+      "year": 2024,
+      "kind": "b-side",
+      "youtubeId": "1kXLsrun51s",
+      "spotifyId": "7uGZIgNGAM4y7cyLj9SPlw",
+      "metrics": {
+        "spotifyStreams": 56099348,
+        "spotifyDaily": 69797,
+        "youtubeViews": 90617991,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "Woke Up In Tokyo",
+      "release": "drip",
+      "year": 2024,
+      "kind": "unit",
+      "credited": "Ruka & Asa",
+      "spotifyId": "2prYdDrdqzyZgk2PyXps1F",
+      "metrics": {
+        "spotifyStreams": 34569717,
+        "spotifyDaily": 28577,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "HOT SAUCE",
+      "release": "hot-sauce",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "xn8mQqz2xmM",
+      "spotifyId": "0zXGUUy3TtLH9Oo0FRgbB8",
+      "metrics": {
+        "spotifyStreams": 87336261,
+        "spotifyDaily": 84346,
+        "youtubeViews": 181514755,
+        "circlePeak": 109,
+        "globalPeak": "NC"
+      },
+      "note": "Recorded by the six active members during Rami’s hiatus."
+    },
+    {
+      "title": "Ghost",
+      "year": 2025,
+      "kind": "ost",
+      "spotifyId": "37qlRGMmN1tStZS0elymXg",
+      "metrics": {
+        "spotifyStreams": 26259657,
+        "spotifyDaily": 33626,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Theme for the anime Mieruko-chan."
+    },
+    {
+      "title": "WE GO UP",
+      "release": "we-go-up",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "wlHwjkYpSr0",
+      "spotifyId": "49DTiFx70EuJLV7hDsCo6z",
+      "metrics": {
+        "spotifyStreams": 127954096,
+        "spotifyDaily": 188381,
+        "youtubeViews": 230861962,
+        "circlePeak": 91,
+        "globalPeak": 121
+      }
+    },
+    {
+      "title": "PSYCHO",
+      "release": "we-go-up",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "yd_uG3TtREs",
+      "spotifyId": "7jp2VW62Yt2bDOaRas3hR6",
+      "metrics": {
+        "spotifyStreams": 117697345,
+        "spotifyDaily": 182916,
+        "youtubeViews": 238170571,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "SUPA DUPA LUV",
+      "release": "we-go-up",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "SbdOIdg2McI",
+      "spotifyId": "5S0QxfYABBoLI4sMk2aCa2",
+      "metrics": {
+        "spotifyStreams": 40968643,
+        "spotifyDaily": 55107,
+        "youtubeViews": 86408004,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "WILD",
+      "release": "we-go-up",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4s31m7ZtBWsK3BfndIGP4E",
+      "metrics": {
+        "spotifyStreams": 23002672,
+        "spotifyDaily": 41251,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "MOON",
+      "release": "choom",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "xXZwZ0DolJc",
+      "spotifyId": "4ni36cZOQZldZGpHyLHFqX",
+      "metrics": {
+        "spotifyStreams": 34360813,
+        "spotifyDaily": 131687,
+        "youtubeViews": 94294229,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Got its own MV after the Choom promotions."
+    },
+    {
+      "title": "CHOOM",
+      "release": "choom",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "x3eqqoZPV_E",
+      "spotifyId": "4cox7ONwuCwUvfZ9fsGDVu",
+      "metrics": {
+        "spotifyStreams": 102685323,
+        "spotifyDaily": 278985,
+        "youtubeViews": 215048798,
+        "circlePeak": 84,
+        "globalPeak": "NC"
+      },
+      "note": "Korean title “춤” (dance)."
+    },
+    {
+      "title": "I LIKE IT",
+      "release": "choom",
+      "year": 2026,
+      "kind": "b-side",
+      "youtubeId": "9cS2wv6AfHk",
+      "spotifyId": "7vKgGaEDN3shr8HBlCbIWg",
+      "metrics": {
+        "spotifyStreams": 28030586,
+        "spotifyDaily": 88531,
+        "youtubeViews": 106979792,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      },
+      "note": "Got its own MV after the Choom promotions."
+    },
+    {
+      "title": "LOCKED IN",
+      "release": "choom",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1vvoCAUWVRBjCarEvB6Khd",
+      "metrics": {
+        "spotifyStreams": 15068086,
+        "spotifyDaily": 43541,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "SUGAR HONEY ICE TEA",
+      "release": "sugar-honey-ice-tea",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "naoGk-Zjc1s",
+      "spotifyId": "16ck09A3j0tqvV6t3fW1DD",
+      "metrics": {
+        "spotifyStreams": 52655749,
+        "spotifyDaily": 176811,
+        "youtubeViews": 155056614,
+        "circlePeak": 153,
+        "globalPeak": "NC"
+      }
+    },
+    {
+      "title": "DESERVE",
+      "release": "deserve",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "oC6brLXQe4I",
+      "spotifyId": "7It5Iy4mnJWMhESt7qfipt",
+      "metrics": {
+        "spotifyStreams": 19906123,
+        "spotifyDaily": 360543,
+        "youtubeViews": 124904162,
+        "circlePeak": 150,
+        "globalPeak": "NC"
+      }
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — BABYMONSTER Spotify songs (data dated 2026-11-26)",
+      "url": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+      "retrieved": "2026-11-29"
+    },
+    "youtube": {
+      "name": "YouTube — BABYMONSTER official channel search results (exact view counts)",
+      "url": "https://www.youtube.com/@BABYMONSTER",
+      "retrieved": "2026-11-29"
+    },
+    "charts": {
+      "name": "Wikipedia — Babymonster discography",
+      "url": "https://en.wikipedia.org/wiki/Babymonster_discography",
+      "retrieved": "2026-11-29"
+    },
+    "tracklists": {
+      "name": "Wikipedia — Babymons7er, Drip, We Go Up and Choom articles",
+      "url": "https://en.wikipedia.org/wiki/Babymons7er",
+      "retrieved": "2026-11-29"
+    },
+    "group": {
+      "name": "Wikipedia — Babymonster",
+      "url": "https://en.wikipedia.org/wiki/Babymonster",
+      "retrieved": "2026-11-29"
+    },
+    "profiles": {
+      "name": "Kprofiles — BABYMONSTER members profile (modified 2026-11-14)",
+      "url": "https://kprofiles.com/babymonster-members-profile/",
+      "retrieved": "2026-11-29"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Babymonster",
+      "url": "https://commons.wikimedia.org/wiki/Category:Babymonster",
+      "retrieved": "2026-11-29"
+    },
+    "fanPhotos": {
+      "name": "kpopping fan, press and SNS galleries",
+      "url": "https://kpopping.com/profiles/group/BABYMONSTER",
+      "retrieved": "2026-11-29"
+    }
+  },
+  "lastUpdated": "2026-11-29",
+  "caveats": [
+    "kworb’s Spotify list has no entry for the original 2023 six-member “BATTER UP”, only “BATTER UP (7 ver.)” (31.5M streams, 19.8k daily), the remix and the Japanese version, so BATTER UP’s Spotify numbers are null. Its ranking rests on MV views and chart peaks.",
+    "Seven-member re-recordings (BATTER UP and Stuck In The Middle “7 ver.”), remixes, the Japanese BATTER UP, and the Live Versions from the Hello Monsters live album were dropped.",
+    "MV views are exact counts from the official BABYMONSTER YouTube channel’s search results on 2026-11-29 (kworb has no per-artist YouTube page for them). “LIKE THAT” and “BILLIONAIRE” only have exclusive performance videos, so their MV views are null. “DREAM” uses its official “PRE-DEBUT SONG” video, which Wikipedia lists as its MV.",
+    "Chart peaks: “DREAM” and “CLIK CLAK” are only in Wikipedia’s promotional-singles table, which has the Circle Download chart and Global Excl. US but no Circle Digital or Global 200 column, so their Circle peaks are null; Global 200 is NC where they missed Global Excl. US (DREAM) and null where they reached it (CLIK CLAK #135 Excl. US). B-sides in the “other charted songs” table were treated the same way (LIKE THAT reached #186 Global Excl. US, so its Global 200 peak is null). “Ghost” is only in the soundtrack table, so both peaks are null.",
+    "Wikipedia lists the release year of “DREAM” as 2023 (pre-debut, May 2023); it is filed under BABYMONS7ER, where it appears on the track list. FOREVER is filed under DRIP (its track list includes it) although it was a July 2024 pre-release single.",
+    "Debut date uses the six-member BATTER UP (2023-11-27); the official seven-member debut was BABYMONS7ER on 2024-04-01.",
+    "Rami has been on an indefinite health hiatus since May 2025 and is still listed as a member (kprofiles, 2026-11-14). Kprofiles gives no height for her. Her MBTI is the ISFJ she confirmed in 2023 (kprofiles’ table says INFJ); Asa’s is the ENFP she stated in 2024; Ruka’s is left out because kprofiles lists two types. Heights and MBTIs are self-reported.",
+    "Wikimedia Commons has only 3–6 photos per member and none of Rami, so galleries are mostly kpopping fan, press and SNS photos. Rami’s gallery stops at her 2025 hiatus.",
+    "Release sales are Circle (KOR) figures from Wikipedia. Certifications are KMCA physical certifications as listed there."
+  ]
+}
