@@ -1942,6 +1942,33 @@
       ],
       "photos": [
         {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Dahyun_in_2015.jpg",
+          "alt": "Dahyun — Dahyun in 2015",
+          "credit": "https://shaq32.tistory.com",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_in_2015.jpg",
+          "caption": "Dahyun in 2015 · 2015-12-13",
+          "shoot": "2015-12-13 dahyun-in"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kim_Da-hyun_performing_at_SAC_2016_01.jpg/960px-Kim_Da-hyun_performing_at_SAC_2016_01.jpg",
+          "alt": "Dahyun — Kim Da-hyun performing at SAC 2016",
+          "credit": "Hey Day",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Da-hyun_performing_at_SAC_2016_01.jpg",
+          "caption": "Kim Da-hyun performing at SAC 2016 · 2016-02-27",
+          "shoot": "2016-02-27 kim-da-hyun-performing-at-sac"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kim_Da-hyun_at_Cheer_Up_Showcase_in_April_2016.jpg",
+          "alt": "Dahyun — Kim Da-hyun at Cheer Up Showcase in April 2016",
+          "credit": "SHAQ Photo",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Da-hyun_at_Cheer_Up_Showcase_in_April_2016.jpg",
+          "caption": "Kim Da-hyun at Cheer Up Showcase in April 2016 · 2016-04-25",
+          "shoot": "2016-04-25 kim-da-hyun-at-cheer-up"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/160618_TWICELAND_ENCORE_CONCERT_2nd_3_%28cropped%29.jpg",
           "alt": "Dahyun — 160618 TWICELAND ENCORE CONCERT 2nd 3",
           "credit": "월아조운's",
@@ -1949,6 +1976,51 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_3_(cropped).jpg",
           "caption": "160618 TWICELAND ENCORE CONCERT 2nd 3 · 2016-06-18",
           "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd-3"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/160618_TWICELAND_ENCORE_CONCERT_2nd_8_%28cropped%29.jpg",
+          "alt": "Dahyun — 160618 TWICELAND ENCORE CONCERT 2nd 8",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_8_(cropped).jpg",
+          "caption": "160618 TWICELAND ENCORE CONCERT 2nd 8 · 2016-06-18",
+          "shoot": "2016-06-18 160618-twiceland-encore-concert-2nd-8"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Twice_Dahyun_at_KCON_2016_LA_fan_engagement.jpg/960px-Twice_Dahyun_at_KCON_2016_LA_fan_engagement.jpg",
+          "alt": "Dahyun — Twice Dahyun at KCON 2016 LA fan engagement",
+          "credit": "mduangdara from Midlothian, VA, United States",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_Dahyun_at_KCON_2016_LA_fan_engagement.jpg",
+          "caption": "Twice Dahyun at KCON 2016 LA fan engagement · 2016-07-31",
+          "shoot": "2016-07-31 twice-dahyun-at-kcon-2016-la"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kim_Da-hyun_at_WFMF_concert_in_September_2016.jpg",
+          "alt": "Dahyun — Kim Da-hyun at WFMF concert in September 2016",
+          "credit": "147 Company",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Da-hyun_at_WFMF_concert_in_September_2016.jpg",
+          "caption": "Kim Da-hyun at WFMF concert in September 2016 · 2016-09-11",
+          "shoot": "2016-09-11 kim-da-hyun-at-wfmf-concert"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20161119_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%284%29.jpg/960px-20161119_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%284%29.jpg",
+          "alt": "Dahyun — 20161119 트와이스 멜론뮤직어워드",
+          "credit": "TWICE FRAME",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161119_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_(4).jpg",
+          "caption": "20161119 트와이스 멜론뮤직어워드 · 2016-11-19",
+          "shoot": "2016-11-19 20161119"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_%2823%29.jpg/960px-170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_%2823%29.jpg",
+          "alt": "Dahyun — 170304 여의도 트와이스 팬싸",
+          "credit": "mcjoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_(23).jpg",
+          "caption": "170304 여의도 트와이스 팬싸 · 2017-03-04",
+          "shoot": "2017-03-04 170304"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kim_Da-hyun_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg/960px-Kim_Da-hyun_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg",
@@ -1960,6 +2032,24 @@
           "shoot": "2017-05-20 kim-da-hyun-at-lotte-family"
         },
         {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Dahyun_in_2017_Fan_meeting.jpg",
+          "alt": "Dahyun — Dahyun in 2017 Fan meeting",
+          "credit": "https://mcjoun.tistory.com/",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_in_2017_Fan_meeting.jpg",
+          "caption": "Dahyun in 2017 Fan meeting · 2017-06-08",
+          "shoot": "2017-06-08 dahyun-in-2017-fan-meeting"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EB%8B%A4%ED%98%84_%283%29.jpg",
+          "alt": "Dahyun — 171030 트와이스 LIKEY 쇼케이스 다현",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EB%8B%A4%ED%98%84_(3).jpg",
+          "caption": "171030 트와이스 LIKEY 쇼케이스 다현 · 2017-10-30",
+          "shoot": "2017-10-30 171030-likey"
+        },
+        {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%285%29.jpg/960px-171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%285%29.jpg",
           "alt": "Dahyun — 171202 멜론뮤직어워드 트와이스",
           "credit": "월아조운",
@@ -1967,6 +2057,24 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(5).jpg",
           "caption": "171202 멜론뮤직어워드 트와이스 · 2017-12-02",
           "shoot": "2017-12-02 171202"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Dahyun_in_2017%282%29.jpg",
+          "alt": "Dahyun — Dahyun in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_in_2017(2).jpg",
+          "caption": "Dahyun in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 dahyun-in-2017"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Dahyun_in_2017.jpg",
+          "alt": "Dahyun — Dahyun in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_in_2017.jpg",
+          "caption": "Dahyun in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 dahyun-in"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/20180214_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%8B%A4%ED%98%84_%EC%9D%B4%ED%8A%B9_%EA%B0%80%EC%98%A8%EC%B0%A8%ED%8A%B8_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_%282%29_%28cropped%29.jpg",
@@ -1978,6 +2086,24 @@
           "shoot": "2018-02-14 20180214-2-cropped"
         },
         {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/180519_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%EB%9E%9C%EB%93%9C_%EB%A7%88%EC%A7%80%EB%A7%89_%EB%82%A0_%286%29.jpg/960px-180519_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%EB%9E%9C%EB%93%9C_%EB%A7%88%EC%A7%80%EB%A7%89_%EB%82%A0_%286%29.jpg",
+          "alt": "Dahyun — 180519 트와이스랜드 마지막 날",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180519_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%EB%9E%9C%EB%93%9C_%EB%A7%88%EC%A7%80%EB%A7%89_%EB%82%A0_(6).jpg",
+          "caption": "180519 트와이스랜드 마지막 날 · 2018-05-19",
+          "shoot": "2018-05-19 180519"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2815%29.jpg/960px-180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2815%29.jpg",
+          "alt": "Dahyun — 180717 열린음악회 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(15).jpg",
+          "caption": "180717 열린음악회 트와이스 · 2018-07-17",
+          "shoot": "2018-07-17 180717"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2814%29_%28cropped%29.jpg",
           "alt": "Dahyun — 180717 열린음악회 트와이스",
           "credit": "월아조운",
@@ -1985,6 +2111,15 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(14)_(cropped).jpg",
           "caption": "180717 열린음악회 트와이스 · 2018-07-17",
           "shoot": "2018-07-17 180717-14-cropped"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kim_Da-hyun_at_Golden_Disk_Awards_on_January_5%2C_2019.png",
+          "alt": "Dahyun — Kim Da-hyun at Golden Disk Awards on January 5, 2019",
+          "credit": "Dispatch",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Da-hyun_at_Golden_Disk_Awards_on_January_5,_2019.png",
+          "caption": "Kim Da-hyun at Golden Disk Awards on January 5, 2019 · 2019-01-05",
+          "shoot": "2019-01-05 kim-da-hyun-at-golden-disk"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Kim_Dahyun_at_the_KBS_Music_Bank_2019.png",
@@ -1996,6 +2131,15 @@
           "shoot": "2019-05-03 kim-dahyun-at-the-kbs-music"
         },
         {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/20220121%E2%80%94Dahyun_%EB%8B%A4%ED%98%84_Campaign_Film%2C_Pearlygates_x_Twice_2022.jpg",
+          "alt": "Dahyun — 20220121—Dahyun 다현 Campaign Film, Pearlygates x Twice 2022",
+          "credit": "파리게이츠",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220121%E2%80%94Dahyun_%EB%8B%A4%ED%98%84_Campaign_Film,_Pearlygates_x_Twice_2022.jpg",
+          "caption": "20220121—Dahyun 다현 Campaign Film, Pearlygates x Twice 2022 · 2022-01-21",
+          "shoot": "2022-01-21 20220121-dahyun-campaign-film-pearlygates-x"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Twice_Dahyun_Marie_Claire_Korea_2022_1.png",
           "alt": "Dahyun — Twice Dahyun Marie Claire Korea 2022",
           "credit": "Marie Claire Korea",
@@ -2005,6 +2149,15 @@
           "shoot": "2022-03-08 twice-dahyun-marie-claire-korea-2022"
         },
         {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Dahyun_for_Marie_Claire_Korea_on_080322_%282%29.jpg/960px-Dahyun_for_Marie_Claire_Korea_on_080322_%282%29.jpg",
+          "alt": "Dahyun — Dahyun for Marie Claire Korea on 080322",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_for_Marie_Claire_Korea_on_080322_(2).jpg",
+          "caption": "Dahyun for Marie Claire Korea on 080322 · 2022-03-08",
+          "shoot": "2022-03-08 dahyun-for-marie-claire-korea-on"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dahyun_2022.jpg",
           "alt": "Dahyun — Dahyun 2022",
           "credit": "mang2goon",
@@ -2012,6 +2165,51 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dahyun_2022.jpg",
           "caption": "Dahyun 2022 · 2022-09-04",
           "shoot": "2022-09-04 dahyun"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/230415_Tour_%22Ready_to_Be%22_Dahyun_Solo_Performance_03.png/960px-230415_Tour_%22Ready_to_Be%22_Dahyun_Solo_Performance_03.png",
+          "alt": "Dahyun — 230415 Tour \"Ready to Be\" Dahyun Solo Performance",
+          "credit": "On the street",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:230415_Tour_%22Ready_to_Be%22_Dahyun_Solo_Performance_03.png",
+          "caption": "230415 Tour \"Ready to Be\" Dahyun Solo Performance · 2023-04-15",
+          "shoot": "2023-04-15 230415-tour-ready-to-be-dahyun"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/DAHYUN_%28%EB%8B%A4%ED%98%84%29_%E2%80%93_2024.02.12_%E2%80%93_P4.png",
+          "alt": "Dahyun — DAHYUN (다현) – 2024.02.12 – P4",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DAHYUN_(%EB%8B%A4%ED%98%84)_%E2%80%93_2024.02.12_%E2%80%93_P4.png",
+          "caption": "DAHYUN (다현) – 2024.02.12 – P4 · 2024-02-12",
+          "shoot": "2024-02-12 dahyun-2024-02-12-p"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Twice_in_Seattle_2026_-_TWICE._Dahyun_on_the_left_and_the_rest_on_the_right._%2855044093872%29.jpg/960px-Twice_in_Seattle_2026_-_TWICE._Dahyun_on_the_left_and_the_rest_on_the_right._%2855044093872%29.jpg",
+          "alt": "Dahyun — Twice in Seattle 2026 - TWICE. Dahyun on the left and the rest on the right.",
+          "credit": "David Lee from Redmond, WA, USA",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Dahyun_on_the_left_and_the_rest_on_the_right._(55044093872).jpg",
+          "caption": "Twice in Seattle 2026 - TWICE. Dahyun on the left and the rest on the right. · 2026-01-13",
+          "shoot": "2026-01-13 twice-in-seattle-2026-twice-dahyun"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Twice_in_Seattle_2026_-_TWICE._Dahyun_%2855045249264%29.jpg/960px-Twice_in_Seattle_2026_-_TWICE._Dahyun_%2855045249264%29.jpg",
+          "alt": "Dahyun — Twice in Seattle 2026 - TWICE. Dahyun",
+          "credit": "David Lee from Redmond, WA, USA",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Dahyun_(55045249264).jpg",
+          "caption": "Twice in Seattle 2026 - TWICE. Dahyun · 2026-01-14",
+          "shoot": "2026-01-14 twice-in-seattle-2026-twice-dahyun"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/260618_Kim_Dahyun.png",
+          "alt": "Dahyun — 260618 Kim Dahyun",
+          "credit": "Upload: K-POPit 티비텐",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:260618_Kim_Dahyun.png",
+          "caption": "260618 Kim Dahyun · 2026-06-18",
+          "shoot": "2026-06-18 260618-kim-dahyun"
         }
       ],
       "photoSearch": [
@@ -2057,6 +2255,33 @@
       ],
       "photos": [
         {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Son_Chaeyoung_in_2015.jpg",
+          "alt": "Chaeyoung — Son Chaeyoung in 2015",
+          "credit": "https://shaq32.tistory.com",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chaeyoung_in_2015.jpg",
+          "caption": "Son Chaeyoung in 2015 · 2015-12-13",
+          "shoot": "2015-12-13 son-chaeyoung-in"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Son_Chae-young_performing_at_SAC_2016.jpg",
+          "alt": "Chaeyoung — Son Chae-young performing at SAC 2016",
+          "credit": "Hey Day",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chae-young_performing_at_SAC_2016.jpg",
+          "caption": "Son Chae-young performing at SAC 2016 · 2016-02-27",
+          "shoot": "2016-02-27 son-chae-young-performing-at-sac"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/160306_%EC%9D%B8%EA%B8%B0%EA%B0%80%EC%9A%94_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_02.jpg/960px-160306_%EC%9D%B8%EA%B8%B0%EA%B0%80%EC%9A%94_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_02.jpg",
+          "alt": "Chaeyoung — 160306 인기가요 트와이스",
+          "credit": "준호.",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160306_%EC%9D%B8%EA%B8%B0%EA%B0%80%EC%9A%94_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_02.jpg",
+          "caption": "160306 인기가요 트와이스 · 2016-03-06",
+          "shoot": "2016-03-06 160306"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Son_Chae-young_at_Cheer_Up_Showcase_in_April_2016.jpg",
           "alt": "Chaeyoung — Son Chae-young at Cheer Up Showcase in April 2016",
           "credit": "SHAQ Photo",
@@ -2064,6 +2289,15 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chae-young_at_Cheer_Up_Showcase_in_April_2016.jpg",
           "caption": "Son Chae-young at Cheer Up Showcase in April 2016 · 2016-04-25",
           "shoot": "2016-04-25 son-chae-young-at-cheer-up"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/16.05.20_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%A4%91%EA%B0%84%EC%B6%9C%ED%87%B4%EA%B7%BC_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_1.jpg/960px-16.05.20_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%A4%91%EA%B0%84%EC%B6%9C%ED%87%B4%EA%B7%BC_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_1.jpg",
+          "alt": "Chaeyoung — 16.05.20 뮤직뱅크 중간출퇴근 트와이스",
+          "credit": "yooop",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16.05.20_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%A4%91%EA%B0%84%EC%B6%9C%ED%87%B4%EA%B7%BC_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_1.jpg",
+          "caption": "16.05.20 뮤직뱅크 중간출퇴근 트와이스 · 2016-05-20",
+          "shoot": "2016-05-20 16-05-20"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/160618_TWICELAND_ENCORE_CONCERT_2nd_14.jpg",
@@ -2084,6 +2318,15 @@
           "shoot": "2016-09-11 son-chae-young-at-wfmf-concert"
         },
         {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/20161002_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%90%ED%94%84_%EA%B5%AC%EB%A1%9C_%EC%95%84%EC%8B%9C%EC%95%84_%282%29.jpg/960px-20161002_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%90%ED%94%84_%EA%B5%AC%EB%A1%9C_%EC%95%84%EC%8B%9C%EC%95%84_%282%29.jpg",
+          "alt": "Chaeyoung — 20161002 트와이스 점프 구로 아시아",
+          "credit": "f2.8",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161002_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%90%ED%94%84_%EA%B5%AC%EB%A1%9C_%EC%95%84%EC%8B%9C%EC%95%84_(2).jpg",
+          "caption": "20161002 트와이스 점프 구로 아시아 · 2016-10-02",
+          "shoot": "2016-10-02 20161002"
+        },
+        {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_%289%29.jpg/960px-170304_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%ED%8C%AC%EC%8B%B8_%289%29.jpg",
           "alt": "Chaeyoung — 170304 여의도 트와이스 팬싸",
           "credit": "mcjoun",
@@ -2093,13 +2336,67 @@
           "shoot": "2017-03-04 170304"
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/171109_%EC%97%A0%EC%B9%B4%EB%AF%B8%EB%8B%88%ED%8C%AC%EB%AF%B8%ED%8C%85_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%281%29.jpg",
-          "alt": "Chaeyoung — 171109 엠카미니팬미팅 트와이스 채영",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Son_Chae-young_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg",
+          "alt": "Chaeyoung — Son Chae-young at Lotte Family Concert on May 20, 2017",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chae-young_at_Lotte_Family_Concert_on_May_20,_2017_(1).jpg",
+          "caption": "Son Chae-young at Lotte Family Concert on May 20, 2017 · 2017-05-20",
+          "shoot": "2017-05-20 son-chae-young-at-lotte-family"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Chaeyoung_in_2017_Fan_meeting.jpg",
+          "alt": "Chaeyoung — Chaeyoung in 2017 Fan meeting",
+          "credit": "https://mcjoun.tistory.com/",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_in_2017_Fan_meeting.jpg",
+          "caption": "Chaeyoung in 2017 Fan meeting · 2017-06-08",
+          "shoot": "2017-06-08 chaeyoung-in-2017-fan-meeting"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%282%29.jpg",
+          "alt": "Chaeyoung — 171030 트와이스 LIKEY 쇼케이스 채영",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_(2).jpg",
+          "caption": "171030 트와이스 LIKEY 쇼케이스 채영 · 2017-10-30",
+          "shoot": "2017-10-30 171030-likey"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/171106_%EA%B9%80%ED%8F%AC%EA%B3%B5%ED%95%AD%EC%B6%9C%EA%B5%AD_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%282%29.jpg",
+          "alt": "Chaeyoung — 171106 김포공항출국 트와이스 채영",
           "credit": "Strawberry Delight",
           "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171109_%EC%97%A0%EC%B9%B4%EB%AF%B8%EB%8B%88%ED%8C%AC%EB%AF%B8%ED%8C%85_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_(1).jpg",
-          "caption": "171109 엠카미니팬미팅 트와이스 채영 · 2017-11-09",
-          "shoot": "2017-11-09 171109"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171106_%EA%B9%80%ED%8F%AC%EA%B3%B5%ED%95%AD%EC%B6%9C%EA%B5%AD_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_(2).jpg",
+          "caption": "171106 김포공항출국 트와이스 채영 · 2017-11-06",
+          "shoot": "2017-11-06 171106"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/171126_%EA%B3%A0%EC%96%91_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%281%29.jpg",
+          "alt": "Chaeyoung — 171126 고양 팬싸인회 트와이스 채영",
+          "credit": "Strawberry Delight",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171126_%EA%B3%A0%EC%96%91_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_(1).jpg",
+          "caption": "171126 고양 팬싸인회 트와이스 채영 · 2017-11-26",
+          "shoot": "2017-11-26 171126"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%282%29.jpg/960px-171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%282%29.jpg",
+          "alt": "Chaeyoung — 171202 멜론뮤직어워드 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(2).jpg",
+          "caption": "171202 멜론뮤직어워드 트와이스 · 2017-12-02",
+          "shoot": "2017-12-02 171202"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Chaeyoung_in_2017.jpg",
+          "alt": "Chaeyoung — Chaeyoung in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_in_2017.jpg",
+          "caption": "Chaeyoung in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 chaeyoung-in"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/180101_%EA%B9%80%ED%8F%AC%EA%B3%B5%ED%95%AD%EC%9E%85%EA%B5%AD_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%B1%84%EC%98%81_%282%29.jpg",
@@ -2111,6 +2408,24 @@
           "shoot": "2018-01-01 180101"
         },
         {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Son_Chae-young_at_fansigning_on_April_29%2C_2018_%281%29.jpg",
+          "alt": "Chaeyoung — Son Chae-young at fansigning on April 29, 2018",
+          "credit": "시간은금!",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chae-young_at_fansigning_on_April_29,_2018_(1).jpg",
+          "caption": "Son Chae-young at fansigning on April 29, 2018 · 2018-04-29",
+          "shoot": "2018-04-29 son-chae-young-at-fansigning-on"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/180519_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%EB%9E%9C%EB%93%9C_%EB%A7%88%EC%A7%80%EB%A7%89_%EB%82%A0_%284%29.jpg/960px-180519_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%EB%9E%9C%EB%93%9C_%EB%A7%88%EC%A7%80%EB%A7%89_%EB%82%A0_%284%29.jpg",
+          "alt": "Chaeyoung — 180519 트와이스랜드 마지막 날",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180519_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%EB%9E%9C%EB%93%9C_%EB%A7%88%EC%A7%80%EB%A7%89_%EB%82%A0_(4).jpg",
+          "caption": "180519 트와이스랜드 마지막 날 · 2018-05-19",
+          "shoot": "2018-05-19 180519"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Chaeyoung_at_a_fansigning_event_on_November_24%2C_2018_%282%29.jpg",
           "alt": "Chaeyoung — Chaeyoung at a fansigning event on November 24, 2018",
           "credit": "시간은금!",
@@ -2118,6 +2433,15 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_a_fansigning_event_on_November_24,_2018_(2).jpg",
           "caption": "Chaeyoung at a fansigning event on November 24, 2018 · 2018-11-24",
           "shoot": "2018-11-24 chaeyoung-at-a-fansigning-event-on"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Chaeyoung_at_a_fansigning_event_on_November_25%2C_2018_%281%29.jpg",
+          "alt": "Chaeyoung — Chaeyoung at a fansigning event on November 25, 2018",
+          "credit": "시간은금!",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_a_fansigning_event_on_November_25,_2018_(1).jpg",
+          "caption": "Chaeyoung at a fansigning event on November 25, 2018 · 2018-11-25",
+          "shoot": "2018-11-25 chaeyoung-at-a-fansigning-event-on"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chaeyoung_at_Asian_Artist_Awards_on_November_28%2C_2018_%282%29_%28cropped%29.jpg",
@@ -2129,6 +2453,33 @@
           "shoot": "2018-11-28 chaeyoung-at-asian-artist-awards-on"
         },
         {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chaeyoung_at_Idol_Star_Athletics_Championships_on_January_7%2C_2019_%281%29.jpg",
+          "alt": "Chaeyoung — Chaeyoung at Idol Star Athletics Championships on January 7, 2019",
+          "credit": "시간은금!",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_Idol_Star_Athletics_Championships_on_January_7,_2019_(1).jpg",
+          "caption": "Chaeyoung at Idol Star Athletics Championships on January 7, 2019 · 2019-01-07",
+          "shoot": "2019-01-07 chaeyoung-at-idol-star-athletics-championships"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Chaeyoung_at_Seoul_Music_Awards_on_January_15%2C_2019_%281%29.jpg",
+          "alt": "Chaeyoung — Chaeyoung at Seoul Music Awards on January 15, 2019",
+          "credit": "시간은금!",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_Seoul_Music_Awards_on_January_15,_2019_(1).jpg",
+          "caption": "Chaeyoung at Seoul Music Awards on January 15, 2019 · 2019-01-15",
+          "shoot": "2019-01-15 chaeyoung-at-seoul-music-awards-on"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chaeyoung_at_Gaon_Awards_red_carpet_on_January_23%2C_2019.jpg",
+          "alt": "Chaeyoung — Chaeyoung at Gaon Awards red carpet on January 23, 2019",
+          "credit": "시간은금!",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaeyoung_at_Gaon_Awards_red_carpet_on_January_23,_2019.jpg",
+          "caption": "Chaeyoung at Gaon Awards red carpet on January 23, 2019 · 2019-01-23",
+          "shoot": "2019-01-23 chaeyoung-at-gaon-awards-red-carpet"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Chaeyoung_in_2022_01.jpg",
           "alt": "Chaeyoung — Chaeyoung in 2022",
           "credit": "Pearly Gates",
@@ -2138,6 +2489,24 @@
           "shoot": "2022-01-20 chaeyoung-in-2022"
         },
         {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/20220121%E2%80%94Chaeyoung_%EC%B1%84%EC%98%81_Campaign_Film%2C_Pearlygates_x_Twice_2022.jpg/960px-20220121%E2%80%94Chaeyoung_%EC%B1%84%EC%98%81_Campaign_Film%2C_Pearlygates_x_Twice_2022.jpg",
+          "alt": "Chaeyoung — 20220121—Chaeyoung 채영 Campaign Film, Pearlygates x Twice 2022",
+          "credit": "파리게이츠",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220121%E2%80%94Chaeyoung_%EC%B1%84%EC%98%81_Campaign_Film,_Pearlygates_x_Twice_2022.jpg",
+          "caption": "20220121—Chaeyoung 채영 Campaign Film, Pearlygates x Twice 2022 · 2022-01-21",
+          "shoot": "2022-01-21 20220121-chaeyoung-campaign-film-pearlygates-x"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Son_Chaeyoung_%28%EC%86%90%EC%B1%84%EC%98%81%29_01.jpg",
+          "alt": "Chaeyoung — Son Chaeyoung (손채영)",
+          "credit": "Pearly Gates Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Son_Chaeyoung_(%EC%86%90%EC%B1%84%EC%98%81)_01.jpg",
+          "caption": "Son Chaeyoung (손채영) · 2023-08-31",
+          "shoot": "2023-08-31 son-chaeyoung"
+        },
+        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/241204_Chaeyoung_at_Rokh_H%26M_%281%29.png",
           "alt": "Chaeyoung — 241204 Chaeyoung at Rokh H&M",
           "credit": "K-POPIT 케이팝잇",
@@ -2145,6 +2514,15 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:241204_Chaeyoung_at_Rokh_H%26M_(1).png",
           "caption": "241204 Chaeyoung at Rokh H&M · 2024-12-04",
           "shoot": "2024-12-04 241204-chaeyoung-at-rokh-h-m"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/260618_Son_Chaeyoung.png",
+          "alt": "Chaeyoung — 260618 Son Chaeyoung",
+          "credit": "Upload: K-POPit 티비텐",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:260618_Son_Chaeyoung.png",
+          "caption": "260618 Son Chaeyoung · 2026-06-18",
+          "shoot": "2026-06-18 260618-son-chaeyoung"
         }
       ],
       "photoSearch": [
@@ -2201,6 +2579,33 @@
           "shoot": "2015-12-08 151208-2015-kbo"
         },
         {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._34_%282%29.jpg/960px-151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._34_%282%29.jpg",
+          "alt": "Tzuyu — 151208. 2015 KBO 골든 글러브 시상식. 34",
+          "credit": "MFDICE의 이것저것",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._34_(2).jpg",
+          "caption": "151208. 2015 KBO 골든 글러브 시상식. 34 · 2015-12-08",
+          "shoot": "2015-12-08 151208-2015-kbo-34"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Tzuyu_in_2015.jpg/960px-Tzuyu_in_2015.jpg",
+          "alt": "Tzuyu — Tzuyu in 2015",
+          "credit": "https://shaq32.tistory.com",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tzuyu_in_2015.jpg",
+          "caption": "Tzuyu in 2015 · 2015-12-13",
+          "shoot": "2015-12-13 tzuyu-in"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Chou_Tzu-yu_performing_at_SAC_2016_01.jpg/960px-Chou_Tzu-yu_performing_at_SAC_2016_01.jpg",
+          "alt": "Tzuyu — Chou Tzu-yu performing at SAC 2016",
+          "credit": "Hey Day",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_performing_at_SAC_2016_01.jpg",
+          "caption": "Chou Tzu-yu performing at SAC 2016 · 2016-02-27",
+          "shoot": "2016-02-27 chou-tzu-yu-performing-at-sac"
+        },
+        {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tzuyu_160227_%282%29.jpg/960px-Tzuyu_160227_%282%29.jpg",
           "alt": "Tzuyu — Tzuyu 160227",
           "credit": "HeyDay",
@@ -2210,13 +2615,49 @@
           "shoot": "2016-02-27 tzuyu-160227"
         },
         {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/160526_%EC%B9%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%B6%95%EC%A0%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_2.jpg/960px-160526_%EC%B9%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%B6%95%EC%A0%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_2.jpg",
-          "alt": "Tzuyu — 160526 카이스트 축제 트와이스 쯔위",
-          "credit": "월아조운's",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chou_Tzu-yu_at_Cheer_Up_Showcase_in_April_2016.jpg/960px-Chou_Tzu-yu_at_Cheer_Up_Showcase_in_April_2016.jpg",
+          "alt": "Tzuyu — Chou Tzu-yu at Cheer Up Showcase in April 2016",
+          "credit": "SHAQ Photo",
           "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:160526_%EC%B9%B4%EC%9D%B4%EC%8A%A4%ED%8A%B8_%EC%B6%95%EC%A0%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_2.jpg",
-          "caption": "160526 카이스트 축제 트와이스 쯔위 · 2016-05-26",
-          "shoot": "2016-05-26 160526"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_at_Cheer_Up_Showcase_in_April_2016.jpg",
+          "caption": "Chou Tzu-yu at Cheer Up Showcase in April 2016 · 2016-04-25",
+          "shoot": "2016-04-25 chou-tzu-yu-at-cheer-up"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/16.04.28_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%8D%98%ED%82%A8%EB%8F%84%EB%84%88%EC%B8%A0_%EA%B0%95%EB%82%A8%EB%B3%B8%EC%A0%90_%EC%B9%98%EC%96%BC%EC%97%85_%EC%BD%A4%EB%B3%B4_%EC%9D%B4%EB%B2%A4%ED%8A%B8_6.jpg",
+          "alt": "Tzuyu — 16.04.28 트와이스 던킨도너츠 강남본점 치얼업 콤보 이벤트",
+          "credit": "yooop",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:16.04.28_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%8D%98%ED%82%A8%EB%8F%84%EB%84%88%EC%B8%A0_%EA%B0%95%EB%82%A8%EB%B3%B8%EC%A0%90_%EC%B9%98%EC%96%BC%EC%97%85_%EC%BD%A4%EB%B3%B4_%EC%9D%B4%EB%B2%A4%ED%8A%B8_6.jpg",
+          "caption": "16.04.28 트와이스 던킨도너츠 강남본점 치얼업 콤보 이벤트 · 2016-04-28",
+          "shoot": "2016-04-28 16-04-28"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Twice_Tzuyu_at_KCON_2016_LA_fan_engagement_2.jpg/960px-Twice_Tzuyu_at_KCON_2016_LA_fan_engagement_2.jpg",
+          "alt": "Tzuyu — Twice Tzuyu at KCON 2016 LA fan engagement",
+          "credit": "mduangdara from Midlothian, VA, United States",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_Tzuyu_at_KCON_2016_LA_fan_engagement_2.jpg",
+          "caption": "Twice Tzuyu at KCON 2016 LA fan engagement · 2016-07-31",
+          "shoot": "2016-07-31 twice-tzuyu-at-kcon-2016-la"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/20161002_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%90%ED%94%84_%EA%B5%AC%EB%A1%9C_%EC%95%84%EC%8B%9C%EC%95%84_%281%29.jpg/960px-20161002_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%90%ED%94%84_%EA%B5%AC%EB%A1%9C_%EC%95%84%EC%8B%9C%EC%95%84_%281%29.jpg",
+          "alt": "Tzuyu — 20161002 트와이스 점프 구로 아시아",
+          "credit": "f2.8",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161002_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%90%ED%94%84_%EA%B5%AC%EB%A1%9C_%EC%95%84%EC%8B%9C%EC%95%84_(1).jpg",
+          "caption": "20161002 트와이스 점프 구로 아시아 · 2016-10-02",
+          "shoot": "2016-10-02 20161002"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/20161119_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%281%29_%28cropped%29.jpg",
+          "alt": "Tzuyu — 20161119 트와이스 멜론뮤직어워드",
+          "credit": "TWICE FRAME",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161119_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_(1)_(cropped).jpg",
+          "caption": "20161119 트와이스 멜론뮤직어워드 · 2016-11-19",
+          "shoot": "2016-11-19 20161119-1-cropped"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/161226_%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84_%EC%AF%94%EC%9C%84_3pic_%283%29.jpg/960px-161226_%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84_%EC%AF%94%EC%9C%84_3pic_%283%29.jpg",
@@ -2228,6 +2669,15 @@
           "shoot": "2016-12-26 161226-3pic"
         },
         {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/170514_%ED%8F%AC%EC%B9%B4%EB%A6%AC%EC%8A%A4%EC%9B%A8%ED%8A%B8_30%EC%A3%BC%EB%85%84_%EB%B8%94%EB%A3%A8%EB%9F%B0_%ED%96%89%EC%82%AC_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_14.jpg/960px-170514_%ED%8F%AC%EC%B9%B4%EB%A6%AC%EC%8A%A4%EC%9B%A8%ED%8A%B8_30%EC%A3%BC%EB%85%84_%EB%B8%94%EB%A3%A8%EB%9F%B0_%ED%96%89%EC%82%AC_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_14.jpg",
+          "alt": "Tzuyu — 170514 포카리스웨트 30주년 블루런 행사 트와이스",
+          "credit": "월아조운's",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:170514_%ED%8F%AC%EC%B9%B4%EB%A6%AC%EC%8A%A4%EC%9B%A8%ED%8A%B8_30%EC%A3%BC%EB%85%84_%EB%B8%94%EB%A3%A8%EB%9F%B0_%ED%96%89%EC%82%AC_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_14.jpg",
+          "caption": "170514 포카리스웨트 30주년 블루런 행사 트와이스 · 2017-05-14",
+          "shoot": "2017-05-14 170514-30"
+        },
+        {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Chou_Tzu-yu_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg/960px-Chou_Tzu-yu_at_Lotte_Family_Concert_on_May_20%2C_2017_%281%29.jpg",
           "alt": "Tzuyu — Chou Tzu-yu at Lotte Family Concert on May 20, 2017",
           "credit": "월아조운's",
@@ -2237,22 +2687,76 @@
           "shoot": "2017-05-20 chou-tzu-yu-at-lotte-family"
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%286%29.jpg",
-          "alt": "Tzuyu — 171202 멜론뮤직어워드 트와이스",
-          "credit": "월아조운",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Chou_Tzu-yu_at_Twiceland_Encore_Concert_in_Seoul_on_June_17%2C_2017.jpg",
+          "alt": "Tzuyu — Chou Tzu-yu at Twiceland Encore Concert in Seoul on June 17, 2017",
+          "credit": "월아조운's",
           "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171202_%EB%A9%9C%EB%A1%A0%EB%AE%A4%EC%A7%81%EC%96%B4%EC%9B%8C%EB%93%9C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(6).jpg",
-          "caption": "171202 멜론뮤직어워드 트와이스 · 2017-12-02",
-          "shoot": "2017-12-02 171202"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_at_Twiceland_Encore_Concert_in_Seoul_on_June_17,_2017.jpg",
+          "caption": "Chou Tzu-yu at Twiceland Encore Concert in Seoul on June 17, 2017 · 2017-06-17",
+          "shoot": "2017-06-17 chou-tzu-yu-at-twiceland-encore"
         },
         {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chou_Tzu-yu_at_a_Fansign_Event_in_Sangam_on_April_28%2C_2018.jpg/960px-Chou_Tzu-yu_at_a_Fansign_Event_in_Sangam_on_April_28%2C_2018.jpg",
-          "alt": "Tzuyu — Chou Tzu-yu at a Fansign Event in Sangam on April 28, 2018",
-          "credit": "PEAK BLOOM",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_%281%29.jpg",
+          "alt": "Tzuyu — 171030 트와이스 LIKEY 쇼케이스 쯔위",
+          "credit": "월아조운's",
           "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_at_a_Fansign_Event_in_Sangam_on_April_28,_2018.jpg",
-          "caption": "Chou Tzu-yu at a Fansign Event in Sangam on April 28, 2018 · 2018-04-28",
-          "shoot": "2018-04-28 chou-tzu-yu-at-a-fansign"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%AF%94%EC%9C%84_(1).jpg",
+          "caption": "171030 트와이스 LIKEY 쇼케이스 쯔위 · 2017-10-30",
+          "shoot": "2017-10-30 171030-likey"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tzuyu_in_2017_%282%29.jpg",
+          "alt": "Tzuyu — Tzuyu in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tzuyu_in_2017_(2).jpg",
+          "caption": "Tzuyu in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 tzuyu-in-2017"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tzuyu_in_2017.jpg",
+          "alt": "Tzuyu — Tzuyu in 2017",
+          "credit": "McJoun",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tzuyu_in_2017.jpg",
+          "caption": "Tzuyu in 2017 · 2017-12-16",
+          "shoot": "2017-12-16 tzuyu-in"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%2818%29.jpg",
+          "alt": "Tzuyu — 180717 열린음악회 트와이스",
+          "credit": "월아조운",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(18).jpg",
+          "caption": "180717 열린음악회 트와이스 · 2018-07-17",
+          "shoot": "2018-07-17 180717"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chou_Tzuyu_at_the_Golden_Disc_Awards_2019.png",
+          "alt": "Tzuyu — Chou Tzuyu at the Golden Disc Awards 2019",
+          "credit": "Newsen",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzuyu_at_the_Golden_Disc_Awards_2019.png",
+          "caption": "Chou Tzuyu at the Golden Disc Awards 2019 · 2019-01-06",
+          "shoot": "2019-01-06 chou-tzuyu-at-the-golden-disc"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tzuyu_in_2022.jpg",
+          "alt": "Tzuyu — Tzuyu in 2022",
+          "credit": "Pearly Gates",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tzuyu_in_2022.jpg",
+          "caption": "Tzuyu in 2022 · 2022-01-20",
+          "shoot": "2022-01-20 tzuyu-in"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/TWICE%27s_Chou_Tzuyu_on_the_set_of_22SS_PEARLY_GATES_X_TWICE_TV_CF_%27BEHIND_FILM%27_11.jpg/960px-TWICE%27s_Chou_Tzuyu_on_the_set_of_22SS_PEARLY_GATES_X_TWICE_TV_CF_%27BEHIND_FILM%27_11.jpg",
+          "alt": "Tzuyu — TWICE's Chou Tzuyu on the set of 22SS PEARLY GATES X TWICE TV CF 'BEHIND FILM'",
+          "credit": "파리게이츠",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TWICE%27s_Chou_Tzuyu_on_the_set_of_22SS_PEARLY_GATES_X_TWICE_TV_CF_%27BEHIND_FILM%27_11.jpg",
+          "caption": "TWICE's Chou Tzuyu on the set of 22SS PEARLY GATES X TWICE TV CF 'BEHIND FILM' · 2022-03-14",
+          "shoot": "2022-03-14 twice-s-chou-tzuyu-on-the"
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chou_Tzuyu_2023.jpg",
@@ -2264,22 +2768,58 @@
           "shoot": "2023-01 April 2 chou-tzuyu"
         },
         {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/230415_Tour_%22Ready_to_Be%22_Tzuyu_Solo_Performance_02.png/960px-230415_Tour_%22Ready_to_Be%22_Tzuyu_Solo_Performance_02.png",
-          "alt": "Tzuyu — 230415 Tour \"Ready to Be\" Tzuyu Solo Performance",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Chou_Tzuyu_2023.png",
+          "alt": "Tzuyu — Chou Tzuyu 2023",
           "credit": "On the street",
           "license": "CC BY 3.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:230415_Tour_%22Ready_to_Be%22_Tzuyu_Solo_Performance_02.png",
-          "caption": "230415 Tour \"Ready to Be\" Tzuyu Solo Performance · 2023-04-15",
-          "shoot": "2023-04-15 230415-tour-ready-to-be-tzuyu"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chou_Tzuyu_2023.png",
+          "caption": "Chou Tzuyu 2023 · 2023-04-15",
+          "shoot": "2023-04-15 chou-tzuyu"
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/20240305_Chou_Tzuyu_%E5%91%A8%E5%AD%90%E7%91%9C_02.jpg",
-          "alt": "Tzuyu — 20240305 Chou Tzuyu 周子瑜",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/20230711_TWICE%27s_Chou_Tzuyu.jpg/960px-20230711_TWICE%27s_Chou_Tzuyu.jpg",
+          "alt": "Tzuyu — 20230711 TWICE's Chou Tzuyu",
           "credit": "티비텐",
           "license": "CC BY 3.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240305_Chou_Tzuyu_%E5%91%A8%E5%AD%90%E7%91%9C_02.jpg",
-          "caption": "20240305 Chou Tzuyu 周子瑜 · 2024-03-05",
-          "shoot": "2024-03-05 20240305-chou-tzuyu"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230711_TWICE%27s_Chou_Tzuyu.jpg",
+          "caption": "20230711 TWICE's Chou Tzuyu · 2023-07-11",
+          "shoot": "2023-07-11 20230711-twice-s-chou-tzuyu"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/20230817_Chou_Tzuyu_for_pearly_gates_01.jpg",
+          "alt": "Tzuyu — 20230817 Chou Tzuyu for pearly gates",
+          "credit": "Pearly Gates Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230817_Chou_Tzuyu_for_pearly_gates_01.jpg",
+          "caption": "20230817 Chou Tzuyu for pearly gates · 2023-08-17",
+          "shoot": "2023-08-17 20230817-chou-tzuyu-for-pearly-gates"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tzuyu_at_Gucci_Ancora_on_05032024_%281%29.png/960px-Tzuyu_at_Gucci_Ancora_on_05032024_%281%29.png",
+          "alt": "Tzuyu — Tzuyu at Gucci Ancora on 05032024",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tzuyu_at_Gucci_Ancora_on_05032024_(1).png",
+          "caption": "Tzuyu at Gucci Ancora on 05032024 · 2024-03-05",
+          "shoot": "2024-03-05 tzuyu-at-gucci-ancora-on-05032024"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Twice_in_Seattle_2026_-_TWICE._Tzuyu_%2855045325500%29.jpg/960px-Twice_in_Seattle_2026_-_TWICE._Tzuyu_%2855045325500%29.jpg",
+          "alt": "Tzuyu — Twice in Seattle 2026 - TWICE. Tzuyu",
+          "credit": "David Lee from Redmond, WA, USA",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Tzuyu_(55045325500).jpg",
+          "caption": "Twice in Seattle 2026 - TWICE. Tzuyu · 2026-01-14",
+          "shoot": "2026-01-14 twice-in-seattle-2026-twice-tzuyu"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/260618_Chou_Tzuyu.png",
+          "alt": "Tzuyu — 260618 Chou Tzuyu",
+          "credit": "Upload: K-POPit 티비텐",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:260618_Chou_Tzuyu.png",
+          "caption": "260618 Chou Tzuyu · 2026-06-18",
+          "shoot": "2026-06-18 260618-chou-tzuyu"
         }
       ],
       "photoSearch": [
@@ -6098,6 +6638,6 @@
     "Dropped from the song list: Japanese/English/Korean alternate versions, remixes, instrumentals and extended mixes; “Bye Bye Inhibitions” (a 2026 feature not yet in any source read; identify it on the next refresh).",
     "Group status (kprofiles, 2026): Jeongyeon (VARO Entertainment, August 2026) and Chaeyoung (August 2026) left JYP but remain TWICE members; kprofiles also reports Jihyo leaving JYP in October 2026, which Wikipedia did not mention. Agency is still given as JYP for the group.",
     "Member heights and MBTIs are self-reported (kprofiles); fan-measured heights are lower for several members. Positions follow kprofiles.",
-    "Photos: kpopping fan/press/SNS galleries (hotlinked) plus freely licensed Commons photos. Dahyun, Chaeyoung and Tzuyu have only Commons photos so far because kpopping rate-limited the photo API; refill them from kpopping next. Galleries are de-duplicated by shoot key and spread over 2015–2026 but not yet checked on a contact sheet."
+    "Photos: kpopping fan/press/SNS galleries (hotlinked) plus freely licensed Commons photos. Dahyun, Chaeyoung and Tzuyu are Commons-only (kpopping rate-limited the photo API during research); add kpopping photos for them on the next refresh. Galleries are de-duplicated by shoot key and spread over 2015–2026."
   ]
 }
