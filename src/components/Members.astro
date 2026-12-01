@@ -68,22 +68,55 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
   )}
   <dialog id="lightbox">
     <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
-    <img referrerpolicy="no-referrer" alt="" />
-    <p class="small muted"><span class="credit"></span> · <a class="source" href="#">source</a></p>
+    <div class="stage">
+      <img referrerpolicy="no-referrer" alt="" />
+      <button type="button" class="nav prev" aria-label="Previous photo">&lsaquo;</button>
+      <button type="button" class="nav next" aria-label="Next photo">&rsaquo;</button>
+    </div>
+    <p class="small muted"><span class="count"></span><span class="credit"></span> · <a class="source" href="#">source</a></p>
   </dialog>
 </section>
 <script>
   const box = document.getElementById('lightbox') as HTMLDialogElement;
   const img = box.querySelector('img')!;
+  const prev = box.querySelector<HTMLButtonElement>('.prev')!;
+  const next = box.querySelector<HTMLButtonElement>('.next')!;
+  // The photos of the member whose gallery was opened (failed images are already removed).
+  let set: HTMLButtonElement[] = [];
+  let at = 0;
+  const show = (i: number) => {
+    at = (i + set.length) % set.length;
+    const b = set[at];
+    img.src = b.dataset.src!;
+    img.alt = b.querySelector('img')!.alt;
+    box.querySelector('.count')!.textContent = set.length > 1 ? `${at + 1} / ${set.length} · ` : '';
+    box.querySelector('.credit')!.textContent = b.dataset.credit!;
+    (box.querySelector('.source') as HTMLAnchorElement).href = b.dataset.source!;
+    // Warm the neighbours so stepping feels instant.
+    for (const d of [-1, 1]) new Image().src = set[(at + d + set.length) % set.length].dataset.src!;
+  };
   document.querySelectorAll<HTMLButtonElement>('.zoom').forEach((b) =>
     b.addEventListener('click', () => {
-      img.src = b.dataset.src!;
-      img.alt = b.querySelector('img')!.alt;
-      box.querySelector('.credit')!.textContent = b.dataset.credit!;
-      (box.querySelector('.source') as HTMLAnchorElement).href = b.dataset.source!;
+      set = [...b.closest('.gallery')!.querySelectorAll<HTMLButtonElement>('.zoom')];
+      box.classList.toggle('single', set.length < 2);
+      show(set.indexOf(b));
       box.showModal();
     }),
   );
+  prev.addEventListener('click', () => show(at - 1));
+  next.addEventListener('click', () => show(at + 1));
+  box.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
+  });
+  let touchX: number | null = null;
+  box.addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1));
+  });
   box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
   // Hotlinked photos can disappear upstream; hide any that fail to load.
   document.querySelectorAll<HTMLImageElement>('.gallery img').forEach((im) => {
@@ -139,6 +172,12 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
   dialog { border: 1px solid var(--line-strong); border-radius: 2px; padding: 0.75rem; max-width: min(92vw, 900px); background: var(--bg); color: var(--text); }
   dialog::backdrop { background: rgb(0 0 0 / 0.8); }
   dialog img { max-height: 78vh; margin: 0 auto; }
+  .stage { position: relative; }
+  .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.45); color: #fff; font: 400 2rem/1 var(--body); cursor: pointer; display: grid; place-items: center; padding: 0 0 0.2rem; opacity: 0.75; transition: opacity 0.15s, background 0.15s; }
+  .nav:hover, .nav:focus-visible { opacity: 1; background: rgb(0 0 0 / 0.7); }
+  .prev { left: 0.5rem; }
+  .next { right: 0.5rem; }
+  dialog.single .nav { display: none; }
   dialog p { margin: 0.6rem 5rem 0 0; }
   .close { position: absolute; right: 0.75rem; bottom: 0.7rem; border: 0; background: none; color: var(--text); font: 600 0.72rem var(--body); letter-spacing: 0.09em; text-transform: uppercase; cursor: pointer; padding: 0.25rem; }
   .close:hover { color: var(--accent); }
