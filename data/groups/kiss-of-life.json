@@ -1441,10 +1441,7 @@
       "spotifyId": "76qqDJijAjFph7sjUxNVG8",
       "metrics": {
         "spotifyStreams": 95531264,
-        "spotifyDaily": 13980,
-        "youtubeViews": 27014487,
-        "circlePeak": 173,
-        "globalPeak": "NC"
+        "youtubeViews": 27014487
       }
     },
     {
@@ -1456,10 +1453,7 @@
       "spotifyId": "7n6L2QVQ0eDqXUVRZ8qpY8",
       "metrics": {
         "spotifyStreams": 17880205,
-        "spotifyDaily": 4819,
-        "youtubeViews": 7495800,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": 7495800
       }
     },
     {
@@ -1472,10 +1466,7 @@
       "spotifyId": "0NoeYUnwpb9R26mpylHcR9",
       "metrics": {
         "spotifyStreams": 139122685,
-        "spotifyDaily": 46133,
-        "youtubeViews": 36655708,
-        "circlePeak": 83,
-        "globalPeak": "NC"
+        "youtubeViews": 36655708
       }
     },
     {
@@ -1488,10 +1479,7 @@
       "spotifyId": "3pJbio7BQLvqNne62Xe73I",
       "metrics": {
         "spotifyStreams": 10681917,
-        "spotifyDaily": 2123,
-        "youtubeViews": 3111462,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": 3111462
       }
     },
     {
@@ -1504,10 +1492,7 @@
       "spotifyId": "6MiodzZmp1bKamgF3qhmre",
       "metrics": {
         "spotifyStreams": 7510866,
-        "spotifyDaily": 1180,
-        "youtubeViews": 2582437,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 2582437
       }
     },
     {
@@ -1520,10 +1505,7 @@
       "spotifyId": "0VTUCVuiOcMnCdGf63ywHu",
       "metrics": {
         "spotifyStreams": 5767376,
-        "spotifyDaily": 965,
-        "youtubeViews": 2025197,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 2025197
       }
     },
     {
@@ -1535,10 +1517,7 @@
       "spotifyId": "7AGq5qaaF9awHDaKuCvVjj",
       "metrics": {
         "spotifyStreams": 46229189,
-        "spotifyDaily": 8309,
-        "youtubeViews": 31902381,
-        "circlePeak": 101,
-        "globalPeak": "NC"
+        "youtubeViews": 31902381
       }
     },
     {
@@ -1550,10 +1529,7 @@
       "spotifyId": "70efTlnBNM8BvfhfPiqOBN",
       "metrics": {
         "spotifyStreams": 92592297,
-        "spotifyDaily": 24009,
-        "youtubeViews": 26517246,
-        "circlePeak": 130,
-        "globalPeak": "NC"
+        "youtubeViews": 26517246
       }
     },
     {
@@ -1564,10 +1540,7 @@
       "spotifyId": "4eYHnUeE6mVXKg6S7kOatk",
       "metrics": {
         "spotifyStreams": 5291896,
-        "spotifyDaily": 989,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1578,10 +1551,7 @@
       "spotifyId": "3qqwxYn7GZhwRa93L388oA",
       "metrics": {
         "spotifyStreams": 9149007,
-        "spotifyDaily": 1883,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1592,10 +1562,7 @@
       "spotifyId": "5JjVCxjqX1zwZc5MRa39ly",
       "metrics": {
         "spotifyStreams": 4324436,
-        "spotifyDaily": 785,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1606,10 +1573,7 @@
       "spotifyId": "76QiMQU5Nu61OWrxbp6RI8",
       "metrics": {
         "spotifyStreams": 5897127,
-        "spotifyDaily": 1354,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1621,10 +1585,7 @@
       "spotifyId": "0vaxYDAuAO1nPolC6bQp7V",
       "metrics": {
         "spotifyStreams": 173174271,
-        "spotifyDaily": 38390,
-        "youtubeViews": 51467141,
-        "circlePeak": 31,
-        "globalPeak": 165
+        "youtubeViews": 51467141
       }
     },
     {
@@ -1635,10 +1596,7 @@
       "spotifyId": "3ym9bzwGG4uxVaJ0pLoQbM",
       "metrics": {
         "spotifyStreams": 33768482,
-        "spotifyDaily": 10646,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1648,10 +1606,7 @@
       "spotifyId": "15k9Fupgj4Mpikch02XcCw",
       "metrics": {
         "spotifyStreams": 3787962,
-        "spotifyDaily": 1180,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Cover of Brown Eyed Girls’ song, released as a digital single from MBC’s Songstealer."
     },
@@ -1664,10 +1619,7 @@
       "spotifyId": "4e1aewX6ATPcdfQIqr7gqO",
       "metrics": {
         "spotifyStreams": 189255839,
-        "spotifyDaily": 44618,
-        "youtubeViews": 68035479,
-        "circlePeak": 3,
-        "globalPeak": 87
+        "youtubeViews": 68035479
       }
     },
     {
@@ -1678,10 +1630,7 @@
       "spotifyId": "5yilfTuo2JyDZUoBPQ4Vjs",
       "metrics": {
         "spotifyStreams": 25034269,
-        "spotifyDaily": 6690,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1693,10 +1642,7 @@
       "spotifyId": "7adlbYpN7XNzgCMOO35671",
       "metrics": {
         "spotifyStreams": 31961066,
-        "spotifyDaily": 19498,
-        "youtubeViews": 11397342,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 11397342
       },
       "note": "VALORANT Champions 2024 anthem; MV on the VALORANT channel."
     },
@@ -1707,10 +1653,7 @@
       "spotifyId": "4RNpWVTCjYeNYaPonXE8sT",
       "metrics": {
         "spotifyStreams": 8604763,
-        "spotifyDaily": 2934,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "From Stage Fighter (STF) Original Vol. 1 (produced by Czaer)."
     },
@@ -1723,10 +1666,7 @@
       "spotifyId": "0RbfBh91M6Xh1OL1ZUJYF1",
       "metrics": {
         "spotifyStreams": 21675429,
-        "spotifyDaily": 7528,
-        "youtubeViews": 8577526,
-        "circlePeak": 185,
-        "globalPeak": "NC"
+        "youtubeViews": 8577526
       }
     },
     {
@@ -1738,10 +1678,7 @@
       "spotifyId": "7zi7dD55ORKCGEjDNwSa1n",
       "metrics": {
         "spotifyStreams": 23163670,
-        "spotifyDaily": 4271,
-        "youtubeViews": 15075015,
-        "circlePeak": 106,
-        "globalPeak": "NC"
+        "youtubeViews": 15075015
       }
     },
     {
@@ -1752,10 +1689,7 @@
       "spotifyId": "6Gp5KgUbpWHQPKKSYHXGzY",
       "metrics": {
         "spotifyStreams": 5769341,
-        "spotifyDaily": 1854,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1766,10 +1700,7 @@
       "spotifyId": "2DbDefRFJ5YOfXCKOeCJJh",
       "metrics": {
         "spotifyStreams": 258335234,
-        "spotifyDaily": 96967,
-        "youtubeViews": null,
-        "circlePeak": 26,
-        "globalPeak": 199
+        "youtubeViews": null
       },
       "note": "A b-side that went viral and became their most-streamed song; no official MV."
     },
@@ -1781,10 +1712,7 @@
       "spotifyId": "18mNgpNYZu7WwbLUH0uIqb",
       "metrics": {
         "spotifyStreams": 3502568,
-        "spotifyDaily": 944,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1795,10 +1723,7 @@
       "spotifyId": "421MeODimwUOz9IaK8EKU6",
       "metrics": {
         "spotifyStreams": 4394256,
-        "spotifyDaily": 1409,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1809,10 +1734,7 @@
       "spotifyId": "0F1UVfq04oh3d9F05cioVI",
       "metrics": {
         "spotifyStreams": 5531741,
-        "spotifyDaily": 2064,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1824,10 +1746,7 @@
       "spotifyId": "5PtLa8S310oSz6HdxDTc5T",
       "metrics": {
         "spotifyStreams": 1714946,
-        "spotifyDaily": 807,
-        "youtubeViews": 1723351,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": 1723351
       }
     },
     {
@@ -1839,10 +1758,7 @@
       "spotifyId": "5Q4DLsIx0Fl0IDCCWHsLlH",
       "metrics": {
         "spotifyStreams": 37394996,
-        "spotifyDaily": 25032,
-        "youtubeViews": 23581512,
-        "circlePeak": 88,
-        "globalPeak": "NC"
+        "youtubeViews": 23581512
       }
     },
     {
@@ -1853,10 +1769,7 @@
       "spotifyId": "4s5QYMH0h3kmoHMpzlPCuW",
       "metrics": {
         "spotifyStreams": 4930258,
-        "spotifyDaily": 2415,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1867,10 +1780,7 @@
       "spotifyId": "3ByurcMfnnP5Af9ezJ4DEa",
       "metrics": {
         "spotifyStreams": 7085389,
-        "spotifyDaily": 3815,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1881,10 +1791,7 @@
       "spotifyId": "6BbcnyiQoeSdLEi88KZI30",
       "metrics": {
         "spotifyStreams": 2346313,
-        "spotifyDaily": 1093,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1895,10 +1802,7 @@
       "spotifyId": "2uO0hNlrRFgVwgv5aoXS67",
       "metrics": {
         "spotifyStreams": 2885883,
-        "spotifyDaily": 1484,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1909,10 +1813,7 @@
       "spotifyId": "3DqLegKG72qjYinYtHFqXY",
       "metrics": {
         "spotifyStreams": 1632978,
-        "spotifyDaily": 864,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1923,10 +1824,7 @@
       "spotifyId": "1e03k728U6T3zpyutshO7y",
       "metrics": {
         "spotifyStreams": 1314640,
-        "spotifyDaily": 699,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1936,10 +1834,7 @@
       "spotifyId": "1UDsA7aAZBK5vNCGnmX4CT",
       "metrics": {
         "spotifyStreams": 2115340,
-        "spotifyDaily": 1885,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       },
       "note": "Non-album song."
     },
@@ -1952,10 +1847,7 @@
       "spotifyId": "0HjCJdh1WQrNZuiMG6WiaD",
       "metrics": {
         "spotifyStreams": 4037912,
-        "spotifyDaily": 2654,
-        "youtubeViews": 6686599,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 6686599
       },
       "note": "Japanese song; MV views are for the Japanese MV."
     },
@@ -1968,10 +1860,7 @@
       "spotifyId": "16iOs2f9G9qRknDgM9cfAw",
       "metrics": {
         "spotifyStreams": 27870107,
-        "spotifyDaily": 39105,
-        "youtubeViews": 47555491,
-        "circlePeak": 100,
-        "globalPeak": "NC"
+        "youtubeViews": 47555491
       }
     },
     {
@@ -1982,10 +1871,7 @@
       "spotifyId": "561DbHbrzgHdPmPgyiDLQz",
       "metrics": {
         "spotifyStreams": 2712572,
-        "spotifyDaily": 2418,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     },
     {
@@ -1995,10 +1881,7 @@
       "spotifyId": "3ocRE4rjwPl3sLGrjraVJh",
       "metrics": {
         "spotifyStreams": 871750,
-        "spotifyDaily": 1575,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Japanese OST released by Nippon Columbia."
     },
@@ -2011,10 +1894,7 @@
       "spotifyId": "503e19tHN0QmaraGxAQzt7",
       "metrics": {
         "spotifyStreams": 8603149,
-        "spotifyDaily": 32923,
-        "youtubeViews": 36379853,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 36379853
       }
     },
     {
@@ -2026,10 +1906,7 @@
       "spotifyId": "5QryuTOhGQ8IHvMb1bcwdK",
       "metrics": {
         "spotifyStreams": 1921048,
-        "spotifyDaily": 6264,
-        "youtubeViews": 5854319,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 5854319
       },
       "note": "Views are for the official “special video”."
     },
@@ -2041,10 +1918,7 @@
       "youtubeId": "9AzCkUyVmdE",
       "metrics": {
         "spotifyStreams": null,
-        "spotifyDaily": null,
-        "youtubeViews": 9413014,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 9413014
       },
       "note": "Released 2026-11-25; not on Spotify trackers yet."
     }
@@ -2099,10 +1973,9 @@
   "lastUpdated": "2026-11-29",
   "caveats": [
     "MV views are exact counts read from each YouTube watch page on 2026-11-29. “Igloo” has no official MV (the top search hit is a fan upload), so it is ranked without YouTube views. “WHAT!” uses its official special video. “SUPERPOWER” is on the VALORANT channel; “Lucky” is the Japanese MV.",
-    "Wikipedia’s chart tables stop at Who is she (April 2026): SWEAT, WHAT!, Greedy, Lucky and BREAK IT have unknown Circle and Billboard Global peaks (null), and the SWEAT single album’s chart peak and sales are unknown. Refresh them next time.",
+    "Wikipedia’s chart tables stop at Who is she (April 2026): the SWEAT single album’s chart peak and sales are unknown. Refresh them next time.",
     "“Greedy” came out on 2026-11-25, after kworb’s last update (2026-11-22), so it has no Spotify data yet.",
     "Born to Be XX: the group article gives a Circle Album peak of 12, while the EP’s own article says 49; the group article’s 12 is used.",
-    "“Kitty Cat” and “Play Love Games” are not in any Wikipedia chart table, so their Circle peak is unknown rather than “NC”. “Sixth Sense”, “SUPERPOWER” and “Maestro of My Heart” only have Circle Download peaks, so their Circle Digital peak is null.",
     "Dropped from the song list: “Bad News (ENG Ver.)”, “Nobody Knows - Remix”, “R.E.M - Remix”, “Shhh - Japanese Ver.”, “Lucky (Korean Ver.)” and the instrumentals. The Japanese EP “Sweat -Japanese EP-” (2026-09-16) is mostly Japanese versions and is not listed as a release.",
     "Kiss Road (“Live, Love, Laugh”) is dated by its MV release (2025-05-07). Sticky is dated 2024-07-01 per Wikipedia (the MV premiered the evening before, US time).",
     "Member heights, MBTIs and representative emojis are self-reported or fan-compiled (kprofiles). Belle’s birthday is her Korean-registered date; she was born on 19 March in Seattle time. Belle’s and Haneul’s MBTIs have changed over time.",

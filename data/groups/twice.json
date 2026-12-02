@@ -3019,10 +3019,7 @@
       "youtubeId": "0rtV5esQT6I",
       "metrics": {
         "spotifyStreams": 199814456,
-        "spotifyDaily": 67109,
-        "youtubeViews": 539881037,
-        "circlePeak": 10,
-        "globalPeak": null
+        "youtubeViews": 539881037
       }
     },
     {
@@ -3033,10 +3030,7 @@
       "spotifyId": "2hEoYaI7wTStkahHj5oLP9",
       "metrics": {
         "spotifyStreams": 20071790,
-        "spotifyDaily": 4482,
-        "youtubeViews": null,
-        "circlePeak": 127,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3047,10 +3041,7 @@
       "spotifyId": "3TRi1libbp5FZqLauR04M6",
       "metrics": {
         "spotifyStreams": 10020556,
-        "spotifyDaily": 2396,
-        "youtubeViews": null,
-        "circlePeak": 164,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3061,10 +3052,7 @@
       "spotifyId": "1qN62P5nl5mQTEBQnoZPb2",
       "metrics": {
         "spotifyStreams": 7647394,
-        "spotifyDaily": 1521,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3075,10 +3063,7 @@
       "spotifyId": "24v5kLGH1orEX6kAFgAbA3",
       "metrics": {
         "spotifyStreams": 6948774,
-        "spotifyDaily": 1226,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3089,10 +3074,7 @@
       "spotifyId": "7phEa67BIqrBSBwHrECeqr",
       "metrics": {
         "spotifyStreams": 14895843,
-        "spotifyDaily": 2259,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3104,10 +3086,7 @@
       "youtubeId": "c7rCyll5AeY",
       "metrics": {
         "spotifyStreams": 243830243,
-        "spotifyDaily": 125726,
-        "youtubeViews": 608331586,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 608331586
       }
     },
     {
@@ -3118,10 +3097,7 @@
       "spotifyId": "1XcvTnJ55z711ERysZwItJ",
       "metrics": {
         "spotifyStreams": 29128869,
-        "spotifyDaily": 4135,
-        "youtubeViews": null,
-        "circlePeak": 86,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3132,10 +3108,7 @@
       "spotifyId": "4QjEhQSYq8BB48iHnvJMt3",
       "metrics": {
         "spotifyStreams": 4786312,
-        "spotifyDaily": 1023,
-        "youtubeViews": null,
-        "circlePeak": 112,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3146,10 +3119,7 @@
       "spotifyId": "0AXpGfYRyu7sTDaibgl4Qu",
       "metrics": {
         "spotifyStreams": 5580848,
-        "spotifyDaily": 1244,
-        "youtubeViews": null,
-        "circlePeak": 108,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3160,10 +3130,7 @@
       "spotifyId": "3QdLfJBERr3K1jX328FagL",
       "metrics": {
         "spotifyStreams": 5908270,
-        "spotifyDaily": 1232,
-        "youtubeViews": null,
-        "circlePeak": 133,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3174,10 +3141,7 @@
       "spotifyId": "6vNuROBEjUNa18Tik5lNzF",
       "metrics": {
         "spotifyStreams": 17058897,
-        "spotifyDaily": 3841,
-        "youtubeViews": null,
-        "circlePeak": 73,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3189,10 +3153,7 @@
       "youtubeId": "ePpPVE-GGJw",
       "metrics": {
         "spotifyStreams": 279653670,
-        "spotifyDaily": 106453,
-        "youtubeViews": 722387426,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 722387426
       }
     },
     {
@@ -3203,10 +3164,7 @@
       "spotifyId": "74oWejX8MG6SEaJiz1334D",
       "metrics": {
         "spotifyStreams": 27718038,
-        "spotifyDaily": 3915,
-        "youtubeViews": null,
-        "circlePeak": 35,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3217,10 +3175,7 @@
       "spotifyId": "7qwg2jcxjLCsEfU7aNnsyy",
       "metrics": {
         "spotifyStreams": 7450724,
-        "spotifyDaily": 1457,
-        "youtubeViews": null,
-        "circlePeak": 67,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3231,10 +3186,7 @@
       "spotifyId": "7a2QLFestFOeQ03xBBX6E0",
       "metrics": {
         "spotifyStreams": 25147484,
-        "spotifyDaily": 4245,
-        "youtubeViews": null,
-        "circlePeak": 68,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3245,10 +3197,7 @@
       "spotifyId": "1ELwc4rjlJ8YpTR0nUcRIw",
       "metrics": {
         "spotifyStreams": 8723499,
-        "spotifyDaily": 1508,
-        "youtubeViews": null,
-        "circlePeak": 75,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3259,10 +3208,7 @@
       "spotifyId": "25XRs01qgO0berRXMIoS7H",
       "metrics": {
         "spotifyStreams": 8547909,
-        "spotifyDaily": 1445,
-        "youtubeViews": null,
-        "circlePeak": 78,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3273,10 +3219,7 @@
       "spotifyId": "6Nqp4bYrZgdVnAmWc9Ek39",
       "metrics": {
         "spotifyStreams": 43842279,
-        "spotifyDaily": 7256,
-        "youtubeViews": null,
-        "circlePeak": 55,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Named after the fan greeting TWICE open every show with."
     },
@@ -3289,10 +3232,7 @@
       "youtubeId": "8A2t_tAjMz8",
       "metrics": {
         "spotifyStreams": 122586485,
-        "spotifyDaily": 35974,
-        "youtubeViews": 343386590,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 343386590
       }
     },
     {
@@ -3303,10 +3243,7 @@
       "spotifyId": "6cK31aSO00zE4pamzBzYGI",
       "metrics": {
         "spotifyStreams": 22818889,
-        "spotifyDaily": 4097,
-        "youtubeViews": null,
-        "circlePeak": 19,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3318,10 +3255,7 @@
       "youtubeId": "VQtonf1fv_s",
       "metrics": {
         "spotifyStreams": 176820649,
-        "spotifyDaily": 53870,
-        "youtubeViews": 352787526,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 352787526
       }
     },
     {
@@ -3332,10 +3266,7 @@
       "spotifyId": "0pDejq7YwJfZnZOGhqz8qU",
       "metrics": {
         "spotifyStreams": 9520335,
-        "spotifyDaily": 2011,
-        "youtubeViews": null,
-        "circlePeak": 57,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3346,10 +3277,7 @@
       "spotifyId": "4yBk3YSA3BxxLR2TseE8P0",
       "metrics": {
         "spotifyStreams": 8110725,
-        "spotifyDaily": 1560,
-        "youtubeViews": null,
-        "circlePeak": 56,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3360,10 +3288,7 @@
       "spotifyId": "6ZqcC24vsQKxMN6r4vaOX7",
       "metrics": {
         "spotifyStreams": 6234001,
-        "spotifyDaily": 1280,
-        "youtubeViews": null,
-        "circlePeak": 80,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3374,10 +3299,7 @@
       "spotifyId": "1f0bbQnt1jMQQXZCgSGmA8",
       "metrics": {
         "spotifyStreams": 16604174,
-        "spotifyDaily": 3261,
-        "youtubeViews": null,
-        "circlePeak": 82,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Co-written by Jihyo and Chaeyoung."
     },
@@ -3389,10 +3311,7 @@
       "spotifyId": "1eZ7uns6UcW63rP772iD0J",
       "metrics": {
         "spotifyStreams": 10838362,
-        "spotifyDaily": 1719,
-        "youtubeViews": null,
-        "circlePeak": 78,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3404,10 +3323,7 @@
       "youtubeId": "V2hlQkVJZhE",
       "metrics": {
         "spotifyStreams": 273155945,
-        "spotifyDaily": 72992,
-        "youtubeViews": 668023684,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 668023684
       }
     },
     {
@@ -3418,10 +3334,7 @@
       "spotifyId": "1LQtxz9fIrZskoqDSbhKd3",
       "metrics": {
         "spotifyStreams": 34051172,
-        "spotifyDaily": 6501,
-        "youtubeViews": null,
-        "circlePeak": 26,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3432,10 +3345,7 @@
       "spotifyId": "533SwLFNhqFUo4Ae6sByFe",
       "metrics": {
         "spotifyStreams": 16692642,
-        "spotifyDaily": 2088,
-        "youtubeViews": null,
-        "circlePeak": 46,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3446,10 +3356,7 @@
       "spotifyId": "3Noc2UKlozJU0jwOA4RAw6",
       "metrics": {
         "spotifyStreams": 7398771,
-        "spotifyDaily": 1089,
-        "youtubeViews": null,
-        "circlePeak": 86,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3460,10 +3367,7 @@
       "spotifyId": "0gDIPvuhlWvnO7DGJZO0VC",
       "metrics": {
         "spotifyStreams": 8446828,
-        "spotifyDaily": 1302,
-        "youtubeViews": null,
-        "circlePeak": 97,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3474,10 +3378,7 @@
       "spotifyId": "63jzQKpH2DkYVCX0phXh79",
       "metrics": {
         "spotifyStreams": 6754344,
-        "spotifyDaily": 1152,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3488,10 +3389,7 @@
       "spotifyId": "3uGY1Q4IVrwbXya0d1OTUH",
       "metrics": {
         "spotifyStreams": 11805518,
-        "spotifyDaily": 1702,
-        "youtubeViews": null,
-        "circlePeak": 95,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3502,10 +3400,7 @@
       "spotifyId": "6Jkcg39vqttJezD7nfqrSj",
       "metrics": {
         "spotifyStreams": 104619601,
-        "spotifyDaily": 56716,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3516,10 +3411,7 @@
       "spotifyId": "0w1vWDzGSlG0b0yNmlDhIm",
       "metrics": {
         "spotifyStreams": 12151886,
-        "spotifyDaily": 1729,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3530,10 +3422,7 @@
       "spotifyId": "4xjN8AE7XyoBuh4ts1tY1V",
       "metrics": {
         "spotifyStreams": 13553456,
-        "spotifyDaily": 2188,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3544,10 +3433,7 @@
       "spotifyId": "2mC6CxG3KQ0EXb7g67zPTA",
       "metrics": {
         "spotifyStreams": 6443378,
-        "spotifyDaily": 975,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3558,10 +3444,7 @@
       "spotifyId": "6gqHFc6BAAUkLdHTr7vlXZ",
       "metrics": {
         "spotifyStreams": 13312256,
-        "spotifyDaily": 2616,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3572,10 +3455,7 @@
       "spotifyId": "1OFJ8o35oCIcaWjYq0bHOS",
       "metrics": {
         "spotifyStreams": 17762126,
-        "spotifyDaily": 2441,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3587,10 +3467,7 @@
       "youtubeId": "rRzxEiBLQCA",
       "metrics": {
         "spotifyStreams": 178311419,
-        "spotifyDaily": 38513,
-        "youtubeViews": 497104878,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 497104878
       }
     },
     {
@@ -3602,10 +3479,7 @@
       "youtubeId": "zi_6oaQyckM",
       "metrics": {
         "spotifyStreams": 33849699,
-        "spotifyDaily": 20237,
-        "youtubeViews": 50906883,
-        "circlePeak": 24,
-        "globalPeak": null
+        "youtubeViews": 50906883
       },
       "note": "Their Christmas song; it climbs back up every December."
     },
@@ -3618,10 +3492,7 @@
       "youtubeId": "i0p1bmr0EmE",
       "metrics": {
         "spotifyStreams": 723001059,
-        "spotifyDaily": 351297,
-        "youtubeViews": 958591199,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 958591199
       }
     },
     {
@@ -3632,10 +3503,7 @@
       "spotifyId": "3JyQzyB9P3C1vGFrbSC2NG",
       "metrics": {
         "spotifyStreams": 19969211,
-        "spotifyDaily": 3369,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3646,10 +3514,7 @@
       "spotifyId": "6d09hmOY2gDw4G3Q6ycwvs",
       "metrics": {
         "spotifyStreams": 17131370,
-        "spotifyDaily": 2274,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3660,10 +3525,7 @@
       "spotifyId": "5I7VK1Y81I4KdRCN27iGMl",
       "metrics": {
         "spotifyStreams": 10157836,
-        "spotifyDaily": 1577,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3674,10 +3536,7 @@
       "spotifyId": "3DToyE803ua79lpfAfD2ZB",
       "metrics": {
         "spotifyStreams": 16623726,
-        "spotifyDaily": 2778,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3688,10 +3547,7 @@
       "spotifyId": "3HSvFO7qyTaJXFTMeLhbkk",
       "metrics": {
         "spotifyStreams": 13351955,
-        "spotifyDaily": 2484,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3703,10 +3559,7 @@
       "youtubeId": "Fm5iP0S1z9w",
       "metrics": {
         "spotifyStreams": 306706789,
-        "spotifyDaily": 58431,
-        "youtubeViews": 407326408,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 407326408
       }
     },
     {
@@ -3717,10 +3570,7 @@
       "spotifyId": "4TsOQZGMRCVUhS7cNzhdVF",
       "metrics": {
         "spotifyStreams": 21579225,
-        "spotifyDaily": 2618,
-        "youtubeViews": null,
-        "circlePeak": 65,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3731,10 +3581,7 @@
       "spotifyId": "5mROY5HeUlKeuUZprakh0Q",
       "metrics": {
         "spotifyStreams": 10663895,
-        "spotifyDaily": 1609,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3746,10 +3593,7 @@
       "youtubeId": "mAKsZ26SabQ",
       "metrics": {
         "spotifyStreams": 341534563,
-        "spotifyDaily": 81763,
-        "youtubeViews": 447332036,
-        "circlePeak": 1,
-        "globalPeak": null
+        "youtubeViews": 447332036
       }
     },
     {
@@ -3760,10 +3604,7 @@
       "spotifyId": "7fEMfYZnjQ28Cpzi7QnkAC",
       "metrics": {
         "spotifyStreams": 21454628,
-        "spotifyDaily": 2278,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3774,10 +3615,7 @@
       "spotifyId": "5xEj3pIRalSDvwrvVksmBy",
       "metrics": {
         "spotifyStreams": 17103526,
-        "spotifyDaily": 1944,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3788,10 +3626,7 @@
       "spotifyId": "4qh43tIkfeL6Yz0MV9hftJ",
       "metrics": {
         "spotifyStreams": 12432627,
-        "spotifyDaily": 1153,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3802,10 +3637,7 @@
       "spotifyId": "5QBMMVGf7FahkNOVHgiFR8",
       "metrics": {
         "spotifyStreams": 14020553,
-        "spotifyDaily": 1537,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3816,10 +3648,7 @@
       "spotifyId": "0kRsyQ3lJWOxmREvrDZuDK",
       "metrics": {
         "spotifyStreams": 15416781,
-        "spotifyDaily": 1955,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3831,10 +3660,7 @@
       "youtubeId": "CfUGjK6gGgs",
       "metrics": {
         "spotifyStreams": 30438242,
-        "spotifyDaily": 5328,
-        "youtubeViews": 47761464,
-        "circlePeak": 27,
-        "globalPeak": null
+        "youtubeViews": 47761464
       }
     },
     {
@@ -3846,10 +3672,7 @@
       "youtubeId": "kOHB85vDuow",
       "metrics": {
         "spotifyStreams": 653298191,
-        "spotifyDaily": 145016,
-        "youtubeViews": 708088945,
-        "circlePeak": 3,
-        "globalPeak": null
+        "youtubeViews": 708088945
       }
     },
     {
@@ -3860,10 +3683,7 @@
       "spotifyId": "19rOI8tvgnNUQaNyz0n2TP",
       "metrics": {
         "spotifyStreams": 23094487,
-        "spotifyDaily": 1712,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3874,10 +3694,7 @@
       "spotifyId": "2mJAZlRKj2egyDPuOgSaFz",
       "metrics": {
         "spotifyStreams": 21433603,
-        "spotifyDaily": 1692,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3888,10 +3705,7 @@
       "spotifyId": "5Tfp6aW5UTGvul246N5aS0",
       "metrics": {
         "spotifyStreams": 23124508,
-        "spotifyDaily": 1699,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3902,10 +3716,7 @@
       "spotifyId": "6xafmaRsoHMtKWpH0pEWHX",
       "metrics": {
         "spotifyStreams": 21222287,
-        "spotifyDaily": 2106,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3916,10 +3727,7 @@
       "spotifyId": "6IVdh0oQdEOU71jNhFl2CQ",
       "metrics": {
         "spotifyStreams": 19204164,
-        "spotifyDaily": 1892,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3931,10 +3739,7 @@
       "youtubeId": "3ymwOvzhwHs",
       "metrics": {
         "spotifyStreams": 486014075,
-        "spotifyDaily": 101333,
-        "youtubeViews": 559574327,
-        "circlePeak": 9,
-        "globalPeak": null
+        "youtubeViews": 559574327
       }
     },
     {
@@ -3945,10 +3750,7 @@
       "spotifyId": "6uy9lTlZ3xaMYQPk6eaJaz",
       "metrics": {
         "spotifyStreams": 22562965,
-        "spotifyDaily": 1689,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3959,10 +3761,7 @@
       "spotifyId": "6RIx1qFPIeY2PBZfAHLaLG",
       "metrics": {
         "spotifyStreams": 33599970,
-        "spotifyDaily": 3680,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3973,10 +3772,7 @@
       "spotifyId": "10la9pZeeL51aEjzC02SkI",
       "metrics": {
         "spotifyStreams": 24702398,
-        "spotifyDaily": 2079,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -3987,10 +3783,7 @@
       "spotifyId": "1MdEg2lk4EakgWnCvFUGEZ",
       "metrics": {
         "spotifyStreams": 51417056,
-        "spotifyDaily": 6557,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4001,10 +3794,7 @@
       "spotifyId": "3TzMWtr6hB1PlPiT1b4PRR",
       "metrics": {
         "spotifyStreams": 20726312,
-        "spotifyDaily": 2545,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4016,10 +3806,7 @@
       "youtubeId": "mH0_XpSHkZo",
       "metrics": {
         "spotifyStreams": 246563715,
-        "spotifyDaily": 29387,
-        "youtubeViews": 379620031,
-        "circlePeak": 4,
-        "globalPeak": null
+        "youtubeViews": 379620031
       }
     },
     {
@@ -4030,10 +3817,7 @@
       "spotifyId": "128rj96Z6tTEU3h3awSMdB",
       "metrics": {
         "spotifyStreams": 26808259,
-        "spotifyDaily": 2309,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4044,10 +3828,7 @@
       "spotifyId": "5NhDDt5Zy8yGOECN3PLRdE",
       "metrics": {
         "spotifyStreams": 21036550,
-        "spotifyDaily": 2732,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4058,10 +3839,7 @@
       "spotifyId": "6caS9LrdquWAfGeAmjqt1t",
       "metrics": {
         "spotifyStreams": 28175392,
-        "spotifyDaily": 4041,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4072,10 +3850,7 @@
       "spotifyId": "7HzvvhTmfzvD1dV4F7MIcm",
       "metrics": {
         "spotifyStreams": 19532327,
-        "spotifyDaily": 1961,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4086,10 +3861,7 @@
       "spotifyId": "4pOPTaIor4ilgBCcOmnJRU",
       "metrics": {
         "spotifyStreams": 12945681,
-        "spotifyDaily": 1153,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4100,10 +3872,7 @@
       "spotifyId": "6UrML9LyuaBWgZV3nFLLGl",
       "metrics": {
         "spotifyStreams": 16862341,
-        "spotifyDaily": 1588,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4115,10 +3884,7 @@
       "youtubeId": "CM4CkVFmTds",
       "metrics": {
         "spotifyStreams": 532323131,
-        "spotifyDaily": 124210,
-        "youtubeViews": 578246612,
-        "circlePeak": 8,
-        "globalPeak": 31
+        "youtubeViews": 578246612
       }
     },
     {
@@ -4129,10 +3895,7 @@
       "spotifyId": "3KCreWc88InXH3XuL54C5a",
       "metrics": {
         "spotifyStreams": 40237398,
-        "spotifyDaily": 6174,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4143,10 +3906,7 @@
       "spotifyId": "1LiNP5q2thWScdvCRkJ584",
       "metrics": {
         "spotifyStreams": 62046623,
-        "spotifyDaily": 13208,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4157,10 +3917,7 @@
       "spotifyId": "54kGRAmn3I49RPAhdWG2sp",
       "metrics": {
         "spotifyStreams": 22892224,
-        "spotifyDaily": 2325,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4171,10 +3928,7 @@
       "spotifyId": "2APCo1hwAaua9CslYXqALD",
       "metrics": {
         "spotifyStreams": 19342652,
-        "spotifyDaily": 1887,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4185,10 +3939,7 @@
       "spotifyId": "7louodH5FUYuL3yvHQtq3O",
       "metrics": {
         "spotifyStreams": 17426843,
-        "spotifyDaily": 1992,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4199,10 +3950,7 @@
       "spotifyId": "2xVCwFrNYnllRX1g0drYVI",
       "metrics": {
         "spotifyStreams": 27065416,
-        "spotifyDaily": 3694,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4213,10 +3961,7 @@
       "spotifyId": "5uZ5VUoj2al8GttE421bTD",
       "metrics": {
         "spotifyStreams": 68018313,
-        "spotifyDaily": 13879,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4227,10 +3972,7 @@
       "spotifyId": "5HSooivbDgCWBOv24vtYiB",
       "metrics": {
         "spotifyStreams": 18403529,
-        "spotifyDaily": 2062,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4241,10 +3983,7 @@
       "spotifyId": "2laLdXRHMaHCuqr3DXgzhZ",
       "metrics": {
         "spotifyStreams": 18654387,
-        "spotifyDaily": 2052,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4255,10 +3994,7 @@
       "spotifyId": "34WYAVk1WHSyMxY9tHRPyA",
       "metrics": {
         "spotifyStreams": 18695754,
-        "spotifyDaily": 2076,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4269,10 +4005,7 @@
       "spotifyId": "2gagYYY4R8QimbnFqd96ST",
       "metrics": {
         "spotifyStreams": 26960510,
-        "spotifyDaily": 7032,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4283,10 +4016,7 @@
       "spotifyId": "7mBgzdwjJzfnUJtHrRXuCA",
       "metrics": {
         "spotifyStreams": 16486452,
-        "spotifyDaily": 1895,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4297,10 +4027,7 @@
       "spotifyId": "4EltkZjiPnRJ5JCtgQ6vbW",
       "metrics": {
         "spotifyStreams": 278778041,
-        "spotifyDaily": 50874,
-        "youtubeViews": null,
-        "circlePeak": 164,
-        "globalPeak": "NC"
+        "youtubeViews": null
       },
       "note": "No official MV: it was promoted with performance and choreography videos."
     },
@@ -4313,10 +4040,7 @@
       "youtubeId": "XA2YEHn-A8Q",
       "metrics": {
         "spotifyStreams": 277171633,
-        "spotifyDaily": 35932,
-        "youtubeViews": 333705816,
-        "circlePeak": 6,
-        "globalPeak": 41
+        "youtubeViews": 333705816
       }
     },
     {
@@ -4327,10 +4051,7 @@
       "spotifyId": "3YdqewCLgGsFhruA3EhILy",
       "metrics": {
         "spotifyStreams": 26624216,
-        "spotifyDaily": 2694,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4341,10 +4062,7 @@
       "spotifyId": "2fluM1mE0tKQ6rvM77Vr11",
       "metrics": {
         "spotifyStreams": 21915062,
-        "spotifyDaily": 2387,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4355,10 +4073,7 @@
       "spotifyId": "51m3W8o9IlVrdWDEyqSY4F",
       "metrics": {
         "spotifyStreams": 17467168,
-        "spotifyDaily": 1800,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4369,10 +4084,7 @@
       "spotifyId": "7Jzo3IObpANz6giPTUrihB",
       "metrics": {
         "spotifyStreams": 26651491,
-        "spotifyDaily": 5512,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4383,10 +4095,7 @@
       "spotifyId": "0HqzhHq24yCgB9gz5dVFn8",
       "metrics": {
         "spotifyStreams": 21589205,
-        "spotifyDaily": 2993,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4398,10 +4107,7 @@
       "youtubeId": "f5_wn8mexmM",
       "metrics": {
         "spotifyStreams": 601755892,
-        "spotifyDaily": 127554,
-        "youtubeViews": 537816964,
-        "circlePeak": 94,
-        "globalPeak": 12
+        "youtubeViews": 537816964
       }
     },
     {
@@ -4413,10 +4119,7 @@
       "youtubeId": "vPwaXytZcgI",
       "metrics": {
         "spotifyStreams": 167388321,
-        "spotifyDaily": 21463,
-        "youtubeViews": 170958504,
-        "circlePeak": 32,
-        "globalPeak": 52
+        "youtubeViews": 170958504
       }
     },
     {
@@ -4427,10 +4130,7 @@
       "spotifyId": "14k4ALBLN2FjtELYDcQUoi",
       "metrics": {
         "spotifyStreams": 59844789,
-        "spotifyDaily": 10012,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4441,10 +4141,7 @@
       "spotifyId": "2VdU1ksBKcETBr8BYRHUvB",
       "metrics": {
         "spotifyStreams": 48325157,
-        "spotifyDaily": 6483,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4455,10 +4152,7 @@
       "spotifyId": "139JUU8fJkQoeHl9nABk9C",
       "metrics": {
         "spotifyStreams": 29428636,
-        "spotifyDaily": 4153,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4469,10 +4163,7 @@
       "spotifyId": "3ax3sc1Rn99YbjyKT0HALS",
       "metrics": {
         "spotifyStreams": 19790220,
-        "spotifyDaily": 2327,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4483,10 +4174,7 @@
       "spotifyId": "4O1WbQwMV0W6Y2dUCvwoBx",
       "metrics": {
         "spotifyStreams": 25164469,
-        "spotifyDaily": 3928,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4497,10 +4185,7 @@
       "spotifyId": "39kH6C2twlYjyssIW02sbr",
       "metrics": {
         "spotifyStreams": 39409972,
-        "spotifyDaily": 5446,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4511,10 +4196,7 @@
       "spotifyId": "61iEzLnJzBnMwumWtn0nFp",
       "metrics": {
         "spotifyStreams": 27756730,
-        "spotifyDaily": 4080,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4525,10 +4207,7 @@
       "spotifyId": "4BBnKqIS2pj2hX0zm0CZZx",
       "metrics": {
         "spotifyStreams": 52909236,
-        "spotifyDaily": 13356,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4539,10 +4218,7 @@
       "spotifyId": "5TYy2SgTQUv6YGWHbryUV8",
       "metrics": {
         "spotifyStreams": 20923015,
-        "spotifyDaily": 3634,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4553,10 +4229,7 @@
       "spotifyId": "53Abp3QVXDA9z1VmJsOBXm",
       "metrics": {
         "spotifyStreams": 23250684,
-        "spotifyDaily": 3859,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4568,10 +4241,7 @@
       "spotifyId": "7kbOwsTp2Uqm1scjRPiVt4",
       "metrics": {
         "spotifyStreams": 26701203,
-        "spotifyDaily": 3972,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4583,10 +4253,7 @@
       "spotifyId": "1bXM8imxd31qCecbHgSk9E",
       "metrics": {
         "spotifyStreams": 36164099,
-        "spotifyDaily": 4221,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4598,10 +4265,7 @@
       "spotifyId": "6bS9w12VuyaqkbNKnw5zZE",
       "metrics": {
         "spotifyStreams": 28007195,
-        "spotifyDaily": 3578,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4613,10 +4277,7 @@
       "youtubeId": "k6jqx9kZgPM",
       "metrics": {
         "spotifyStreams": 343428156,
-        "spotifyDaily": 54542,
-        "youtubeViews": 222903798,
-        "circlePeak": 20,
-        "globalPeak": 18
+        "youtubeViews": 222903798
       }
     },
     {
@@ -4627,10 +4288,7 @@
       "spotifyId": "3sOEVB8DirQtZc0qhw8lJc",
       "metrics": {
         "spotifyStreams": 47113138,
-        "spotifyDaily": 6852,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4641,10 +4299,7 @@
       "spotifyId": "63mL1DdcSFfxVJ9XGnSRQz",
       "metrics": {
         "spotifyStreams": 59968436,
-        "spotifyDaily": 9121,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4655,10 +4310,7 @@
       "spotifyId": "5L9eGmPwQnhIlJY1qDQ3OJ",
       "metrics": {
         "spotifyStreams": 18682080,
-        "spotifyDaily": 2245,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4669,10 +4321,7 @@
       "spotifyId": "2peoFPokM6eYAIwLm9IQ8E",
       "metrics": {
         "spotifyStreams": 29277984,
-        "spotifyDaily": 4415,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4683,10 +4332,7 @@
       "spotifyId": "0tTotZHPsxyjW3jqNJ1td2",
       "metrics": {
         "spotifyStreams": 23943963,
-        "spotifyDaily": 5101,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4697,10 +4343,7 @@
       "spotifyId": "7uAKsykguOnXZSh0WpOW5z",
       "metrics": {
         "spotifyStreams": 20467691,
-        "spotifyDaily": 3227,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4712,10 +4355,7 @@
       "youtubeId": "cKlEE_EYuNM",
       "metrics": {
         "spotifyStreams": 243918758,
-        "spotifyDaily": 35569,
-        "youtubeViews": 142608111,
-        "circlePeak": 152,
-        "globalPeak": 22
+        "youtubeViews": 142608111
       },
       "note": "English-language pre-release single."
     },
@@ -4728,10 +4368,7 @@
       "youtubeId": "w4cTYnOPdNk",
       "metrics": {
         "spotifyStreams": 167612166,
-        "spotifyDaily": 31576,
-        "youtubeViews": 129472357,
-        "circlePeak": 94,
-        "globalPeak": 28
+        "youtubeViews": 129472357
       }
     },
     {
@@ -4742,10 +4379,7 @@
       "spotifyId": "1RVsbqAP1WFFXPiBXQYIah",
       "metrics": {
         "spotifyStreams": 23285823,
-        "spotifyDaily": 3333,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4756,10 +4390,7 @@
       "spotifyId": "2hQdmjAhYEuMuqNWZCsz1J",
       "metrics": {
         "spotifyStreams": 18951400,
-        "spotifyDaily": 2788,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4770,10 +4401,7 @@
       "spotifyId": "6EGkbPJrb88STcdfMu1j1y",
       "metrics": {
         "spotifyStreams": 27074597,
-        "spotifyDaily": 4331,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4784,10 +4412,7 @@
       "spotifyId": "0jn8sYeWOdYHjdF2cBmF75",
       "metrics": {
         "spotifyStreams": 32493436,
-        "spotifyDaily": 6186,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4799,10 +4424,7 @@
       "youtubeId": "haf67eKF0uo",
       "metrics": {
         "spotifyStreams": 108732426,
-        "spotifyDaily": 25999,
-        "youtubeViews": 46898433,
-        "circlePeak": "NC",
-        "globalPeak": 38
+        "youtubeViews": 46898433
       },
       "note": "English-language pre-release single."
     },
@@ -4815,10 +4437,7 @@
       "youtubeId": "jCzez_q8si0",
       "metrics": {
         "spotifyStreams": 124050917,
-        "spotifyDaily": 33119,
-        "youtubeViews": 74966994,
-        "circlePeak": 126,
-        "globalPeak": 93
+        "youtubeViews": 74966994
       }
     },
     {
@@ -4829,10 +4448,7 @@
       "spotifyId": "366hct4ncFRf5TOvEjMVuf",
       "metrics": {
         "spotifyStreams": 26847666,
-        "spotifyDaily": 4800,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4843,10 +4459,7 @@
       "spotifyId": "366HAwk1KLvWOwf1tml3jA",
       "metrics": {
         "spotifyStreams": 18175001,
-        "spotifyDaily": 3595,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4857,10 +4470,7 @@
       "spotifyId": "1z2vNmmIFLSw7zfhr2hxWt",
       "metrics": {
         "spotifyStreams": 16730012,
-        "spotifyDaily": 3095,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4871,10 +4481,7 @@
       "spotifyId": "4bheT1Drc2vyQgN5VTwr8W",
       "metrics": {
         "spotifyStreams": 17401300,
-        "spotifyDaily": 3754,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4886,10 +4493,7 @@
       "youtubeId": "Sz_wWzgh-vQ",
       "metrics": {
         "spotifyStreams": 602998337,
-        "spotifyDaily": 313757,
-        "youtubeViews": 183498578,
-        "circlePeak": 112,
-        "globalPeak": 39
+        "youtubeViews": 183498578
       },
       "note": "The MV version features Megan Thee Stallion. TWICE’s solo version was used in the Netflix film KPop Demon Hunters in 2025 and became one of their biggest songs."
     },
@@ -4901,10 +4505,7 @@
       "spotifyId": "2f92hG26Af9enOtKh5dqnx",
       "metrics": {
         "spotifyStreams": 16319272,
-        "spotifyDaily": 6176,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4915,10 +4516,7 @@
       "spotifyId": "59rbPbgauxNuF8JjQgCZDR",
       "metrics": {
         "spotifyStreams": 20416723,
-        "spotifyDaily": 10401,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4929,10 +4527,7 @@
       "spotifyId": "59m1MNGqo0ebDQ1T71JVm4",
       "metrics": {
         "spotifyStreams": 13611370,
-        "spotifyDaily": 5466,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4943,10 +4538,7 @@
       "spotifyId": "3Jscz9ODgRCDQKyFtJPIyW",
       "metrics": {
         "spotifyStreams": 11873099,
-        "spotifyDaily": 4611,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4957,10 +4549,7 @@
       "spotifyId": "7KceQsUwMh1zyW94c3JCMC",
       "metrics": {
         "spotifyStreams": 11096805,
-        "spotifyDaily": 5386,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -4972,10 +4561,7 @@
       "youtubeId": "eHHQaoEW30Q",
       "metrics": {
         "spotifyStreams": 219450176,
-        "spotifyDaily": 153942,
-        "youtubeViews": 155064175,
-        "circlePeak": 102,
-        "globalPeak": 38
+        "youtubeViews": 155064175
       }
     },
     {
@@ -4986,10 +4572,7 @@
       "spotifyId": "42H2fVCykCIgTV7bJ4dzdP",
       "metrics": {
         "spotifyStreams": 19097227,
-        "spotifyDaily": 10801,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5000,10 +4583,7 @@
       "spotifyId": "3GbUMAGB0qbFJAbGNheZFA",
       "metrics": {
         "spotifyStreams": 21772601,
-        "spotifyDaily": 12890,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5014,10 +4594,7 @@
       "spotifyId": "6B2WCk6chRbS7QHIeUYD1H",
       "metrics": {
         "spotifyStreams": 36469045,
-        "spotifyDaily": 21006,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5028,10 +4605,7 @@
       "spotifyId": "3uREJgkcgTVa6N6zc7w1kH",
       "metrics": {
         "spotifyStreams": 25541135,
-        "spotifyDaily": 15829,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5042,10 +4616,7 @@
       "spotifyId": "5DmLFST9kbQ932k5far6Rl",
       "metrics": {
         "spotifyStreams": 13240309,
-        "spotifyDaily": 6334,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5056,10 +4627,7 @@
       "spotifyId": "3xzKL5GoxE368fpY37aGSb",
       "metrics": {
         "spotifyStreams": 11804185,
-        "spotifyDaily": 6144,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5070,10 +4638,7 @@
       "spotifyId": "3M0UuKUBJhEaPdfgGqTMl5",
       "metrics": {
         "spotifyStreams": 11832882,
-        "spotifyDaily": 8014,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5084,10 +4649,7 @@
       "spotifyId": "7G2QDv7SqclV5jGEqEVDGR",
       "metrics": {
         "spotifyStreams": 14492322,
-        "spotifyDaily": 9728,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5099,10 +4661,7 @@
       "spotifyId": "4AdIi71e7MCdNwy4T9VfTW",
       "metrics": {
         "spotifyStreams": 19807711,
-        "spotifyDaily": 12619,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5114,10 +4673,7 @@
       "spotifyId": "7JL2YMT3SAjVuLp0znxT4a",
       "metrics": {
         "spotifyStreams": 16964094,
-        "spotifyDaily": 9264,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5129,10 +4685,7 @@
       "spotifyId": "0v6BSRyLyo6fHBlPop5EvR",
       "metrics": {
         "spotifyStreams": 11545480,
-        "spotifyDaily": 6787,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5144,10 +4697,7 @@
       "spotifyId": "4Mp85pG3BuRG5ga6wDyvHA",
       "metrics": {
         "spotifyStreams": 10392297,
-        "spotifyDaily": 5598,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5159,10 +4709,7 @@
       "spotifyId": "5ohIR8wkCc9QL65Ie5Z6lP",
       "metrics": {
         "spotifyStreams": 15511405,
-        "spotifyDaily": 9643,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5174,10 +4721,7 @@
       "spotifyId": "1rKQjUhF9zFJmuUotr3VkV",
       "metrics": {
         "spotifyStreams": 358045809,
-        "spotifyDaily": 137179,
-        "youtubeViews": null,
-        "circlePeak": 38,
-        "globalPeak": 30
+        "youtubeViews": null
       },
       "note": "End-credits song of the Netflix film KPop Demon Hunters (2025)."
     },
@@ -5189,10 +4733,7 @@
       "spotifyId": "0hGWmmZuKyd8sO7RCvF6rH",
       "metrics": {
         "spotifyStreams": 25150435,
-        "spotifyDaily": 14731,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       },
       "note": "10th-anniversary single."
     },
@@ -5205,10 +4746,7 @@
       "spotifyId": "7iCgU4gnWWpWu26kcSwtSC",
       "metrics": {
         "spotifyStreams": 27895087,
-        "spotifyDaily": 35639,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5220,10 +4758,7 @@
       "spotifyId": "5AYghae06lwAtiojGNFanv",
       "metrics": {
         "spotifyStreams": 9853134,
-        "spotifyDaily": 8373,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5235,10 +4770,7 @@
       "spotifyId": "4EX8N1oVFMBEUG50qUwTwp",
       "metrics": {
         "spotifyStreams": 11327264,
-        "spotifyDaily": 9411,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5250,10 +4782,7 @@
       "spotifyId": "3SjChq9Ii4bQmufRDK2ypa",
       "metrics": {
         "spotifyStreams": 8713588,
-        "spotifyDaily": 7202,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5265,10 +4794,7 @@
       "spotifyId": "7angRTnu7Xopk5DV3dXivC",
       "metrics": {
         "spotifyStreams": 19292404,
-        "spotifyDaily": 22978,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5280,10 +4806,7 @@
       "spotifyId": "2sXPV7VVNXDWSZqRdzs0Wr",
       "metrics": {
         "spotifyStreams": 8064455,
-        "spotifyDaily": 5849,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5295,10 +4818,7 @@
       "spotifyId": "3BYXAVdufZAL3NQZAqw3xR",
       "metrics": {
         "spotifyStreams": 7994390,
-        "spotifyDaily": 6619,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5310,10 +4830,7 @@
       "spotifyId": "4QBOrUzS58mB6186LSuzUH",
       "metrics": {
         "spotifyStreams": 8988673,
-        "spotifyDaily": 8168,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5325,10 +4842,7 @@
       "spotifyId": "5rCAvDn41PLMMs5Zl1FjLJ",
       "metrics": {
         "spotifyStreams": 7940171,
-        "spotifyDaily": 7362,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5340,10 +4854,7 @@
       "youtubeId": "HuoOEry-Yc4",
       "metrics": {
         "spotifyStreams": 40950263,
-        "spotifyDaily": 6372,
-        "youtubeViews": 108672662,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 108672662
       },
       "note": "Japanese debut single (#1 Oricon)."
     },
@@ -5356,10 +4867,7 @@
       "youtubeId": "wQ_POfToaVY",
       "metrics": {
         "spotifyStreams": 80203752,
-        "spotifyDaily": 16235,
-        "youtubeViews": 191262445,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 191262445
       },
       "note": "Japanese single (#1 Oricon)."
     },
@@ -5372,10 +4880,7 @@
       "youtubeId": "DdLYSziSXII",
       "metrics": {
         "spotifyStreams": 29763519,
-        "spotifyDaily": 4350,
-        "youtubeViews": 77926879,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 77926879
       },
       "note": "Japanese single (#1 Oricon), RIAJ 2× Platinum."
     },
@@ -5388,10 +4893,7 @@
       "youtubeId": "CMNahhgR_ss",
       "metrics": {
         "spotifyStreams": 89245733,
-        "spotifyDaily": 16460,
-        "youtubeViews": 79238067,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 79238067
       }
     },
     {
@@ -5403,10 +4905,7 @@
       "youtubeId": "X3H-4crGD6k",
       "metrics": {
         "spotifyStreams": 37272349,
-        "spotifyDaily": 5565,
-        "youtubeViews": 60901337,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 60901337
       },
       "note": "Cover of the Jackson 5 song, recorded for a Japanese film."
     },
@@ -5418,10 +4917,7 @@
       "spotifyId": "0kUJjs80jyzdOenZV9soAb",
       "metrics": {
         "spotifyStreams": 9508267,
-        "spotifyDaily": 1908,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5432,10 +4928,7 @@
       "spotifyId": "3uj2LisbXDqSnEXLY8KTyf",
       "metrics": {
         "spotifyStreams": 13085110,
-        "spotifyDaily": 2857,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5446,10 +4939,7 @@
       "spotifyId": "5TlXcQVAcGFQM4HWFjTy0F",
       "metrics": {
         "spotifyStreams": 7680765,
-        "spotifyDaily": 1504,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5461,10 +4951,7 @@
       "youtubeId": "r1CMjQ0QJ1E",
       "metrics": {
         "spotifyStreams": 18501736,
-        "spotifyDaily": 2802,
-        "youtubeViews": 43030825,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 43030825
       }
     },
     {
@@ -5475,10 +4962,7 @@
       "spotifyId": "6XRrmw9NXpXmZFauqhuVoV",
       "metrics": {
         "spotifyStreams": 20382182,
-        "spotifyDaily": 3986,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5489,10 +4973,7 @@
       "spotifyId": "1X1BrTxo2C77VnyEkBJm21",
       "metrics": {
         "spotifyStreams": 14560309,
-        "spotifyDaily": 3886,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5503,10 +4984,7 @@
       "spotifyId": "53JPvPxpC5IU4gYVmDLqU6",
       "metrics": {
         "spotifyStreams": 8270287,
-        "spotifyDaily": 2100,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5517,10 +4995,7 @@
       "spotifyId": "3tmvBNuaB0xCLqajufQ5Fs",
       "metrics": {
         "spotifyStreams": 20575207,
-        "spotifyDaily": 3016,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5532,10 +5007,7 @@
       "youtubeId": "3n9rDwpa6QA",
       "metrics": {
         "spotifyStreams": 33291997,
-        "spotifyDaily": 4257,
-        "youtubeViews": 63812888,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 63812888
       },
       "note": "Japanese single."
     },
@@ -5548,10 +5020,7 @@
       "youtubeId": "ZdKYi5ekshM",
       "metrics": {
         "spotifyStreams": 90491141,
-        "spotifyDaily": 13652,
-        "youtubeViews": 147138278,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 147138278
       },
       "note": "Japanese single."
     },
@@ -5564,10 +5033,7 @@
       "youtubeId": "zQELp93xxfo",
       "metrics": {
         "spotifyStreams": 51608896,
-        "spotifyDaily": 6684,
-        "youtubeViews": 78553522,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 78553522
       }
     },
     {
@@ -5578,10 +5044,7 @@
       "spotifyId": "4PaWSg8QnJiY7xkhqdP5Kh",
       "metrics": {
         "spotifyStreams": 6289327,
-        "spotifyDaily": 1120,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5592,10 +5055,7 @@
       "spotifyId": "358ve4TxxUYYJNJaq99iXK",
       "metrics": {
         "spotifyStreams": 8417747,
-        "spotifyDaily": 1108,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5606,10 +5066,7 @@
       "spotifyId": "3TBZv1eEBGFUEzRoNRVnBh",
       "metrics": {
         "spotifyStreams": 4854315,
-        "spotifyDaily": 751,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5620,10 +5077,7 @@
       "spotifyId": "1jHsjW9fFBwPakQdGWDJF2",
       "metrics": {
         "spotifyStreams": 4882193,
-        "spotifyDaily": 1102,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5634,10 +5088,7 @@
       "spotifyId": "7whZfPOZM5Xcn9pY4NaAw0",
       "metrics": {
         "spotifyStreams": 9889803,
-        "spotifyDaily": 1538,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5648,10 +5099,7 @@
       "spotifyId": "2p1sCfVcsXbZtMx3pjklOQ",
       "metrics": {
         "spotifyStreams": 7303646,
-        "spotifyDaily": 1047,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5662,10 +5110,7 @@
       "spotifyId": "1ZppWCtHe9AED38H9ue3tn",
       "metrics": {
         "spotifyStreams": 6750153,
-        "spotifyDaily": 1087,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5676,10 +5121,7 @@
       "spotifyId": "3egADkalVEpD99sI5AGGYe",
       "metrics": {
         "spotifyStreams": 10689202,
-        "spotifyDaily": 1256,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5691,10 +5133,7 @@
       "youtubeId": "kRT174IdxuM",
       "metrics": {
         "spotifyStreams": 55834967,
-        "spotifyDaily": 7283,
-        "youtubeViews": 93717126,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 93717126
       },
       "note": "Japanese single."
     },
@@ -5707,10 +5146,7 @@
       "youtubeId": "sLmLwgxnPUE",
       "metrics": {
         "spotifyStreams": 65470919,
-        "spotifyDaily": 7608,
-        "youtubeViews": 62934153,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 62934153
       },
       "note": "Japanese single."
     },
@@ -5723,10 +5159,7 @@
       "youtubeId": "BSS8Y-0hOlY",
       "metrics": {
         "spotifyStreams": 71208527,
-        "spotifyDaily": 8153,
-        "youtubeViews": 65676514,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 65676514
       },
       "note": "Japanese single."
     },
@@ -5739,10 +5172,7 @@
       "youtubeId": "fmOEKOjyDxU",
       "metrics": {
         "spotifyStreams": 130126237,
-        "spotifyDaily": 21420,
-        "youtubeViews": 100461653,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 100461653
       }
     },
     {
@@ -5753,10 +5183,7 @@
       "spotifyId": "4rZ6LHapeH1Cnxgvu8SrFK",
       "metrics": {
         "spotifyStreams": 13413057,
-        "spotifyDaily": 1542,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5767,10 +5194,7 @@
       "spotifyId": "4kfWbVi5ND1FOUoN6LK5Es",
       "metrics": {
         "spotifyStreams": 10301863,
-        "spotifyDaily": 1452,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5781,10 +5205,7 @@
       "spotifyId": "04LlwbQp31hLQ6meYbP19t",
       "metrics": {
         "spotifyStreams": 8585798,
-        "spotifyDaily": 1128,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5795,10 +5216,7 @@
       "spotifyId": "4xBdYia1CdzUHjguICASZr",
       "metrics": {
         "spotifyStreams": 10230908,
-        "spotifyDaily": 1846,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5809,10 +5227,7 @@
       "spotifyId": "6LlUHkJ6FsR5NpZA4vsVNe",
       "metrics": {
         "spotifyStreams": 8348083,
-        "spotifyDaily": 1020,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5823,10 +5238,7 @@
       "spotifyId": "3vA8ZdIqvRARF2pVKlnAWD",
       "metrics": {
         "spotifyStreams": 9187285,
-        "spotifyDaily": 1336,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5836,10 +5248,7 @@
       "spotifyId": "66eD1wzHyojsvBC7CNJK91",
       "metrics": {
         "spotifyStreams": 5490394,
-        "spotifyDaily": 911,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "B-side of the Japanese single “BETTER”."
     },
@@ -5850,10 +5259,7 @@
       "spotifyId": "23VWZ6sTNXZaa3zXkwJm7g",
       "metrics": {
         "spotifyStreams": 12065253,
-        "spotifyDaily": 2020,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "B-side of the Japanese single “Kura Kura”."
     },
@@ -5864,10 +5270,7 @@
       "spotifyId": "75wtNse2szKx7YT2WKhiTL",
       "metrics": {
         "spotifyStreams": 15244075,
-        "spotifyDaily": 10430,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "B-side of the Japanese single “Doughnut”."
     },
@@ -5880,10 +5283,7 @@
       "youtubeId": "VcOSUOpACq0",
       "metrics": {
         "spotifyStreams": 108976423,
-        "spotifyDaily": 28619,
-        "youtubeViews": 52640046,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 52640046
       },
       "note": "Japanese single."
     },
@@ -5896,10 +5296,7 @@
       "youtubeId": "fMIn43MiwG8",
       "metrics": {
         "spotifyStreams": 72369956,
-        "spotifyDaily": 10760,
-        "youtubeViews": 91408741,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 91408741
       }
     },
     {
@@ -5910,10 +5307,7 @@
       "spotifyId": "2Ij1NaPpsFSKJ0M65tSV4j",
       "metrics": {
         "spotifyStreams": 4326230,
-        "spotifyDaily": 1046,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5924,10 +5318,7 @@
       "spotifyId": "05LG5cpzayKEtup58fdZjA",
       "metrics": {
         "spotifyStreams": 4627534,
-        "spotifyDaily": 948,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5938,10 +5329,7 @@
       "spotifyId": "130QnmAd1WGYmMf9TPh8eE",
       "metrics": {
         "spotifyStreams": 4143799,
-        "spotifyDaily": 850,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5952,10 +5340,7 @@
       "spotifyId": "2fziAh8GECzOzuWl3TtuHV",
       "metrics": {
         "spotifyStreams": 4762194,
-        "spotifyDaily": 971,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5966,10 +5351,7 @@
       "spotifyId": "4S8oHLnQ9xFigFCLAbplGi",
       "metrics": {
         "spotifyStreams": 4449785,
-        "spotifyDaily": 999,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5980,10 +5362,7 @@
       "spotifyId": "1JxPnxcXUw3XOFHOhnootp",
       "metrics": {
         "spotifyStreams": 4460974,
-        "spotifyDaily": 850,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -5994,10 +5373,7 @@
       "spotifyId": "6zTWUJYLhOFtJaTLCF5pyQ",
       "metrics": {
         "spotifyStreams": 17224104,
-        "spotifyDaily": 2024,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6009,10 +5385,7 @@
       "youtubeId": "-uqWaGzQyxA",
       "metrics": {
         "spotifyStreams": 73545824,
-        "spotifyDaily": 13653,
-        "youtubeViews": 71359806,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 71359806
       },
       "note": "Japanese single."
     },
@@ -6023,10 +5396,7 @@
       "spotifyId": "2MbxU95EQZbdRo0biiC6M2",
       "metrics": {
         "spotifyStreams": 8838135,
-        "spotifyDaily": 1285,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "B-side of the Japanese single “Hare Hare”."
     },
@@ -6039,10 +5409,7 @@
       "youtubeId": "QGCkDOkpWf8",
       "metrics": {
         "spotifyStreams": 34388216,
-        "spotifyDaily": 11542,
-        "youtubeViews": 26205717,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 26205717
       }
     },
     {
@@ -6053,10 +5420,7 @@
       "spotifyId": "27f7ZEBoJIJ3HzOpzqmDqO",
       "metrics": {
         "spotifyStreams": 4170202,
-        "spotifyDaily": 1364,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6067,10 +5431,7 @@
       "spotifyId": "6jya1u1sEhObLCDFGyWuAW",
       "metrics": {
         "spotifyStreams": 4011548,
-        "spotifyDaily": 1543,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6081,10 +5442,7 @@
       "spotifyId": "4zsv4Lb86S5AevyyCUiLvK",
       "metrics": {
         "spotifyStreams": 3897787,
-        "spotifyDaily": 1607,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6095,10 +5453,7 @@
       "spotifyId": "7qzpdzJRiIHXJpa28FYrD9",
       "metrics": {
         "spotifyStreams": 8303816,
-        "spotifyDaily": 2870,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6109,10 +5464,7 @@
       "spotifyId": "2Py38uCGjUARv3r7KQjcM8",
       "metrics": {
         "spotifyStreams": 3485985,
-        "spotifyDaily": 1318,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6123,10 +5475,7 @@
       "spotifyId": "1rQhhvYZ2RJDEViDJ5Ptmj",
       "metrics": {
         "spotifyStreams": 3632623,
-        "spotifyDaily": 1336,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6137,10 +5486,7 @@
       "spotifyId": "12NySHZrtgHK78nKfP3yur",
       "metrics": {
         "spotifyStreams": 3537168,
-        "spotifyDaily": 1683,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6151,10 +5497,7 @@
       "spotifyId": "2dCZDyxCkuUZT8q4br1bkp",
       "metrics": {
         "spotifyStreams": 13186692,
-        "spotifyDaily": 2816,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6166,10 +5509,7 @@
       "youtubeId": "xWldBK4d2Ps",
       "metrics": {
         "spotifyStreams": 17789055,
-        "spotifyDaily": 11834,
-        "youtubeViews": 10270039,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 10270039
       }
     },
     {
@@ -6180,10 +5520,7 @@
       "spotifyId": "0M518NEgun9RkYwxozJBic",
       "metrics": {
         "spotifyStreams": 2596545,
-        "spotifyDaily": 1228,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6194,10 +5531,7 @@
       "spotifyId": "52GajVG4AGZoBijeaQdj4E",
       "metrics": {
         "spotifyStreams": 1903855,
-        "spotifyDaily": 1421,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6208,10 +5542,7 @@
       "spotifyId": "59wZBHCO5HzTPP2bg1UxpS",
       "metrics": {
         "spotifyStreams": 1483580,
-        "spotifyDaily": 1034,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6222,10 +5553,7 @@
       "spotifyId": "4G5MfiScxZeaXPZziwbN2w",
       "metrics": {
         "spotifyStreams": 1835860,
-        "spotifyDaily": 1301,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6236,10 +5564,7 @@
       "spotifyId": "0a6N7Ryt7MFRIjd5hWeyOF",
       "metrics": {
         "spotifyStreams": 1753374,
-        "spotifyDaily": 1564,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6250,10 +5575,7 @@
       "spotifyId": "5FmCElkNN2OlV8lVNFc5Vy",
       "metrics": {
         "spotifyStreams": 8429445,
-        "spotifyDaily": 5231,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6264,10 +5586,7 @@
       "spotifyId": "0nTIKXW2zHmepnDjGPB6f9",
       "metrics": {
         "spotifyStreams": 1512679,
-        "spotifyDaily": 1146,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6278,10 +5597,7 @@
       "spotifyId": "6kvyRmD43ryUSJqz7tCcZO",
       "metrics": {
         "spotifyStreams": 6004804,
-        "spotifyDaily": 3343,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6292,10 +5608,7 @@
       "spotifyId": "497qmwcUsCv5hmMU0K8Hik",
       "metrics": {
         "spotifyStreams": 69751816,
-        "spotifyDaily": 26786,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "From League of Legends’ virtual group K/DA."
     },
@@ -6306,10 +5619,7 @@
       "spotifyId": "3AqYmY1GE4oW6w90BPAU3i",
       "metrics": {
         "spotifyStreams": 9107261,
-        "spotifyDaily": 1331,
-        "youtubeViews": null,
-        "circlePeak": 105,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Remake for the drama Hospital Playlist 2."
     },
@@ -6321,10 +5631,7 @@
       "spotifyId": "0DanydI1wKqKkKjn0qKoVR",
       "metrics": {
         "spotifyStreams": 22066379,
-        "spotifyDaily": 8151,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6335,10 +5642,7 @@
       "spotifyId": "3wLvOITQt7cbK4KzQ3dufu",
       "metrics": {
         "spotifyStreams": 27881182,
-        "spotifyDaily": 18937,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -6349,10 +5653,7 @@
       "spotifyId": "4v0cxd2ieNh7iGkoN2RRGj",
       "metrics": {
         "spotifyStreams": 12894576,
-        "spotifyDaily": 6878,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": "NC"
+        "youtubeViews": null
       }
     }
   ],
@@ -6407,8 +5708,6 @@
   "caveats": [
     "MV views are exact totals from kworb’s TWICE channel page (no update date shown on the page; read 2026-11-29). “ME+YOU” and the newest Japanese MVs other than ENEMY were not on it, so their views are unknown. “CRY FOR ME” and “TAKEDOWN” have no official TWICE MV.",
     "“Strategy” combines the two main Spotify versions: the MV version featuring Megan Thee Stallion (212.6M) and TWICE’s solo version from KPop Demon Hunters (390.4M). The Spotify ID is the feat. Megan version.",
-    "Circle peaks for Korean b-sides come from Wikipedia’s “other charted songs” table; b-sides not in it have an unknown (null) peak, except where the table lists the song with “—” (NC). Billboard Global 200 started in September 2020, so earlier songs have a null global peak.",
-    "Japanese songs have no Circle Digital or Billboard Global peak in the sources, so those metrics are unknown for them. Wikipedia lists Oricon/Japan Hot 100 peaks instead (not used by the ranking).",
     "&Twice track list is inferred: Wikipedia’s &Twice article could not be fetched, so the Japanese songs on kworb that are not on any other Japanese track list (Stronger, What You Waiting For, Be OK, How u doin’, The Reason Why, Changing!, POLISH, SWING) were assigned to it.",
     "Dropped from the song list: Japanese/English/Korean alternate versions, remixes, instrumentals and extended mixes; “Bye Bye Inhibitions” (a 2026 feature not yet in any source read; identify it on the next refresh).",
     "Group status (kprofiles, 2026): Jeongyeon (VARO Entertainment, August 2026) and Chaeyoung (August 2026) left JYP but remain TWICE members; kprofiles also reports Jihyo leaving JYP in October 2026, which Wikipedia did not mention. Agency is still given as JYP for the group.",

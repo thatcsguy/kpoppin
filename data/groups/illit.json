@@ -1610,10 +1610,7 @@
       "spotifyId": "1aKvZDoLGkNMxoRYgkckZG",
       "metrics": {
         "spotifyStreams": 923895212,
-        "spotifyDaily": 660800,
-        "youtubeViews": 378324623,
-        "circlePeak": 1,
-        "globalPeak": 6
+        "youtubeViews": 378324623
       }
     },
     {
@@ -1624,10 +1621,7 @@
       "spotifyId": "2Xiaplc23BureS4EDeE8xa",
       "metrics": {
         "spotifyStreams": 54313018,
-        "spotifyDaily": 53815,
-        "youtubeViews": null,
-        "circlePeak": 153,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1638,10 +1632,7 @@
       "spotifyId": "6QqrxJe1iQxwLY6he6FLFo",
       "metrics": {
         "spotifyStreams": 102976187,
-        "spotifyDaily": 103346,
-        "youtubeViews": null,
-        "circlePeak": 173,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1653,10 +1644,7 @@
       "spotifyId": "2kIUILBPlz4exX9xIFS275",
       "metrics": {
         "spotifyStreams": 207692802,
-        "spotifyDaily": 233086,
-        "youtubeViews": 85735944,
-        "circlePeak": 28,
-        "globalPeak": null
+        "youtubeViews": 85735944
       },
       "note": "B-side that got its own MV in April 2024."
     },
@@ -1668,10 +1656,7 @@
       "spotifyId": "2v7aUMUc1kerJyaRmIx9zd",
       "metrics": {
         "spotifyStreams": 45527148,
-        "spotifyDaily": 140169,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1683,10 +1668,7 @@
       "spotifyId": "2MoUuJhpSO4a0czxvsrSC6",
       "metrics": {
         "spotifyStreams": 230358830,
-        "spotifyDaily": 300962,
-        "youtubeViews": 82082367,
-        "circlePeak": 22,
-        "globalPeak": 110
+        "youtubeViews": 82082367
       }
     },
     {
@@ -1697,10 +1679,7 @@
       "spotifyId": "31UtyhPu6vu9LJBzoygDiQ",
       "metrics": {
         "spotifyStreams": 43396234,
-        "spotifyDaily": 86817,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1711,10 +1690,7 @@
       "spotifyId": "1ZPwN2BYeKssfv4avkzyKI",
       "metrics": {
         "spotifyStreams": 27082753,
-        "spotifyDaily": 42903,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1726,10 +1702,7 @@
       "spotifyId": "0znsc67nMhP4X9hjhvoyeP",
       "metrics": {
         "spotifyStreams": 242827613,
-        "spotifyDaily": 369099,
-        "youtubeViews": 103810681,
-        "circlePeak": 140,
-        "globalPeak": null
+        "youtubeViews": 103810681
       },
       "note": "Follow-up single with its own MV; the English version “Baby It’s Both” features Ava Max."
     },
@@ -1742,12 +1715,9 @@
       "spotifyId": "75yAymNsjxzPPNG6LiIQ9P",
       "metrics": {
         "spotifyStreams": 65916586,
-        "spotifyDaily": 119013,
-        "youtubeViews": 40424449,
-        "circlePeak": 167,
-        "globalPeak": null
+        "youtubeViews": 40424449
       },
-      "note": "Japanese song for the film It Takes More Than a Pretty Face to Fall in Love; the Circle peak is the Korean version’s."
+      "note": "Japanese song for the film It Takes More Than a Pretty Face to Fall in Love."
     },
     {
       "title": "little monster",
@@ -1758,10 +1728,7 @@
       "spotifyId": "5MaPzLp2vwSqu8YyUZ4zR7",
       "metrics": {
         "spotifyStreams": 24799453,
-        "spotifyDaily": 47510,
-        "youtubeViews": 10422539,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": 10422539
       },
       "note": "Pre-release with a brand-film MV."
     },
@@ -1774,10 +1741,7 @@
       "spotifyId": "4p0uVFAXKUISu8yp9gNtWE",
       "metrics": {
         "spotifyStreams": 207988232,
-        "spotifyDaily": 405015,
-        "youtubeViews": 90130754,
-        "circlePeak": 15,
-        "globalPeak": 144
+        "youtubeViews": 90130754
       }
     },
     {
@@ -1789,10 +1753,7 @@
       "spotifyId": "0wFU2pYHZi45Ws1VD6aSJX",
       "metrics": {
         "spotifyStreams": 185045542,
-        "spotifyDaily": 444932,
-        "youtubeViews": 107102261,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": 107102261
       },
       "note": "Got its own MV in July 2025 and a remix with Sophie Powers."
     },
@@ -1804,10 +1765,7 @@
       "spotifyId": "1tO6hb9Ym7aTV8hJ31tLjr",
       "metrics": {
         "spotifyStreams": 26595612,
-        "spotifyDaily": 63064,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1818,10 +1776,7 @@
       "spotifyId": "3INETdToKVgt2vfp1wYBFw",
       "metrics": {
         "spotifyStreams": 28197676,
-        "spotifyDaily": 62536,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1832,10 +1787,7 @@
       "spotifyId": "59vn9z2EUT8GStAdmDNf3y",
       "metrics": {
         "spotifyStreams": 18616300,
-        "spotifyDaily": 40105,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Japanese song."
     },
@@ -1848,10 +1800,7 @@
       "spotifyId": "6VedlO2MtaEjAITax6vQyg",
       "metrics": {
         "spotifyStreams": 30514357,
-        "spotifyDaily": 69014,
-        "youtubeViews": 23765058,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 23765058
       },
       "note": "First Japanese single; #2 on Oricon."
     },
@@ -1863,10 +1812,7 @@
       "spotifyId": "7i3A3RHpnqoOBEX9GcP1Ms",
       "metrics": {
         "spotifyStreams": 6985017,
-        "spotifyDaily": 26480,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Promotional single."
     },
@@ -1878,10 +1824,7 @@
       "spotifyId": "6c1O24cKJUobRYCUcTsoOw",
       "metrics": {
         "spotifyStreams": 7135053,
-        "spotifyDaily": 24628,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Ending theme for Pokémon Horizons – Rising Hope."
     },
@@ -1894,10 +1837,7 @@
       "spotifyId": "1k0JAiH11gHL9dc5dfQjQr",
       "metrics": {
         "spotifyStreams": 274875096,
-        "spotifyDaily": 570265,
-        "youtubeViews": 80380550,
-        "circlePeak": 9,
-        "globalPeak": 60
+        "youtubeViews": 80380550
       }
     },
     {
@@ -1909,10 +1849,7 @@
       "spotifyId": "1zEDtR1s5RwARukQ28PHvT",
       "metrics": {
         "spotifyStreams": 31523580,
-        "spotifyDaily": 75749,
-        "youtubeViews": 11340959,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": 11340959
       },
       "note": "Got its own MV in February 2026."
     },
@@ -1925,10 +1862,7 @@
       "spotifyId": "4IwKLwKIWvIRkTM6QqoSYE",
       "metrics": {
         "spotifyStreams": 22587915,
-        "spotifyDaily": 70439,
-        "youtubeViews": 21870964,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 21870964
       },
       "note": "Japanese single; opening theme of the anime ’Tis Time for “Torture,” Princess season 2."
     },
@@ -1940,10 +1874,7 @@
       "spotifyId": "3Y2pwdrZKIOUqK0HvsWf0c",
       "metrics": {
         "spotifyStreams": 6095265,
-        "spotifyDaily": 26413,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Japanese anime theme (Magical Sisters LuluttoLilly); a Korean version followed."
     },
@@ -1955,10 +1886,7 @@
       "spotifyId": "06c1p8O0RF26U0jSGJ7Rbc",
       "metrics": {
         "spotifyStreams": 14925679,
-        "spotifyDaily": 54836,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1970,10 +1898,7 @@
       "spotifyId": "1D5L58KLBbceOynTP4DQnY",
       "metrics": {
         "spotifyStreams": 214783165,
-        "spotifyDaily": 984003,
-        "youtubeViews": 231620947,
-        "circlePeak": 2,
-        "globalPeak": 67
+        "youtubeViews": 231620947
       }
     },
     {
@@ -1984,10 +1909,7 @@
       "spotifyId": "16VomaSiUmaRdubMxh4FyY",
       "metrics": {
         "spotifyStreams": 19569587,
-        "spotifyDaily": 76852,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1998,10 +1920,7 @@
       "spotifyId": "6WSsc50Hxu1qK3qFpBfekj",
       "metrics": {
         "spotifyStreams": 10667487,
-        "spotifyDaily": 39121,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -2012,10 +1931,7 @@
       "spotifyId": "3nGm6agHE598KavgIyATy7",
       "metrics": {
         "spotifyStreams": 15353716,
-        "spotifyDaily": 68061,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -2028,10 +1944,7 @@
       "spotifyId": "6fl4Gu0lJm5hc8FM5JzCZD",
       "metrics": {
         "spotifyStreams": 258071898,
-        "spotifyDaily": 763941,
-        "youtubeViews": 216541869,
-        "circlePeak": 123,
-        "globalPeak": 23
+        "youtubeViews": 216541869
       },
       "note": "Joint English single with HYBE labelmates LE SSERAFIM and KATSEYE."
     },
@@ -2044,10 +1957,7 @@
       "spotifyId": "7rDleP2IpI5dpyzEcXcAUr",
       "metrics": {
         "spotifyStreams": 21295906,
-        "spotifyDaily": 117917,
-        "youtubeViews": 20779690,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": 20779690
       },
       "note": "Japanese single featuring two members of HANA; #4 on Oricon. A Korean version followed in August."
     },
@@ -2059,10 +1969,7 @@
       "spotifyId": "1hRZJgqpTb8VzSALbDSUrk",
       "metrics": {
         "spotifyStreams": 4489556,
-        "spotifyDaily": 42559,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Japanese anime theme song."
     },
@@ -2074,10 +1981,7 @@
       "spotifyId": "6CpYN9MxjHzzvcn71aQdMD",
       "metrics": {
         "spotifyStreams": 7031290,
-        "spotifyDaily": 95105,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -2088,10 +1992,7 @@
       "spotifyId": "6oTEeofndrgN1q7et4xypc",
       "metrics": {
         "spotifyStreams": 9580402,
-        "spotifyDaily": 156239,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -2103,10 +2004,7 @@
       "spotifyId": "0pMoUGdpD8nupNP1mSdZUn",
       "metrics": {
         "spotifyStreams": 52565170,
-        "spotifyDaily": 1371877,
-        "youtubeViews": 51619254,
-        "circlePeak": 4,
-        "globalPeak": 22
+        "youtubeViews": 51619254
       }
     },
     {
@@ -2117,10 +2015,7 @@
       "spotifyId": "1mre3HoVD50XwY02NvxKZZ",
       "metrics": {
         "spotifyStreams": 20399188,
-        "spotifyDaily": 465037,
-        "youtubeViews": null,
-        "circlePeak": "NC",
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -2131,10 +2026,7 @@
       "spotifyId": "1DFLm3LKaIYZwHsfKpwkQM",
       "metrics": {
         "spotifyStreams": 9873231,
-        "spotifyDaily": 7426,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "Kylie Cantrall song featuring Yunah and Minju."
     }
@@ -2179,8 +2071,7 @@
   "lastUpdated": "2026-12-02",
   "caveats": [
     "MV views are exact counts read from YouTube watch pages on 2026-12-02. “little monster” uses the “bomb” brand film (described as the little monster MV) and “Almond Chocolate” uses its Special Film, the only official video for the song.",
-    "Circle peaks come from Wikipedia’s Korean singles and “other charted songs” tables. Songs listed there with “—” are NC; “Super in Love” and “More” (Break Even b-sides) are not in any table, so their peaks are unknown (null). Japanese-only songs have no Circle Digital peak in the sources (null).",
-    "“Almond Chocolate” uses the Japanese original’s Spotify numbers and the Korean version’s Circle peak (#167). Korean versions of Almond Chocolate, Bubee, I Got Your Back and Swingin’ Magic, the English “Baby It’s Both” (Tick-Tack feat. Ava Max), the jellyous Sophie Powers version, sped-up versions, remixes and instrumentals are left out.",
+    "“Almond Chocolate” uses the Japanese original’s Spotify numbers. Korean versions of Almond Chocolate, Bubee, I Got Your Back and Swingin’ Magic, the English “Baby It’s Both” (Tick-Tack feat. Ava Max), the jellyous Sophie Powers version, sped-up versions, remixes and instrumentals are left out.",
     "Release dates for ALL FOR YOU (2025-12-16) and Bubee (2026-04-05) come from their Spotify pages.",
     "Positions: ILLIT have no official position list (kprofiles shows none), so only Iroha’s maknae role is listed."
   ]

@@ -1,10 +1,9 @@
 ---
 import { rankSongs, METRICS } from '../lib/ranking.mjs';
-import { compact, peak } from '../lib/format.mjs';
+import { compact } from '../lib/format.mjs';
 const { group, top = 15 } = Astro.props;
 const ranked = rankSongs(group.songs);
 const releaseTitle = Object.fromEntries(group.releases.map((r) => [r.id, r.title]));
-const fmt = (key, v) => (METRICS[key].kind === 'peak' ? peak(v) : compact(v));
 const tip = (r) =>
   Object.entries(METRICS)
     .map(([k, m]) => `${m.short}: ${r.parts[k] === null ? 'skipped (no data)' : (r.parts[k] * 100).toFixed(0) + '/100 × ' + m.weight}`)
@@ -43,7 +42,7 @@ const tip = (r) =>
               <span class="val">{r.score.toFixed(0)}</span>
             </td>
             {Object.keys(METRICS).map((k) => (
-              <td class={`num ${r.parts[k] === null ? 'muted' : ''}`}>{fmt(k, r.song.metrics[k])}</td>
+              <td class={`num ${r.parts[k] === null ? 'muted' : ''}`}>{compact(r.song.metrics[k])}</td>
             ))}
           </tr>
         ))}
