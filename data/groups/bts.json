@@ -284,15 +284,6 @@
           "shoot": "2021-03-10 twitter-update"
         },
         {
-          "url": "https://kpopping.com/documents/a1/4/210506-RM-Twitter-Update-BTS-documents-1.webp",
-          "alt": "RM — RM Twitter Update (BTS) (2021-05-06)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/210506-rm-twitter-update-bts",
-          "caption": "RM Twitter Update (BTS) · 2021-05-06",
-          "shoot": "2021-05-06 twitter-update"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/RM_x_Samsung_Galaxy_August_2021.jpg",
           "alt": "RM — RM x Samsung Galaxy August 2021",
           "credit": "Samsung Saudi Arabia",
@@ -300,15 +291,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:RM_x_Samsung_Galaxy_August_2021.jpg",
           "caption": "RM x Samsung Galaxy August 2021 · 2021-08-22",
           "shoot": "2021-08-22 rm-x-samsung-galaxy-august"
-        },
-        {
-          "url": "https://kpopping.com/documents/39/4/211219-RM-Instagram-Update-BTS-documents-1.jpeg",
-          "alt": "RM — RM Instagram Update (BTS) (2021-12-19)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/211219-RM-Instagram-Update-BTS",
-          "caption": "RM Instagram Update (BTS) · 2021-12-19",
-          "shoot": "2021-12-19 instagram-update"
         },
         {
           "url": "https://kpopping.com/documents/e8/5/220529-BTS-RM-at-Incheon-International-Airport-Departing-for-the-United-States-to-Attend-the-White-House-Invitation-documents-1.jpeg",
@@ -329,15 +311,6 @@
           "shoot": "2022-06-10 twitter-update"
         },
         {
-          "url": "https://kpopping.com/documents/88/1/220925-BTS-RM-Instagram-Update-documents-1.jpeg",
-          "alt": "RM — BTS RM Instagram Update (2022-09-25)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/220925-BTS-RM-Instagram-Update",
-          "caption": "BTS RM Instagram Update · 2022-09-25",
-          "shoot": "2022-09-25 instagram-update"
-        },
-        {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/RM_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg/960px-RM_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg",
           "alt": "RM — RM at the 2022 Fact Music Awards on October 8, 2022 (cropped)",
           "credit": "Btspurplegalaxy",
@@ -345,15 +318,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:RM_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg",
           "caption": "RM at the 2022 Fact Music Awards on October 8, 2022 (cropped) · 2022-10-08",
           "shoot": "2022-10-08 rm-at-the-2022-fact-music"
-        },
-        {
-          "url": "https://kpopping.com/documents/d8/4/221202-BTS-Twitter-Update-RM-documents-1.jpeg",
-          "alt": "RM — BTS Twitter Update - RM (2022-12-02)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/221202-BTS-Twitter-Update-RM",
-          "caption": "BTS Twitter Update - RM · 2022-12-02",
-          "shoot": "2022-12-02 twitter-update"
         },
         {
           "url": "https://kpopping.com/documents/b3/5/230602-BTS-RM-Instagram-Update-documents-1.jpeg",
@@ -372,15 +336,6 @@
           "sourceUrl": "https://kpopping.com/kpics/231019-bts-rm-at-incheon-international-airport",
           "caption": "BTS RM at Incheon International Airport · 2023-10-19",
           "shoot": "2023-10-19 at-incheon-international-airport"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg/960px-RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
-          "alt": "RM — RM at W Korea Love Your W, November 2023",
-          "credit": "K-POPIT 케이팝잇",
-          "license": "CC BY 3.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
-          "caption": "RM at W Korea Love Your W, November 2023 · 2023-11-24",
-          "shoot": "2023-11-24 rm-at-w-korea-love-your"
         },
         {
           "url": "https://kpopping.com/documents/bd/4/240802-BTS-RM-2024-Hwacheon-Tomato-Festival-Rehearsals-documents-1.jpeg",
@@ -417,6 +372,15 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
           "caption": "RM at W Korea Breast Cancer Campaign, 15 October 2025 · 2025-10-15",
           "shoot": "2025-10-15 rm-at-w-korea-breast-cancer"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg/960px-RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
+          "alt": "RM — RM at W Korea Love Your W, November 2023",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
+          "caption": "RM at W Korea Love Your W, November 2023 · 2023-11-24",
+          "shoot": "2023-11-24 rm-at-w-korea-love-your"
         }
       ]
     },
@@ -633,15 +597,6 @@
           "shoot": "2021-08-22 jin-x-samsung-galaxy-august"
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Jin_x_Samsung_Galaxy_August_2021_%281%29.jpg",
-          "alt": "Jin — Jin x Samsung Galaxy August 2021 (1)",
-          "credit": "Samsung Saudi Arabia",
-          "license": "CC BY 3.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jin_x_Samsung_Galaxy_August_2021_%281%29.jpg",
-          "caption": "Jin x Samsung Galaxy August 2021 (1) · 2021-08-22",
-          "shoot": "2021-08-22 jin-x-samsung-galaxy-august-2021"
-        },
-        {
           "url": "https://kpopping.com/documents/53/3/211203-BTS-JIN-TWITTER-UPDATE-documents-1.jpeg",
           "alt": "Jin — BTS JIN TWITTER UPDATE (2021-12-03)",
           "credit": "kpopping (photo)",
@@ -669,24 +624,6 @@
           "shoot": "2022-11-06 instagram-update"
         },
         {
-          "url": "https://kpopping.com/documents/03/2/230122-BTS-Weverse-Update-Happy-Lunar-New-Year-2023-Jin-documents-1.jpeg",
-          "alt": "Jin — BTS Weverse Update - Happy Lunar New Year 2023 | Jin (2023-01-22)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/230122-BTS-Weverse-Update-Happy-Lunar-New-Year-2023-Jin",
-          "caption": "BTS Weverse Update - Happy Lunar New Year 2023 | Jin · 2023-01-22",
-          "shoot": "2023-01-22 weverse-update-happy-lunar-new"
-        },
-        {
-          "url": "https://kpopping.com/documents/79/0/230806-BTS-Jin-Instagram-Update-documents-1.jpeg",
-          "alt": "Jin — BTS Jin Instagram Update (2023-08-06)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/230806-BTS-Jin-Instagram-Update",
-          "caption": "BTS Jin Instagram Update · 2023-08-06",
-          "shoot": "2023-08-06 instagram-update"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/BTS_Jin_on_June_12%2C_2024_%281%29.jpg",
           "alt": "Jin — BTS Jin on June 12, 2024 (1)",
           "credit": "K-POPIT 케이팝잇",
@@ -712,15 +649,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:BTS%27_Jin_Airport_Departure%2C_July_11%2C_2024_%281%29.png",
           "caption": "BTS' Jin Airport Departure, July 11, 2024 (1) · 2024-07-11",
           "shoot": "2024-07-11 bts-jin-airport-departure-july-11"
-        },
-        {
-          "url": "https://kpopping.com/documents/8c/0/240716-BTS-JIn-at-Incheon-International-Airport-documents-1.jpeg",
-          "alt": "Jin — BTS JIn at Incheon International Airport (2024-07-16)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/240716-BTS-JIn-at-Incheon-International-Airport",
-          "caption": "BTS JIn at Incheon International Airport · 2024-07-16",
-          "shoot": "2024-07-16 at-incheon-international-airport"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/BTS_Jin_at_%22Kian%27s_Bizarre_B%26B%22_press_conference%2C_15_April_2025_01.png/960px-BTS_Jin_at_%22Kian%27s_Bizarre_B%26B%22_press_conference%2C_15_April_2025_01.png",
@@ -1045,33 +973,6 @@
           "shoot": "2021-09-20 twitter-update"
         },
         {
-          "url": "https://kpopping.com/documents/32/0/220430-Suga-Instagram-Update-documents-1.jpeg",
-          "alt": "Suga — Suga Instagram Update (2022-04-30)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/220430-Suga-Instagram-Update",
-          "caption": "Suga Instagram Update · 2022-04-30",
-          "shoot": "2022-04-30 instagram-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/c9/2/220930-BTS-Suga-at-NBA-Japan-2022-documents-1.jpeg",
-          "alt": "Suga — BTS Suga at NBA Japan 2022 (2022-09-30)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/220930-BTS-Suga-at-NBA-Japan",
-          "caption": "BTS Suga at NBA Japan 2022 · 2022-09-30",
-          "shoot": "2022-09-30 at-nba-japan-2022"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Suga_for_Valentino_and_Marie_Claire_Korea_05.jpg/960px-Suga_for_Valentino_and_Marie_Claire_Korea_05.jpg",
-          "alt": "Suga — Suga for Valentino and Marie Claire Korea 05",
-          "credit": "Marie Claire Korea",
-          "license": "CC BY 3.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suga_for_Valentino_and_Marie_Claire_Korea_05.jpg",
-          "caption": "Suga for Valentino and Marie Claire Korea 05 · 2023-04-21",
-          "shoot": "2023-04-21 suga-for-valentino-and-marie-claire"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Suga_for_Marie_Claire_Korea%2C_May_2023_issue_05_%28cropped%29.png",
           "alt": "Suga — Suga for Marie Claire Korea, May 2023 issue 05 (cropped)",
           "credit": "Marie Claire Korea",
@@ -1079,15 +980,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suga_for_Marie_Claire_Korea%2C_May_2023_issue_05_%28cropped%29.png",
           "caption": "Suga for Marie Claire Korea, May 2023 issue 05 (cropped) · 2023-04-25",
           "shoot": "2023-04-25 suga-for-marie-claire-korea-may"
-        },
-        {
-          "url": "https://kpopping.com/documents/82/1/230523-Suga-Instagram-Update-documents-1.jpeg",
-          "alt": "Suga — Suga Instagram Update (2023-05-23)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/230523-Suga-Instagram-Update",
-          "caption": "Suga Instagram Update · 2023-05-23",
-          "shoot": "2023-05-23 instagram-update"
         },
         {
           "url": "https://kpopping.com/documents/7b/1/230804-AGUST-D-TOUR-D-DAY-THE-FINAL-In-Seoul-Day-1-documents-1.jpeg",
@@ -1108,22 +1000,13 @@
           "shoot": "2025-03-09 x-update"
         },
         {
-          "url": "https://cdn.kpopping.com/kpics/2026/09/1790479279147-hdae29-2.jpg",
-          "alt": "Suga — Suga Instagram Update (2026-03-23)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/260323-suga-instagram-update",
-          "caption": "Suga Instagram Update · 2026-03-23",
-          "shoot": "2026-03-23 instagram-update"
-        },
-        {
-          "url": "https://cdn.kpopping.com/kpics/2026/10/1792479782249-k1fl7q-0.jpg",
-          "alt": "Suga — Suga Instagram Update (2026-10-20)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/261020-suga-instagram-update",
-          "caption": "Suga Instagram Update · 2026-10-20",
-          "shoot": "2026-10-20 instagram-update"
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Suga_for_Valentino_and_Marie_Claire_Korea_05.jpg/960px-Suga_for_Valentino_and_Marie_Claire_Korea_05.jpg",
+          "alt": "Suga — Suga for Valentino and Marie Claire Korea 05",
+          "credit": "Marie Claire Korea",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suga_for_Valentino_and_Marie_Claire_Korea_05.jpg",
+          "caption": "Suga for Valentino and Marie Claire Korea 05 · 2023-04-21",
+          "shoot": "2023-04-21 suga-for-valentino-and-marie-claire"
         }
       ]
     },
@@ -1403,24 +1286,6 @@
           "shoot": "2023-01-18 instagram-update"
         },
         {
-          "url": "https://kpopping.com/documents/8f/1/230806-BTS-j-hope-Instagram-Update-documents-1.jpeg",
-          "alt": "j-hope — BTS j-hope Instagram Update (2023-08-06)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/230806-BTS-j-hope-Instagram-Update",
-          "caption": "BTS j-hope Instagram Update · 2023-08-06",
-          "shoot": "2023-08-06 instagram-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/2f/2/240406-J-hope-Instagram-Update-documents-1.jpeg",
-          "alt": "j-hope — J-hope Instagram Update (2024-04-06)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/240406-J-hope-Instagram-Update",
-          "caption": "J-hope Instagram Update · 2024-04-06",
-          "shoot": "2024-04-06 instagram-update"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/BTS_J-Hope_military_discharge%2C_17_October_2024_01.png",
           "alt": "j-hope — BTS J-Hope military discharge, 17 October 2024 01",
           "credit": "K-POPIT 케이팝잇 TV10",
@@ -1464,15 +1329,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-Hope_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
           "caption": "J-Hope at W Korea Breast Cancer Campaign, 15 October 2025 · 2025-10-15",
           "shoot": "2025-10-15 j-hope-at-w-korea-breast"
-        },
-        {
-          "url": "https://kpopping.com/documents/e2/5/251205-j-hope-Instagram-Update-documents-1.jpeg",
-          "alt": "j-hope — j-hope Instagram Update (2025-12-05)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/251205-j-hope-Instagram-Update",
-          "caption": "j-hope Instagram Update · 2025-12-05",
-          "shoot": "2025-12-05 instagram-update"
         }
       ]
     },
@@ -1689,24 +1545,6 @@
           "shoot": "2019-04-17 park-ji-min-at-map-of"
         },
         {
-          "url": "https://kpopping.com/documents/1e/3/200113-BTS-Jimin-Weverse-Update-ARMY-ZIP-BTS-CINEMA-About-Young-Forever-Mono-documents-1.jpeg",
-          "alt": "Jimin — BTS Jimin Weverse Update - [ARMY ZIP] BTS CINEMA - About \"Young Forever: Mono\" (2020-01-13)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/200113-BTS-Jimin-Weverse-Update-ARMY-ZIP-BTS-CINEMA-About-Young-Forever-Mono",
-          "caption": "BTS Jimin Weverse Update - [ARMY ZIP] BTS CINEMA - About \"Young Forever: Mono\" · 2020-01-13",
-          "shoot": "2020-01-13 weverse-update-army-zip-cinema"
-        },
-        {
-          "url": "https://kpopping.com/documents/6d/4/EgZypfMUMAIIK8O.webp",
-          "alt": "Jimin — BTS Twitter Update - Jimin (2020-08-27)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/200827-bts-twitter-update-jimin",
-          "caption": "BTS Twitter Update - Jimin · 2020-08-27",
-          "shoot": "2020-08-27 twitter-update"
-        },
-        {
           "url": "https://kpopping.com/documents/d5/1/210310-BTS-Official-Twitter-Jimin-documents-1.webp",
           "alt": "Jimin — BTS Official Twitter - Jimin (2021-03-10)",
           "credit": "kpopping (photo)",
@@ -1734,33 +1572,6 @@
           "shoot": "2021-09-21 twitter-update"
         },
         {
-          "url": "https://kpopping.com/documents/1b/1/220610-BTS-Jimin-SNS-Update-documents-1.jpeg",
-          "alt": "Jimin — BTS Jimin SNS Update (2022-06-10)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/220610-BTS-Jimin-SNS-Update",
-          "caption": "BTS Jimin SNS Update · 2022-06-10",
-          "shoot": "2022-06-10 sns-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/2b/5/221025-Jimin-Instagram-Update-documents-1.jpeg",
-          "alt": "Jimin — Jimin Instagram Update (2022-10-25)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/221025-Jimin-Instagram-Update",
-          "caption": "Jimin Instagram Update · 2022-10-25",
-          "shoot": "2022-10-25 instagram-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/18/1/230224-Jimin-instagram-update-documents-1.jpeg",
-          "alt": "Jimin — Jimin instagram update (2023-02-24)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/230224-Jimin-instagram-update",
-          "caption": "Jimin instagram update · 2023-02-24",
-          "shoot": "2023-02-24 instagram-update"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Jimin_on_the_way_to_SBS_Radio%2C_31_March_2023_%281%29.jpg",
           "alt": "Jimin — Jimin on the way to SBS Radio, 31 March 2023 (1)",
           "credit": "K-POPIT 케이팝잇 TV10",
@@ -1779,24 +1590,6 @@
           "shoot": "2023-09-06 instagram-update"
         },
         {
-          "url": "https://kpopping.com/documents/8a/3/240719-Melon-Magazine-BTS-Jimin-MUSE-Melon-Exclusive-Cut-documents-1.jpeg",
-          "alt": "Jimin — Melon Magazine - BTS Jimin - 'MUSE' Melon Exclusive Cut (2024-07-19)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/240719-Melon-Magazine-BTS-Jimin-MUSE-Melon-Exclusive-Cut",
-          "caption": "Melon Magazine - BTS Jimin - 'MUSE' Melon Exclusive Cut · 2024-07-19",
-          "shoot": "2024-07-19 melon-magazine-muse-melon-exclusive"
-        },
-        {
-          "url": "https://kpopping.com/documents/36/3/250319-Jimin-Instagram-Update-documents-1.jpeg",
-          "alt": "Jimin — Jimin Instagram Update (2025-03-19)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/250319-Jimin-Instagram-Update",
-          "caption": "Jimin Instagram Update · 2025-03-19",
-          "shoot": "2025-03-19 instagram-update"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Jimin_at_the_Paris_Fashion_Week%2C_1_October_2025.png",
           "alt": "Jimin — Jimin at the Paris Fashion Week, 1 October 2025",
           "credit": "Marie Claire Korea",
@@ -1804,15 +1597,6 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jimin_at_the_Paris_Fashion_Week%2C_1_October_2025.png",
           "caption": "Jimin at the Paris Fashion Week, 1 October 2025 · 2025-10-01",
           "shoot": "2025-10-01 jimin-at-the-paris-fashion-week"
-        },
-        {
-          "url": "https://cdn.kpopping.com/kpics/2026/05/1779997767309-h3emk7-0.jpg",
-          "alt": "Jimin — Jimin Instagram Update (2025-12-06)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/251206-jimin-instagram-update",
-          "caption": "Jimin Instagram Update · 2025-12-06",
-          "shoot": "2025-12-06 instagram-update"
         }
       ]
     },
@@ -2019,24 +1803,6 @@
           "shoot": "2020-02-16 black-swan-unseen-outtakes"
         },
         {
-          "url": "https://kpopping.com/documents/11/1/IMG_20200901_185113.webp",
-          "alt": "V — V Twitter Update (BTS) (2020-09-01)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/200901-v-twitter-update-bts",
-          "caption": "V Twitter Update (BTS) · 2020-09-01",
-          "shoot": "2020-09-01 twitter-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/55/0/0000072713_001_20201218084649046.webp",
-          "alt": "V — BTS V - Dicon Photoshoot by Naver x Dispatch (2020-12-18)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/201218-bts-v-dicon-photoshoot-by-naver-x-dispatch",
-          "caption": "BTS V - Dicon Photoshoot by Naver x Dispatch · 2020-12-18",
-          "shoot": "2020-12-18 dicon-photoshoot-by-naver-x"
-        },
-        {
           "url": "https://kpopping.com/documents/bc/3/210310-BTS-Official-Twitter-V-documents-1.webp",
           "alt": "V — BTS Official Twitter - V (2021-03-10)",
           "credit": "kpopping (photo)",
@@ -2073,15 +1839,6 @@
           "shoot": "2022-06-24 220624"
         },
         {
-          "url": "https://kpopping.com/documents/9c/5/220901-BTS-V-at-Incheon-International-Airport-documents-1.jpeg",
-          "alt": "V — BTS V at Incheon International Airport (2022-09-01)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/220901-BTS-V-at-Incheon-International-Airport",
-          "caption": "BTS V at Incheon International Airport · 2022-09-01",
-          "shoot": "2022-09-01 at-incheon-international-airport"
-        },
-        {
           "url": "https://kpopping.com/documents/58/2/230612-BTS-V-at-Incheon-International-Airport-documents-1.jpeg",
           "alt": "V — BTS V at Incheon International Airport (2023-06-12)",
           "credit": "kpopping (photoshoot)",
@@ -2109,24 +1866,6 @@
           "shoot": "2024-02-08 military-unit-deployment"
         },
         {
-          "url": "https://kpopping.com/documents/a4/0/241205-BTS-V-Instagram-Update-documents-1.jpeg",
-          "alt": "V — BTS V Instagram Update (2024-12-05)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/241205-BTS-V-Instagram-Update",
-          "caption": "BTS V Instagram Update · 2024-12-05",
-          "shoot": "2024-12-05 instagram-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/cf/2/250826-BTS-OFFICIAL-X-UPDATE-V-documents-1.jpeg",
-          "alt": "V — BTS OFFICIAL X UPDATE | V (2025-08-26)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/250826-BTS-OFFICIAL-X-UPDATE-V",
-          "caption": "BTS OFFICIAL X UPDATE | V · 2025-08-26",
-          "shoot": "2025-08-26 official-x-update"
-        },
-        {
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/BTS%27s_V_20251004_04.jpg",
           "alt": "V — BTS's V 20251004 04",
           "credit": "티비텐",
@@ -2136,15 +1875,6 @@
           "shoot": "2025-10-04 bts-s-v-20251004"
         },
         {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/V_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png/960px-V_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
-          "alt": "V — V at W Korea Breast Cancer Campaign, 15 October 2025",
-          "credit": "TV10",
-          "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:V_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
-          "caption": "V at W Korea Breast Cancer Campaign, 15 October 2025 · 2025-10-15",
-          "shoot": "2025-10-15 v-at-w-korea-breast-cancer"
-        },
-        {
           "url": "https://cdn.kpopping.com/kpics/2026/04/1775908410297-jaas4t-0.jpg",
           "alt": "V — V at BTS World Tour “ARIRANG” in Goyang D2 (2026-04-11)",
           "credit": "kpopping (photo)",
@@ -2152,6 +1882,15 @@
           "sourceUrl": "https://kpopping.com/kpics/260411-v-at-bts-world-tour-arirang-in-goyang-d2",
           "caption": "V at BTS World Tour “ARIRANG” in Goyang D2 · 2026-04-11",
           "shoot": "2026-04-11 at-world-tour-arirang-in"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/V_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png/960px-V_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
+          "alt": "V — V at W Korea Breast Cancer Campaign, 15 October 2025",
+          "credit": "TV10",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:V_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
+          "caption": "V at W Korea Breast Cancer Campaign, 15 October 2025 · 2025-10-15",
+          "shoot": "2025-10-15 v-at-w-korea-breast-cancer"
         }
       ]
     },
@@ -2280,15 +2019,6 @@
           "shoot": "2015-12-11 jeon-jung-kook-at-a-fansigning"
         },
         {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Jeon_Jung-kook_atAJ_FES_BB_special_live_in_Japan%2C_14_June_2016_05.jpg/960px-Jeon_Jung-kook_atAJ_FES_BB_special_live_in_Japan%2C_14_June_2016_05.jpg",
-          "alt": "Jung Kook — Jeon Jung-kook atAJ FES BB special live in Japan, 14 June 2016 05",
-          "credit": "Heavenly Moment 97",
-          "license": "CC BY 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeon_Jung-kook_atAJ_FES_BB_special_live_in_Japan%2C_14_June_2016_05.jpg",
-          "caption": "Jeon Jung-kook atAJ FES BB special live in Japan, 14 June 2016 05 · 2016-06-14",
-          "shoot": "2016-06-14 jeon-jung-kook-ataj-fes-bb"
-        },
-        {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Jeon_Jung-kook_on_25_July_2016.jpg/960px-Jeon_Jung-kook_on_25_July_2016.jpg",
           "alt": "Jung Kook — Jeon Jung-kook on 25 July 2016",
           "credit": "Heavenly Moment 97",
@@ -2397,24 +2127,6 @@
           "shoot": "2021-08-22 jungkook-x-samsung-galaxy-august"
         },
         {
-          "url": "https://kpopping.com/documents/cc/5/211206-Jungkook-Instagram-Update-documents-1.jpeg",
-          "alt": "Jung Kook — Jungkook Instagram Update (2021-12-06)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/211206-Jungkook-Instagram-Update",
-          "caption": "Jungkook Instagram Update · 2021-12-06",
-          "shoot": "2021-12-06 instagram-update"
-        },
-        {
-          "url": "https://kpopping.com/documents/38/2/220313-Jungkook-Instagram-Update-documents-1.jpeg",
-          "alt": "Jung Kook — Jungkook Instagram Update (2022-03-13)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/220313-Jungkook-Instagram-Update",
-          "caption": "Jungkook Instagram Update · 2022-03-13",
-          "shoot": "2022-03-13 instagram-update"
-        },
-        {
           "url": "https://kpopping.com/documents/b3/3/221027-BTS-Jungkook-at-Gimpo-International-Airport-documents-1.jpeg",
           "alt": "Jung Kook — BTS Jungkook at Gimpo International Airport (2022-10-27)",
           "credit": "kpopping (photoshoot)",
@@ -2442,15 +2154,6 @@
           "shoot": "2023-07-30 seven-feat-latto-at-inkigayo"
         },
         {
-          "url": "https://kpopping.com/documents/23/4/240901-BTS-TWITTER-UPDATE-JUNGKOOK-documents-1.jpeg",
-          "alt": "Jung Kook — BTS TWITTER UPDATE - JUNGKOOK (2024-09-01)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/240901-BTS-TWITTER-UPDATE-JUNGKOOK",
-          "caption": "BTS TWITTER UPDATE - JUNGKOOK · 2024-09-01",
-          "shoot": "2024-09-01 twitter-update"
-        },
-        {
           "url": "https://kpopping.com/documents/05/0/250611-JUNGKOOK-at-Yeoncheon-Public-Stadium-for-Official-Military-Discharge-documents-1.jpeg",
           "alt": "Jung Kook — JUNGKOOK at Yeoncheon Public Stadium for Official Military Discharge (2025-06-11)",
           "credit": "kpopping (photoshoot)",
@@ -2458,15 +2161,6 @@
           "sourceUrl": "https://kpopping.com/kpics/250611-JUNGKOOK-at-Yeoncheon-Public-Stadium-for-Official-Military-Discharge",
           "caption": "JUNGKOOK at Yeoncheon Public Stadium for Official Military Discharge · 2025-06-11",
           "shoot": "2025-06-11 at-yeoncheon-public-stadium-for"
-        },
-        {
-          "url": "https://kpopping.com/documents/75/1/251027-Jungkook-at-VIP-Premiere-The-First-Ride-documents-1.jpeg",
-          "alt": "Jung Kook — Jungkook at VIP Premiere ‘The First Ride’ (2025-10-27)",
-          "credit": "kpopping (photoshoot)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/251027-Jungkook-at-VIP-Premiere-The-First-Ride",
-          "caption": "Jungkook at VIP Premiere ‘The First Ride’ · 2025-10-27",
-          "shoot": "2025-10-27 at-vip-premiere-the-first"
         },
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jung_Kook_of_BTS%2C_February_12%2C_2026_%283%29.png/960px-Jung_Kook_of_BTS%2C_February_12%2C_2026_%283%29.png",
@@ -2478,15 +2172,6 @@
           "shoot": "2026-02-12 jung-kook-of-bts-february-12"
         },
         {
-          "url": "https://cdn.kpopping.com/kpics/2026/04/1775908440051-wfkteo-0.jpg",
-          "alt": "Jung Kook — Jungkook at BTS World Tour “ARIRANG” in Goyang D2 (2026-04-11)",
-          "credit": "kpopping (photo)",
-          "license": "Fan/press photo, hotlinked with credit",
-          "sourceUrl": "https://kpopping.com/kpics/260411-jungkook-at-bts-world-tour-arirang-in-goyang-d2",
-          "caption": "Jungkook at BTS World Tour “ARIRANG” in Goyang D2 · 2026-04-11",
-          "shoot": "2026-04-11 at-world-tour-arirang-in"
-        },
-        {
           "url": "https://cdn.kpopping.com/kpics/2026/11/1793793752208-u6ed50-0.jpg",
           "alt": "Jung Kook — Jungkook Instagram Update (2026-11-04)",
           "credit": "kpopping (photo)",
@@ -2494,6 +2179,15 @@
           "sourceUrl": "https://kpopping.com/kpics/261104-jungkook-instagram-update",
           "caption": "Jungkook Instagram Update · 2026-11-04",
           "shoot": "2026-11-04 instagram-update"
+        },
+        {
+          "url": "https://cdn.kpopping.com/kpics/2026/04/1775908440051-wfkteo-0.jpg",
+          "alt": "Jung Kook — Jungkook at BTS World Tour “ARIRANG” in Goyang D2 (2026-04-11)",
+          "credit": "kpopping (photo)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260411-jungkook-at-bts-world-tour-arirang-in-goyang-d2",
+          "caption": "Jungkook at BTS World Tour “ARIRANG” in Goyang D2 · 2026-04-11",
+          "shoot": "2026-04-11 at-world-tour-arirang-in"
         }
       ]
     }
