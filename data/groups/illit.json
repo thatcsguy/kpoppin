@@ -1,0 +1,1260 @@
+{
+  "slug": "illit",
+  "name": "ILLIT",
+  "hangul": "아일릿",
+  "agency": "BELIFT LAB (HYBE)",
+  "debut": "2024-03-25",
+  "debutSong": "Magnetic",
+  "fandom": "GLLIT (글릿)",
+  "tagline": "HYBE’s five-member girl group whose debut “Magnetic” was one of the biggest K-pop debut songs ever: dreamy, catchy pop about being a teenage girl.",
+  "intro": "ILLIT were formed on the 2023 survival show R U Next? and debuted in March 2024 with “Magnetic”, which topped the Circle Digital Chart, made them the fastest K-pop act to enter the Billboard Hot 100 and is still one of the most-streamed K-pop debut songs. Their sound is light, playful pop with a “relatable teenager” concept rather than a complicated storyline. Since then they have had hits with “Cherish (My Love)”, “NOT CUTE ANYMORE” and “It’s Me”, become popular in Japan with Japanese singles and anime themes, and joined LE SSERAFIM and KATSEYE on “ICONIC BY MISTAKE” (2026). The members are Yunah, Minju, Moka, Wonhee and Iroha; Moka and Iroha are Japanese.",
+  "startHere": [
+    {
+      "title": "Magnetic",
+      "why": "Their debut and biggest hit: a #1 in Korea and their most-streamed and most-viewed song by far."
+    },
+    {
+      "title": "It's Me",
+      "why": "Their 2026 comeback hit (#2 in Korea), with a huge, fast-growing MV."
+    },
+    {
+      "title": "NOT CUTE ANYMORE",
+      "why": "A cheeky change of image that went top 10 in Korea and became a big streaming hit."
+    },
+    {
+      "title": "Lucky Girl Syndrome",
+      "why": "Fan-favourite debut b-side that charted in Korea and got its own MV."
+    },
+    {
+      "title": "Cherish (My Love)",
+      "why": "Bright, bouncy title track from their second EP."
+    },
+    {
+      "title": "You’re Under Arrest (체포하겠어)",
+      "why": "Their newest title track (October 2026), already a top-5 hit in Korea."
+    }
+  ],
+  "formerMembers": [
+    {
+      "name": "Youngseo",
+      "left": "2024-01",
+      "note": "Picked on R U Next? but left before debut."
+    }
+  ],
+  "members": [
+    {
+      "id": "yunah",
+      "stageName": "Yunah",
+      "hangul": "윤아",
+      "birthName": "Roh Yun-ah (노윤아)",
+      "birthday": "2004-01-15",
+      "birthplace": "Chungju, South Korea",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "168",
+      "mbti": "ENFP",
+      "symbol": "🐆 Cheetah",
+      "color": "#e5484d",
+      "recognitionTips": [
+        "The tallest member and the oldest (born January 2004).",
+        "Trained for about five years before R U Next?, the longest of all the contestants.",
+        "Featured with Minju on Kylie Cantrall’s “See U Tonight” (2025)."
+      ],
+      "facts": [
+        "Picked for the group by the producers on R U Next?, and the last member revealed.",
+        "Her role model is Seulgi of Red Velvet."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AYunah"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Yunah"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ILLIT%20Yunah"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/ILLIT_Yunah_February_2024.png/960px-ILLIT_Yunah_February_2024.png",
+          "alt": "Yunah — ILLIT Yunah February 2024",
+          "credit": "https://www.youtube.com/@_TV10 티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Yunah_February_2024.png",
+          "caption": "ILLIT Yunah February 2024 · 2024-02-26",
+          "shoot": "2024-02-26 illit-yunah-february"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/ILLIT_Yunah_at_Canada_Goose_Photo_Call.png",
+          "alt": "Yunah — ILLIT Yunah at Canada Goose Photo Call",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Yunah_at_Canada_Goose_Photo_Call.png",
+          "caption": "ILLIT Yunah at Canada Goose Photo Call · 2024-12-11",
+          "shoot": "2024-12-11 illit-yunah-at-canada-goose-photo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/251106_Noh_Yunah_from_ILLIT.png",
+          "alt": "Yunah — 251106 Noh Yunah from ILLIT",
+          "credit": "theMEGASTUDY",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:251106_Noh_Yunah_from_ILLIT.png",
+          "caption": "251106 Noh Yunah from ILLIT · 2025-11-06",
+          "shoot": "2025-11-06 251106-noh-yunah-from-illit"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/03102026_ILLIT_Yunah_Airport_Departure_1.png/960px-03102026_ILLIT_Yunah_Airport_Departure_1.png",
+          "alt": "Yunah — 03102026 ILLIT Yunah Airport Departure 1",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:03102026_ILLIT_Yunah_Airport_Departure_1.png",
+          "caption": "03102026 ILLIT Yunah Airport Departure 1 · 2026-10-03",
+          "shoot": "2026-10-03 03102026-illit-yunah-airport-departure"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/29102026_ILLIT_TOP_TEN_AWARDS.png/960px-29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "alt": "Yunah — 29102026 ILLIT TOP TEN AWARDS",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "caption": "29102026 ILLIT TOP TEN AWARDS · 2026-10-29",
+          "shoot": "2026-10-29 29102026-illit-top-ten-awards"
+        }
+      ]
+    },
+    {
+      "id": "minju",
+      "stageName": "Minju",
+      "hangul": "민주",
+      "birthName": "Park Min-ju (박민주)",
+      "birthday": "2004-05-11",
+      "birthplace": "Namyangju, South Korea",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "163",
+      "mbti": "ISTP",
+      "symbol": "🐰 Bunny",
+      "color": "#f5c518",
+      "recognitionTips": [
+        "One of the two oldest members, born four months after Yunah.",
+        "A former YG Entertainment trainee who is close to the BABYMONSTER members.",
+        "Plays the violin; her nickname is Mandu (dumpling)."
+      ],
+      "facts": [
+        "Chosen on R U Next? by both fan votes and the producers.",
+        "Featured with Yunah on Kylie Cantrall’s “See U Tonight” (2025)."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3APark_Min-ju"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Minju6"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ILLIT%20Minju"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/ILLIT_Minju_February_2024_%28cropped_37%25_horizontally%2C_37%25_vertically%2C_60%25_areawise%2C_brightness_-5%2C_contrast_6%2C_saturation_17_using_CropTool2_with_precise_mode%29.png",
+          "alt": "Minju — ILLIT Minju February 2024 (cropped 37% horizontally, 37% vertically, 60% areawise, brightness -5, contrast 6, saturation 17 using CropTool2 with precise mode)",
+          "credit": "https://www.youtube.com/@_TV10 티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Minju_February_2024_%28cropped_37%25_horizontally%2C_37%25_vertically%2C_60%25_areawise%2C_brightness_-5%2C_contrast_6%2C_saturation_17_using_CropTool2_with_precise_mode%29.png",
+          "caption": "ILLIT Minju February 2024 (cropped 37% horizontally, 37% vertically, 60% areawise, brightness -5, contrast 6, saturation 17 using CropTool2 with precise mode) · 2024-02-26",
+          "shoot": "2024-02-26 illit-minju-february"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/07072026_ILLIT_MINJU_Kerastase_PhotoCall_1.png/960px-07072026_ILLIT_MINJU_Kerastase_PhotoCall_1.png",
+          "alt": "Minju — 07072026 ILLIT MINJU Kerastase PhotoCall 1",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:07072026_ILLIT_MINJU_Kerastase_PhotoCall_1.png",
+          "caption": "07072026 ILLIT MINJU Kerastase PhotoCall 1 · 2026-07-07",
+          "shoot": "2026-07-07 07072026-illit-minju-kerastase-photocall"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/27082026_Min-ju_ILLIT_Airport_Departure_1.png/960px-27082026_Min-ju_ILLIT_Airport_Departure_1.png",
+          "alt": "Minju — 27082026 Min-ju ILLIT Airport Departure 1",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:27082026_Min-ju_ILLIT_Airport_Departure_1.png",
+          "caption": "27082026 Min-ju ILLIT Airport Departure 1 · 2026-08-14",
+          "shoot": "2026-08-14 27082026-min-ju-illit-airport-departure"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/29102026_ILLIT_TOP_TEN_AWARDS.png/960px-29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "alt": "Minju — 29102026 ILLIT TOP TEN AWARDS",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "caption": "29102026 ILLIT TOP TEN AWARDS · 2026-10-29",
+          "shoot": "2026-10-29 29102026-illit-top-ten-awards"
+        }
+      ]
+    },
+    {
+      "id": "moka",
+      "stageName": "Moka",
+      "hangul": "모카",
+      "birthName": "Sakai Moka (さかい もか)",
+      "birthday": "2004-10-08",
+      "birthplace": "Fukuoka, Japan",
+      "nationality": "Japanese",
+      "positions": [],
+      "heightCm": "162",
+      "mbti": "ISFP",
+      "symbol": "☕ Coffee",
+      "color": "#8e6bd6",
+      "recognitionTips": [
+        "One of the two Japanese members (with Iroha), and the older of the two.",
+        "The members call her the group’s “mum”.",
+        "Was on and off hiatus for her health for much of 2026 (April to November), so she is missing from some 2026 stages."
+      ],
+      "facts": [
+        "Picked by the producers on R U Next?.",
+        "Her role models are her parents and Jennie of BLACKPINK."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3ASakai_Moka"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Moka"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ILLIT%20Moka"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/ILLIT_Moka_at_Canada_Goose_Photo_Call.png",
+          "alt": "Moka — ILLIT Moka at Canada Goose Photo Call",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Moka_at_Canada_Goose_Photo_Call.png",
+          "caption": "ILLIT Moka at Canada Goose Photo Call · 2024-12-11",
+          "shoot": "2024-12-11 illit-moka-at-canada-goose-photo"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/251106_Sakai_Moka_from_ILLIT.png",
+          "alt": "Moka — 251106 Sakai Moka from ILLIT",
+          "credit": "theMEGASTUDY",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:251106_Sakai_Moka_from_ILLIT.png",
+          "caption": "251106 Sakai Moka from ILLIT · 2025-11-06",
+          "shoot": "2025-11-06 251106-sakai-moka-from-illit"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/26022026_ILLIT_MOKA_Estee_Lauder_1.png/960px-26022026_ILLIT_MOKA_Estee_Lauder_1.png",
+          "alt": "Moka — 26022026 ILLIT MOKA Estee Lauder 1",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:26022026_ILLIT_MOKA_Estee_Lauder_1.png",
+          "caption": "26022026 ILLIT MOKA Estee Lauder 1 · 2026-02-26",
+          "shoot": "2026-02-26 26022026-illit-moka-estee-lauder"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/ILLIT_MOKA_Estee_Lauder_%28cropped_56%25_horizontally%2C_40%25_vertically%2C_74%25_areawise%2C_brightness_3%2C_saturation_-1_using_CropTool2%29.png",
+          "alt": "Moka — ILLIT MOKA Estee Lauder (cropped 56% horizontally, 40% vertically, 74% areawise, brightness 3, saturation -1 using CropTool2)",
+          "credit": "티비텐",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_MOKA_Estee_Lauder_%28cropped_56%25_horizontally%2C_40%25_vertically%2C_74%25_areawise%2C_brightness_3%2C_saturation_-1_using_CropTool2%29.png",
+          "caption": "ILLIT MOKA Estee Lauder (cropped 56% horizontally, 40% vertically, 74% areawise, brightness 3, saturation -1 using CropTool2) · 2026-02-26",
+          "shoot": "2026-02-26 illit-moka-estee-lauder"
+        }
+      ]
+    },
+    {
+      "id": "wonhee",
+      "stageName": "Wonhee",
+      "hangul": "원희",
+      "birthName": "Lee Won-hee (이원희)",
+      "birthday": "2007-06-26",
+      "birthplace": "Busan, South Korea (raised in Changwon)",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "162",
+      "mbti": "ISFP",
+      "symbol": "🐿️ Squirrel",
+      "color": "#f28cb1",
+      "recognitionTips": [
+        "The first member revealed on R U Next?, chosen by fan votes.",
+        "The youngest Korean member, born in 2007.",
+        "Sporty: she ran her school’s sports club."
+      ],
+      "facts": [
+        "Sang NewJeans’ “Hype Boy” at her audition.",
+        "Became a Pocari Sweat model in 2024."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AWonhee_%28singer%29"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Wonhee"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ILLIT%20Wonhee"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/ILLIT_Wonhee_March_2024.jpg",
+          "alt": "Wonhee — ILLIT Wonhee March 2024",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Wonhee_March_2024.jpg",
+          "caption": "ILLIT Wonhee March 2024 · 2024-03-25",
+          "shoot": "2024-03-25 illit-wonhee-march"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/ILLIT_Wonhee_April_2024.jpg",
+          "alt": "Wonhee — ILLIT Wonhee April 2024",
+          "credit": "티비텐",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Wonhee_April_2024.jpg",
+          "caption": "ILLIT Wonhee April 2024 · 2024-04-23",
+          "shoot": "2024-04-23 illit-wonhee-april"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%284K%29_%EC%95%84%EC%9D%BC%EB%A6%BF%2C_%EB%84%88%EB%AC%B4_%EA%B7%80%EC%97%BD%EC%9E%96%EC%95%84_%F0%9F%91%80_ILLIT_Canada_Goose_PhotoCall_2-35_screenshot.png/960px-%284K%29_%EC%95%84%EC%9D%BC%EB%A6%BF%2C_%EB%84%88%EB%AC%B4_%EA%B7%80%EC%97%BD%EC%9E%96%EC%95%84_%F0%9F%91%80_ILLIT_Canada_Goose_PhotoCall_2-35_screenshot.png",
+          "alt": "Wonhee — (4K) 아일릿, 너무 귀엽잖아 👀 ILLIT Canada Goose PhotoCall 2-35 screenshot",
+          "credit": "티비텐 TV1티티 스튜디오(TT STUDIO)0 sbs radio",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%284K%29_%EC%95%84%EC%9D%BC%EB%A6%BF%2C_%EB%84%88%EB%AC%B4_%EA%B7%80%EC%97%BD%EC%9E%96%EC%95%84_%F0%9F%91%80_ILLIT_Canada_Goose_PhotoCall_2-35_screenshot.png",
+          "caption": "(4K) 아일릿, 너무 귀엽잖아 👀 ILLIT Canada Goose PhotoCall 2-35 screenshot · 2024-12-11",
+          "shoot": "2024-12-11 4k-illit-canada-goose-photocall-2"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/ILLIT_Wonhee_at_Canada_Goose_Photo_Call.png",
+          "alt": "Wonhee — ILLIT Wonhee at Canada Goose Photo Call",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Wonhee_at_Canada_Goose_Photo_Call.png",
+          "caption": "ILLIT Wonhee at Canada Goose Photo Call · 2024-12-11",
+          "shoot": "2024-12-11 illit-wonhee-at-canada-goose-photo"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%28EN%29_%EB%B0%B1%EC%A7%80%ED%97%8C_%F0%9F%92%97_%EC%95%84%EC%9D%BC%EB%A6%BF_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9C%A0%EB%8B%9B_%ED%83%84%EC%83%9D_%21_%EB%A7%88%EA%B7%B8%EB%84%A4%ED%8B%B1_-%EC%9B%90%ED%9D%AC_%EC%97%90%EA%B2%8C_%EC%8A%88%ED%8D%BC_%EC%9D%B4%EB%81%8C%EB%A6%BC_%EB%8B%B9%ED%95%9C_-%EB%B0%B1%EC%A7%80%ED%97%8C_%E3%85%A3_%EC%B5%9C%EC%95%A0%EC%BA%A0%ED%95%91_EP.05_10-58_screenshot.png/960px-thumbnail.png",
+          "alt": "Wonhee — (EN) 백지헌 💗 아일릿 레전드 유닛 탄생 ! 마그네틱 -원희 에게 슈퍼 이끌림 당한 -백지헌 ㅣ 최애캠핑 EP.05 10-58 screenshot",
+          "credit": "티비텐 TV1티티 스튜디오(TT STUDIO)0 sbs radio",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%28EN%29_%EB%B0%B1%EC%A7%80%ED%97%8C_%F0%9F%92%97_%EC%95%84%EC%9D%BC%EB%A6%BF_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9C%A0%EB%8B%9B_%ED%83%84%EC%83%9D_%21_%EB%A7%88%EA%B7%B8%EB%84%A4%ED%8B%B1_-%EC%9B%90%ED%9D%AC_%EC%97%90%EA%B2%8C_%EC%8A%88%ED%8D%BC_%EC%9D%B4%EB%81%8C%EB%A6%BC_%EB%8B%B9%ED%95%9C_-%EB%B0%B1%EC%A7%80%ED%97%8C_%E3%85%A3_%EC%B5%9C%EC%95%A0%EC%BA%A0%ED%95%91_EP.05_10-58_screenshot.png",
+          "caption": "(EN) 백지헌 💗 아일릿 레전드 유닛 탄생 ! 마그네틱 -원희 에게 슈퍼 이끌림 당한 -백지헌 ㅣ 최애캠핑 EP.05 10-58 screenshot · 2025-02-19",
+          "shoot": "2025-02-19 en-ep-05-10-58-screenshot"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%28FULL%29_%EB%A7%88%EB%B2%95_%EC%86%8C%EB%85%80%EC%97%90_%EC%9D%B4%EC%96%B4_%EA%B2%8C%EC%9E%84_%EC%BA%90%EB%A6%AD%ED%84%B0_%EC%BB%A8%EC%85%89_%EC%9E%90%EC%8B%A0_%EC%9E%88%EC%96%B4%F0%9F%AA%84_%EC%95%84%EC%9D%BC%EB%A6%BF%28ILLIT%29_%EC%9C%A4%EC%95%84%2C_%EB%AA%A8%EC%B9%B4%2C_%EC%9B%90%ED%9D%AC_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_%EB%B0%95%EC%86%8C%ED%98%84%EC%9D%98_%EB%9F%AC%EB%B8%8C%EA%B2%8C%EC%9E%84_250720_1-2_screenshot.png/960px-thumbnail.png",
+          "alt": "Wonhee — (FULL) 마법 소녀에 이어 게임 캐릭터 컨셉 자신 있어🪄 아일릿(ILLIT) 윤아, 모카, 원희 보는 라디오 박소현의 러브게임 250720 1-2 screenshot",
+          "credit": "티비텐 TV1티티 스튜디오(TT STUDIO)0 sbs radio",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%28FULL%29_%EB%A7%88%EB%B2%95_%EC%86%8C%EB%85%80%EC%97%90_%EC%9D%B4%EC%96%B4_%EA%B2%8C%EC%9E%84_%EC%BA%90%EB%A6%AD%ED%84%B0_%EC%BB%A8%EC%85%89_%EC%9E%90%EC%8B%A0_%EC%9E%88%EC%96%B4%F0%9F%AA%84_%EC%95%84%EC%9D%BC%EB%A6%BF%28ILLIT%29_%EC%9C%A4%EC%95%84%2C_%EB%AA%A8%EC%B9%B4%2C_%EC%9B%90%ED%9D%AC_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_%EB%B0%95%EC%86%8C%ED%98%84%EC%9D%98_%EB%9F%AC%EB%B8%8C%EA%B2%8C%EC%9E%84_250720_1-2_screenshot.png",
+          "caption": "(FULL) 마법 소녀에 이어 게임 캐릭터 컨셉 자신 있어🪄 아일릿(ILLIT) 윤아, 모카, 원희 보는 라디오 박소현의 러브게임 250720 1-2 screenshot · 2025-07-25",
+          "shoot": "2025-07-25 full-illit-250720-1-2-screenshot"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%28FULL%29_%EB%A7%88%EB%B2%95_%EC%86%8C%EB%85%80%EC%97%90_%EC%9D%B4%EC%96%B4_%EA%B2%8C%EC%9E%84_%EC%BA%90%EB%A6%AD%ED%84%B0_%EC%BB%A8%EC%85%89_%EC%9E%90%EC%8B%A0_%EC%9E%88%EC%96%B4%F0%9F%AA%84_%EC%95%84%EC%9D%BC%EB%A6%BF%28ILLIT%29_%EC%9C%A4%EC%95%84%2C_%EB%AA%A8%EC%B9%B4%2C_%EC%9B%90%ED%9D%AC_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_%EB%B0%95%EC%86%8C%ED%98%84%EC%9D%98_%EB%9F%AC%EB%B8%8C%EA%B2%8C%EC%9E%84_250720_1-29_screenshot.png/960px-thumbnail.png",
+          "alt": "Wonhee — (FULL) 마법 소녀에 이어 게임 캐릭터 컨셉 자신 있어🪄 아일릿(ILLIT) 윤아, 모카, 원희 보는 라디오 박소현의 러브게임 250720 1-29 screenshot",
+          "credit": "티비텐 TV1티티 스튜디오(TT STUDIO)0 sbs radio",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%28FULL%29_%EB%A7%88%EB%B2%95_%EC%86%8C%EB%85%80%EC%97%90_%EC%9D%B4%EC%96%B4_%EA%B2%8C%EC%9E%84_%EC%BA%90%EB%A6%AD%ED%84%B0_%EC%BB%A8%EC%85%89_%EC%9E%90%EC%8B%A0_%EC%9E%88%EC%96%B4%F0%9F%AA%84_%EC%95%84%EC%9D%BC%EB%A6%BF%28ILLIT%29_%EC%9C%A4%EC%95%84%2C_%EB%AA%A8%EC%B9%B4%2C_%EC%9B%90%ED%9D%AC_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_%EB%B0%95%EC%86%8C%ED%98%84%EC%9D%98_%EB%9F%AC%EB%B8%8C%EA%B2%8C%EC%9E%84_250720_1-29_screenshot.png",
+          "caption": "(FULL) 마법 소녀에 이어 게임 캐릭터 컨셉 자신 있어🪄 아일릿(ILLIT) 윤아, 모카, 원희 보는 라디오 박소현의 러브게임 250720 1-29 screenshot · 2025-07-25",
+          "shoot": "2025-07-25 full-illit-250720-1-29-screenshot"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/251106_Lee_Wonhee_from_ILLIT.png",
+          "alt": "Wonhee — 251106 Lee Wonhee from ILLIT",
+          "credit": "theMEGASTUDY",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:251106_Lee_Wonhee_from_ILLIT.png",
+          "caption": "251106 Lee Wonhee from ILLIT · 2025-11-06",
+          "shoot": "2025-11-06 251106-lee-wonhee-from-illit"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/2605206_ILLIT_WONHEE_CHANEL_Photo_Call_1.jpg",
+          "alt": "Wonhee — 2605206 ILLIT WONHEE CHANEL Photo Call 1",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_1.jpg",
+          "caption": "2605206 ILLIT WONHEE CHANEL Photo Call 1 · 2026-05-26",
+          "shoot": "2026-05-26 2605206-illit-wonhee-chanel-photo-call"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ILLIT_WONHEE_CHANEL_Photo_Call_%28cropped%29.png",
+          "alt": "Wonhee — ILLIT WONHEE CHANEL Photo Call (cropped)",
+          "credit": "티비텐",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_WONHEE_CHANEL_Photo_Call_%28cropped%29.png",
+          "caption": "ILLIT WONHEE CHANEL Photo Call (cropped) · 2026-05-26",
+          "shoot": "2026-05-26 illit-wonhee-chanel-photo-call"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/03102026_ILLIT_Wonhee_Airport_Departure_2.jpg",
+          "alt": "Wonhee — 03102026 ILLIT Wonhee Airport Departure 2",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:03102026_ILLIT_Wonhee_Airport_Departure_2.jpg",
+          "caption": "03102026 ILLIT Wonhee Airport Departure 2 · 2026-10-03",
+          "shoot": "2026-10-03 03102026-illit-wonhee-airport-departure"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/29102026_ILLIT_TOP_TEN_AWARDS.png/960px-29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "alt": "Wonhee — 29102026 ILLIT TOP TEN AWARDS",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "caption": "29102026 ILLIT TOP TEN AWARDS · 2026-10-29",
+          "shoot": "2026-10-29 29102026-illit-top-ten-awards"
+        }
+      ]
+    },
+    {
+      "id": "iroha",
+      "stageName": "Iroha",
+      "hangul": "이로하",
+      "birthName": "Hokazono Iroha (外園彩羽)",
+      "birthday": "2008-02-04",
+      "birthplace": "Tokyo, Japan",
+      "nationality": "Japanese",
+      "positions": [
+        "Maknae"
+      ],
+      "heightCm": "158",
+      "mbti": "INFJ",
+      "symbol": "🐢 Turtle",
+      "color": "#3e8ed0",
+      "recognitionTips": [
+        "The maknae (youngest, born 2008) and the shortest member.",
+        "One of the two Japanese members; the younger one, from Tokyo.",
+        "Chosen on R U Next? by both fan votes and the producers."
+      ],
+      "facts": [
+        "Her name means flying around the world on beautiful wings."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category%3AIroha_Hokazono"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Iroha"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=ILLIT%20Iroha"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/27082026_Iroha_ILLIT_Airport_Departure_1.png/960px-27082026_Iroha_ILLIT_Airport_Departure_1.png",
+          "alt": "Iroha — 27082026 Iroha ILLIT Airport Departure 1",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:27082026_Iroha_ILLIT_Airport_Departure_1.png",
+          "caption": "27082026 Iroha ILLIT Airport Departure 1 · 2026-08-14",
+          "shoot": "2026-08-14 27082026-iroha-illit-airport-departure"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/29102026_ILLIT_TOP_TEN_AWARDS.png/960px-29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "alt": "Iroha — 29102026 ILLIT TOP TEN AWARDS",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:29102026_ILLIT_TOP_TEN_AWARDS.png",
+          "caption": "29102026 ILLIT TOP TEN AWARDS · 2026-10-29",
+          "shoot": "2026-10-29 29102026-illit-top-ten-awards"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Illit_in_January_2026.png/960px-Illit_in_January_2026.png",
+      "alt": "ILLIT — Illit in January 2026",
+      "credit": "https://www.youtube.com/@_TV10",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illit_in_January_2026.png",
+      "caption": "Illit in January 2026 · 2026-01-15",
+      "shoot": "2026-01-15 group"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Illit_at_Canada_Goose_Photo_Call%2C_December_11%2C_2024.png/960px-Illit_at_Canada_Goose_Photo_Call%2C_December_11%2C_2024.png",
+      "alt": "ILLIT — Illit at Canada Goose Photo Call, December 11, 2024",
+      "credit": "티비텐",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illit_at_Canada_Goose_Photo_Call%2C_December_11%2C_2024.png",
+      "caption": "Illit at Canada Goose Photo Call, December 11, 2024 · 2024-12-11",
+      "shoot": "2024-12-11 group"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/ILLIT_Music_Bank_20240329.jpg/960px-ILLIT_Music_Bank_20240329.jpg",
+      "alt": "ILLIT — ILLIT Music Bank 20240329",
+      "credit": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ILLIT_Music_Bank_20240329.jpg",
+      "caption": "ILLIT Music Bank 20240329 · 2024-03-29",
+      "shoot": "2024-03-29 group"
+    }
+  ],
+  "releases": [
+    {
+      "id": "super-real-me",
+      "title": "SUPER REAL ME",
+      "type": "EP",
+      "date": "2024-03-25",
+      "titleTracks": [
+        "Magnetic"
+      ],
+      "circlePeak": 3,
+      "salesKor": 738790,
+      "certification": "KMCA 2× Platinum",
+      "note": "Debut EP."
+    },
+    {
+      "id": "ill-like-you",
+      "title": "I'LL LIKE YOU",
+      "type": "EP",
+      "date": "2024-10-21",
+      "titleTracks": [
+        "Cherish (My Love)"
+      ],
+      "circlePeak": 2,
+      "salesKor": 571324,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "almond-chocolate",
+      "title": "Almond Chocolate",
+      "type": "digital single",
+      "date": "2025-02-14",
+      "titleTracks": [
+        "Almond Chocolate"
+      ],
+      "note": "First original Japanese song, for a Japanese film; Korean version in March 2025."
+    },
+    {
+      "id": "bomb",
+      "title": "bomb",
+      "type": "EP",
+      "date": "2025-06-16",
+      "titleTracks": [
+        "Do the Dance (빌려온 고양이)"
+      ],
+      "circlePeak": 1,
+      "salesKor": 552498,
+      "certification": "KMCA 2× Platinum",
+      "note": "Their first #1 album in Korea."
+    },
+    {
+      "id": "toki-yo-tomare",
+      "title": "Toki Yo Tomare",
+      "type": "other",
+      "date": "2025-09-01",
+      "titleTracks": [
+        "Toki Yo Tomare (時よ止まれ)"
+      ],
+      "note": "Japanese debut single; #2 on Oricon, RIAJ Gold."
+    },
+    {
+      "id": "all-for-you",
+      "title": "ALL FOR YOU",
+      "type": "digital single",
+      "date": "2025-12-16",
+      "titleTracks": [],
+      "note": "Promotional single."
+    },
+    {
+      "id": "secret-quest",
+      "title": "Secret Quest",
+      "type": "digital single",
+      "date": "2025-11-04",
+      "titleTracks": [],
+      "note": "Pokémon Horizons – Rising Hope ending theme."
+    },
+    {
+      "id": "not-cute-anymore",
+      "title": "NOT CUTE ANYMORE",
+      "type": "single album",
+      "date": "2025-11-24",
+      "titleTracks": [
+        "NOT CUTE ANYMORE"
+      ],
+      "circlePeak": 3,
+      "salesKor": 412382,
+      "certification": "KMCA Platinum",
+      "note": "First single album."
+    },
+    {
+      "id": "sunday-morning",
+      "title": "Sunday Morning",
+      "type": "digital single",
+      "date": "2026-01-13",
+      "titleTracks": [
+        "Sunday Morning"
+      ],
+      "note": "Japanese anime theme."
+    },
+    {
+      "id": "bubee",
+      "title": "Bubee",
+      "type": "digital single",
+      "date": "2026-04-05",
+      "titleTracks": [
+        "Bubee"
+      ],
+      "note": "Japanese anime theme."
+    },
+    {
+      "id": "mamihlapinatapai",
+      "title": "Mamihlapinatapai",
+      "type": "EP",
+      "date": "2026-04-30",
+      "titleTracks": [
+        "It's Me"
+      ],
+      "circlePeak": 2,
+      "salesKor": 584615,
+      "certification": "KMCA 2× Platinum"
+    },
+    {
+      "id": "iconic-by-mistake",
+      "title": "ICONIC BY MISTAKE",
+      "type": "digital single",
+      "date": "2026-06-12",
+      "titleTracks": [
+        "ICONIC BY MISTAKE"
+      ],
+      "note": "Joint English single with HYBE labelmates LE SSERAFIM and KATSEYE."
+    },
+    {
+      "id": "i-got-your-back",
+      "title": "I Got Your Back",
+      "type": "other",
+      "date": "2026-07-26",
+      "titleTracks": [
+        "I Got Your Back (feat. JISOO, MOMOKA of HANA)"
+      ],
+      "note": "Second Japanese single; #4 on Oricon, RIAJ Gold."
+    },
+    {
+      "id": "swingin-magic",
+      "title": "Swingin’ Magic",
+      "type": "digital single",
+      "date": "2026-09-21",
+      "titleTracks": [
+        "Swingin’ Magic"
+      ],
+      "note": "Japanese anime theme."
+    },
+    {
+      "id": "break-even",
+      "title": "Break Even",
+      "type": "EP",
+      "date": "2026-10-26",
+      "titleTracks": [
+        "You’re Under Arrest (체포하겠어)"
+      ],
+      "circlePeak": 2,
+      "salesKor": 515322
+    }
+  ],
+  "songs": [
+    {
+      "title": "Magnetic",
+      "release": "super-real-me",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "Vk5-c_v4gMU",
+      "spotifyId": "1aKvZDoLGkNMxoRYgkckZG",
+      "metrics": {
+        "spotifyStreams": 923895212,
+        "spotifyDaily": 660800,
+        "youtubeViews": 378324623,
+        "circlePeak": 1,
+        "globalPeak": 6
+      }
+    },
+    {
+      "title": "My World",
+      "release": "super-real-me",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "2Xiaplc23BureS4EDeE8xa",
+      "metrics": {
+        "spotifyStreams": 54313018,
+        "spotifyDaily": 53815,
+        "youtubeViews": null,
+        "circlePeak": 153,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Midnight Fiction",
+      "release": "super-real-me",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "6QqrxJe1iQxwLY6he6FLFo",
+      "metrics": {
+        "spotifyStreams": 102976187,
+        "spotifyDaily": 103346,
+        "youtubeViews": null,
+        "circlePeak": 173,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Lucky Girl Syndrome",
+      "release": "super-real-me",
+      "year": 2024,
+      "kind": "b-side",
+      "youtubeId": "UCmgGZbfjmk",
+      "spotifyId": "2kIUILBPlz4exX9xIFS275",
+      "metrics": {
+        "spotifyStreams": 207692802,
+        "spotifyDaily": 233086,
+        "youtubeViews": 85735944,
+        "circlePeak": 28,
+        "globalPeak": null
+      },
+      "note": "B-side that got its own MV in April 2024."
+    },
+    {
+      "title": "I'll Like You",
+      "release": "ill-like-you",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "2v7aUMUc1kerJyaRmIx9zd",
+      "metrics": {
+        "spotifyStreams": 45527148,
+        "spotifyDaily": 140169,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Cherish (My Love)",
+      "release": "ill-like-you",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "tbDGl7jEazA",
+      "spotifyId": "2MoUuJhpSO4a0czxvsrSC6",
+      "metrics": {
+        "spotifyStreams": 230358830,
+        "spotifyDaily": 300962,
+        "youtubeViews": 82082367,
+        "circlePeak": 22,
+        "globalPeak": 110
+      }
+    },
+    {
+      "title": "IYKYK (If You Know You Know)",
+      "release": "ill-like-you",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "31UtyhPu6vu9LJBzoygDiQ",
+      "metrics": {
+        "spotifyStreams": 43396234,
+        "spotifyDaily": 86817,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Pimple",
+      "release": "ill-like-you",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "1ZPwN2BYeKssfv4avkzyKI",
+      "metrics": {
+        "spotifyStreams": 27082753,
+        "spotifyDaily": 42903,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Tick-Tack",
+      "release": "ill-like-you",
+      "year": 2024,
+      "kind": "b-side",
+      "youtubeId": "-nEGVrzPaiU",
+      "spotifyId": "0znsc67nMhP4X9hjhvoyeP",
+      "metrics": {
+        "spotifyStreams": 242827613,
+        "spotifyDaily": 369099,
+        "youtubeViews": 103810681,
+        "circlePeak": 140,
+        "globalPeak": null
+      },
+      "note": "Follow-up single with its own MV; the English version “Baby It’s Both” features Ava Max."
+    },
+    {
+      "title": "Almond Chocolate",
+      "release": "almond-chocolate",
+      "year": 2025,
+      "kind": "single",
+      "youtubeId": "qlgEadao-Sk",
+      "spotifyId": "75yAymNsjxzPPNG6LiIQ9P",
+      "metrics": {
+        "spotifyStreams": 65916586,
+        "spotifyDaily": 119013,
+        "youtubeViews": 40424449,
+        "circlePeak": 167,
+        "globalPeak": null
+      },
+      "note": "Japanese song for the film It Takes More Than a Pretty Face to Fall in Love; the Circle peak is the Korean version’s."
+    },
+    {
+      "title": "little monster",
+      "release": "bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "xRU1XXHIpIc",
+      "spotifyId": "5MaPzLp2vwSqu8YyUZ4zR7",
+      "metrics": {
+        "spotifyStreams": 24799453,
+        "spotifyDaily": 47510,
+        "youtubeViews": 10422539,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Pre-release with a brand-film MV."
+    },
+    {
+      "title": "Do the Dance (빌려온 고양이)",
+      "release": "bomb",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "negtrQu5mTA",
+      "spotifyId": "4p0uVFAXKUISu8yp9gNtWE",
+      "metrics": {
+        "spotifyStreams": 207988232,
+        "spotifyDaily": 405015,
+        "youtubeViews": 90130754,
+        "circlePeak": 15,
+        "globalPeak": 144
+      }
+    },
+    {
+      "title": "jellyous",
+      "release": "bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "GkG60kISnfc",
+      "spotifyId": "0wFU2pYHZi45Ws1VD6aSJX",
+      "metrics": {
+        "spotifyStreams": 185045542,
+        "spotifyDaily": 444932,
+        "youtubeViews": 107102261,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Got its own MV in July 2025 and a remix with Sophie Powers."
+    },
+    {
+      "title": "oops!",
+      "release": "bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1tO6hb9Ym7aTV8hJ31tLjr",
+      "metrics": {
+        "spotifyStreams": 26595612,
+        "spotifyDaily": 63064,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "bamsopoong (밤소풍)",
+      "release": "bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "3INETdToKVgt2vfp1wYBFw",
+      "metrics": {
+        "spotifyStreams": 28197676,
+        "spotifyDaily": 62536,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Topping",
+      "release": "toki-yo-tomare",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "59vn9z2EUT8GStAdmDNf3y",
+      "metrics": {
+        "spotifyStreams": 18616300,
+        "spotifyDaily": 40105,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese song."
+    },
+    {
+      "title": "Toki Yo Tomare (時よ止まれ)",
+      "release": "toki-yo-tomare",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "HeqsjDF7Lw0",
+      "spotifyId": "6VedlO2MtaEjAITax6vQyg",
+      "metrics": {
+        "spotifyStreams": 30514357,
+        "spotifyDaily": 69014,
+        "youtubeViews": 23765058,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "First Japanese single; #2 on Oricon."
+    },
+    {
+      "title": "ALL FOR YOU",
+      "release": "all-for-you",
+      "year": 2025,
+      "kind": "other",
+      "spotifyId": "7i3A3RHpnqoOBEX9GcP1Ms",
+      "metrics": {
+        "spotifyStreams": 6985017,
+        "spotifyDaily": 26480,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Promotional single."
+    },
+    {
+      "title": "Secret Quest (비밀찾기)",
+      "release": "secret-quest",
+      "year": 2025,
+      "kind": "ost",
+      "spotifyId": "6c1O24cKJUobRYCUcTsoOw",
+      "metrics": {
+        "spotifyStreams": 7135053,
+        "spotifyDaily": 24628,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Ending theme for Pokémon Horizons – Rising Hope."
+    },
+    {
+      "title": "NOT CUTE ANYMORE",
+      "release": "not-cute-anymore",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "x_RYZsOfpKY",
+      "spotifyId": "1k0JAiH11gHL9dc5dfQjQr",
+      "metrics": {
+        "spotifyStreams": 274875096,
+        "spotifyDaily": 570265,
+        "youtubeViews": 80380550,
+        "circlePeak": 9,
+        "globalPeak": 60
+      }
+    },
+    {
+      "title": "NOT ME",
+      "release": "not-cute-anymore",
+      "year": 2025,
+      "kind": "b-side",
+      "youtubeId": "9nEp9eeGaJk",
+      "spotifyId": "1zEDtR1s5RwARukQ28PHvT",
+      "metrics": {
+        "spotifyStreams": 31523580,
+        "spotifyDaily": 75749,
+        "youtubeViews": 11340959,
+        "circlePeak": "NC",
+        "globalPeak": null
+      },
+      "note": "Got its own MV in February 2026."
+    },
+    {
+      "title": "Sunday Morning",
+      "release": "sunday-morning",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "-01oDwXKSuE",
+      "spotifyId": "4IwKLwKIWvIRkTM6QqoSYE",
+      "metrics": {
+        "spotifyStreams": 22587915,
+        "spotifyDaily": 70439,
+        "youtubeViews": 21870964,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese single; opening theme of the anime ’Tis Time for “Torture,” Princess season 2."
+    },
+    {
+      "title": "Bubee",
+      "release": "bubee",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "3Y2pwdrZKIOUqK0HvsWf0c",
+      "metrics": {
+        "spotifyStreams": 6095265,
+        "spotifyDaily": 26413,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese anime theme (Magical Sisters LuluttoLilly); a Korean version followed."
+    },
+    {
+      "title": "GRWM (Get Ready With Me)",
+      "release": "mamihlapinatapai",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "06c1p8O0RF26U0jSGJ7Rbc",
+      "metrics": {
+        "spotifyStreams": 14925679,
+        "spotifyDaily": 54836,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "It's Me",
+      "release": "mamihlapinatapai",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "bMhDJ0S0OBA",
+      "spotifyId": "1D5L58KLBbceOynTP4DQnY",
+      "metrics": {
+        "spotifyStreams": 214783165,
+        "spotifyDaily": 984003,
+        "youtubeViews": 231620947,
+        "circlePeak": 2,
+        "globalPeak": 67
+      }
+    },
+    {
+      "title": "paw, paw!",
+      "release": "mamihlapinatapai",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "16VomaSiUmaRdubMxh4FyY",
+      "metrics": {
+        "spotifyStreams": 19569587,
+        "spotifyDaily": 76852,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Mamihlapinatapai",
+      "release": "mamihlapinatapai",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6WSsc50Hxu1qK3qFpBfekj",
+      "metrics": {
+        "spotifyStreams": 10667487,
+        "spotifyDaily": 39121,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "Love, older you",
+      "release": "mamihlapinatapai",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "3nGm6agHE598KavgIyATy7",
+      "metrics": {
+        "spotifyStreams": 15353716,
+        "spotifyDaily": 68061,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "ICONIC BY MISTAKE",
+      "release": "iconic-by-mistake",
+      "year": 2026,
+      "kind": "single",
+      "credited": "LE SSERAFIM, ILLIT & KATSEYE",
+      "youtubeId": "27C4pfRsf9g",
+      "spotifyId": "6fl4Gu0lJm5hc8FM5JzCZD",
+      "metrics": {
+        "spotifyStreams": 258071898,
+        "spotifyDaily": 763941,
+        "youtubeViews": 216541869,
+        "circlePeak": 123,
+        "globalPeak": 23
+      },
+      "note": "Joint English single with HYBE labelmates LE SSERAFIM and KATSEYE."
+    },
+    {
+      "title": "I Got Your Back (feat. JISOO, MOMOKA of HANA)",
+      "release": "i-got-your-back",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "_Pk6xfju3l0",
+      "spotifyId": "7rDleP2IpI5dpyzEcXcAUr",
+      "metrics": {
+        "spotifyStreams": 21295906,
+        "spotifyDaily": 117917,
+        "youtubeViews": 20779690,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese single featuring two members of HANA; #4 on Oricon. A Korean version followed in August."
+    },
+    {
+      "title": "Swingin’ Magic",
+      "release": "swingin-magic",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "1hRZJgqpTb8VzSALbDSUrk",
+      "metrics": {
+        "spotifyStreams": 4489556,
+        "spotifyDaily": 42559,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Japanese anime theme song."
+    },
+    {
+      "title": "Super in Love",
+      "release": "break-even",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6CpYN9MxjHzzvcn71aQdMD",
+      "metrics": {
+        "spotifyStreams": 7031290,
+        "spotifyDaily": 95105,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "More",
+      "release": "break-even",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6oTEeofndrgN1q7et4xypc",
+      "metrics": {
+        "spotifyStreams": 9580402,
+        "spotifyDaily": 156239,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "You’re Under Arrest (체포하겠어)",
+      "release": "break-even",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "V2V9-9VhYJo",
+      "spotifyId": "0pMoUGdpD8nupNP1mSdZUn",
+      "metrics": {
+        "spotifyStreams": 52565170,
+        "spotifyDaily": 1371877,
+        "youtubeViews": 51619254,
+        "circlePeak": 4,
+        "globalPeak": 22
+      }
+    },
+    {
+      "title": "Pop",
+      "release": "break-even",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "1mre3HoVD50XwY02NvxKZZ",
+      "metrics": {
+        "spotifyStreams": 20399188,
+        "spotifyDaily": 465037,
+        "youtubeViews": null,
+        "circlePeak": "NC",
+        "globalPeak": null
+      }
+    },
+    {
+      "title": "See U Tonight",
+      "year": 2025,
+      "kind": "collab",
+      "credited": "Kylie Cantrall feat. Yunah & Minju",
+      "spotifyId": "1DFLm3LKaIYZwHsfKpwkQM",
+      "metrics": {
+        "spotifyStreams": 9873231,
+        "spotifyDaily": 7426,
+        "youtubeViews": null,
+        "circlePeak": null,
+        "globalPeak": null
+      },
+      "note": "Kylie Cantrall song featuring Yunah and Minju."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — ILLIT Spotify songs (data dated 2026-11-30)",
+      "url": "https://kworb.net/spotify/artist/36cgvBn0aadzOijnjjwqMN_songs.html",
+      "retrieved": "2026-12-02"
+    },
+    "youtube": {
+      "name": "YouTube watch pages (exact view counts, HYBE LABELS channel)",
+      "url": "https://www.youtube.com/@HYBELABELS",
+      "retrieved": "2026-12-02"
+    },
+    "charts": {
+      "name": "Wikipedia — Illit discography",
+      "url": "https://en.wikipedia.org/wiki/Illit_discography",
+      "retrieved": "2026-12-02"
+    },
+    "tracklists": {
+      "name": "Wikipedia — ILLIT EP articles (Super Real Me, I'll Like You, Bomb, Not Cute Anymore, Toki Yo Tomare, Mamihlapinatapai, Break Even)",
+      "url": "https://en.wikipedia.org/wiki/Break_Even_(EP)",
+      "retrieved": "2026-12-02"
+    },
+    "profiles": {
+      "name": "Kprofiles — ILLIT members profile",
+      "url": "https://kprofiles.com/illit-members-profile/",
+      "retrieved": "2026-12-02"
+    },
+    "group": {
+      "name": "Wikipedia — Illit",
+      "url": "https://en.wikipedia.org/wiki/Illit",
+      "retrieved": "2026-12-02"
+    },
+    "photos": {
+      "name": "Wikimedia Commons — Category:Members of Illit, Category:Illit by year",
+      "url": "https://commons.wikimedia.org/wiki/Category:Members_of_Illit",
+      "retrieved": "2026-12-02"
+    }
+  },
+  "lastUpdated": "2026-12-02",
+  "caveats": [
+    "MV views are exact counts read from YouTube watch pages on 2026-12-02. “little monster” uses the “bomb” brand film (described as the little monster MV) and “Almond Chocolate” uses its Special Film, the only official video for the song.",
+    "Circle peaks come from Wikipedia’s Korean singles and “other charted songs” tables. Songs listed there with “—” are NC; “Super in Love” and “More” (Break Even b-sides) are not in any table, so their peaks are unknown (null). Japanese-only songs have no Circle Digital peak in the sources (null).",
+    "“Almond Chocolate” uses the Japanese original’s Spotify numbers and the Korean version’s Circle peak (#167). Korean versions of Almond Chocolate, Bubee, I Got Your Back and Swingin’ Magic, the English “Baby It’s Both” (Tick-Tack feat. Ava Max), the jellyous Sophie Powers version, sped-up versions, remixes and instrumentals are left out.",
+    "Release dates for ALL FOR YOU (2025-12-16) and Bubee (2026-04-05) come from their Spotify pages.",
+    "Positions: ILLIT have no official position list (kprofiles shows none), so only Iroha’s maknae role is listed."
+  ]
+}
