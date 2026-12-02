@@ -79,8 +79,8 @@ Turn facts into `recognitionTips` only when they help tell members apart in a vi
    sub-categories, drops signatures/logos, tags each photo with a `shoot` key and picks up
    to 12 photos per member spread over time, at most 2 per shoot (different eras help
    recognition).
-3. Paste the JSON into the group file. Make the first `groupPhotos` entry a landscape
-   group shot (it's the hero image).
+3. Paste the JSON into the group file. The first `groupPhotos` entry is the hero
+   image: pick it with §5d, not just the first group shot the script found.
 4. Sanity-check the picks: duo photos land in both members' categories, and a few
    uploads are mis-categorised.
 
@@ -140,3 +140,32 @@ is not the goal: 20 distinct looks beat 40 photos of 8 looks.
 `npm run validate` enforces the cap (more than 2 photos sharing a `shoot` key fails the
 build, as does the same URL twice) and warns about thin galleries. It can't see outfits,
 so step 2 is still on you.
+
+## 5d. Pick the hero photo (≈5 min, required)
+
+`groupPhotos[0]` is the group's picture on the homepage and at the top of its page, so it
+is the first thing anyone sees. It must:
+
+- **Show every current member.** Count the people against `members`; a photo missing one
+  member (hiatus, injury, a pre-debut or pre-lineup-change shot) does not qualify. Extra
+  people (dancers, MCs) are fine only if the members are clearly the focus.
+- **Show every face clearly.** Faces toward the camera, nobody hidden behind someone else,
+  no sunglasses, masks, hoods or backs to the camera, and members big enough to recognise:
+  no far-away stadium or arena-wide shots where they're specks.
+- **Be landscape** (roughly 4:3 to 2:1). The site shows it uncropped, so a portrait shot
+  would be huge and a panorama would make everyone tiny.
+
+Prefer, in order: **red carpet / photo wall** shots (award shows, showcases, brand photo
+calls: everyone lined up facing the camera), then **concert or music-show stage** shots
+where all members are close and facing front, then anything else that meets the rules.
+Airport, behind-the-scenes and fan-meeting candids are a last resort. Newer beats older
+when both qualify, so the line-up and hair match the current era.
+
+Where to look: the group's Commons category and `Category:<Group> by year` (award-show and
+showcase press photos from TV10 / K-POPIT are usually ideal), then kpopping group posts
+(search `kpopping.com/kpics` for `<group>` + `red carpet`, `photowall`, `showcase`,
+`awards`, `concert`) with the usual fan-photo fields (§5b).
+
+Check it by looking, not by the caption: run `scripts/browser/hero-check.js` on the
+homepage (live site or dev server) and count faces in each group's hero. Put the
+member names left to right in `alt` when you can tell them apart.

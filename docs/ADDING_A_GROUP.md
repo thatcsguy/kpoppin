@@ -46,7 +46,8 @@ and add any new releases, songs and photos.
 ## Checklist before opening the PR
 
 - [ ] `npm run build` passes (it runs `npm run validate` first)
-- [ ] Every member has photos; group has at least one `groupPhotos` entry (the first is the hero image)
+- [ ] Every member has photos; group has at least one `groupPhotos` entry
+- [ ] Hero photo (`groupPhotos[0]`, shown on the homepage and at the top of the group page) shows ALL current members with every face clearly visible, landscape, ideally a red carpet or concert/stage shot (playbook §5d; check it with `scripts/browser/hero-check.js`)
 - [ ] Galleries curated for variety (playbook §5c): looked at every member's contact sheet, no more than 2 photos of the same shoot/outfit, ~18+ distinct looks per member, last photo is a clear face shot
 - [ ] `sources` has an entry for every source used, with `retrieved` dates (internal record, not shown)
 - [ ] `caveats` lists anything missing, estimated or inferred (internal record, not shown)
