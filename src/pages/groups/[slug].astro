@@ -79,7 +79,7 @@ const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
   .toc a { color: var(--text); text-decoration: none; }
   .toc a:hover { color: var(--accent); }
   .hero-img { margin: 0; }
-  .hero-img img { border-radius: 2px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .hero-img img { border-radius: 2px; width: 100%; height: auto; display: block; } /* uncropped, so every member stays in frame */
   @media (max-width: 800px) {
     .cols { grid-template-columns: 1fr; gap: 1.75rem; margin-top: 1.75rem; }
     .hero-img { order: -1; }

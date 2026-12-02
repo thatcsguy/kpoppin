@@ -2398,6 +2398,15 @@
   ],
   "groupPhotos": [
     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/BabyMonster_Promoting_drip_on_2024112.png/960px-BabyMonster_Promoting_drip_on_2024112.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BabyMonster_Promoting_drip_on_2024112.png",
+      "credit": "SBS Radio",
+      "license": "CC BY 3.0",
+      "alt": "BABYMONSTER — BabyMonster Promoting drip on 2024112",
+      "caption": "BabyMonster Promoting drip on 2024112 · 2024-11-12",
+      "shoot": "2024-11-12 sbs-radio-drip"
+    },
+    {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Babymonster_Sep%2724.png/960px-Babymonster_Sep%2724.png",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babymonster_Sep%2724.png",
       "credit": "티비텐",
@@ -2432,15 +2441,6 @@
       "alt": "BABYMONSTER — BabyMonster at SBS Radio on 20240428",
       "caption": "BabyMonster at SBS Radio on 20240428 · 2024-04-28",
       "shoot": "2024-04-28 sbs-radio"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/BabyMonster_Promoting_drip_on_2024112.png/960px-BabyMonster_Promoting_drip_on_2024112.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BabyMonster_Promoting_drip_on_2024112.png",
-      "credit": "SBS Radio",
-      "license": "CC BY 3.0",
-      "alt": "BABYMONSTER — BabyMonster Promoting drip on 2024112",
-      "caption": "BabyMonster Promoting drip on 2024112 · 2024-11-12",
-      "shoot": "2024-11-12 sbs-radio-drip"
     }
   ],
   "releases": [
