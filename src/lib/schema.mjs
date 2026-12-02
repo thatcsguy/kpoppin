@@ -103,6 +103,6 @@ export const Group = z.object({
   songs: z.array(Song),
   // Research record only: kept in the JSON for refreshes, never shown on the site.
   sources: z.record(z.string(), Source).default({}), // keyed by metric name or topic
-  lastUpdated: isoDate, // also the 'as of' date for member ages
+  lastUpdated: isoDate,
   caveats: z.array(z.string()).default([]),
 });

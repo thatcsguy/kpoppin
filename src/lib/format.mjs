@@ -8,9 +8,13 @@ export const date = (d) => {
     year: 'numeric', month: 'short', ...(day ? { day: 'numeric' } : {}), timeZone: 'UTC',
   });
 };
-export const age = (birthday, asOf) => {
-  const b = new Date(birthday), n = new Date(asOf);
-  let a = n.getUTCFullYear() - b.getUTCFullYear();
-  if (n.getUTCMonth() < b.getUTCMonth() || (n.getUTCMonth() === b.getUTCMonth() && n.getUTCDate() < b.getUTCDate())) a--;
-  return a;
+// Age on a given day (default: today). Pages render it at build time and the browser
+// recomputes it from the viewer's own today (see Members.astro), so it never goes stale.
+export const age = (birthday, asOf = new Date()) => {
+  const [by, bm, bd] = birthday.split('-').map(Number);
+  const n = asOf instanceof Date ? asOf : new Date(asOf);
+  const [ny, nm, nd] = asOf instanceof Date
+    ? [n.getFullYear(), n.getMonth() + 1, n.getDate()]
+    : [n.getUTCFullYear(), n.getUTCMonth() + 1, n.getUTCDate()];
+  return ny - by - (nm < bm || (nm === bm && nd < bd) ? 1 : 0);
 };

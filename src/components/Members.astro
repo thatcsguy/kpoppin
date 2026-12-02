@@ -1,7 +1,6 @@
 ---
 import { date, age } from '../lib/format.mjs';
 const { group } = Astro.props;
-const asOf = group.lastUpdated;
 const swatch = (m) => (m.color ? `--c:${m.color}` : '');
 // Symbols are stored as "🐋 Whale"; show the word, keep the glyph only if that is all there is.
 const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').trim() || s;
@@ -23,7 +22,7 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
           </div>
         </div>
         <dl class="facts small">
-          {m.birthday && <div><dt>Born</dt><dd>{date(m.birthday)} (age {age(m.birthday, asOf)})</dd></div>}
+          {m.birthday && <div><dt>Born</dt><dd>{date(m.birthday)} (age <span class="age" data-birthday={m.birthday}>{age(m.birthday)}</span>)</dd></div>}
           {m.birthplace && <div><dt>From</dt><dd>{m.birthplace}</dd></div>}
           {m.nationality && <div><dt>Nationality</dt><dd>{m.nationality}</dd></div>}
           {m.heightCm && <div><dt>Height</dt><dd>{m.heightCm} cm</dd></div>}
@@ -77,6 +76,11 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
   </dialog>
 </section>
 <script>
+  import { age } from '../lib/format.mjs';
+  // Ages are built into the page; refresh them from the viewer's today so they stay current between deploys.
+  document.querySelectorAll<HTMLElement>('.age[data-birthday]').forEach((el) => {
+    el.textContent = String(age(el.dataset.birthday!));
+  });
   const box = document.getElementById('lightbox') as HTMLDialogElement;
   const img = box.querySelector('img')!;
   const prev = box.querySelector<HTMLButtonElement>('.prev')!;
