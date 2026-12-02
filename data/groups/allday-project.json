@@ -1518,10 +1518,7 @@
       "spotifyId": "598bDTl82CSTSDnZG0XhGK",
       "metrics": {
         "spotifyStreams": 98528753,
-        "spotifyDaily": 68634,
-        "youtubeViews": 71235882,
-        "circlePeak": 1,
-        "globalPeak": 43
+        "youtubeViews": 71235882
       },
       "note": "#1 on Circle; their first music-show win came 10 days after debut."
     },
@@ -1533,10 +1530,7 @@
       "spotifyId": "6zRZyfYNsvgl1y6H5mkR1x",
       "metrics": {
         "spotifyStreams": 56037750,
-        "spotifyDaily": 31483,
-        "youtubeViews": null,
-        "circlePeak": 8,
-        "globalPeak": "NC"
+        "youtubeViews": null
       },
       "note": "Second single from the debut; promoted with performance videos rather than an MV."
     },
@@ -1549,10 +1543,7 @@
       "spotifyId": "7l6Yqy7Iy5JuSXqLGrMHJP",
       "metrics": {
         "spotifyStreams": 40896377,
-        "spotifyDaily": 42228,
-        "youtubeViews": 28557567,
-        "circlePeak": 2,
-        "globalPeak": 111
+        "youtubeViews": 28557567
       },
       "note": "MV views are kworb’s last tracked total (March 2026), so the current figure is higher."
     },
@@ -1565,10 +1556,7 @@
       "spotifyId": "41FzP8TjIK1aK4LTVY5TUy",
       "metrics": {
         "spotifyStreams": 35909339,
-        "spotifyDaily": 48273,
-        "youtubeViews": 24535492,
-        "circlePeak": 23,
-        "globalPeak": "NC"
+        "youtubeViews": 24535492
       },
       "note": "MV views are kworb’s last tracked total (April 2026), so the current figure is higher."
     },
@@ -1580,10 +1568,7 @@
       "spotifyId": "7p8cT7NabH4RPLAdDPX65a",
       "metrics": {
         "spotifyStreams": 6030483,
-        "spotifyDaily": 7156,
-        "youtubeViews": null,
-        "circlePeak": 144,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1595,10 +1580,7 @@
       "spotifyId": "6vfcaWsN8gBLpfpSCru0Co",
       "metrics": {
         "spotifyStreams": 14263770,
-        "spotifyDaily": 15785,
-        "youtubeViews": null,
-        "circlePeak": 113,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1610,10 +1592,7 @@
       "spotifyId": "0MTI88R1tdCE4vaVT0Rtg1",
       "metrics": {
         "spotifyStreams": 5987995,
-        "spotifyDaily": 7177,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1625,10 +1604,7 @@
       "spotifyId": "0h92GAgmGAHkSVw4NrIhQ2",
       "metrics": {
         "spotifyStreams": 2354226,
-        "spotifyDaily": 1675,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1639,10 +1615,7 @@
       "spotifyId": "0auFYte8i9KPYvcsOUFk9Y",
       "metrics": {
         "spotifyStreams": 4988401,
-        "spotifyDaily": 9459,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       },
       "note": "PUBG: Battlegrounds collaboration."
     },
@@ -1655,10 +1628,7 @@
       "spotifyId": "39dzUeR0B8aUxu6yQ2S3KW",
       "metrics": {
         "spotifyStreams": 5033385,
-        "spotifyDaily": 37243,
-        "youtubeViews": 13477425,
-        "circlePeak": 161,
-        "globalPeak": "NC"
+        "youtubeViews": 13477425
       }
     },
     {
@@ -1670,10 +1640,7 @@
       "spotifyId": "3UfJtQGQNEWQnX0OwRHox5",
       "metrics": {
         "spotifyStreams": 3573258,
-        "spotifyDaily": 25961,
-        "youtubeViews": 8600000,
-        "circlePeak": 186,
-        "globalPeak": "NC"
+        "youtubeViews": 8600000
       },
       "note": "MV views from IMVDb, rounded to 0.1M."
     },
@@ -1686,10 +1653,7 @@
       "spotifyId": "1pU7ywmV4nJsgJcnuPMLyw",
       "metrics": {
         "spotifyStreams": 11304792,
-        "spotifyDaily": 119965,
-        "youtubeViews": 17392918,
-        "circlePeak": 11,
-        "globalPeak": "NC"
+        "youtubeViews": 17392918
       },
       "note": "Their current most-streamed song day to day."
     },
@@ -1701,10 +1665,7 @@
       "spotifyId": "3KcVnfIJKEsSDanTLG8WLN",
       "metrics": {
         "spotifyStreams": 1664137,
-        "spotifyDaily": 9459,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     },
     {
@@ -1715,10 +1676,7 @@
       "spotifyId": "6JeLSyo4INFUBNoUYzAaty",
       "metrics": {
         "spotifyStreams": 1698552,
-        "spotifyDaily": 15004,
-        "youtubeViews": null,
-        "circlePeak": null,
-        "globalPeak": null
+        "youtubeViews": null
       }
     }
   ],
@@ -1768,7 +1726,6 @@
   "caveats": [
     "MV totals for ONE MORE TIME and LOOK AT ME are kworb’s last tracked figures (March and April 2026), so they undercount; DO IT LIKE THIS is IMVDb’s rounded figure.",
     "WICKED has only performance videos, no MV, so it is ranked without YouTube data.",
-    "HOT, MEDUSA, NO 한도, UP ALL NIGHT and I DON’T BARGAIN are not in any Circle table on Wikipedia, so their chart metric is skipped.",
     "The CRASH track list comes from kpopofficial (no Wikipedia article yet).",
     "Youngseo’s height is not published."
   ]

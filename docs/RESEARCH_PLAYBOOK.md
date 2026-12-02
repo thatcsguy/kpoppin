@@ -23,7 +23,7 @@ the snippets in `scripts/browser/` for anything tabular or API-shaped. Same-orig
 1. Web-search `kworb <group> spotify` to find any kworb track page; it links to the
    artist page, which links to **Songs** (`kworb.net/spotify/artist/<id>_songs.html`).
 2. In the browser on that page, run `scripts/browser/kworb-spotify-songs.js`. You get
-   title, total streams, daily streams and the Spotify track ID for every song.
+   title, total streams and the Spotify track ID for every song.
 3. Rows starting with `*` are songs where the group is only featured: use `kind: "collab"`.
    Drop instrumentals, remixes and alternate-language versions.
 4. Note the page's "Last updated" date in `sources.spotify.name`.
@@ -48,14 +48,14 @@ Coaster*). Leave Spotify `null` and add a caveat, don't guess.
 Dead ends: kworb has no per-artist YouTube page for many groups (searching the archive
 didn't find NMIXX); youtube.com itself returns a bot wall to web-fetch.
 
-## 3. Chart peaks, sales, track lists (≈3 min)
+## 3. Releases and track lists (≈3 min)
 
-1. Web-fetch `en.wikipedia.org/wiki/<Group>_discography`. Ask for: every album/EP/single
-   album (date, KOR peak, sales, certification, title track), the singles table with
-   **every chart column named**, the "other charted songs" table, and collaborations.
-2. `KOR` = Circle Digital Chart → `circlePeak`. `WW` / Billboard Global → `globalPeak`.
-   "—" in a table means `"NC"`; absent from all tables means `null`.
-3. Track lists: web-fetch each album's Wikipedia article. Smaller releases often have no
+The ranking only uses Spotify streams and MV views, so song chart peaks are not needed.
+
+1. Web-fetch `en.wikipedia.org/wiki/<Group>_discography`. Ask for every album/EP/single
+   album (date, KOR album-chart peak, sales, certification, title track) and collaborations.
+   The album peak goes in the release's `circlePeak` ("—" means `"NC"`, unknown means `null`).
+2. Track lists: web-fetch each album's Wikipedia article. Smaller releases often have no
    article; fall back to Soompi's comeback article (track lists there are usually images,
    so the release year + Spotify list is the practical fallback; mark it as inferred in caveats).
 

@@ -2,7 +2,7 @@
 
 A static site that makes getting into a K-pop group fast. Each group page has:
 
-- **Most popular songs**, ranked by a weighted blend of Spotify streams, MV views, Korean chart peaks (Circle), current momentum and global chart peaks, so no single platform's bias decides. The weights and maths live in [`src/lib/ranking.mjs`](src/lib/ranking.mjs): counts are log-scaled between the group's least- and most-played songs, chart peaks score `1 − log(peak)/log(201)`, and missing data is skipped (other weights scale up) rather than counted as zero.
+- **Most popular songs**, ranked by a blend of all-time Spotify streams (60%) and official MV views (40%), both read from kworb. The weights and maths live in [`src/lib/ranking.mjs`](src/lib/ranking.mjs): each count is log-scaled between the group's least- and most-played songs, and a song missing one metric (e.g. a b-side with no MV) is scored on the other rather than counted as zero.
 - **Every member** with a profile, "how to spot them" tips and a gallery of photos (hotlinked from Wikimedia Commons and kpopping; credit and licence are on hover and in the lightbox).
 - **Discography**, newest first, with title tracks and MV links.
 

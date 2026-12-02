@@ -1,47 +1,23 @@
-// Popularity ranking: a weighted blend of several metrics so no single
-// platform's bias (Spotify = international/streaming fans, YouTube = MV
-// hype + fandom streaming, Circle = Korean general public) decides alone.
+// Popularity ranking: a weighted blend of two all-time totals, both read from
+// kworb tables so a refresh is cheap: Spotify streams (what people actually
+// replay, skews international) and official MV views (MV-driven hype and
+// fandom streaming). Spotify weighs a bit more because MV views are easier to
+// inflate and only exist for songs with an MV.
 //
-// Everything here is deliberately simple and shown on the site's
-// methodology page, so a reader can check any song's score by hand.
+// A song missing one metric (e.g. a b-side with no MV) is scored on the other.
 
 export const METRICS = {
   spotifyStreams: {
     label: 'Spotify streams (all-time)',
     short: 'Spotify',
-    weight: 0.3,
-    kind: 'count',
+    weight: 0.6,
     why: 'Best global measure of what people actually replay. Skews international and toward older songs (more time to accumulate).',
   },
   youtubeViews: {
     label: 'Official MV views',
     short: 'MV views',
-    weight: 0.25,
-    kind: 'count',
+    weight: 0.4,
     why: 'Captures MV-driven hype. Inflated by organised fandom streaming and only exists for songs with an MV, so b-sides skip it rather than score zero.',
-  },
-  circlePeak: {
-    label: 'Circle Digital Chart peak (Korea)',
-    short: 'Circle peak',
-    weight: 0.25,
-    kind: 'peak',
-    maxPosition: 200,
-    why: 'The Korean general public. Corrects for international-fandom skew; a song that never charted in Korea scores 0 here.',
-  },
-  spotifyDaily: {
-    label: 'Spotify daily streams (current)',
-    short: 'Daily',
-    weight: 0.15,
-    kind: 'count',
-    why: 'Momentum: what people are listening to right now. Offsets the head start older songs get on all-time totals.',
-  },
-  globalPeak: {
-    label: 'Billboard global chart peak',
-    short: 'Global peak',
-    weight: 0.05,
-    kind: 'peak',
-    maxPosition: 200,
-    why: 'Small bonus for genuine worldwide breakouts. Rarely available, so it is weighted lightly.',
   },
 };
 
@@ -54,15 +30,13 @@ const log = (v) => Math.log10(v + 1);
  * Score each song 0–100.
  * - count metrics: log scale, min–max within this group's ranked songs
  *   (so 10M vs 100M matters as much as 100M vs 1B).
- * - peak metrics: 1 - log(peak)/log(max+1); #1 → 1.0, #10 ≈ 0.57, #100 ≈ 0.13, "NC" → 0.
- * - null (unknown / not applicable): metric skipped, the song's other weights renormalise.
+ * - null (unknown / not applicable): metric skipped, the song is scored on the other one.
  */
 export function rankSongs(songs, metrics = METRICS) {
   const pool = songs.filter((s) => !UNRANKED_KINDS.has(s.kind));
 
   const ranges = {};
   for (const [key, m] of Object.entries(metrics)) {
-    if (m.kind !== 'count') continue;
     const vals = pool.map((s) => s.metrics[key]).filter((v) => typeof v === 'number' && v > 0);
     ranges[key] = vals.length ? { min: log(Math.min(...vals)), max: log(Math.max(...vals)) } : null;
   }
@@ -74,13 +48,10 @@ export function rankSongs(songs, metrics = METRICS) {
     for (const [key, m] of Object.entries(metrics)) {
       const raw = song.metrics[key];
       let s = null;
-      if (m.kind === 'count' && typeof raw === 'number' && ranges[key]) {
+      if (typeof raw === 'number' && ranges[key]) {
         const { min, max } = ranges[key];
         s = max === min ? 1 : (log(raw) - min) / (max - min);
         s = Math.max(0, Math.min(1, s));
-      } else if (m.kind === 'peak') {
-        if (raw === 'NC') s = 0;
-        else if (typeof raw === 'number') s = Math.max(0, 1 - Math.log(raw) / Math.log(m.maxPosition + 1));
       }
       parts[key] = s;
       if (s !== null) {

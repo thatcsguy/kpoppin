@@ -11,10 +11,7 @@ export const Source = z.object({
   retrieved: isoDate, // when Claude read it
 });
 
-/**
- * A chart peak: a position number, "NC" (source confirms it did not chart),
- * or null (unknown — the metric is skipped for this song and weights renormalise).
- */
+/** An album chart peak: a position number, "NC" (source confirms it did not chart), or null (unknown). */
 const ChartPeak = z.union([z.number().int().positive(), z.literal('NC'), z.null()]);
 
 export const Song = z.object({
@@ -27,10 +24,7 @@ export const Song = z.object({
   spotifyId: z.string().optional(),
   metrics: z.object({
     spotifyStreams: z.number().nonnegative().nullable().default(null),
-    spotifyDaily: z.number().nonnegative().nullable().default(null),
     youtubeViews: z.number().nonnegative().nullable().default(null),
-    circlePeak: ChartPeak.default(null),
-    globalPeak: ChartPeak.default(null),
   }),
   note: z.string().optional(),
 });
