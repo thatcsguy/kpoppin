@@ -1,0 +1,44 @@
+---
+// One photo gallery: category filter chips, the first `initial` photos rendered into the
+// page, and "Show more" that pulls the rest from the gallery's JSON file in batches.
+// Behaviour (filters, more, lightbox, broken-image fallback) lives in PhotoViewer.astro.
+import { row, chips } from '../lib/gallery.mjs';
+interface Props { photos: any[]; slug: string; name: string; label: string; initial?: number; step?: number }
+const { photos, slug, name, label, initial = 12, step = 48 } = Astro.props;
+const first = photos.slice(0, initial).map(row);
+const filters = photos.length > initial ? chips(photos) : [];
+const src = `${import.meta.env.BASE_URL}groups/${slug}/photos/${name}.json`;
+---
+<div class="photos" data-src={src} data-total={photos.length} data-initial={initial} data-step={step}>
+  {filters.length > 1 && (
+    <div class="chips" role="group" aria-label={`Filter ${label} photos`}>
+      <button type="button" class="chip" data-cat="" aria-pressed="true">All <span>{photos.length}</span></button>
+      {filters.map((f) => <button type="button" class="chip" data-cat={f.key} aria-pressed="false">{f.label} <span>{f.count}</span></button>)}
+    </div>
+  )}
+  <div class="gallery">
+    {first.map(([thumb, url, alt, credit, source]) => (
+      <figure>
+        <button type="button" class="zoom" data-src={url} data-credit={credit} data-source={source}>
+          <img referrerpolicy="no-referrer" src={thumb} data-full={url} alt={alt} loading="lazy" decoding="async" />
+        </button>
+      </figure>
+    ))}
+  </div>
+  {photos.length > initial && <button type="button" class="text-button more">Show more photos</button>}
+</div>
+<style>
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
+  .chip { font: 600 0.78rem var(--body); color: var(--muted); background: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: 0.3rem 0.75rem; cursor: pointer; }
+  .chip span { font-weight: 400; opacity: 0.75; margin-left: 0.15rem; }
+  .chip:hover { color: var(--text); border-color: var(--muted); }
+  .chip[aria-pressed='true'] { color: var(--bg); background: var(--text); border-color: var(--text); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 6px; }
+  .gallery :global(figure) { margin: 0; }
+  .gallery :global(.zoom) { padding: 0; border: 0; background: none; cursor: zoom-in; width: 100%; display: block; }
+  .gallery :global(img) { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 2px; background: var(--surface); transition: opacity 0.15s; }
+  .gallery :global(.zoom:hover img) { opacity: 0.85; }
+  .more { background: none; border-width: 0 0 1px; color: inherit; font-family: inherit; }
+  .more[hidden] { display: none; }
+  .more:disabled { opacity: 0.6; cursor: progress; }
+</style>

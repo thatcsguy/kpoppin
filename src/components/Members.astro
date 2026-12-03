@@ -1,4 +1,5 @@
 ---
+import Gallery from './Gallery.astro';
 import { date, age } from '../lib/format.mjs';
 const { group } = Astro.props;
 const swatch = (m) => (m.color ? `--c:${m.color}` : '');
@@ -43,19 +44,7 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
             <ul class="small">{m.facts.map((f) => <li>{f}</li>)}</ul>
           </div>
         )}
-        <input type="checkbox" id={`more-${m.id}`} class="sr-only more-toggle" />
-        <div class="gallery">
-          {m.photos.map((p, i) => (
-            <figure class={i >= 12 ? 'extra' : ''}>
-              <button type="button" class="zoom" data-src={p.url} data-credit={`${p.caption ?? ''} · ${p.credit} · ${p.license}`} data-source={p.sourceUrl}>
-                <img referrerpolicy="no-referrer" src={p.url} alt={p.alt} loading="lazy" />
-              </button>
-            </figure>
-          ))}
-        </div>
-        {m.photos.length > 12 && (
-          <label for={`more-${m.id}`} class="text-button more-label"><span class="show">Show all {m.photos.length} photos</span><span class="hide">Show fewer</span></label>
-        )}
+        <Gallery photos={m.gallery} slug={group.slug} name={m.id} label={m.stageName} />
         {m.photoSearch.length > 0 && (
           <p class="small muted more-photos">More photos: {m.photoSearch.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.label}</a></>)}</p>
         )}
@@ -65,68 +54,12 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
   {group.formerMembers.length > 0 && (
     <p class="small muted former">Former members: {group.formerMembers.map((f) => `${f.name} (left ${date(f.left)}${f.note ? `; ${f.note}` : ''})`).join(', ')}</p>
   )}
-  <dialog id="lightbox">
-    <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
-    <div class="stage">
-      <img referrerpolicy="no-referrer" alt="" />
-      <button type="button" class="nav prev" aria-label="Previous photo">&lsaquo;</button>
-      <button type="button" class="nav next" aria-label="Next photo">&rsaquo;</button>
-    </div>
-    <p class="small muted"><span class="count"></span><span class="credit"></span> · <a class="source" href="#">source</a></p>
-  </dialog>
 </section>
 <script>
   import { age } from '../lib/format.mjs';
   // Ages are built into the page; refresh them from the viewer's today so they stay current between deploys.
   document.querySelectorAll<HTMLElement>('.age[data-birthday]').forEach((el) => {
     el.textContent = String(age(el.dataset.birthday!));
-  });
-  const box = document.getElementById('lightbox') as HTMLDialogElement;
-  const img = box.querySelector('img')!;
-  const prev = box.querySelector<HTMLButtonElement>('.prev')!;
-  const next = box.querySelector<HTMLButtonElement>('.next')!;
-  // The photos of the member whose gallery was opened (failed images are already removed).
-  let set: HTMLButtonElement[] = [];
-  let at = 0;
-  const show = (i: number) => {
-    at = (i + set.length) % set.length;
-    const b = set[at];
-    img.src = b.dataset.src!;
-    img.alt = b.querySelector('img')!.alt;
-    box.querySelector('.count')!.textContent = set.length > 1 ? `${at + 1} / ${set.length} · ` : '';
-    box.querySelector('.credit')!.textContent = b.dataset.credit!;
-    (box.querySelector('.source') as HTMLAnchorElement).href = b.dataset.source!;
-    // Warm the neighbours so stepping feels instant.
-    for (const d of [-1, 1]) new Image().src = set[(at + d + set.length) % set.length].dataset.src!;
-  };
-  document.querySelectorAll<HTMLButtonElement>('.zoom').forEach((b) =>
-    b.addEventListener('click', () => {
-      set = [...b.closest('.gallery')!.querySelectorAll<HTMLButtonElement>('.zoom')];
-      box.classList.toggle('single', set.length < 2);
-      show(set.indexOf(b));
-      box.showModal();
-    }),
-  );
-  prev.addEventListener('click', () => show(at - 1));
-  next.addEventListener('click', () => show(at + 1));
-  box.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
-    else if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
-  });
-  let touchX: number | null = null;
-  box.addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; }, { passive: true });
-  box.addEventListener('touchend', (e) => {
-    if (touchX === null) return;
-    const dx = e.changedTouches[0].clientX - touchX;
-    touchX = null;
-    if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1));
-  });
-  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
-  // Hotlinked photos can disappear upstream; hide any that fail to load.
-  document.querySelectorAll<HTMLImageElement>('.gallery img').forEach((im) => {
-    const hide = () => im.closest('figure')?.remove();
-    if (im.complete && im.naturalWidth === 0) hide();
-    else im.addEventListener('error', hide);
   });
 </script>
 <style>
@@ -154,15 +87,7 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
   .more-facts { margin-bottom: 1.75rem; }
   .more-facts li { color: var(--muted); max-width: 52em; }
 
-  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 6px; }
-  .gallery figure { margin: 0; }
-  .zoom { padding: 0; border: 0; background: none; cursor: zoom-in; width: 100%; display: block; }
-  .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 2px; background: var(--surface); transition: opacity 0.15s; }
-  .zoom:hover img { opacity: 0.85; }
   .more-photos { margin: 1rem 0 0; }
-  .more-toggle:not(:checked) + .gallery figure.extra { display: none; }
-  .more-toggle:checked ~ .more-label .show, .more-toggle:not(:checked) ~ .more-label .hide { display: none; }
-  .more-toggle:focus-visible ~ .more-label { outline: 2px solid var(--accent); outline-offset: 2px; }
   .former { margin: 2.5rem 0 0; }
 
   @media (max-width: 820px) {
@@ -173,16 +98,4 @@ const symbol = (s) => s.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu,
     h3 { font-size: 2.25rem; }
   }
 
-  dialog { border: 1px solid var(--line-strong); border-radius: 2px; padding: 0.75rem; max-width: min(92vw, 900px); background: var(--bg); color: var(--text); }
-  dialog::backdrop { background: rgb(0 0 0 / 0.8); }
-  dialog img { max-height: 78vh; margin: 0 auto; }
-  .stage { position: relative; }
-  .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.45); color: #fff; font: 400 2rem/1 var(--body); cursor: pointer; display: grid; place-items: center; padding: 0 0 0.2rem; opacity: 0.75; transition: opacity 0.15s, background 0.15s; }
-  .nav:hover, .nav:focus-visible { opacity: 1; background: rgb(0 0 0 / 0.7); }
-  .prev { left: 0.5rem; }
-  .next { right: 0.5rem; }
-  dialog.single .nav { display: none; }
-  dialog p { margin: 0.6rem 5rem 0 0; }
-  .close { position: absolute; right: 0.75rem; bottom: 0.7rem; border: 0; background: none; color: var(--text); font: 600 0.72rem var(--body); letter-spacing: 0.09em; text-transform: uppercase; cursor: pointer; padding: 0.25rem; }
-  .close:hover { color: var(--accent); }
 </style>

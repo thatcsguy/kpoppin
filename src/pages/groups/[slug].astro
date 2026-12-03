@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import SongRanking from '../../components/SongRanking.astro';
 import Members from '../../components/Members.astro';
 import Discography from '../../components/Discography.astro';
+import Gallery from '../../components/Gallery.astro';
+import PhotoViewer from '../../components/PhotoViewer.astro';
 import { groups } from '../../lib/groups.mjs';
 import { date } from '../../lib/format.mjs';
 
@@ -30,6 +32,7 @@ const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
           {group.startHere.length > 0 && <a href="#start">Start here</a>}
           <a href="#songs">Songs</a>
           <a href="#members">Members</a>
+          {group.groupGallery.length > 1 && <a href="#photos">Group photos</a>}
           <a href="#discography">Discography</a>
         </nav>
       </div>
@@ -64,7 +67,14 @@ const songByTitle = Object.fromEntries(group.songs.map((s) => [s.title, s]));
 
   <SongRanking group={group} />
   <Members group={group} />
+  {group.groupGallery.length > 1 && (
+    <section id="photos" class="section">
+      <div class="section-head"><h2 class="display">Group photos</h2></div>
+      <Gallery photos={group.groupGallery} slug={group.slug} name="group" label={group.name} initial={24} />
+    </section>
+  )}
   <Discography group={group} />
+  <PhotoViewer />
 </Base>
 <style>
   h1 { font-size: clamp(3.5rem, 14vw, 9rem); line-height: 0.88; overflow-wrap: anywhere; }
