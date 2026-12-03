@@ -1,3 +1,5 @@
+// Shows only the photos rendered so far (first 12 per member; click "Show more" first for
+// more). To review a whole photo bank see RESEARCH_PLAYBOOK.md §5e.
 // Paste into the console on a built group page (npm run dev / preview, or the live site),
 // e.g. https://thatcsguy.github.io/kpoppin/groups/nmixx/. Replaces the page with numbered
 // thumbnails of every photo, one block per member, so you can spot near-duplicates

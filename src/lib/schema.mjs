@@ -1,6 +1,7 @@
 // Schema for one group's data file (data/groups/<slug>.json).
 // Plain JS (not TS) so both the Astro build and scripts/validate.mjs can import it.
 import { z } from 'zod';
+import { CATEGORIES } from './photos.mjs';
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}(-\d{2})?$/, 'YYYY-MM-DD or YYYY-MM');
 
@@ -41,6 +42,9 @@ export const Photo = z.object({
   // share a key even across dates. Validation caps each member at MAX_PER_SHOOT per key
   // so galleries show varied looks instead of one shoot repeated.
   shoot: z.string().min(1),
+  // Gallery filter (concert, stage, event, shoot, fan, airport, sns). Optional: photos
+  // without one are categorised from their caption at build time.
+  category: z.enum(Object.keys(CATEGORIES)).optional(),
 });
 
 /** Most photos of one member from a single shoot (same outfit/styling). */
@@ -100,3 +104,14 @@ export const Group = z.object({
   lastUpdated: isoDate,
   caveats: z.array(z.string()).default([]),
 });
+
+/**
+ * The big photo bank for a group: data/photos/<slug>.json, kept apart from the group
+ * file because it runs to thousands of entries (one per kpopping post, written by
+ * scripts/kpopping-gallery.mjs). Shown after the hand-picked `photos` / `groupPhotos`.
+ */
+export const PhotoBank = z.object({
+  members: z.record(z.string(), z.array(Photo)).default({}),
+  group: z.array(Photo).default([]),
+});
+
