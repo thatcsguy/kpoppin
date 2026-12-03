@@ -169,3 +169,27 @@ showcase press photos from TV10 / K-POPIT are usually ideal), then kpopping grou
 Check it by looking, not by the caption: run `scripts/browser/hero-check.js` on the
 homepage (live site or dev server) and count faces in each group's hero. Put the
 member names left to right in `alt` when you can tell them apart.
+
+## 5e. Photo bank: every kpopping post (≈10 min, piloted on aespa)
+
+On top of the hand-picked `photos` / `groupPhotos`, a group can have a photo bank at
+`data/photos/<slug>.json`: one cover photo per kpopping post, for every member and for the
+group, often 800+ per member. The page shows the hand-picked photos first, then the bank,
+with category filter chips (concerts, music shows, events, shoots, fan events, airport, SNS)
+and "Show more"; the group's bank fills the "Group photos" section.
+
+1. On any kpopping.com page, set the member/group UUIDs in
+   `scripts/browser/kpopping-posts.js` and run it (lists every post, ~1.2s per 100, stops
+   on 429). Export each key with `window._dump('<id>')` and merge into one JSON file.
+2. `node scripts/kpopping-gallery.mjs <slug> <dump.json>` writes the bank: solo posts only
+   for members (another member named or tagged = skipped), whole-group posts only for the
+   group, `shoot` = date + event words (max 2 per shoot, counted with the hand-picked
+   photos), `category` guessed from the title by `categorize()` in `src/lib/photos.mjs`.
+   Add the member's alternate names to `NAMES` in the script first.
+3. Spot-check by looking: fetch the pushed bank from raw.githubusercontent on a kpopping
+   tab and render a numbered sheet of every ~10th photo per member plus the first ~80
+   group photos. Fix bad categories with an explicit `category` on the photo.
+
+Thumbnails: the grid uses `thumb()` (Commons' own 500px thumbs; kpopping's newer r2 photos
+through the wsrv.nl proxy). Older kpopping uploads (`kpopping.com/documents/…`) block
+proxies and load full size, which is why the grid lazy-loads and grows in batches.

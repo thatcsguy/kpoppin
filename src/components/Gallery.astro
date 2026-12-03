@@ -4,7 +4,7 @@
 // Behaviour (filters, more, lightbox, broken-image fallback) lives in PhotoViewer.astro.
 import { row, chips } from '../lib/gallery.mjs';
 interface Props { photos: any[]; slug: string; name: string; label: string; initial?: number; step?: number }
-const { photos, slug, name, label, initial = 12, step = 48 } = Astro.props;
+const { photos, slug, name, label, initial = 12, step = 36 } = Astro.props;
 const first = photos.slice(0, initial).map(row);
 const filters = photos.length > initial ? chips(photos) : [];
 const src = `${import.meta.env.BASE_URL}groups/${slug}/photos/${name}.json`;
