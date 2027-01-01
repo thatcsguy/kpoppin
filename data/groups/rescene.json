@@ -1,0 +1,2434 @@
+{
+  "slug": "rescene",
+  "name": "RESCENE",
+  "hangul": "리센느",
+  "agency": "The Muze Entertainment",
+  "debut": "2024-03-26",
+  "debutSong": "UhUh",
+  "fandom": "REMINE (리마인)",
+  "tagline": "The small-agency five-piece whose two-year-old song “Love Attack” went to #1 in Korea in 2026, turning them into one of the year’s biggest girl groups.",
+  "intro": "RESCENE (“scene” plus “scent”) debuted in March 2024 as the first girl group from The Muze Entertainment, and give each release its own fragrance, from soap on Glow Up to berries on lip bomb and musk on PULSE. They spent two years as a critics’ favourite with a small following, until Minami’s shout of “Geoje yaho!” on Woni’s YouTube channel became a meme in spring 2026 and sent listeners back to “Love Attack”. It topped Melon in July, their KARA remake “Pretty Girl” brought a first music show win, and “With” went straight to #1 in November. The members are Woni, Liv, Minami, May and Zena; Minami is Japanese.",
+  "startHere": [
+    {
+      "title": "LOVE ATTACK",
+      "why": "The 2024 song that climbed to #1 in Korea two years late, and still their most-streamed."
+    },
+    {
+      "title": "With",
+      "why": "Their November 2026 title track and first immediate #1: a gentle opening that bursts into a huge chorus."
+    },
+    {
+      "title": "Pretty Girl",
+      "why": "A bright remake of KARA’s 2008 hit, and the song behind their first music show win."
+    },
+    {
+      "title": "Deja Vu",
+      "why": "Wistful summer pop from 2025 that later became a top-5 hit in Korea."
+    },
+    {
+      "title": "Glow Up",
+      "why": "Picked by Billboard as one of the best K-pop songs of the first half of 2025."
+    },
+    {
+      "title": "Inside Out (백화요란)",
+      "why": "The biggest b-side from PULSE, a top-10 song in Korea in its own right."
+    }
+  ],
+  "formerMembers": [],
+  "members": [
+    {
+      "id": "woni",
+      "stageName": "Woni",
+      "hangul": "원이",
+      "birthName": "Jeong Woni (정원이)",
+      "birthday": "2004-05-25",
+      "birthplace": "Geoje, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Leader"
+      ],
+      "heightCm": "162",
+      "mbti": "ESFP",
+      "symbol": "🐱 Cat",
+      "color": "#e5484d",
+      "recognitionTips": [
+        "The leader and the oldest member, born two years before anyone else in the group.",
+        "Has a small mole on her left cheek.",
+        "The “Geoje” in “Geoje yaho!” is her hometown, and the meme started on her YouTube channel."
+      ],
+      "facts": [
+        "Her personal YouTube channel, launched in February 2026, passed a million subscribers and set off the group’s breakthrough.",
+        "Joined The Muze in 2022.",
+        "Close friends with Sullyoon of NMIXX."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rescene"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Woni"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=RESCENE%20Woni"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/c8/4/240330-RESCENE-Twitter-X-Update-Woni-documents-1.jpeg",
+          "alt": "Woni — RESCENE Twitter X Update Woni (2024-03-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240330-RESCENE-Twitter-X-Update-Woni",
+          "caption": "RESCENE Twitter X Update Woni · 2024-03-30",
+          "shoot": "2024-03-30 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/51/1/240417-RESCENE-TWITTER-X-UPDATE-WONI-documents-1.jpeg",
+          "alt": "Woni — RESCENE TWITTER X UPDATE WONI (2024-04-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240417-RESCENE-TWITTER-X-UPDATE-WONI",
+          "caption": "RESCENE TWITTER X UPDATE WONI · 2024-04-17",
+          "shoot": "2024-04-17 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d6/0/240509-RESCENE-TWITTER-UPDATE-WONI-documents-1.jpeg",
+          "alt": "Woni — RESCENE TWITTER UPDATE WONI (2024-05-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240509-RESCENE-TWITTER-UPDATE-WONI",
+          "caption": "RESCENE TWITTER UPDATE WONI · 2024-05-09",
+          "shoot": "2024-05-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/8a/4/240516-RESCENE-TWITTER-UPDATE-WONI-documents-1.jpeg",
+          "alt": "Woni — RESCENE TWITTER UPDATE WONI (2024-05-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240516-RESCENE-TWITTER-UPDATE-WONI",
+          "caption": "RESCENE TWITTER UPDATE WONI · 2024-05-16",
+          "shoot": "2024-05-16 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7c/1/240810-RESCENE-Twitter-update-Woni-documents-1.jpeg",
+          "alt": "Woni — RESCENE Twitter Update with WONI (2024-08-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240810-RESCENE-Twitter-Update-with-WONI",
+          "caption": "RESCENE Twitter Update with WONI · 2024-08-10",
+          "shoot": "2024-08-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/cc/4/240901-RESCENE-Twitter-Update-with-WONI-documents-1.jpeg",
+          "alt": "Woni — RESCENE Twitter Update with WONI (2024-09-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240901-RESCENE-Twitter-Update-with-WONI",
+          "caption": "RESCENE Twitter Update with WONI · 2024-09-01",
+          "shoot": "2024-09-01 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/82/3/241004-RESCENE-Woni-Everline-Fansign-Event-documents-1.jpeg",
+          "alt": "Woni — RESCENE Woni Everline Fansign Event (2024-10-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241004-RESCENE-Woni-Everline-Fansign-Event",
+          "caption": "RESCENE Woni Everline Fansign Event · 2024-10-04",
+          "shoot": "2024-10-04 everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/94/2/241027-RESCENE-Twitter-Update-with-WONI-documents-1.jpeg",
+          "alt": "Woni — RESCENE Twitter Update with WONI (2024-10-27)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241027-RESCENE-Twitter-Update-with-WONI",
+          "caption": "RESCENE Twitter Update with WONI · 2024-10-27",
+          "shoot": "2024-10-27 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/45/3/241219-RESCENE-X-Update-Woni-documents-1.jpeg",
+          "alt": "Woni — RESCENE X Update Woni (2024-12-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241219-RESCENE-X-Update-Woni",
+          "caption": "RESCENE X Update Woni · 2024-12-19",
+          "shoot": "2024-12-19 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4b/2/250205-RESCENE-s-Woni-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE-documents-1.jpeg",
+          "alt": "Woni — RESCENE’s Woni at RESCENE 2nd Mini Album Glow Up SHOWCASE (2025-02-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250205-RESCENE-s-Woni-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE",
+          "caption": "RESCENE’s Woni at RESCENE 2nd Mini Album Glow Up SHOWCASE · 2025-02-05",
+          "shoot": "2025-02-05 2nd-mini-album-glow-up-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/c7/4/250511-Woni-at-KCON-Japan-D3-documents-1.jpeg",
+          "alt": "Woni — Woni at KCON Japan D3 (2025-05-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250511-Woni-at-KCON-Japan-D3",
+          "caption": "Woni at KCON Japan D3 · 2025-05-11",
+          "shoot": "2025-05-11 kcon-japan-d3"
+        },
+        {
+          "url": "https://kpopping.com/documents/0b/1/250711-WONI-AT-KBS-MUSIC-BANK-documents-1.jpeg",
+          "alt": "Woni — WONI AT KBS MUSIC BANK (2025-07-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250711-WONI-AT-KBS-MUSIC-BANK",
+          "caption": "WONI AT KBS MUSIC BANK · 2025-07-11",
+          "shoot": "2025-07-11 kbs-music-bank"
+        },
+        {
+          "url": "https://kpopping.com/documents/5a/3/250727-WONI-at-Fansign-Event-documents-1.jpeg",
+          "alt": "Woni — WONI at Fansign Event (2025-07-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250727-WONI-at-Fansign-Event",
+          "caption": "WONI at Fansign Event · 2025-07-27",
+          "shoot": "2025-07-27 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/73/4/250829-Woni-at-the-Fillin-Live-documents-1.jpeg",
+          "alt": "Woni — Woni at the Fillin Live (2025-08-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250829-Woni-at-the-Fillin-Live",
+          "caption": "Woni at the Fillin Live · 2025-08-29",
+          "shoot": "2025-08-29 the-fillin-live"
+        },
+        {
+          "url": "https://kpopping.com/documents/07/1/250917-Woni-at-Wow-CN-FESTA-documents-1.jpeg",
+          "alt": "Woni — Woni at Wow CN FESTA (2025-09-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250917-Woni-at-Wow-CN-FESTA",
+          "caption": "Woni at Wow CN FESTA · 2025-09-17",
+          "shoot": "2025-09-17 wow-cn-festa"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/4/251214-Woni-at-Fansign-Event-documents-1.jpeg",
+          "alt": "Woni — Woni at Music Drama Fansign Event (2025-12-14)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251214-Woni-at-Music-Drama-Fansign-Event",
+          "caption": "Woni at Music Drama Fansign Event · 2025-12-14",
+          "shoot": "2025-12-14 music-drama-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/60/4/260106-Woni-at-2025-Korea-First-Brand-Awards-documents-1.jpeg",
+          "alt": "Woni — Woni at 2026 Korea First Brand Awards (2026-01-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260106-woni-at-2026-korea-first-brand-awards",
+          "caption": "Woni at 2026 Korea First Brand Awards · 2026-01-06",
+          "shoot": "2026-01-06 2026-korea-first-brand-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772427510375-kn7kqq-0.jpeg",
+          "alt": "Woni — Woni at Makestar Fansign Event (2026-02-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260227-woni-at-makestar-fansign-event",
+          "caption": "Woni at Makestar Fansign Event · 2026-02-27",
+          "shoot": "2026-02-27 makestar-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774904063879-yyct6i-0.jpg",
+          "alt": "Woni — Woni at NOL Theatre Event (2026-03-30)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260330-woni-at-nol-theatre-event",
+          "caption": "Woni at NOL Theatre Event · 2026-03-30",
+          "shoot": "2026-03-30 nol-theatre-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776181227767-n3ts5g-1.jpg",
+          "alt": "Woni — Soundbomb Instagram Update Woni (2026-04-14)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260414-soundbomb-instagram-update-woni",
+          "caption": "Soundbomb Instagram Update Woni · 2026-04-14",
+          "shoot": "2026-04-14 soundbomb-instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782588800121-cimhkk-0.png",
+          "alt": "Woni — Woni at Sudden Attack Championship Season 1 Finals Commute (2026-06-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260627-woni-at-sudden-attack-championship-season-1-finals-commute",
+          "caption": "Woni at Sudden Attack Championship Season 1 Finals Commute · 2026-06-27",
+          "shoot": "2026-06-27 sudden-attack-championship-season-1-finals-commute"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787097679594-zcthrw-0.jpg",
+          "alt": "Woni — Woni at Million Music Fansign (2026-07-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-woni-at-million-music-fansign",
+          "caption": "Woni at Million Music Fansign · 2026-07-12",
+          "shoot": "2026-07-12 million-music-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784241257635-jwatnf-0.jpg",
+          "alt": "Woni — Woni at MBC M Show Champion (2026-07-15)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260715-woni-at-mbc-m-show-champion",
+          "caption": "Woni at MBC M Show Champion · 2026-07-15",
+          "shoot": "2026-07-15 mbc-m-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787078908426-in7gsx-0.jpg",
+          "alt": "Woni — Woni at ICN Airport (2026-08-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260812-woni-at-icn-airport",
+          "caption": "Woni at ICN Airport · 2026-08-12",
+          "shoot": "2026-08-12 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787650164861-7xrkt7-0.jpg",
+          "alt": "Woni — Wacky Willy x Woni for the 26 Fall Campaign (2026-08-25)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260825-wacky-willy-x-woni-for-the-26-fall-campaign",
+          "caption": "Wacky Willy x Woni for the 26 Fall Campaign · 2026-08-25",
+          "shoot": "2026-08-25 wacky-willy-x-for-the-26-fall-campaign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1790882664622-0cdwm6-0.jpg",
+          "alt": "Woni — Woni at Samsung Lions First Pitch (2026-10-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261001-woni-at-samsung-lions-first-pitch",
+          "caption": "Woni at Samsung Lions First Pitch · 2026-10-01",
+          "shoot": "2026-10-01 samsung-lions-first-pitch"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794732470781-rm18lb-0.jpg",
+          "alt": "Woni — Woni at Melon Music Awards MMA 2026 (2026-11-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261114-woni-at-melon-music-awards-mma-2026",
+          "caption": "Woni at Melon Music Awards MMA 2026 · 2026-11-14",
+          "shoot": "2026-11-14 melon-music-awards-mma-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788731717526-ja5lqn-0.jpg",
+          "alt": "Woni — Woni at 2026 SPOTV K Pop Awards (2026-09-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260906-woni-at-2026-spotv-k-pop-awards",
+          "caption": "Woni at 2026 SPOTV K Pop Awards · 2026-09-06",
+          "shoot": "2026-09-06 2026-spotv-k-pop-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787073968333-2x9jh5-0.jpg",
+          "alt": "Woni — Woni at Yeosu Island Day (2026-08-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260806-woni-at-yeosu-island-day",
+          "caption": "Woni at Yeosu Island Day · 2026-08-06",
+          "shoot": "2026-08-06 yeosu-island-day"
+        }
+      ]
+    },
+    {
+      "id": "liv",
+      "stageName": "Liv",
+      "hangul": "리브",
+      "birthName": "Jin Kyung-eun (진경은)",
+      "birthday": "2006-10-11",
+      "birthplace": "Suwon, South Korea",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "164",
+      "mbti": "ESFP",
+      "symbol": "🐹 Hamster",
+      "color": "#8e6bd6",
+      "recognitionTips": [
+        "Had the brightest hair of the debut era: pink, orange and blonde through most of 2024, and dark since that November.",
+        "Joint tallest member with Zena, at 164 cm.",
+        "The sporty one: good at archery and very flexible."
+      ],
+      "facts": [
+        "VIVIZ inspired her to become an artist, and she is a fan of IU and GFRIEND.",
+        "Her hobby is photography.",
+        "Went to Hanlim Arts School."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rescene"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Liv2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=RESCENE%20Liv"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/fc/1/240330-RESCENE-Twitter-X-Update-Liv-documents-1.jpeg",
+          "alt": "Liv — RESCENE Twitter X Update Liv (2024-03-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240330-RESCENE-Twitter-X-Update-Liv",
+          "caption": "RESCENE Twitter X Update Liv · 2024-03-30",
+          "shoot": "2024-03-30 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/35/4/240407-RESCENE-Twitter-Update-Liv-documents-1.jpeg",
+          "alt": "Liv — RESCENE Twitter Update Liv (2024-04-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240407-RESCENE-Twitter-Update-Liv",
+          "caption": "RESCENE Twitter Update Liv · 2024-04-07",
+          "shoot": "2024-04-07 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0e/1/240418-RESCENE-TWITTER-X-UPDATE-LIV-documents-1.jpeg",
+          "alt": "Liv — RESCENE TWITTER X UPDATE LIV (2024-04-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240418-RESCENE-TWITTER-X-UPDATE-LIV",
+          "caption": "RESCENE TWITTER X UPDATE LIV · 2024-04-18",
+          "shoot": "2024-04-18 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/1a/0/240509-RESCENE-TWITTER-UPDATE-LIV-documents-1.jpeg",
+          "alt": "Liv — RESCENE TWITTER UPDATE LIV (2024-05-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240509-RESCENE-TWITTER-UPDATE-LIV",
+          "caption": "RESCENE TWITTER UPDATE LIV · 2024-05-09",
+          "shoot": "2024-05-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f5/4/240901-RESCENE-Twitter-Update-with-LIV-documents-1.jpeg",
+          "alt": "Liv — RESCENE Twitter Update with LIV (2024-09-01)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240901-RESCENE-Twitter-Update-with-LIV",
+          "caption": "RESCENE Twitter Update with LIV · 2024-09-01",
+          "shoot": "2024-09-01 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/06/1/240906-RESCENE-Twitter-Update-with-LIV-documents-1.jpeg",
+          "alt": "Liv — RESCENE Twitter Update with LIV (2024-09-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240906-RESCENE-Twitter-Update-with-LIV",
+          "caption": "RESCENE Twitter Update with LIV · 2024-09-06",
+          "shoot": "2024-09-06 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/fd/0/241010-RESCENE-Members-Twitter-Update-with-LIV-documents-1.jpeg",
+          "alt": "Liv — RESCENE Members Twitter Update with LIV (2024-10-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241010-RESCENE-Members-Twitter-Update-with-LIV",
+          "caption": "RESCENE Members Twitter Update with LIV · 2024-10-10",
+          "shoot": "2024-10-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/e8/0/241110-RESCENE-Liv-Musicart-Fansign-Event-documents-1.jpeg",
+          "alt": "Liv — RESCENE Liv Musicart Fansign Event (2024-11-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241110-RESCENE-Liv-Musicart-Fansign-Event",
+          "caption": "RESCENE Liv Musicart Fansign Event · 2024-11-10",
+          "shoot": "2024-11-10 musicart-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/46/4/250209-RESCENE-Members-Twitter-Update-with-LIV-documents-1.jpeg",
+          "alt": "Liv — RESCENE Members Twitter Update with LIV (2025-02-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250209-RESCENE-Members-Twitter-Update-with-LIV",
+          "caption": "RESCENE Members Twitter Update with LIV · 2025-02-09",
+          "shoot": "2025-02-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/01/1/250215-RESCENE-Instagram-Update-Liv-documents-1.jpeg",
+          "alt": "Liv — RESCENE Instagram Update Liv (2025-02-15)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250215-RESCENE-Instagram-Update-Liv",
+          "caption": "RESCENE Instagram Update Liv · 2025-02-15",
+          "shoot": "2025-02-15 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/c2/5/250704-LIV-AT-DEAREST-FANSIGN-EVENT-documents-1.jpeg",
+          "alt": "Liv — LIV AT DEAREST FANSIGN EVENT (2025-07-04)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250704-LIV-AT-DEAREST-FANSIGN-EVENT",
+          "caption": "LIV AT DEAREST FANSIGN EVENT · 2025-07-04",
+          "shoot": "2025-07-04 dearest-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/d0/5/250711-LIV-AT-WITHMUU-FANSIGN-documents-1.jpeg",
+          "alt": "Liv — LIV AT WITHMUU FANSIGN (2025-07-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250711-LIV-AT-WITHMUU-FANSIGN",
+          "caption": "LIV AT WITHMUU FANSIGN · 2025-07-11",
+          "shoot": "2025-07-11 withmuu-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/39/1/250731-Liv-at-Daslgi-Festival-documents-1.jpeg",
+          "alt": "Liv — Liv at Daslgi Festival (2025-07-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250731-Liv-at-Daslgi-Festival",
+          "caption": "Liv at Daslgi Festival · 2025-07-31",
+          "shoot": "2025-07-31 daslgi-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/d4/0/250825-Liv-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Liv — Liv at ICN Airport (2025-08-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250825-Liv-at-ICN-Airport",
+          "caption": "Liv at ICN Airport · 2025-08-25",
+          "shoot": "2025-08-25 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/58/4/250913-Liv-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "alt": "Liv — Liv at WithMuu Fansign Event (2025-09-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250913-Liv-at-WithMuu-Fansign-Event",
+          "caption": "Liv at WithMuu Fansign Event · 2025-09-13",
+          "shoot": "2025-09-13 withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/1/251016-Liv-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Liv — Liv at ICN Airport (2025-10-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251016-Liv-at-ICN-Airport",
+          "caption": "Liv at ICN Airport · 2025-10-16",
+          "shoot": "2025-10-16 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/6b/2/251102-Liv-at-Prompt-Fansign-Event-documents-1.jpeg",
+          "alt": "Liv — Liv at Prompt Fansign Event (2025-11-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251102-Liv-at-Prompt-Fansign-Event",
+          "caption": "Liv at Prompt Fansign Event · 2025-11-02",
+          "shoot": "2025-11-02 prompt-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/5a/0/251206-Liv-at-Fansign-Event-documents-1.jpeg",
+          "alt": "Liv — Liv at Fansign Event (2025-12-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251206-Liv-at-Fansign-Event",
+          "caption": "Liv at Fansign Event · 2025-12-06",
+          "shoot": "2025-12-06 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/93/1/251219-Liv-at-MAKESTAR-Fansign-Event-documents-1.jpeg",
+          "alt": "Liv — Liv at MAKESTAR Fansign Event (2025-12-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251219-Liv-at-MAKESTAR-Fansign-Event",
+          "caption": "Liv at MAKESTAR Fansign Event · 2025-12-19",
+          "shoot": "2025-12-19 makestar-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/a4/0/260111-Liv-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "alt": "Liv — Liv at WithMuu Fansign Event (2026-01-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260111-Liv-at-WithMuu-Fansign-Event",
+          "caption": "Liv at WithMuu Fansign Event · 2026-01-11",
+          "shoot": "2026-01-11 withmuu-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1771817846426-r03v4a-0.jpeg",
+          "alt": "Liv — Liv at Kiss Entertainment Promotional Event (2026-02-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260222-liv-at-kiss-entertainment-promotional-event",
+          "caption": "Liv at Kiss Entertainment Promotional Event · 2026-02-22",
+          "shoot": "2026-02-22 kiss-entertainment-promotional-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774218181381-l0mcbt-0.jpg",
+          "alt": "Liv — Liv at Araise Fansign Event (2026-03-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260321-liv-at-araise-fansign-event",
+          "caption": "Liv at Araise Fansign Event · 2026-03-21",
+          "shoot": "2026-03-21 araise-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775426763236-63l1ao-0.jpg",
+          "alt": "Liv — Liv at Surprise Special Concert Girl Groove (2026-04-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260405-liv-at-surprise-special-concert-girl-groove",
+          "caption": "Liv at Surprise Special Concert Girl Groove · 2026-04-05",
+          "shoot": "2026-04-05 surprise-special-concert-girl-groove"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1778554966474-es18hw-0.jpg",
+          "alt": "Liv — Liv at Namwon Chunhyang Festival (2026-05-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260505-liv-at-namywon-chunhyang-festival",
+          "caption": "Liv at Namwon Chunhyang Festival · 2026-05-05",
+          "shoot": "2026-05-05 namwon-chunhyang-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783707782205-7yymhw-0.jpg",
+          "alt": "Liv — RESCENE Instagram Update Liv (2026-07-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260709-rescene-instagram-update-liv",
+          "caption": "RESCENE Instagram Update Liv · 2026-07-09",
+          "shoot": "2026-07-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787098392170-1e5spj-0.jpg",
+          "alt": "Liv — Liv at KBS Kiss the Radio (2026-07-14)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260714-liv-at-kbs-kiss-the-radio",
+          "caption": "Liv at KBS Kiss the Radio · 2026-07-14",
+          "shoot": "2026-07-14 kbs-kiss-the-radio"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784241248334-qohg34-0.jpg",
+          "alt": "Liv — Liv at MBC M Show Champion (2026-07-15)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260715-liv-at-mbc-m-show-champion",
+          "caption": "Liv at MBC M Show Champion · 2026-07-15",
+          "shoot": "2026-07-15 mbc-m-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787329632515-319bz7-0.jpg",
+          "alt": "Liv — Liv at ICN Airport (2026-08-20)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260820-liv-at-icn-airport",
+          "caption": "Liv at ICN Airport · 2026-08-20",
+          "shoot": "2026-08-20 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791228474547-gf1r92-0.jpg",
+          "alt": "Liv — Liv at IBK Music Festival (2026-10-03)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261003-liv-at-ibk-music-festival",
+          "caption": "Liv at IBK Music Festival · 2026-10-03",
+          "shoot": "2026-10-03 ibk-music-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1796067996367-83ud0w-0.jpg",
+          "alt": "Liv — Liv at Makestar Fansign (2026-11-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261122-liv-at-makestar-fansign",
+          "caption": "Liv at Makestar Fansign · 2026-11-22",
+          "shoot": "2026-11-22 makestar-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1797181972043-qxe5pl-0.jpg",
+          "alt": "Liv — Liv at GMP Airport (2026-12-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261212-liv-at-gmp-airport",
+          "caption": "Liv at GMP Airport · 2026-12-12",
+          "shoot": "2026-12-12 gmp-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1797799845744-x5zkmz-0.jpg",
+          "alt": "Liv — Liv at Mystargoods Fansign (2026-12-19)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261219-liv-at-mystargoods-fansign",
+          "caption": "Liv at Mystargoods Fansign · 2026-12-19",
+          "shoot": "2026-12-19 mystargoods-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795029943027-b19nms-0.png",
+          "alt": "Liv — Liv at Show Music Core (2026-11-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261114-liv-with-at-show-music-core",
+          "caption": "Liv at Show Music Core · 2026-11-14",
+          "shoot": "2026-11-14 show-music-core"
+        }
+      ]
+    },
+    {
+      "id": "minami",
+      "stageName": "Minami",
+      "hangul": "미나미",
+      "birthName": "Ito Minami (이토 미나미)",
+      "birthday": "2006-11-29",
+      "birthplace": "Chiba, Japan (raised)",
+      "nationality": "Japanese",
+      "positions": [],
+      "heightCm": "163",
+      "mbti": "ENFP",
+      "symbol": "🐶 Puppy",
+      "color": "#f5a524",
+      "recognitionTips": [
+        "The only Japanese member.",
+        "Shouted the “Geoje yaho!” that became a 2026 meme, dressed in the Japanese gyaru style.",
+        "Changes hair often: dark, silver-blonde, light brown and orange within a year, then long black hair from spring 2026."
+      ],
+      "facts": [
+        "Finished 13th in the final of the survival show My Teenage Girl (2021–22).",
+        "Decided to move to Korea after seeing TWICE at the Tokyo Dome, and looks up to Chungha.",
+        "Her hobby is Japanese calligraphy."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rescene"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Minami"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=RESCENE%20Minami"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/68/4/Ito-Minami-My-Teenage-Girl-profile-photos-documents-1.jpeg",
+          "alt": "Minami — Ito Minami My Teenage Girl Profile Photos (2021-10-01)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/ito-minami-my-teenage-girl-profile-photos",
+          "caption": "Ito Minami My Teenage Girl Profile Photos · 2021-10-01",
+          "shoot": "2021-10-01 ito-my-teenage-girl-profile-photos"
+        },
+        {
+          "url": "https://kpopping.com/documents/a0/4/220130-MY-TEENAGE-GIRL-Twitter-Update-Minami-documents-1(1).jpeg",
+          "alt": "Minami — MY TEENAGE GIRL Twitter Update - Minami (2022-01-30)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/220130-MY-TEENAGE-GIRL-Twitter-Update-Minami2",
+          "caption": "MY TEENAGE GIRL Twitter Update - Minami · 2022-01-30",
+          "shoot": "2022-01-30 my-teenage-girl-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f5/0/RESCENE-Minami-Re-Scene-Debut-Showcase-documents-1.jpeg",
+          "alt": "Minami — RESCENE Minami Re:Scene Debut Showcase (2024-03-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/RESCENE-Minami-Re-Scene-Debut-Showcase",
+          "caption": "RESCENE Minami Re:Scene Debut Showcase · 2024-03-26",
+          "shoot": "2024-03-26 re-scene-debut-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/ba/1/240405-RESCENE-Twitter-Update-Minami-documents-1.jpeg",
+          "alt": "Minami — RESCENE Twitter Update Minami (2024-04-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240405-RESCENE-Twitter-Update-Minami",
+          "caption": "RESCENE Twitter Update Minami · 2024-04-05",
+          "shoot": "2024-04-05 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4a/3/240416-RESCENE-TWITTER-X-UPDATE-MINAMI-documents-1.jpeg",
+          "alt": "Minami — RESCENE TWITTER X UPDATE MINAMI (2024-04-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240416-RESCENE-TWITTER-X-UPDATE-MINAMI",
+          "caption": "RESCENE TWITTER X UPDATE MINAMI · 2024-04-16",
+          "shoot": "2024-04-16 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/49/2/240810-RESCENE-X-Update-Minami-documents-1.jpeg",
+          "alt": "Minami — RESCENE X Update Minami (2024-08-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240810-RESCENE-X-Update-Minami",
+          "caption": "RESCENE X Update Minami · 2024-08-10",
+          "shoot": "2024-08-10 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/2f/4/241009-RESCENE-Members-Twitter-Update-with-MINAMI-documents-1.jpeg",
+          "alt": "Minami — RESCENE Members Twitter Update with MINAMI (2024-10-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241009-RESCENE-Members-Twitter-Update-with-MINAMI",
+          "caption": "RESCENE Members Twitter Update with MINAMI · 2024-10-09",
+          "shoot": "2024-10-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/41/2/241023-RESCENE-Members-Twitter-Update-with-MINAMI-documents-1.jpeg",
+          "alt": "Minami — RESCENE Members Twitter Update with MINAMI (2024-10-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241023-RESCENE-Members-Twitter-Update-with-MINAMI",
+          "caption": "RESCENE Members Twitter Update with MINAMI · 2024-10-23",
+          "shoot": "2024-10-23 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/8b/0/250205-RESCENE-s-Minami-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE-documents-1.jpeg",
+          "alt": "Minami — RESCENE’s Minami at RESCENE 2nd Mini Album Glow Up SHOWCASE (2025-02-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250205-RESCENE-s-Minami-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE",
+          "caption": "RESCENE’s Minami at RESCENE 2nd Mini Album Glow Up SHOWCASE · 2025-02-05",
+          "shoot": "2025-02-05 2nd-mini-album-glow-up-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/e2/4/250511-Minami-at-KCON-Japan-D3-documents-1.jpeg",
+          "alt": "Minami — Minami at KCON Japan D3 (2025-05-11)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250511-Minami-at-KCON-Japan-D3",
+          "caption": "Minami at KCON Japan D3 · 2025-05-11",
+          "shoot": "2025-05-11 kcon-japan-d3"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/2/250718-MINAMI-at-Everline-Fansign-Event-documents-1.jpeg",
+          "alt": "Minami — MINAMI at Everline Fansign Event (2025-07-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250718-MINAMI-at-Everline-Fansign-Event",
+          "caption": "MINAMI at Everline Fansign Event · 2025-07-18",
+          "shoot": "2025-07-18 everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/1/250803-Minami-at-AirMusic-Fansign-documents-1.jpeg",
+          "alt": "Minami — Minami at AirMusic Fansign (2025-08-03)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250803-Minami-at-AirMusic-Fansign",
+          "caption": "Minami at AirMusic Fansign · 2025-08-03",
+          "shoot": "2025-08-03 airmusic-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/e3/4/250810-Minami-at-RESCENE-1st-Fan-Con-Project-326-documents-1.jpeg",
+          "alt": "Minami — Minami at RESCENE 1st Fan-Con Project 326 (2025-08-10)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250810-Minami-at-RESCENE-1st-Fan-Con-Project",
+          "caption": "Minami at RESCENE 1st Fan-Con Project 326 · 2025-08-10",
+          "shoot": "2025-08-10 1st-fan-con-project-326"
+        },
+        {
+          "url": "https://kpopping.com/documents/27/1/250817-Minami-at-Who-s-Fan-Fansign-documents-1.jpeg",
+          "alt": "Minami — Minami at Who s Fan Fansign (2025-08-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250817-Minami-at-Who-s-Fan-Fansign",
+          "caption": "Minami at Who s Fan Fansign · 2025-08-17",
+          "shoot": "2025-08-17 who-fan-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787321857710-4h62w2-0.jpg",
+          "alt": "Minami — Minami at RESCENE 2nd Single Album Dearest Release Event (2025-08-22)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250822-minami-at-rescene-2nd-single-album-dearest-release-event",
+          "caption": "Minami at RESCENE 2nd Single Album Dearest Release Event · 2025-08-22",
+          "shoot": "2025-08-22 2nd-single-album-dearest-release-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/8b/3/251002-Minami-at-TPE-ICN-Airport-documents-1.jpeg",
+          "alt": "Minami — Minami at TPE ICN Airport (2025-10-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251002-Minami-at-TPE-ICN-Airport",
+          "caption": "Minami at TPE ICN Airport · 2025-10-02",
+          "shoot": "2025-10-02 tpe-icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/d2/3/251108-Minami-at-SKY-FESTIVAL-documents-1.jpeg",
+          "alt": "Minami — Minami at SKY FESTIVAL (2025-11-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251108-Minami-at-SKY-FESTIVAL",
+          "caption": "Minami at SKY FESTIVAL · 2025-11-08",
+          "shoot": "2025-11-08 sky-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/5c/1/251125-Minami-at-lip-bomb-Showcase-documents-1.jpeg",
+          "alt": "Minami — Minami at lip bomb Showcase (2025-11-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251125-Minami-at-lip-bomb-Showcase",
+          "caption": "Minami at lip bomb Showcase · 2025-11-25",
+          "shoot": "2025-11-25 lip-bomb-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/1/251221-Minami-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "alt": "Minami — Minami at WithMuu Fansign Event (2025-12-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251221-Minami-at-WithMuu-Fansign-Event",
+          "caption": "Minami at WithMuu Fansign Event · 2025-12-21",
+          "shoot": "2025-12-21 withmuu-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/0/260106-Minami-at-2025-Korea-First-Brand-Awards-documents-1.jpeg",
+          "alt": "Minami — Minami at 2026 Korea First Brand Awards (2026-01-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260106-minami-at-2026-korea-first-brand-awards",
+          "caption": "Minami at 2026 Korea First Brand Awards · 2026-01-06",
+          "shoot": "2026-01-06 2026-korea-first-brand-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/fa/1/260111-Minami-at-WithMuu-Fansign-Event-documents-1.jpeg",
+          "alt": "Minami — Minami at WithMuu Fansign Event (2026-01-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260111-Minami-at-WithMuu-Fansign-Event",
+          "caption": "Minami at WithMuu Fansign Event · 2026-01-11",
+          "shoot": "2026-01-11 withmuu-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775426964969-dtyekg-0.jpg",
+          "alt": "Minami — Minami at Surprise Special Concert Girl Groove (2026-04-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260405-minami-at-surprise-special-concert-girl-groove",
+          "caption": "Minami at Surprise Special Concert Girl Groove · 2026-04-05",
+          "shoot": "2026-04-05 surprise-special-concert-girl-groove"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776577053493-zlr64z-0.jpg",
+          "alt": "Minami — Minami at MBC Music Core Mini Fanmeeting (2026-04-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260418-minami-at-mbc-music-core-mini-fanmeeting",
+          "caption": "Minami at MBC Music Core Mini Fanmeeting · 2026-04-18",
+          "shoot": "2026-04-18 mbc-music-core-mini-fanmeeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779840599720-hg740w-0.jpg",
+          "alt": "Minami — RESCENE Instagram Update Minami (2026-05-26)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260526-rescene-instagram-update-minami",
+          "caption": "RESCENE Instagram Update Minami · 2026-05-26",
+          "shoot": "2026-05-26 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787082012964-ggdps6-0.jpg",
+          "alt": "Minami — Minami at Million Music Fansign (2026-07-10)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260710-minami-at-million-music-fansign",
+          "caption": "Minami at Million Music Fansign · 2026-07-10",
+          "shoot": "2026-07-10 million-music-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784239874747-ngddi9-0.jpg",
+          "alt": "Minami — Minami at SBS Life the Show (2026-07-14)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260714-minami-at-sbs-life-the-show",
+          "caption": "Minami at SBS Life the Show · 2026-07-14",
+          "shoot": "2026-07-14 sbs-life-the-show"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784242013775-wmkqph-0.jpg",
+          "alt": "Minami — Minami at Character Licensing Fair Board Game Con 2026 (2026-07-16)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260716-minami-at-character-licensing-fair-board-game-con-2026",
+          "caption": "Minami at Character Licensing Fair Board Game Con 2026 · 2026-07-16",
+          "shoot": "2026-07-16 character-licensing-fair-board-game-con-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785513119572-82rxwf-0.jpg",
+          "alt": "Minami — Minami at Lotte Giants First Pitch (2026-07-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260731-minami-at-lotte-giants-first-pitch",
+          "caption": "Minami at Lotte Giants First Pitch · 2026-07-31",
+          "shoot": "2026-07-31 lotte-giants-first-pitch"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787836109466-ay68rh-0.jpg",
+          "alt": "Minami — Minami at K World Dream Awards 2026 (2026-08-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-minami-at-k-world-dream-awards-2026",
+          "caption": "Minami at K World Dream Awards 2026 · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788731701683-swwnfb-0.jpg",
+          "alt": "Minami — Minami at 2026 SPOTV K Pop Awards (2026-09-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260906-minami-at-2026-spotv-k-pop-awards",
+          "caption": "Minami at 2026 SPOTV K Pop Awards · 2026-09-06",
+          "shoot": "2026-09-06 2026-spotv-k-pop-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794085872551-vt00o4-0.jpg",
+          "alt": "Minami — Minami at Pulse Comeback Showcase (2026-11-03)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261103-minami-at-pulse-comeback-showcase",
+          "caption": "Minami at Pulse Comeback Showcase · 2026-11-03",
+          "shoot": "2026-11-03 pulse-comeback-showcase"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794930914870-1jhj37-0.jpg",
+          "alt": "Minami — Minami at ICN Airport (2026-11-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-minami-at-icn-airport",
+          "caption": "Minami at ICN Airport · 2026-11-17",
+          "shoot": "2026-11-17 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795803052815-ybekpm-0.jpg",
+          "alt": "Minami — Minami at Hexed Stage Greeting (2026-11-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261125-minami-at-hexed-stage-greeting",
+          "caption": "Minami at Hexed Stage Greeting · 2026-11-25",
+          "shoot": "2026-11-25 hexed-stage-greeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1797096855875-pc5xr9-0.jpg",
+          "alt": "Minami — Minami at GMP Airport (2026-12-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261212-minami-at-gmp-airport",
+          "caption": "Minami at GMP Airport · 2026-12-12",
+          "shoot": "2026-12-12 gmp-airport"
+        }
+      ]
+    },
+    {
+      "id": "may",
+      "stageName": "May",
+      "hangul": "메이",
+      "birthName": "Lee Ye-vin (이예빈)",
+      "birthday": "2008-08-19",
+      "birthplace": "Goyang, South Korea",
+      "nationality": "Korean",
+      "positions": [],
+      "heightCm": "157",
+      "mbti": "INTP",
+      "symbol": "🐰 Rabbit",
+      "color": "#3e8ed0",
+      "recognitionTips": [
+        "The shortest member, at 157 cm.",
+        "Often the one with short hair: she has worn a bob for much of the time since mid-2025.",
+        "Shy at first, chatty once she is comfortable."
+      ],
+      "facts": [
+        "Lee Hyori inspired her to become a singer.",
+        "Was offered a place in tripleS but turned it down.",
+        "Collects stickers and loves social deduction games like Mafia."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rescene"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/May4"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=RESCENE%20May"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/8a/1/RESCENE-May-Re-Scene-Debut-Showcase-documents-1.jpeg",
+          "alt": "May — RESCENE May Re:Scene Debut Showcase (2024-03-26)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/RESCENE-May-Re-Scene-Debut-Showcase",
+          "caption": "RESCENE May Re:Scene Debut Showcase · 2024-03-26",
+          "shoot": "2024-03-26 re-scene-debut-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/4/240330-RESCENE-Twitter-X-Update-May-documents-1.jpeg",
+          "alt": "May — RESCENE Twitter X Update May (2024-03-30)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240330-RESCENE-Twitter-X-Update-May",
+          "caption": "RESCENE Twitter X Update May · 2024-03-30",
+          "shoot": "2024-03-30 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/65/5/240409-RESCENE-Twitter-Update-May-documents-1.jpeg",
+          "alt": "May — RESCENE Twitter Update May (2024-04-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240409-RESCENE-Twitter-Update-May",
+          "caption": "RESCENE Twitter Update May · 2024-04-09",
+          "shoot": "2024-04-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/93/5/240417-RESCENE-TWITTER-UPDATE-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE TWITTER UPDATE MAY (2024-04-17)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240417-RESCENE-TWITTER-UPDATE-MAY",
+          "caption": "RESCENE TWITTER UPDATE MAY · 2024-04-17",
+          "shoot": "2024-04-17 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a3/1/240904-RESCENE-Twitter-Update-with-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE Twitter Update with MAY (2024-09-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240904-RESCENE-Twitter-Update-with-MAY",
+          "caption": "RESCENE Twitter Update with MAY · 2024-09-04",
+          "shoot": "2024-09-04 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/47/3/241010-RESCENE-Members-Twitter-Update-with-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE Members Twitter Update with MAY (2024-10-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241010-RESCENE-Members-Twitter-Update-with-MAY",
+          "caption": "RESCENE Members Twitter Update with MAY · 2024-10-10",
+          "shoot": "2024-10-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/63/0/241023-RESCENE-Members-Twitter-Update-with-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE Members Twitter Update with MAY (2024-10-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241023-RESCENE-Members-Twitter-Update-with-MAY",
+          "caption": "RESCENE Members Twitter Update with MAY · 2024-10-23",
+          "shoot": "2024-10-23 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4e/2/241117-RESCENE-May-Soundwave-Fansign-documents-1.jpeg",
+          "alt": "May — RESCENE May Soundwave Fansign (2024-11-17)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241117-RESCENE-May-Soundwave-Fansign",
+          "caption": "RESCENE May Soundwave Fansign · 2024-11-17",
+          "shoot": "2024-11-17 soundwave-fansign"
+        },
+        {
+          "url": "https://kpopping.com/documents/1e/0/250119-RESCENE-Instagram-Update-May-documents-1.jpeg",
+          "alt": "May — RESCENE Instagram Update May (2025-01-19)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250119-RESCENE-Instagram-Update-May",
+          "caption": "RESCENE Instagram Update May · 2025-01-19",
+          "shoot": "2025-01-19 instagram-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/be/2/250205-RESCENE-s-May-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE-documents-1.jpeg",
+          "alt": "May — RESCENE’s May at RESCENE 2nd Mini Album Glow Up SHOWCASE (2025-02-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250205-RESCENE-s-May-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE",
+          "caption": "RESCENE’s May at RESCENE 2nd Mini Album Glow Up SHOWCASE · 2025-02-05",
+          "shoot": "2025-02-05 2nd-mini-album-glow-up-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/c1/5/250403-RESCENE-Members-Twitter-Update-with-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE Members Twitter Update with MAY (2025-04-03)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250403-RESCENE-Members-Twitter-Update-with-MAY",
+          "caption": "RESCENE Members Twitter Update with MAY · 2025-04-03",
+          "shoot": "2025-04-03 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/7a/1/250516-RESCENE-Members-Twitter-Update-with-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE Members Twitter Update with MAY (2025-05-16)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250516-RESCENE-Members-Twitter-Update-with-MAY",
+          "caption": "RESCENE Members Twitter Update with MAY · 2025-05-16",
+          "shoot": "2025-05-16 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/a5/0/250613-RESCENE-Members-Twitter-Update-with-MAY-documents-1.jpeg",
+          "alt": "May — RESCENE Members Twitter Update with MAY (2025-06-13)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250613-RESCENE-Members-Twitter-Update-with-MAY",
+          "caption": "RESCENE Members Twitter Update with MAY · 2025-06-13",
+          "shoot": "2025-06-13 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f4/0/250718-MAY-at-Everline-Fansign-Event-documents-1.jpeg",
+          "alt": "May — MAY at Everline Fansign Event (2025-07-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250718-MAY-at-Everline-Fansign-Event",
+          "caption": "MAY at Everline Fansign Event · 2025-07-18",
+          "shoot": "2025-07-18 everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/bf/1/250819-May-at-Happy-Birthday-Celebration-documents-1.jpeg",
+          "alt": "May — May at Happy Birthday Celebration (2025-08-19)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250819-May-at-Happy-Birthday-Celebration",
+          "caption": "May at Happy Birthday Celebration · 2025-08-19",
+          "shoot": "2025-08-19 happy-birthday-celebration"
+        },
+        {
+          "url": "https://kpopping.com/documents/8a/4/250831-May-at-Kiss-Entertainment-Fansign-Event-documents-1.jpeg",
+          "alt": "May — May at Kiss Entertainment Fansign Event (2025-08-31)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250831-May-at-Kiss-Entertainment-Fansign-Event",
+          "caption": "May at Kiss Entertainment Fansign Event · 2025-08-31",
+          "shoot": "2025-08-31 kiss-entertainment-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/af/5/250913-May-at-Cheongajil-Festival-documents-1.jpeg",
+          "alt": "May — May at Cheongajil Festival (2025-09-13)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250913-May-at-Cheongajil-Festival",
+          "caption": "May at Cheongajil Festival · 2025-09-13",
+          "shoot": "2025-09-13 cheongajil-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/3e/5/251109-May-at-ITTA-Fansign-Event-documents-1.jpeg",
+          "alt": "May — May at ITTA Fansign Event (2025-11-09)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251109-May-at-ITTA-Fansign-Event",
+          "caption": "May at ITTA Fansign Event · 2025-11-09",
+          "shoot": "2025-11-09 itta-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/64/2/251129-May-at-MUSIC-DRAMA-Fansign-Event-documents-1.jpeg",
+          "alt": "May — May at MUSIC DRAMA Fansign Event (2025-11-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251129-May-at-MUSIC-DRAMA-Fansign-Event",
+          "caption": "May at MUSIC DRAMA Fansign Event · 2025-11-29",
+          "shoot": "2025-11-29 music-drama-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/6c/0/251207-May-at-Fansign-Event-documents-1.jpeg",
+          "alt": "May — May at Fansign Event (2025-12-07)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251207-May-at-Fansign-Event",
+          "caption": "May at Fansign Event · 2025-12-07",
+          "shoot": "2025-12-07 fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/22/4/260106-May-at-2025-Korea-First-Brand-Awards-documents-1.jpeg",
+          "alt": "May — May at 2026 Korea First Brand Awards (2026-01-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260106-may-at-2026-korea-first-brand-awards",
+          "caption": "May at 2026 Korea First Brand Awards · 2026-01-06",
+          "shoot": "2026-01-06 2026-korea-first-brand-awards"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/02/1772315391741-9780ep-0.jpeg",
+          "alt": "May — May at Plus Chat Fansign Event (2026-02-28)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260228-may-at-plus-chat-fansign-event",
+          "caption": "May at Plus Chat Fansign Event · 2026-02-28",
+          "shoot": "2026-02-28 plus-chat-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1774218229180-nymj1c-0.jpg",
+          "alt": "May — May at Araise Fansign Event (2026-03-21)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260321-may-at-araise-fansign-event",
+          "caption": "May at Araise Fansign Event · 2026-03-21",
+          "shoot": "2026-03-21 araise-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776281736207-axde2h-0.jpg",
+          "alt": "May — May at Fansign Event (2026-04-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260412-may-at-fansign-event",
+          "caption": "May at Fansign Event · 2026-04-12",
+          "shoot": "2026-04-12 fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776576900083-olhfne-0.jpg",
+          "alt": "May — May at MBC Music Core Mini Fanmeeting (2026-04-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260418-may-at-mbc-music-core-mini-fanmeeting",
+          "caption": "May at MBC Music Core Mini Fanmeeting · 2026-04-18",
+          "shoot": "2026-04-18 mbc-music-core-mini-fanmeeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787093853981-j4ws1i-0.jpg",
+          "alt": "May — May at Hyundai N Festival (2026-07-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260711-may-at-hyundai-n-festival",
+          "caption": "May at Hyundai N Festival · 2026-07-11",
+          "shoot": "2026-07-11 hyundai-n-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787097699430-q0g4n9-0.jpg",
+          "alt": "May — May at Million Music Fansign (2026-07-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-may-at-million-music-fansign",
+          "caption": "May at Million Music Fansign · 2026-07-12",
+          "shoot": "2026-07-12 million-music-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784241295744-a19fxl-0.jpg",
+          "alt": "May — May at MBC M Show Champion (2026-07-15)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260715-may-at-mbc-m-show-champion",
+          "caption": "May at MBC M Show Champion · 2026-07-15",
+          "shoot": "2026-07-15 mbc-m-show-champion"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785324901723-3x6b84-0.jpg",
+          "alt": "May — May at One Universe Music Festival (2026-07-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260725-may-at-one-universe-music-festival",
+          "caption": "May at One Universe Music Festival · 2026-07-25",
+          "shoot": "2026-07-25 one-universe-music-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787273430101-q8le18-2.jpg",
+          "alt": "May — RESCENE Instagram Update May (2026-08-21)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260821-rescene-instagram-update-may",
+          "caption": "RESCENE Instagram Update May · 2026-08-21",
+          "shoot": "2026-08-21 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1791228458516-nb0s4a-0.jpg",
+          "alt": "May — May at IBK Music Festival (2026-10-03)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261003-may-at-ibk-music-festival",
+          "caption": "May at IBK Music Festival · 2026-10-03",
+          "shoot": "2026-10-03 ibk-music-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794620103361-3jbz12-0.jpg",
+          "alt": "May — May at SBS Inkigayo (2026-11-08)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261108-may-at-sbs-inkigayo",
+          "caption": "May at SBS Inkigayo · 2026-11-08",
+          "shoot": "2026-11-08 sbs-inkigayo"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1796287503531-k6pb5c-0.jpg",
+          "alt": "May — May at Incheon Airport (2026-12-03)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261203-may-at-incheon-airport",
+          "caption": "May at Incheon Airport · 2026-12-03",
+          "shoot": "2026-12-03 incheon-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788731384590-4fitw1-0.jpg",
+          "alt": "May — May at 2026 SPOTV K Pop Awards (2026-09-06)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260906-may-at-2026-spotv-k-pop-awards",
+          "caption": "May at 2026 SPOTV K Pop Awards · 2026-09-06",
+          "shoot": "2026-09-06 2026-spotv-k-pop-awards"
+        }
+      ]
+    },
+    {
+      "id": "zena",
+      "stageName": "Zena",
+      "hangul": "제나",
+      "birthName": "Kim Ga-young (김가영)",
+      "birthday": "2008-11-27",
+      "birthplace": "Gyeongju, South Korea",
+      "nationality": "Korean",
+      "positions": [
+        "Visual",
+        "Center",
+        "Maknae"
+      ],
+      "heightCm": "164",
+      "mbti": "INFP",
+      "symbol": "🐿️ Squirrel",
+      "color": "#f28cb1",
+      "recognitionTips": [
+        "The maknae (youngest), born three months after May, but joint tallest with Liv.",
+        "Known for her Gyeongju dialect videos and the nickname “Shilla Princess”.",
+        "Wore deep red hair from autumn 2025 into early 2026."
+      ],
+      "facts": [
+        "Competed on the survival show Stars Awakening before debut.",
+        "Worked as a visual model for the virtual girl group MAVE: while in middle school.",
+        "The group’s “spoiler fairy”, and a big fan of trot music."
+      ],
+      "photoSearch": [
+        {
+          "label": "Wikimedia Commons (free licence)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Rescene"
+        },
+        {
+          "label": "kpopping galleries",
+          "url": "https://kpopping.com/profiles/idol/Zena2"
+        },
+        {
+          "label": "Google Images",
+          "url": "https://www.google.com/search?tbm=isch&q=RESCENE%20Zena"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kpopping.com/documents/12/0/240329-RESCENE-Twitter-X-Update-Zena-documents-1.jpeg",
+          "alt": "Zena — RESCENE Twitter X Update Zena (2024-03-29)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240329-RESCENE-Twitter-X-Update-Zena",
+          "caption": "RESCENE Twitter X Update Zena · 2024-03-29",
+          "shoot": "2024-03-29 twitter-x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/f0/3/240407-RESCENE-Twitter-Update-Zena-documents-1.jpeg",
+          "alt": "Zena — RESCENE Twitter Update Zena (2024-04-07)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240407-RESCENE-Twitter-Update-Zena",
+          "caption": "RESCENE Twitter Update Zena · 2024-04-07",
+          "shoot": "2024-04-07 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/4f/2/240409-RESCENE-Twitter-Update-Zena-documents-1.jpeg",
+          "alt": "Zena — RESCENE Twitter Update Zena (2024-04-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240409-RESCENE-Twitter-Update-Zena",
+          "caption": "RESCENE Twitter Update Zena · 2024-04-09",
+          "shoot": "2024-04-09 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/71/4/240804-RESCENE-Twitter-Update-with-Zena-documents-1.jpeg",
+          "alt": "Zena — RESCENE Twitter Update with Zena (2024-08-04)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240804-RESCENE-Twitter-Update-with-Zena",
+          "caption": "RESCENE Twitter Update with Zena · 2024-08-04",
+          "shoot": "2024-08-04 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/26/2/240906-RESCENE-Twitter-Update-with-ZENA-documents-1.jpeg",
+          "alt": "Zena — RESCENE Twitter Update with ZENA (2024-09-06)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/240906-RESCENE-Twitter-Update-with-ZENA",
+          "caption": "RESCENE Twitter Update with ZENA · 2024-09-06",
+          "shoot": "2024-09-06 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/97/4/241010-RESCENE-Members-Twitter-Update-with-ZENA-documents-1.jpeg",
+          "alt": "Zena — RESCENE Members Twitter Update with ZENA (2024-10-10)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241010-RESCENE-Members-Twitter-Update-with-ZENA",
+          "caption": "RESCENE Members Twitter Update with ZENA · 2024-10-10",
+          "shoot": "2024-10-10 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/d6/2/241023-RESCENE-Members-Twitter-Update-with-ZENA-documents-1.jpeg",
+          "alt": "Zena — RESCENE Members Twitter Update with ZENA (2024-10-23)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241023-RESCENE-Members-Twitter-Update-with-ZENA",
+          "caption": "RESCENE Members Twitter Update with ZENA · 2024-10-23",
+          "shoot": "2024-10-23 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/32/4/241108-RESCENE-Zena-Jump-Up-Ent-Fansign-Event-documents-1.jpeg",
+          "alt": "Zena — RESCENE Zena Jump Up Ent Fansign Event (2024-11-08)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241108-RESCENE-Zena-Jump-Up-Ent-Fansign-Event",
+          "caption": "RESCENE Zena Jump Up Ent Fansign Event · 2024-11-08",
+          "shoot": "2024-11-08 jump-up-ent-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/24/1/241225-RESCENE-X-Update-Zena-documents-1.jpeg",
+          "alt": "Zena — RESCENE X Update Zena (2024-12-25)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/241225-RESCENE-X-Update-Zena",
+          "caption": "RESCENE X Update Zena · 2024-12-25",
+          "shoot": "2024-12-25 x-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/57/0/250205-RESCENE-s-Zena-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE-documents-1.jpeg",
+          "alt": "Zena — RESCENE’s Zena at RESCENE 2nd Mini Album Glow Up SHOWCASE (2025-02-05)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250205-RESCENE-s-Zena-at-RESCENE-2nd-Mini-Album-Glow-Up-SHOWCASE",
+          "caption": "RESCENE’s Zena at RESCENE 2nd Mini Album Glow Up SHOWCASE · 2025-02-05",
+          "shoot": "2025-02-05 2nd-mini-album-glow-up-showcase"
+        },
+        {
+          "url": "https://kpopping.com/documents/4a/5/250405-RESCENE-Members-Twitter-Update-with-ZENA-documents-1.jpeg",
+          "alt": "Zena — RESCENE Members Twitter Update with ZENA (2025-04-05)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250405-RESCENE-Members-Twitter-Update-with-ZENA",
+          "caption": "RESCENE Members Twitter Update with ZENA · 2025-04-05",
+          "shoot": "2025-04-05 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/5b/1/250522-RESCENE-Members-Twitter-Update-with-ZENA-documents-1.jpeg",
+          "alt": "Zena — RESCENE Members Twitter Update with ZENA (2025-05-22)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250522-RESCENE-Members-Twitter-Update-with-ZENA",
+          "caption": "RESCENE Members Twitter Update with ZENA · 2025-05-22",
+          "shoot": "2025-05-22 twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/b4/5/250708-MERMONT-Twitter-Update-with-RESCENE-s-Zena-documents-1.jpeg",
+          "alt": "Zena — MERMONT Twitter Update with RESCENE’s Zena (2025-07-08)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250708-MERMONT-Twitter-Update-with-RESCENE-s-Zena",
+          "caption": "MERMONT Twitter Update with RESCENE’s Zena · 2025-07-08",
+          "shoot": "2025-07-08 mermont-twitter-update"
+        },
+        {
+          "url": "https://kpopping.com/documents/0d/2/250718-ZENA-at-Everline-Fansign-Event-documents-1.jpeg",
+          "alt": "Zena — ZENA at Everline Fansign Event (2025-07-18)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250718-ZENA-at-Everline-Fansign-Event",
+          "caption": "ZENA at Everline Fansign Event · 2025-07-18",
+          "shoot": "2025-07-18 everline-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/62/4/250821-Zena-at-Release-Event-documents-1.jpeg",
+          "alt": "Zena — Zena at Release Event (2025-08-21)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250821-Zena-at-Release-Event",
+          "caption": "Zena at Release Event · 2025-08-21",
+          "shoot": "2025-08-21 release-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/ab/4/250927-Zena-at-Solmoru-Harmony-Festival-documents-1.jpeg",
+          "alt": "Zena — Zena at Solmoru Harmony Festival (2025-09-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/250927-Zena-at-Solmoru-Harmony-Festival",
+          "caption": "Zena at Solmoru Harmony Festival · 2025-09-27",
+          "shoot": "2025-09-27 solmoru-harmony-festival"
+        },
+        {
+          "url": "https://kpopping.com/documents/1d/4/251016-Zena-at-ICN-Airport-documents-1.jpeg",
+          "alt": "Zena — Zena at ICN Airport (2025-10-16)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251016-Zena-at-ICN-Airport",
+          "caption": "Zena at ICN Airport · 2025-10-16",
+          "shoot": "2025-10-16 icn-airport"
+        },
+        {
+          "url": "https://kpopping.com/documents/0a/5/251102-Zena-at-Prompt-Fansign-Event-documents-1.jpeg",
+          "alt": "Zena — Zena at Prompt Fansign Event (2025-11-02)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251102-Zena-at-Prompt-Fansign-Event",
+          "caption": "Zena at Prompt Fansign Event · 2025-11-02",
+          "shoot": "2025-11-02 prompt-fansign-event"
+        },
+        {
+          "url": "https://kpopping.com/documents/b4/0/251127-Zena-at-Birthday-Cafe-documents-1.jpeg",
+          "alt": "Zena — Zena at Birthday Cafe (2025-11-27)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/251127-Zena-at-Birthday-Cafe",
+          "caption": "Zena at Birthday Cafe · 2025-11-27",
+          "shoot": "2025-11-27 birthday-cafe"
+        },
+        {
+          "url": "https://kpopping.com/documents/73/3/260106-Zena-at-2025-Korea-First-Brand-Awards-documents-1.jpeg",
+          "alt": "Zena — Zena at 2026 Korea First Brand Awards (2026-01-06)",
+          "credit": "kpopping (photoshoot)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260106-zena-at-2026-korea-first-brand-awards",
+          "caption": "Zena at 2026 Korea First Brand Awards · 2026-01-06",
+          "shoot": "2026-01-06 2026-korea-first-brand-awards"
+        },
+        {
+          "url": "https://kpopping.com/documents/80/1/260110-Zena-at-MAKESTAR-Fansign-Event-documents-1.jpeg",
+          "alt": "Zena — Zena at MAKESTAR Fansign Event (2026-01-10)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260110-Zena-at-MAKESTAR-Fansign-Event",
+          "caption": "Zena at MAKESTAR Fansign Event · 2026-01-10",
+          "shoot": "2026-01-10 makestar-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/03/1772427452168-su04de-0.jpeg",
+          "alt": "Zena — Zena at Makestar Fansign Event (2026-02-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260227-zena-at-makestar-fansign-event",
+          "caption": "Zena at Makestar Fansign Event · 2026-02-27",
+          "shoot": "2026-02-27 makestar-fansign-event"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1775426836019-90opiv-0.jpg",
+          "alt": "Zena — Zena at Surprise Special Concert Girl Groove (2026-04-05)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260405-zena-at-surprise-special-concert-girl-groove",
+          "caption": "Zena at Surprise Special Concert Girl Groove · 2026-04-05",
+          "shoot": "2026-04-05 surprise-special-concert-girl-groove"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776665003359-gtsv8q-0.jpg",
+          "alt": "Zena — Zena at Fansign (2026-04-18)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260418-zena-at-fansign",
+          "caption": "Zena at Fansign · 2026-04-18",
+          "shoot": "2026-04-18 fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783707524028-edfs9v-0.jpg",
+          "alt": "Zena — RESCENE Instagram Update Zena (2026-07-09)",
+          "credit": "kpopping (sns)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260709-rescene-instagram-update-zena",
+          "caption": "RESCENE Instagram Update Zena · 2026-07-09",
+          "shoot": "2026-07-09 instagram-update"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787095003247-nrki00-0.jpg",
+          "alt": "Zena — Zena at Hyundai N Festival (2026-07-11)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260711-zena-at-hyundai-n-festival",
+          "caption": "Zena at Hyundai N Festival · 2026-07-11",
+          "shoot": "2026-07-11 hyundai-n-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787097725832-xgccua-0.jpg",
+          "alt": "Zena — Zena at Million Music Fansign (2026-07-12)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260712-zena-at-million-music-fansign",
+          "caption": "Zena at Million Music Fansign · 2026-07-12",
+          "shoot": "2026-07-12 million-music-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1784242039024-gktr8r-0.jpg",
+          "alt": "Zena — Zena at Character Licensing Fair Board Game Con 2026 (2026-07-16)",
+          "credit": "kpopping (musicshow)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260716-zena-at-character-licensing-fair-board-game-con-2026",
+          "caption": "Zena at Character Licensing Fair Board Game Con 2026 · 2026-07-16",
+          "shoot": "2026-07-16 character-licensing-fair-board-game-con-2026"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1785324894423-hh4t7h-0.jpg",
+          "alt": "Zena — Zena at One Universe Music Festival (2026-07-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260725-zena-at-one-universe-music-festival",
+          "caption": "Zena at One Universe Music Festival · 2026-07-25",
+          "shoot": "2026-07-25 one-universe-music-festival"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/10/1790882656568-mvgxem-0.jpg",
+          "alt": "Zena — Zena at Samsung Lions First Pitch (2026-10-01)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261001-zena-at-samsung-lions-first-pitch",
+          "caption": "Zena at Samsung Lions First Pitch · 2026-10-01",
+          "shoot": "2026-10-01 samsung-lions-first-pitch"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794942927712-ck8ig9-0.jpg",
+          "alt": "Zena — Zena at APEC Summit Memorial Hall Opening Ceremony in Gyeongju (2026-10-31)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261031-zena-at-apec-summit-memorial-hall-opening-ceremony-in-gyeongju",
+          "caption": "Zena at APEC Summit Memorial Hall Opening Ceremony in Gyeongju · 2026-10-31",
+          "shoot": "2026-10-31 apec-summit-memorial-hall-opening-ceremony-in-gyeongju"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794455240362-ighgrs-0.jpg",
+          "alt": "Zena — Zena at Makestar Fansign (2026-11-08)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261108-zena-at-makestar-fansign",
+          "caption": "Zena at Makestar Fansign · 2026-11-08",
+          "shoot": "2026-11-08 makestar-fansign"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795803166328-bktbuc-0.jpg",
+          "alt": "Zena — Zena at Hexed Stage Greeting (2026-11-25)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261125-zena-at-hexed-stage-greeting",
+          "caption": "Zena at Hexed Stage Greeting · 2026-11-25",
+          "shoot": "2026-11-25 hexed-stage-greeting"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794930732422-1zufhh-0.jpg",
+          "alt": "Zena — Zena at ICN Airport (2026-11-17)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/261117-zena-at-icn-airport",
+          "caption": "Zena at ICN Airport · 2026-11-17",
+          "shoot": "2026-11-17 icn-airport"
+        },
+        {
+          "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787836130452-hic3hx-0.jpg",
+          "alt": "Zena — Zena at K World Dream Awards 2026 (2026-08-27)",
+          "credit": "kpopping (fantaken)",
+          "license": "Fan/press photo, hotlinked with credit",
+          "sourceUrl": "https://kpopping.com/kpics/260827-zena-at-k-world-dream-awards-2026",
+          "caption": "Zena at K World Dream Awards 2026 · 2026-08-27",
+          "shoot": "2026-08-27 k-world-dream-awards-2026"
+        }
+      ]
+    }
+  ],
+  "groupPhotos": [
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1795190899210-ch2dsz-0.jpg",
+      "alt": "All five RESCENE members (Woni, Liv, Minami, May and Zena) on the 2026 MAMA Awards red carpet (2026-11-20)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261120-mama-awards-twitter-update-with-rescene-2026-mama-awards-chapter-1-red-carpet",
+      "caption": "2026 MAMA Awards red carpet · 2026-11-20",
+      "shoot": "2026-11-20 mama-awards-twitter-update-2026-mama-awards-chapter-1-red-ca"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/09/1788731712260-0xwz94-0.jpg",
+      "alt": "RESCENE — RESCENE at 2026 SPOTV K Pop Awards (2026-09-06)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260906-rescene-at-2026-spotv-k-pop-awards",
+      "caption": "RESCENE at 2026 SPOTV K Pop Awards · 2026-09-06",
+      "shoot": "2026-09-06 2026-spotv-k-pop-awards"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/07/1783684039334-qxff5v-0.jpg",
+      "alt": "RESCENE — RESCENE Twitter Update Music Bank (2026-07-10)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260710-rescene-twitter-update-music-bank",
+      "caption": "RESCENE Twitter Update Music Bank · 2026-07-10",
+      "shoot": "2026-07-10 twitter-update-music-bank"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1793716624526-s6x5te-0.jpg",
+      "alt": "RESCENE — RESCENE at Pulse Comeback Showcase (2026-11-03)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261103-rescene-at-pulse-comeback-showcase",
+      "caption": "RESCENE at Pulse Comeback Showcase · 2026-11-03",
+      "shoot": "2026-11-03 pulse-comeback-showcase"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787836162036-ztsyq8-0.jpg",
+      "alt": "RESCENE — RESCENE at K World Dream Awards 2026 (2026-08-27)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260827-rescene-at-k-world-dream-awards-2026",
+      "caption": "RESCENE at K World Dream Awards 2026 · 2026-08-27",
+      "shoot": "2026-08-27 k-world-dream-awards-2026"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794656016133-2q3y1a-0.jpg",
+      "alt": "RESCENE — Melon Twitter Update with RESCENE MMA 2026 Red Carpet D1 Performance (2026-11-14)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261114-melon-twitter-update-with-rescene-mma-2026-red-carpet-d1-performance",
+      "caption": "Melon Twitter Update with RESCENE MMA 2026 Red Carpet D1 Performance · 2026-11-14",
+      "shoot": "2026-11-14 melon-twitter-update-mma-2026-red-carpet-d1-performance"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1797623666076-wptybi-0.jpg",
+      "alt": "RESCENE — MAMA Awards Twitter Update with RESCENE (2026-12-18)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261218-mama-awards-twitter-update-with-rescene",
+      "caption": "MAMA Awards Twitter Update with RESCENE · 2026-12-18",
+      "shoot": "2026-12-18 mama-awards-twitter-update"
+    },
+    {
+      "url": "https://kpopping.com/documents/e7/1/RESCENE-Profile-photos-documents-1.jpeg",
+      "alt": "RESCENE — RESCENE Profile photos (2024-02-26)",
+      "credit": "kpopping (photoshoot)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/RESCENE-Profile-photos",
+      "caption": "RESCENE Profile photos · 2024-02-26",
+      "shoot": "2024-02-26 profile-photos"
+    },
+    {
+      "url": "https://kpopping.com/documents/ef/1/RESCENE-1st-Mini-Album-SCENEDROME-%F0%9D%90%82%F0%9D%90%8E%F0%9D%90%8D%F0%9D%90%82%F0%9D%90%84%F0%9D%90%8F%F0%9D%90%93-%F0%9D%90%8F%F0%9D%90%87%F0%9D%90%8E%F0%9D%90%93%F0%9D%90%8E-documents-1(1).jpeg",
+      "alt": "RESCENE — RESCENE 1st Mini Album [SCENEDROME] concept photo (2024-08-15)",
+      "credit": "kpopping (photoshoot)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/RESCENE-1st-Mini-Album-SCENEDROME-%F0%9D%90%82%F0%9D%90%8E%F0%9D%90%8D%F0%9D%90%82%F0%9D%90%84%F0%9D%90%8F%F0%9D%90%93-%F0%9D%90%8F%F0%9D%90%87%F0%9D%90%8E%F0%9D%90%93%F0%9D%90%8E",
+      "caption": "RESCENE 1st Mini Album [SCENEDROME] concept photo · 2024-08-15",
+      "shoot": "2024-08-15 1st-mini-album-scenedrome-concept-photo"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/05/1779475584098-ive279-0.jpg",
+      "alt": "RESCENE — RESCENE Photoshoot for BEAUTY (2025-04-25)",
+      "credit": "kpopping (photoshoot)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/250425-RESCENE-Photoshoot-for-BEAUTY",
+      "caption": "RESCENE Photoshoot for BEAUTY · 2025-04-25",
+      "shoot": "2025-04-25 photoshoot-for-beauty"
+    },
+    {
+      "url": "https://kpopping.com/documents/80/3/250912-KITTO-x-RESCENE-documents-1.jpeg",
+      "alt": "RESCENE — KITTO x RESCENE Photoshoot (2025-09-12)",
+      "credit": "kpopping (photoshoot)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/250912-KITTO-x-RESCENE-Photoshoot",
+      "caption": "KITTO x RESCENE Photoshoot · 2025-09-12",
+      "shoot": "2025-09-12 kitto-x-photoshoot"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1787681162908-h33vbw-0.jpg",
+      "alt": "RESCENE — RESCENE Twitter Update (2025-12-13)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/251213-rescene-twitter-update",
+      "caption": "RESCENE Twitter Update · 2025-12-13",
+      "shoot": "2025-12-13 twitter-update"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1777546937024-ji5aku-0.jpg",
+      "alt": "RESCENE — MPD Twitter Update RESCENE (2026-04-30)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260430-mpd-twitter-update-rescene",
+      "caption": "MPD Twitter Update RESCENE · 2026-04-30",
+      "shoot": "2026-04-30 mpd-twitter-update"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/04/1776500272515-hm00e7-0.jpg",
+      "alt": "RESCENE — RESCENE at MBC Music Core Mini Fanmeeting (2026-04-18)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260418-rescene-at-mbc-music-core-mini-fanmeeting",
+      "caption": "RESCENE at MBC Music Core Mini Fanmeeting · 2026-04-18",
+      "shoot": "2026-04-18 mbc-music-core-mini-fanmeeting"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/08/1786557145810-9e12849541f3-0.jpg",
+      "alt": "RESCENE — RESCENE at RESCENE Runaway Promotional Events (2026-06-13)",
+      "credit": "kpopping (fantaken)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260613-rescene-at-rescene-runaway-promotional-events",
+      "caption": "RESCENE at RESCENE Runaway Promotional Events · 2026-06-13",
+      "shoot": "2026-06-13 runaway-promotional-events"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/06/1782412497514-cgelx5-0.jpg",
+      "alt": "RESCENE — RESCENE Twitter Update (2026-06-25)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260625-rescene-twitter-update",
+      "caption": "RESCENE Twitter Update · 2026-06-25",
+      "shoot": "2026-06-25 twitter-update"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1797873918929-h38vys-0.jpg",
+      "alt": "RESCENE — RESCENE Love Attack Encore at SBS Inkigayo (2026-07-26)",
+      "credit": "kpopping (musicshow)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/260726-rescene-love-attack-encore-at-sbs-inkigayo",
+      "caption": "RESCENE Love Attack Encore at SBS Inkigayo · 2026-07-26",
+      "shoot": "2026-07-26 love-attack-encore-sbs-inkigayo"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1798373694553-6g5dlo-0.png",
+      "alt": "RESCENE — RESCENE SNS Update 2026 KBS Entertainment Awards (2026-12-27)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261227-rescene-sns-update-2026-kbs-entertainment-awards",
+      "caption": "RESCENE SNS Update 2026 KBS Entertainment Awards · 2026-12-27",
+      "shoot": "2026-12-27 sns-update-2026-kbs-entertainment-awards"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/12/1798635096987-v5bfr8-0.jpg",
+      "alt": "RESCENE — RESCENE SNS Update 2026 MBC Entertainment Awards (2026-12-30)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261230-rescene-sns-update-2026-mbc-entertainment-awards",
+      "caption": "RESCENE SNS Update 2026 MBC Entertainment Awards · 2026-12-30",
+      "shoot": "2026-12-30 sns-update-2026-mbc-entertainment-awards"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2027/01/1798767083942-yxo3nw-0.png",
+      "alt": "RESCENE — RESCENE SNS Update 2026 MBC Entertainment Awards (2027-01-01)",
+      "credit": "kpopping (sns)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/270101-rescene-sns-update-2026-mbc-entertainment-awards",
+      "caption": "RESCENE SNS Update 2026 MBC Entertainment Awards · 2027-01-01",
+      "shoot": "2027-01-01 sns-update-2026-mbc-entertainment-awards"
+    },
+    {
+      "url": "https://pub-dc9a9c6ac2a64ba48bce426ced0ac56a.r2.dev/kpics/2026/11/1794826107057-45oslm-0.jpg",
+      "alt": "RESCENE — SBS Update with RESCENE Top Artist (2026-11-15)",
+      "credit": "kpopping (official)",
+      "license": "Fan/press photo, hotlinked with credit",
+      "sourceUrl": "https://kpopping.com/kpics/261115-sbs-update-with-rescene-top-artist",
+      "caption": "SBS Update with RESCENE Top Artist · 2026-11-15",
+      "shoot": "2026-11-15 sbs-update-top-artist"
+    }
+  ],
+  "releases": [
+    {
+      "id": "re-scene",
+      "title": "Re:Scene",
+      "type": "single album",
+      "date": "2024-03-26",
+      "titleTracks": [
+        "UhUh"
+      ],
+      "circlePeak": 15,
+      "salesKor": 33627,
+      "note": "Debut single album. YoYo came out first, on 29 February 2024."
+    },
+    {
+      "id": "scenedrome",
+      "title": "SCENEDROME",
+      "type": "EP",
+      "date": "2024-08-27",
+      "titleTracks": [
+        "LOVE ATTACK",
+        "Pinball"
+      ],
+      "circlePeak": 12,
+      "salesKor": 31205,
+      "note": "First EP. “Love Attack” reached #1 in Korea almost two years later, in 2026."
+    },
+    {
+      "id": "glow-up",
+      "title": "Glow Up",
+      "type": "EP",
+      "date": "2025-02-05",
+      "titleTracks": [
+        "Glow Up"
+      ],
+      "circlePeak": 10,
+      "salesKor": 15612
+    },
+    {
+      "id": "dearest",
+      "title": "Dearest",
+      "type": "single album",
+      "date": "2025-07-02",
+      "titleTracks": [
+        "Deja Vu"
+      ],
+      "circlePeak": 8,
+      "salesKor": 83919
+    },
+    {
+      "id": "lip-bomb",
+      "title": "lip bomb",
+      "type": "EP",
+      "date": "2025-11-25",
+      "titleTracks": [
+        "Heart Drop",
+        "Bloom"
+      ],
+      "circlePeak": 4,
+      "salesKor": 101291,
+      "note": "“Heart Drop” was pre-released on 6 November 2025."
+    },
+    {
+      "id": "busy-boy",
+      "title": "Busy Boy",
+      "type": "digital single",
+      "date": "2026-02-27",
+      "titleTracks": [
+        "Busy Boy"
+      ],
+      "note": "A project single pairing K-pop acts with DJs; a Galantis remix followed."
+    },
+    {
+      "id": "runaway",
+      "title": "Runaway",
+      "type": "digital single",
+      "date": "2026-04-08",
+      "titleTracks": [
+        "Runaway"
+      ]
+    },
+    {
+      "id": "pretty-girl",
+      "title": "Pretty Girl",
+      "type": "digital single",
+      "date": "2026-07-08",
+      "titleTracks": [
+        "Pretty Girl"
+      ],
+      "note": "Remake of KARA’s 2008 song; brought the group’s first music show win."
+    },
+    {
+      "id": "pulse",
+      "title": "PULSE",
+      "type": "EP",
+      "date": "2026-11-03",
+      "titleTracks": [
+        "With"
+      ],
+      "circlePeak": 3,
+      "salesKor": 535477
+    }
+  ],
+  "songs": [
+    {
+      "title": "LOVE ATTACK",
+      "release": "scenedrome",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "9XttLI0oH0I",
+      "spotifyId": "6uosenLUNFZtOIih5T0qfV",
+      "metrics": {
+        "spotifyStreams": 39112689,
+        "youtubeViews": 35914195
+      }
+    },
+    {
+      "title": "Pretty Girl",
+      "release": "pretty-girl",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "qZlu2j2SiBA",
+      "spotifyId": "26GehcyfHwgzfS0ok9yDYk",
+      "metrics": {
+        "spotifyStreams": 23002119,
+        "youtubeViews": 36712078
+      },
+      "note": "Remake of KARA’s 2008 song."
+    },
+    {
+      "title": "Deja Vu",
+      "release": "dearest",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "ZbO9PBdFRdc",
+      "spotifyId": "1pBUzZE9PoKLoPxo6QxsG6",
+      "metrics": {
+        "spotifyStreams": 22671336,
+        "youtubeViews": 29197883
+      }
+    },
+    {
+      "title": "Pinball",
+      "release": "scenedrome",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "B8JJ8RNM-60",
+      "spotifyId": "7FzDMnwPhj6qdTT2PRaSYi",
+      "metrics": {
+        "spotifyStreams": 16035139,
+        "youtubeViews": 12295088
+      }
+    },
+    {
+      "title": "Glow Up",
+      "release": "glow-up",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "h0xUtrb_JBc",
+      "spotifyId": "12tWYSmupB8x0B4HyalBAm",
+      "metrics": {
+        "spotifyStreams": 15891401,
+        "youtubeViews": 16596785
+      }
+    },
+    {
+      "title": "Runaway",
+      "release": "runaway",
+      "year": 2026,
+      "kind": "single",
+      "youtubeId": "rsZwrTNklos",
+      "spotifyId": "1x0mG2CyQW5mjBX17ZfTUG",
+      "metrics": {
+        "spotifyStreams": 15626531,
+        "youtubeViews": 23303057
+      }
+    },
+    {
+      "title": "With",
+      "release": "pulse",
+      "year": 2026,
+      "kind": "title",
+      "youtubeId": "pey3E47eSc8",
+      "spotifyId": "6GNvsmhrkdPp5skYLq42nY",
+      "metrics": {
+        "spotifyStreams": 11447532,
+        "youtubeViews": 35687473
+      }
+    },
+    {
+      "title": "YoYo",
+      "release": "re-scene",
+      "year": 2024,
+      "kind": "pre-release",
+      "youtubeId": "uDYy2UyO1X4",
+      "spotifyId": "53phXoN9I3xf60c3h2DhIl",
+      "metrics": {
+        "spotifyStreams": 6313869,
+        "youtubeViews": 8178349
+      }
+    },
+    {
+      "title": "Bloom",
+      "release": "lip-bomb",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "MC6-82GRK5I",
+      "spotifyId": "6yyjU86kQpxVW9RMUdgGfv",
+      "metrics": {
+        "spotifyStreams": 6158788,
+        "youtubeViews": 28902292
+      }
+    },
+    {
+      "title": "Inside Out (백화요란)",
+      "release": "pulse",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "6t45ZC1w8QADl5HpeyJ3Rr",
+      "metrics": {
+        "spotifyStreams": 5926973,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "In my lotion",
+      "release": "glow-up",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "0I4qJamLijYkfEzsxNmmYb",
+      "metrics": {
+        "spotifyStreams": 5897921,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "UhUh",
+      "release": "re-scene",
+      "year": 2024,
+      "kind": "title",
+      "youtubeId": "zpSejlkSXLA",
+      "spotifyId": "7DLH6I3RzLhMEiaOfahwbm",
+      "metrics": {
+        "spotifyStreams": 5864381,
+        "youtubeViews": 16713701
+      }
+    },
+    {
+      "title": "Busy Boy",
+      "release": "busy-boy",
+      "year": 2026,
+      "kind": "single",
+      "spotifyId": "6ufVsXMC1fAePZa5ZRMKdO",
+      "metrics": {
+        "spotifyStreams": 4576192,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Heart Drop",
+      "release": "lip-bomb",
+      "year": 2025,
+      "kind": "title",
+      "youtubeId": "ByX8EZq8500",
+      "spotifyId": "4lihmuAwCau08DRXHOCthl",
+      "metrics": {
+        "spotifyStreams": 4519582,
+        "youtubeViews": 19659378
+      }
+    },
+    {
+      "title": "Going on",
+      "release": "glow-up",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "17XVgfBdtiRhX2I7WEKknN",
+      "metrics": {
+        "spotifyStreams": 3152387,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "New World",
+      "release": "scenedrome",
+      "year": 2024,
+      "kind": "b-side",
+      "youtubeId": "QNXeGm-Wkms",
+      "spotifyId": "4yM69KDQjKP8TjqgUR2euW",
+      "metrics": {
+        "spotifyStreams": 3088509,
+        "youtubeViews": 1108694
+      }
+    },
+    {
+      "title": "CRASH",
+      "release": "glow-up",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "4pRPXVs8tgAAQweKOd9yxR",
+      "metrics": {
+        "spotifyStreams": 2621238,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Finest Thing",
+      "release": "pulse",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "4sBBMO44urIJI5QN7pNo7Q",
+      "metrics": {
+        "spotifyStreams": 2588390,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Dragon",
+      "release": "pulse",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "0sxpyjVJivQJUB1dvlm4lG",
+      "metrics": {
+        "spotifyStreams": 2340054,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Mood",
+      "release": "dearest",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1xj3CoSLzzkyQXeN1jFUtf",
+      "metrics": {
+        "spotifyStreams": 2237073,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "MEME",
+      "release": "pulse",
+      "year": 2026,
+      "kind": "b-side",
+      "spotifyId": "4IShSHFVumlyS3jICnOFw2",
+      "metrics": {
+        "spotifyStreams": 2187144,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Love Echo",
+      "release": "lip-bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "28pTEnfERX6VmaNA05Fu0K",
+      "metrics": {
+        "spotifyStreams": 2130728,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Lucky you",
+      "release": "scenedrome",
+      "year": 2024,
+      "kind": "b-side",
+      "spotifyId": "4kFNp7cXigoEUUxohP22Gs",
+      "metrics": {
+        "spotifyStreams": 2028155,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Hello XO",
+      "release": "lip-bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "1jDo0odv8eRU8aYVvZli0J",
+      "metrics": {
+        "spotifyStreams": 2024832,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Cotton Candy",
+      "release": "glow-up",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2LlpTxjUTIG4mPdMtgLeYl",
+      "metrics": {
+        "spotifyStreams": 1810547,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "MVP",
+      "release": "lip-bomb",
+      "year": 2025,
+      "kind": "b-side",
+      "spotifyId": "2UdSAjZXdCCBEWeg6SGCEq",
+      "metrics": {
+        "spotifyStreams": 1808020,
+        "youtubeViews": null
+      }
+    },
+    {
+      "title": "Love Frequency (고백주파수)",
+      "year": 2025,
+      "kind": "ost",
+      "spotifyId": "0JpjJ135Rg9wIzl8FPB9Rw",
+      "metrics": {
+        "spotifyStreams": 1067817,
+        "youtubeViews": null
+      },
+      "note": "Song for the film Just for Meeting You."
+    },
+    {
+      "title": "BamBamBam",
+      "year": 2025,
+      "kind": "ost",
+      "spotifyId": "66MnBhmfJPdBSP1HLzFUD1",
+      "metrics": {
+        "spotifyStreams": 1050696,
+        "youtubeViews": null
+      },
+      "note": "OST for The First Night with the Duke."
+    },
+    {
+      "title": "Counting Star",
+      "year": 2024,
+      "kind": "other",
+      "spotifyId": "3Qg5jSR6CfSqwdafqMdJFg",
+      "metrics": {
+        "spotifyStreams": 901419,
+        "youtubeViews": null
+      },
+      "note": "Project single with The Magic Star."
+    },
+    {
+      "title": "Magic",
+      "year": 2026,
+      "kind": "ost",
+      "metrics": {
+        "spotifyStreams": null,
+        "youtubeViews": null
+      },
+      "note": "Korean cover of the Cars’ song for Disney’s Hexed."
+    }
+  ],
+  "sources": {
+    "spotify": {
+      "name": "kworb.net — RESCENE Spotify songs (data dated 2026-12-27)",
+      "url": "https://kworb.net/spotify/artist/5deOsjuFTKrNMJW3rKuL8S_songs.html",
+      "retrieved": "2027-01-01"
+    },
+    "youtube": {
+      "name": "YouTube search results (exact view counts, official RESCENE channel)",
+      "url": "https://www.youtube.com/results?search_query=RESCENE+Official+MV",
+      "retrieved": "2027-01-01"
+    },
+    "charts": {
+      "name": "Wikipedia — Rescene (discography section)",
+      "url": "https://en.wikipedia.org/wiki/Rescene",
+      "retrieved": "2027-01-01"
+    },
+    "group": {
+      "name": "Wikipedia — Rescene",
+      "url": "https://en.wikipedia.org/wiki/Rescene",
+      "retrieved": "2027-01-01"
+    },
+    "tracklists": {
+      "name": "Wikipedia — Rescene (EP track listings); kpopofficial for PULSE",
+      "url": "https://kpopofficial.com/album/rescene-pulse/",
+      "retrieved": "2027-01-01"
+    },
+    "titleTracks": {
+      "name": "generasia — Scenedrome (double lead tracks)",
+      "url": "https://www.generasia.com/wiki/Scenedrome",
+      "retrieved": "2027-01-01"
+    },
+    "lipBomb": {
+      "name": "The Korea Times — lip bomb title tracks and scents",
+      "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20251125/rescene-bottles-up-berry-scent-on-new-mini-album-lip-bomb",
+      "retrieved": "2027-01-01"
+    },
+    "busyBoy": {
+      "name": "The Kraze — Busy Boy release date",
+      "url": "https://thekrazemag.com/latest-updates/2026/3/3/rescene-introduces-new-music-ownership-opportunity-through-busy-boy-collaboration",
+      "retrieved": "2027-01-01"
+    },
+    "breakthrough": {
+      "name": "Korea JoongAng Daily — how Rescene broke through",
+      "url": "https://www.koreajoongangdaily.com/entertainment/two-years-and-1500-videos-how-rescene-pulled-off-a-rare-kpop-breakthrough/12773216",
+      "retrieved": "2027-01-01"
+    },
+    "profiles": {
+      "name": "Kprofiles — RESCENE members profile",
+      "url": "https://kprofiles.com/rescene-members-profile/",
+      "retrieved": "2027-01-01"
+    },
+    "photos": {
+      "name": "kpopping — RESCENE galleries",
+      "url": "https://kpopping.com/profiles/group/RESCENE",
+      "retrieved": "2027-01-01"
+    }
+  },
+  "lastUpdated": "2027-01-01",
+  "caveats": [
+    "MV views are exact counts from YouTube search results on 2027-01-01, official RESCENE channel uploads only (1theK and Stone Music re-uploads are not added). “Pretty Girl” uses its Special Video, the only official video for the song.",
+    "“Busy Boy” has only a performance video and “Mood” only a film, so their MV views are null.",
+    "“Magic” is not on the kworb list, so its Spotify streams are null. “Higher” (Music from The Specials, 2026) is left out because its details were not confirmed. English, Japanese, sped-up and instrumental versions and the Galantis remix of “Busy Boy” are left out.",
+    "PULSE sales (535,477) are the Circle figure for its first chart week only; later weeks are not included.",
+    "Positions: kprofiles lists only Woni as leader and Zena as visual, center and maknae; the others have none listed.",
+    "Hair colour notes in the recognition tips come from looking at the dated kpopping photos."
+  ]
+}
